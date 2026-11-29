@@ -1,5 +1,37 @@
 # NIGHT SHIFT Season 2 — progress log
 
+**DONE 2026-11-30 ~01:35 IST (creator run): S2 Ep 5 "The sleeper coach" QUEUED for 2026-12-02 — NO-VOICE episode, 0 credits.**
+ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner (ELEVENLABS.md top) no voice. Story in one
+serif sentence at a time over the train itself (rumble + paired rail clacks, caged fans, snores), which drops to clacks alone on
+the tap, dies with the lights, and comes back slower ("wrong") after the twist.
+- Output: `outputs/night-shift-2-p5.mp4` (58.3 s, 10.1 MB, -13.8 LUFS) + `.jpg` (cover: the bright aisle, berth 72's red
+  blanket, the two legs hanging to the floor, "His legs reach / {the floor.}", "NIGHT SHIFT · the sleeper coach");
+  jsDelivr @ `b5f3ce9` (mp4 + jpg 200, bytes match).
+- hookcheck: **V 166 164 164 164 170 172 (PASS), S 122 120 121 121 115 115 (avg 119, PASS)**.
+- v5 checks: 1 place = a sleeper coach at 3 AM (PASS, everyone has slept in one; world of S1 Ep 2, the 2nd-best reel);
+  2 monster = the passenger asleep on the top berth, wrong in outline: legs hanging from the side upper berth all the way to the
+  floor; later standing, bent double under the roof, head snapped sideways (PASS); 3 trap = the coach's own ritual: the reservation
+  chart and waking a ticketless sleeper by tapping his foot ("Every TTE wakes a ticketless sleeper. So you tap his foot.") (PASS);
+  4 twist "Your legs reach the floor." (5 words, PASS); 5 opening bright + warm, legs centred and ~55% of frame height, props =
+  blue berths, caged ceiling fans, red/saffron blankets, one serif line "His legs reach the floor." (PASS); 6 setup "The sleeper
+  coach is asleep at 3 AM. / But his legs hang from the top berth down to the floor." (PASS); 7 58.3 s, 2 rules, 130 words (PASS).
+- Running test (family impersonation): NOT applied — no voice again. Keep it for the first voiced episode (12-05 if renewed).
+- New files: `engine/sets_sleeper.js` (one-point aisle: 3-tier bays left, side berths right, windows with bars + passing
+  lights, caged fans, tubes + warm bulbs, blue night lamps for lights-out; `legs` (pyjama + bare shins, toe tap, slide up, `you`
+  variant in black trousers + shoes), `tall` (bent under the roof, head sideways, `coat` variant), `tte`, `chart` (reservation
+  chart with ticks, 72 VACANT, red scrawl), `note`, `foot` close-up with your tapping hand, `penHand`), `engine/part13.js`,
+  `nv_timeline.py` NV[13], mix.py `part13`.
+- 21 shots: bright hook (toes flex 0.2-0.5 s, cut closer 1.7 s), tilt down the legs (dutch), you from behind in the aisle, note
+  (1.3 s) + chart ticking, note 2 + the "72" plate over the legs, ticks run down, your face, you reach 72, chart 72 = VACANT turns
+  red, toes tapping (floor close-up), your hand taps his foot, lights out to the blue night lamps, legs slide up, he drops into
+  the aisle, SCALE (bent double under the roof), your face with his sideways head lowering behind, his grey hand in YOUR black
+  sleeve scrawling on 72 ("Yours."), smash to light, you lying on the top berth under a fan, your legs (black trousers) reach the
+  floor, him in your coat with your chart walking up the aisle + A/B, loop cut to frame 1.
+- Choice: **Which rule would you break? A) skip berth 72  B) wake him** ("Just type A or B").
+- YT title: "The man asleep on my train's top berth had legs that reached the floor | NIGHT SHIFT #shorts".
+- Next: Ep 6 (exam hall, 12-03) — no-voice again if still payg (`NV[14]`, `part14.js`, `mix.py part14`). Build it in the 12-01 run.
+  12-04 = Ep 7 (mela giant wheel); 12-05 check the tier: voiced if renewed. Ep 8 (wedding family photo) = season finale.
+
 **DONE 2026-11-29 ~11:40 IST (creator run): S2 Ep 4 "The baraat band" QUEUED for 2026-12-01 — NO-VOICE episode, 0 credits.**
 ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner (ELEVENLABS.md top) no voice. Story told
 in one serif sentence at a time over a synth brass band (horns + tuba + dhol + tasha) that thins out as the lamps leave, a lone
