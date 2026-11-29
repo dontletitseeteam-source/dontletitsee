@@ -76,28 +76,32 @@ def peak_time(x):
 
 
 # ---------------- voice ----------------
-vo_src = load(PD / "audio" / "vo_fast.wav", "highpass=f=75,lowpass=f=15000", mono=True)
-vo = np.zeros(N, np.float32)
-for L in T["lines"]:
-    a, b = int(L["src_start"] * SR), int(L["src_end"] * SR)
-    seg = vo_src[a:b].copy()
-    f = int(0.006 * SR); seg[:f] *= np.linspace(0, 1, f); seg[-f * 3:] *= np.linspace(1, 0, f * 3)
-    i = int(L["start"] * SR); vo[i:i + len(seg)] += seg
-wwav(OUT / "vo_edit_raw.wav", vo, 1)
-proc = subprocess.run(["ffmpeg", "-v", "error", "-i", str(OUT / "vo_edit_raw.wav"), "-af",
-                       "acompressor=threshold=-24dB:ratio=3:attack=8:release=120:makeup=2,"
-                       "equalizer=f=180:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.2:g=2.5,"
-                       "loudnorm=I=-17:TP=-2:LRA=9",
-                       "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True)
-vo = np.frombuffer(proc.stdout, np.float32).copy()
-vo = np.pad(vo, (0, max(0, N - len(vo))))[:N]
-vo2 = np.stack([vo, vo], 1)
-env = np.convolve(np.abs(vo), np.ones(int(0.03 * SR)) / int(0.03 * SR), mode="same")
-step = 480; e_ds = env[::step]; out = np.zeros_like(e_ds); cur = 0
-for i, v in enumerate(e_ds):
-    cur = v if v > cur else cur * 0.93; out[i] = cur
-duck = np.clip(np.interp(np.arange(N), np.arange(len(out)) * step, out) / 0.05, 0, 1)
-duck_gain = db(-6 * duck).astype(np.float32)[:, None]
+NOVOICE = T.get("novoice", False) or not (PD / "audio" / "vo_fast.wav").exists()
+if NOVOICE:
+    vo = np.zeros(N, np.float32); vo2 = np.stack([vo, vo], 1); duck = np.zeros(N, np.float32); duck_gain = np.ones((N, 1), np.float32)
+else:
+    vo_src = load(PD / "audio" / "vo_fast.wav", "highpass=f=75,lowpass=f=15000", mono=True)
+    vo = np.zeros(N, np.float32)
+    for L in T["lines"]:
+        a, b = int(L["src_start"] * SR), int(L["src_end"] * SR)
+        seg = vo_src[a:b].copy()
+        f = int(0.006 * SR); seg[:f] *= np.linspace(0, 1, f); seg[-f * 3:] *= np.linspace(1, 0, f * 3)
+        i = int(L["start"] * SR); vo[i:i + len(seg)] += seg
+    wwav(OUT / "vo_edit_raw.wav", vo, 1)
+    proc = subprocess.run(["ffmpeg", "-v", "error", "-i", str(OUT / "vo_edit_raw.wav"), "-af",
+                           "acompressor=threshold=-24dB:ratio=3:attack=8:release=120:makeup=2,"
+                           "equalizer=f=180:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.2:g=2.5,"
+                           "loudnorm=I=-17:TP=-2:LRA=9",
+                           "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True)
+    vo = np.frombuffer(proc.stdout, np.float32).copy()
+    vo = np.pad(vo, (0, max(0, N - len(vo))))[:N]
+    vo2 = np.stack([vo, vo], 1)
+    env = np.convolve(np.abs(vo), np.ones(int(0.03 * SR)) / int(0.03 * SR), mode="same")
+    step = 480; e_ds = env[::step]; out = np.zeros_like(e_ds); cur = 0
+    for i, v in enumerate(e_ds):
+        cur = v if v > cur else cur * 0.93; out[i] = cur
+    duck = np.clip(np.interp(np.arange(N), np.arange(len(out)) * step, out) / 0.05, 0, 1)
+    duck_gain = db(-6 * duck).astype(np.float32)[:, None]
 
 # ---------------- shared sounds ----------------
 ding = load("ding.mp3"); ding_far = load("ding.mp3", "lowpass=f=1800,aecho=0.8:0.6:90|170:0.35|0.2")
@@ -994,8 +998,114 @@ def part11():
     return m1, rb
 
 
-music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11}[PART]()
-if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11): sfx *= db(-1.2)
+
+def part12():
+    """NIGHT SHIFT S2 Ep 4 — the baraat band (NO VOICE). The music IS the story: a synth brass band (detuned saw horns
+    on a bright pentatonic tune + dhol + tasha) that thins out as the light-carriers leave, one thin trumpet in the dark,
+    silence when the sehra parts, the band back at full when the lights return, then the tune slowed and wrong."""
+    tt = np.arange(N) / SR
+    rng = np.random.default_rng(12)
+    def saw(f): return 2 * ((np.cumsum(f) / SR) % 1) - 1
+    # melody (scale degrees of D major-ish pentatonic, 8th notes at 132 bpm), one bar = 8 notes
+    beat = 60 / 132 / 2
+    tune = [0, 2, 4, 4, 5, 4, 2, 0, 2, 4, 7, 7, 5, 4, 2, 2, 0, 2, 4, 5, 7, 5, 4, 2, 4, 2, 0, -3, 0, 0, 0, 0]
+    semis = {-3: -3, 0: 0, 2: 2, 4: 4, 5: 7, 7: 9}
+    idx = (tt / beat).astype(int) % len(tune)
+    f0 = 293.66 * 2 ** (np.vectorize(semis.get)(np.array(tune))[idx] / 12)
+    def brass(f, detune):
+        x = saw(f * (1 + detune)) + saw(f * (1 - detune)) + 0.5 * saw(f * 2)
+        return x.astype(np.float32)
+    def lowpass(x, fc):
+        X = np.fft.rfft(x); fq = np.fft.rfftfreq(len(x), 1 / SR); X *= 1 / (1 + (fq / fc) ** 4); return np.fft.irfft(X, len(x)).astype(np.float32)
+    env_note = (1 - 0.35 * ((tt % beat) / beat)).astype(np.float32)
+    horns = lowpass(brass(f0, 0.004) * env_note, 2600); horns /= np.abs(horns).max() + 1e-9
+    bassf = 73.4 * 2 ** (np.array([0, 0, 7, 7, 5, 5, 0, 0])[((tt / (beat * 4)).astype(int)) % 8] / 12)
+    tuba = lowpass(saw(bassf).astype(np.float32) * (1 - 0.6 * ((tt % (beat * 2)) / (beat * 2))).astype(np.float32), 500); tuba /= np.abs(tuba).max() + 1e-9
+    solo = lowpass(brass(f0 * 2, 0.0) * env_note, 1800); solo /= np.abs(solo).max() + 1e-9
+    # wrong tune at the end: slowed to 0.84 and a semitone flat
+    f_wrong = 293.66 * 0.94 * 2 ** (np.vectorize(semis.get)(np.array(tune))[((tt / (beat / 0.84)).astype(int)) % len(tune)] / 12)
+    wrong = lowpass(brass(f_wrong, 0.012), 2000); wrong /= np.abs(wrong).max() + 1e-9
+    st = lambda x: np.stack([x, x * 0.96], 1)
+    off = -80
+    band_g = automation([(0, -13), (K["you"], -15), (K["r1"], -17), (K["away"], -16), (K["darkW"] - 0.6, -22), (K["darkW"], off), (K["on"] - 0.02, off), (K["on"], -12),
+                         (K["pov"], -14), (K["groomNow"] - 0.05, -14), (K["groomNow"], off), (DUR, off)])
+    tuba_g = automation([(0, -17), (K["away"], -18), (K["darkW"] - 0.3, -26), (K["darkW"], off), (K["on"] - 0.02, off), (K["on"], -16), (K["groomNow"] - 0.05, -18), (K["groomNow"], off), (DUR, off)])
+    solo_g = automation([(0, off), (K["play"], off), (K["play"] + 0.05, -20), (K["turn"] + 1.0, -24), (K["part"] - 0.1, off), (DUR, off)])
+    wrong_g = automation([(0, off), (K["groomNow"] + 0.6, off), (K["groomNow"] + 1.2, -15), (K["trumpet"], -13), (DUR - 0.9, -14), (DUR - 0.5, off), (DUR, off)])
+    m1 = st(horns) * band_g + st(tuba) * tuba_g + st(solo) * solo_g + st(wrong) * wrong_g
+    # dhol + tasha (rolling snare) pattern
+    def thump(f0=90, dur=0.4, g=1.0):
+        n = int(dur * SR); x = np.arange(n) / SR; f = f0 * (1 + 0.7 * np.exp(-x * 30))
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * 9); y[:240] += rng.standard_normal(240) * 0.3
+        return np.stack([y, y], 1).astype(np.float32) * g
+    dh, slap = thump(), thump(190, 0.16)
+    def tasha(): return noise_burst(0.07, 1500, 7000, int(rng.integers(1000)), 0.002) * 0.5
+    segs = [(0.0, K["darkW"] - 0.2, 0), (K["on"], K["groomNow"] - 0.1, 0), (K["groomNow"] + 0.6, DUR - 0.8, 1)]
+    for a, b, slow in segs:
+        t0, sp = a, (beat * 2 / (0.84 if slow else 1))
+        i = 0
+        while t0 < b:
+            fade_ = -6 if a == 0 and t0 > K["away"] else 0
+            place(dh, t0, -9 + fade_ - 3 * slow); place(slap, t0 + sp * 0.5, -14 + fade_)
+            if i % 2: place(slap, t0 + sp * 0.75, -17 + fade_)
+            for k in range(4): place(tasha(), t0 + k * sp / 4, -22 + fade_ - (k % 2) * 3)
+            t0 += sp; i += 1
+    # room: crowd of the baraat (lit), night insects + far dogs (dark)
+    lit = automation([(0, 0), (K["away"], -2), (K["darkW"] - 0.1, -8), (K["darkW"], -60), (K["on"] - 0.02, -60), (K["on"], 0), (K["groomNow"], -4), (DUR, -6)])
+    crowd = bed("crowd.mp3", "highpass=f=200,lowpass=f=3500") * db(-17)
+    dark = automation([(0, -60), (K["darkW"] - 0.05, -60), (K["darkW"] + 0.3, 0), (K["on"] - 0.02, 0), (K["on"], -60), (DUR, -60)])
+    hum = bed("hum.mp3", "lowpass=f=250") * db(-17)
+    crick = np.zeros((N, 2), np.float32)
+    for i in range(int(DUR * 3)):
+        place(noise_burst(0.035, 4000, 7000, 300 + i, 0.002) * 0.25, i / 3 + rng.random() * 0.1, -28, buf=crick)
+    rb = crowd * lit + (hum + crick) * dark
+    # horror score under it all, rising through the dark section
+    mu = load("music.mp3"); xf = int(2 * SR); ramp = np.linspace(0, 1, xf, dtype=np.float32)[:, None]
+    loop = np.concatenate([mu[:-xf], mu[-xf:] * (1 - ramp) + mu[:xf] * ramp, mu[xf:]])
+    while len(loop) < N: loop = np.concatenate([loop, loop])
+    loop = loop[:N]
+    m1 = m1 + loop * automation([(0, -30), (K["away"], -24), (K["darkW"], -15), (K["part"], -12), (K["arm"], -11), (K["take"], -10), (K["on"], -22),
+                                   (K["groomNow"], -12), (K["ask"], -13), (DUR - 0.5, -20), (DUR, -40)])
+    # ---- cues
+    place(boom, 0.04, -12, fo=0.8, maxlen=2.0); place(stinger, 0.0, -14, fo=0.5, maxlen=1.2)
+    place(load("stretch.mp3"), 0.25, -15, fo=0.4, maxlen=1.0)                      # his neck jerking over
+    place(boom, 1.7, -15, fo=0.6, maxlen=1.2)
+    place(stinger, K["tallW"] - 0.03, -12, fo=0.4, maxlen=1.0)
+    place(noise_burst(0.35, 800, 6000, 81, 0.02) * 0.6, K["r1"], -14); place(tick, K["r1"] + 0.2, -16)
+    place(noise_burst(0.3, 800, 6000, 82, 0.02) * 0.5, K["r2"], -15); place(tick, K["r2"] + 0.15, -16)
+    place(stinger, K["r2act"] + 0.9, -14, fo=0.4, maxlen=0.9)
+    for i in range(10):                                                               # lamps leaving: footsteps + a hum dropping out
+        place(load("stairs.mp3", "lowpass=f=900"), K["away"] + 0.2 + i * 0.3, -21, maxlen=0.25)
+    for i in range(6): place(load("button.mp3", "lowpass=f=2000"), K["away"] + 0.4 + i * (K["darkW"] - K["away"] - 0.4) / 6, -19, maxlen=0.3)
+    place(load("lights_off.mp3"), K["darkW"] - 0.05, -9, maxlen=1.2); place(boom, K["darkW"], -12, fo=0.6, maxlen=1.6)
+    place(heartbeat, K["kept"], -15, fi=0.1, fo=0.3, maxlen=K["turn"] - K["kept"])
+    place(noise_burst(1.0, 300, 3000, 83, 0.1) * 0.5, K["turn"] + 0.3, -16)           # flower strands rustle as the head turns
+    place(load("stretch.mp3", "asetrate=48000*0.8,aresample=48000"), K["turn"] + 0.3, -13, fo=0.5, maxlen=1.4)
+    place(riser, K["noFace"] - 0.05 - len(riser) / SR, -17, fi=1.0, fo=0.004)
+    place(noise_burst(0.8, 400, 4000, 84, 0.05) * 0.6, K["part"] + 0.3, -15)
+    place(stinger, K["noFace"] - 0.02, -7, fo=0.5, maxlen=1.4); place(boom, K["noFace"], -7, fo=0.8, maxlen=2.4)
+    place(load("stretch.mp3", "asetrate=48000*0.7,aresample=48000"), K["arm"] + 0.2, -10, fo=0.5, maxlen=2.0)
+    for i in range(8): place(load("tick.mp3", "highpass=f=1500"), K["arm"] + 0.3 + i * 0.2, -20, maxlen=0.15)   # joints
+    for i in range(7): place(noise_burst(0.22, 1200, 6000, 90 + i, 0.02) * 0.4, K["circle"] + i * (2 * np.pi / 5.2), -18)  # the note swishing round
+    place(whisper, K["circle"] + 0.2, -16, fi=0.2, fo=0.5, maxlen=2.0)
+    place(stinger, K["offer"] + 0.6, -11, fo=0.5, maxlen=1.0)
+    place(noise_burst(0.25, 600, 5000, 85, 0.01) * 0.8, K["take"] + 0.3, -11); place(boom, K["take"] + 0.35, -10, fo=0.6, maxlen=1.6)
+    place(load("lights_off.mp3", "areverse"), K["on"] - 0.25, -14, maxlen=0.3)
+    place(stinger, K["on"] - 0.02, -9, fo=0.5, maxlen=1.2); place(boom, K["on"], -10, fo=0.8, maxlen=1.8)
+    place(load("door_creak.mp3", "asetrate=48000*0.7,aresample=48000,lowpass=f=1200"), K["kneel"] + 0.1, -12, maxlen=1.4)   # the horse folding
+    for i in range(6): place(noise_burst(0.05, 2500, 7000, 120 + i, 0.002) * 0.5, K["kneel"] + 0.2 + i * 0.12, -20)   # its ankle bells
+    place(noise_burst(0.9, 300, 3000, 86, 0.05) * 0.7, K["pov"], -12)                # strands falling over your face
+    place(load("smile_stinger.mp3"), K["pov"] + 0.5, -12, fo=0.5, maxlen=1.2)
+    place(riser, K["groomNow"] - 0.05 - len(riser) / SR, -16, fi=1.0, fo=0.004)
+    place(stinger, K["groomNow"] - 0.02, -6, fo=0.5, maxlen=1.4); place(boom, K["groomNow"], -6, fo=0.8, maxlen=2.4)
+    place(load("smile_stinger.mp3"), K["trumpet"] + 0.2, -11, fo=0.5, maxlen=1.3)
+    place(whisper, K["ask"] + 0.4, -15, fi=0.2, fo=0.5, maxlen=2.0)
+    place(boom, K["loop"] - 0.05, -13, fo=0.6, maxlen=1.0)
+    return m1, rb
+
+
+music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12}[PART]()
+if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12): sfx *= db(-1.2)
 music = music * duck_gain
 beds = beds * duck_gain
 sfx = sfx * db(-5 * duck).astype(np.float32)[:, None]  # keep SFX >= 8 dB under the voice

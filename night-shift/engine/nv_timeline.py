@@ -1,0 +1,70 @@
+"""No-voice episodes (owner, 2026-11-28: 12-01..12-04 have no ElevenLabs voice). Writes p<n>/timeline.json directly:
+one on-screen serif sentence at a time, word times spread evenly across each caption's span, so part<n>.js can key
+shots with Wd(line, word) exactly like a voiced episode.   usage: python3 nv_timeline.py <part>
+
+Line = (gap_before_s, "caption one|caption two"). Markup: [accent] {threat}. Each caption is held
+max(1.55, 0.6 + 0.27 * words) seconds (reading time for a sentence you only see, never hear).
+"""
+import json, re, sys, pathlib
+
+NV = {
+    12: [  # NIGHT SHIFT S2 Ep 4 — the baraat band
+        (0.1, "The [baraat] is still dancing at 3 AM."),
+        (0.2, "But the {groom} sits taller than the lights."),
+        (0.2, "You play the [trumpet] in the band."),
+        (0.2, "Rule one: play till he gets down."),
+        (0.15, "Rule two: never take money waved over {him}."),
+        (0.25, "The light-carriers walk away, one by one."),
+        (0.35, "The street goes dark."),
+        (0.2, "You keep playing.|[Rule one, kept.]"),
+        (0.45, "His sehra turns towards you."),
+        (0.25, "The flowers part.|There is {no face.}"),
+        (0.35, "A long arm comes down from the horse."),
+        (0.2, "It circles a note over his head."),
+        (0.2, "Then it holds the note out to {you.}"),
+        (0.25, "Every band player takes this money.|So you take it."),
+        (0.45, "The lights come back on.|The horse kneels."),
+        (0.25, "His sehra is on [your] head now."),
+        (0.45, "{You're the groom now.}"),
+        (0.3, "And he plays [your trumpet.]"),
+        (0.3, "Which rule would you break?"),
+    ],
+}
+LAST_HOLD = 3.2   # the A/B question stays up over the last scary shot
+TAIL = 0.8        # loop beat back to frame 1
+
+
+def plain(s):
+    return re.sub(r"[\[\]{}]", "", s)
+
+
+def main(part):
+    lines, t = [], 0.0
+    spec = NV[part]
+    for i, (gap, txt) in enumerate(spec, 1):
+        t += gap
+        line = {"id": i, "text": plain(txt.replace("|", " ")), "start": round(t, 3), "words": [], "captions": []}
+        chunks = txt.split("|")
+        for ci, ch in enumerate(chunks):
+            ws = plain(ch).split()
+            hold = max(1.55, 0.6 + 0.27 * len(ws))
+            if i == len(spec) and ci == len(chunks) - 1: hold = LAST_HOLD
+            c0 = t
+            per = (hold - 0.5) / max(1, len(ws))
+            idx = len(line["words"])
+            for k, w in enumerate(ws):
+                line["words"].append({"text": w, "start": round(c0 + k * per, 3), "end": round(c0 + (k + 1) * per, 3)})
+            line["captions"].append({"text": ch, "start": round(c0, 3), "end": round(c0 + hold, 3), "word_idx": idx})
+            t = c0 + hold + (0.12 if ci < len(chunks) - 1 else 0)
+        line["end"] = round(t, 3); line["src_start"] = line["start"]; line["src_end"] = line["end"]
+        lines.append(line)
+    dur = round(t + TAIL, 2)
+    out = pathlib.Path(__file__).resolve().parent.parent / f"p{part}"
+    out.mkdir(exist_ok=True)
+    json.dump({"fps": 30, "width": 1080, "height": 1920, "duration": dur, "lines": lines, "novoice": True},
+              open(out / "timeline.json", "w"), indent=1)
+    print(f"p{part}: {len(lines)} lines, {sum(len(l['words']) for l in lines)} words, {dur:.2f} s")
+
+
+if __name__ == "__main__":
+    main(int(sys.argv[1]))
