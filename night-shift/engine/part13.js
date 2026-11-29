@@ -159,6 +159,7 @@ shot('on', K.on, (ctx, t, lt) => {
 // 16. You're lying on the top berth. — your face on its side on the blue rexine, a caged fan turning right above you
 shot('lying', K.lying, (ctx, t, lt) => {
   L4.cam(ctx, 540, 960, lerp(1.0, 1.06, clamp(lt / 2.4)), t, { hand: 3, seed: 22 });
+  ctx.fillStyle = '#1a3a9a'; ctx.fillRect(-400, -400, 1880, 2720);
   ctx.save(); ctx.translate(540, 960); ctx.rotate(-Math.PI / 2); ctx.translate(-540, -960);
   Wd8.myFace(ctx, t, { fear: 0.85, look: 0.7, rim: '#ffc27a', bg0: '#3a6ad8', bg1: '#1a3a9a', blink: (t - K.lying) % 1.7 > 1.6 });
   ctx.restore();
