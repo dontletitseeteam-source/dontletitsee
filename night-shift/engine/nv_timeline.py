@@ -8,6 +8,27 @@ max(1.55, 0.6 + 0.27 * words) seconds (reading time for a sentence you only see,
 import json, re, sys, pathlib
 
 NV = {
+    13: [  # NIGHT SHIFT S2 Ep 5 — the sleeper coach, return journey
+        (0.1, "The [sleeper coach] is asleep at 3 AM."),
+        (0.2, "But his legs hang from the top berth|down to the {floor.}"),
+        (0.2, "You are the [TTE] tonight."),
+        (0.2, "Rule one: check every berth against the chart."),
+        (0.15, "Rule two: never wake berth {72.}"),
+        (0.25, "Every ticket matches the chart.|[Rule one, kept.]"),
+        (0.3, "Then you reach berth 72."),
+        (0.2, "The chart says 72 is {empty.}"),
+        (0.25, "Every TTE wakes a ticketless sleeper.|So you tap his foot."),
+        (0.45, "The lights go out."),
+        (0.3, "The legs slide up into the dark."),
+        (0.3, "He climbs down.|He is {taller than the coach.}"),
+        (0.3, "He takes the chart from your hand."),
+        (0.25, "He writes a name on 72.|[Yours.]"),
+        (0.45, "The lights come back on."),
+        (0.25, "You're lying on the top berth."),
+        (0.45, "{Your legs reach the floor.}"),
+        (0.3, "He checks tickets in [your coat.]"),
+        (0.3, "Which rule would you break?"),
+    ],
     12: [  # NIGHT SHIFT S2 Ep 4 — the baraat band
         (0.1, "The [baraat] is still dancing at 3 AM."),
         (0.2, "But the {groom} sits taller than the lights."),

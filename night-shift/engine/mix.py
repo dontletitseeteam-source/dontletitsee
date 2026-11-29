@@ -1104,8 +1104,80 @@ def part12():
     return m1, rb
 
 
-music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12}[PART]()
-if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12): sfx *= db(-1.2)
+def part13():
+    """NIGHT SHIFT S2 Ep 5 — the sleeper coach (NO VOICE). The train IS the score: rumble + paired rail clacks that keep the
+    clock, warm coach room (fans, a snore, a far cough) while lit; on the tap everything drops to the clacks alone, the
+    lights die with a relay clunk, a long scrape of legs sliding into the berth, a heavy drop when he climbs down, a pen
+    scratch, then the lights back on to a wrong slow clack."""
+    rng = np.random.default_rng(13)
+    clack = noise_burst(0.12, 80, 900, 5, 0.002)
+    x = rng.standard_normal(N).astype(np.float32)
+    X_ = np.fft.rfft(x); f = np.fft.rfftfreq(N, 1 / SR); X_[(f < 30) | (f > 240)] = 0
+    x = np.fft.irfft(X_, N).astype(np.float32); x /= (np.abs(x).max() + 1e-9)
+    x *= (0.85 + 0.15 * np.sin(np.arange(N) / SR * 2 * np.pi * 0.9)).astype(np.float32)
+    rb = np.stack([x, x], 1) * db(-13)
+    t0, per = 0.25, 1.05
+    while t0 < DUR:
+        slow = t0 > K["twist"]
+        place(clack, t0, -15, buf=rb); place(clack, t0 + 0.16, -18, buf=rb); t0 += per * (1.35 if slow else 1)
+    rb = rb * automation([(0, 0), (K["tapW"], 0), (K["tapW"] + 0.3, 2), (K["outW"], 3), (K["on"], 3), (K["on"] + 0.1, 0), (DUR - 1, -1), (DUR, -40)])
+    # warm coach room while lit: fan whirr (filtered noise with a 9 Hz flutter), snores
+    flut = (0.8 + 0.2 * np.sin(np.arange(N) / SR * 2 * np.pi * 9)).astype(np.float32)[:, None]
+    room = bed("hum.mp3", "highpass=f=180,lowpass=f=1600") * flut * db(-24)
+    room = room * automation([(0, 0), (K["tapW"], 0), (K["outW"] - 0.05, 0), (K["outW"], -50), (K["on"] - 0.02, -50), (K["on"], 0), (DUR, 0)])
+    snore = load("whisper.mp3", "lowpass=f=500,asetrate=48000*0.6,aresample=48000")
+    for ts in (1.2, 5.0, 16.0): place(snore, ts, -24, fi=0.2, fo=0.5, maxlen=1.6, buf=room)
+    rb = rb + room
+    mu = load("music.mp3"); xf = int(2 * SR); ramp = np.linspace(0, 1, xf, dtype=np.float32)[:, None]
+    loop = np.concatenate([mu[:-xf], mu[-xf:] * (1 - ramp) + mu[:xf] * ramp, mu[xf:]])
+    while len(loop) < N: loop = np.concatenate([loop, loop])
+    m1 = loop[:N] * automation([(0, -22), (K["you"], -24), (K["reach"], -20), (K["empty"], -17), (K["wake"], -15), (K["tapW"], -40),
+                                (K["outW"], -40), (K["outW"] + 0.4, -14), (K["climb"], -11), (K["tall"], -10), (K["writes"], -11), (K["on"], -40),
+                                (K["on"] + 0.3, -18), (K["twist"], -11), (K["ask"], -13), (DUR - 0.5, -20), (DUR, -40)])
+    paper = noise_burst(0.5, 800, 5000, 41, 0.03) * 0.5
+    pen = noise_burst(0.35, 1500, 6000, 31, 0.02) * 0.4
+    # ---- cues
+    place(boom, 0.04, -12, fo=0.8, maxlen=2.0); place(stinger, 0.0, -14, fo=0.5, maxlen=1.2)
+    for i in range(3): place(load("tick.mp3", "lowpass=f=1500"), 0.3 + i * 0.12, -18, maxlen=0.15)   # toes cracking
+    place(boom, 1.7, -15, fo=0.6, maxlen=1.2)
+    place(stinger, K["floorW"] - 0.03, -12, fo=0.4, maxlen=1.0)
+    for i in range(6): place(load("stairs.mp3", "lowpass=f=1200"), K["you"] + 0.1 + i * 0.32, -22, maxlen=0.25)
+    place(paper, K["r1"], -14); place(tick, K["r1"] + 0.15, -17)
+    for i in range(4): place(pen, K["r1act"] + 0.2 + i * 0.5, -17)
+    place(paper, K["r2"], -15); place(tick, K["r2"] + 0.1, -17)
+    place(stinger, K["r2act"] + 0.4, -14, fo=0.4, maxlen=0.9)
+    for i in range(5): place(pen, K["tick"] + 0.1 + i * 0.36, -17)
+    for i in range(5): place(load("stairs.mp3", "lowpass=f=1200"), K["reach"] + 0.05 + i * 0.28, -21, maxlen=0.25)
+    place(stinger, K["emptyW"] - 0.02, -11, fo=0.4, maxlen=1.0); place(boom, K["emptyW"], -13, fo=0.6, maxlen=1.4)
+    for i in range(6): place(load("tick.mp3", "lowpass=f=1200"), K["toes"] + 0.05 + i * 0.25, -16, maxlen=0.12)   # toes on the floor
+    place(heartbeat, K["wake"], -15, fi=0.1, fo=0.3, maxlen=K["tapW"] - K["wake"])
+    for i in range(3): place(load("tick.mp3", "lowpass=f=900"), K["tapW"] + 0.2 + i * 0.22, -10, maxlen=0.15)       # tap tap tap
+    place(boom, K["tapW"] + 0.25, -11, fo=0.6, maxlen=1.6)
+    place(lights_off_s := load("lights_off.mp3"), K["outW"] - 0.05, -9, maxlen=1.2); place(boom, K["outW"], -12, fo=0.6, maxlen=1.6)
+    place(load("stretch.mp3", "asetrate=48000*0.75,aresample=48000"), K["slide"] + 0.3, -11, fo=0.5, maxlen=2.2)
+    place(noise_burst(1.8, 200, 2500, 88, 0.3) * 0.6, K["slide"] + 0.3, -15)              # cloth dragging up the berth edge
+    place(riser, K["climb"] + 0.3 - len(riser) / SR, -16, fi=1.0, fo=0.004)
+    place(door_slam_wood := load("door_slam_wood.mp3", "lowpass=f=700"), K["climb"] + 0.45, -8, maxlen=1.2)   # the drop
+    place(boom, K["climb"] + 0.5, -8, fo=0.8, maxlen=2.0)
+    place(load("stretch.mp3", "asetrate=48000*0.65,aresample=48000"), K["tall"] - 0.1, -11, fo=0.5, maxlen=1.6)
+    place(stinger, K["tall"] - 0.02, -7, fo=0.5, maxlen=1.4)
+    place(whisper, K["takes"] + 0.3, -15, fi=0.2, fo=0.5, maxlen=2.0); place(paper, K["takes"] + 1.2, -12)
+    for i in range(6): place(pen, K["writes"] + 0.4 + i * 0.4, -12)
+    place(stinger, K["yours"] - 0.02, -7, fo=0.5, maxlen=1.4); place(boom, K["yours"], -7, fo=0.8, maxlen=2.4)
+    place(load("lights_off.mp3", "areverse"), K["on"] - 0.25, -14, maxlen=0.3)
+    place(stinger, K["on"] - 0.02, -10, fo=0.5, maxlen=1.2); place(boom, K["on"], -11, fo=0.8, maxlen=1.6)
+    place(load("smile_stinger.mp3"), K["lying"] + 0.4, -13, fo=0.5, maxlen=1.2)
+    place(riser, K["twist"] - 0.05 - len(riser) / SR, -16, fi=1.0, fo=0.004)
+    place(stinger, K["twist"] - 0.02, -6, fo=0.5, maxlen=1.4); place(boom, K["twist"], -6, fo=0.8, maxlen=2.4)
+    for i in range(8): place(load("stairs.mp3", "lowpass=f=900"), K["coat"] + 0.3 + i * 0.6, -19, maxlen=0.3)   # his slow steps
+    place(load("smile_stinger.mp3"), K["coat"] + 0.3, -12, fo=0.5, maxlen=1.3)
+    place(whisper, K["ask"] + 0.4, -15, fi=0.2, fo=0.5, maxlen=2.0)
+    place(boom, K["loop"] - 0.05, -13, fo=0.6, maxlen=1.0)
+    return m1, rb
+
+
+music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13}[PART]()
+if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13): sfx *= db(-1.2)
 music = music * duck_gain
 beds = beds * duck_gain
 sfx = sfx * db(-5 * duck).astype(np.float32)[:, None]  # keep SFX >= 8 dB under the voice

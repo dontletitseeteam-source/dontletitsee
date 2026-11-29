@@ -1,0 +1,1031 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 58.31,
+ "lines": [
+  {
+   "id": 1,
+   "text": "The sleeper coach is asleep at 3 AM.",
+   "start": 0.1,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.1,
+     "end": 0.383
+    },
+    {
+     "text": "sleeper",
+     "start": 0.383,
+     "end": 0.665
+    },
+    {
+     "text": "coach",
+     "start": 0.665,
+     "end": 0.948
+    },
+    {
+     "text": "is",
+     "start": 0.948,
+     "end": 1.23
+    },
+    {
+     "text": "asleep",
+     "start": 1.23,
+     "end": 1.513
+    },
+    {
+     "text": "at",
+     "start": 1.513,
+     "end": 1.795
+    },
+    {
+     "text": "3",
+     "start": 1.795,
+     "end": 2.078
+    },
+    {
+     "text": "AM.",
+     "start": 2.078,
+     "end": 2.36
+    }
+   ],
+   "captions": [
+    {
+     "text": "The [sleeper coach] is asleep at 3 AM.",
+     "start": 0.1,
+     "end": 2.86,
+     "word_idx": 0
+    }
+   ],
+   "end": 2.86,
+   "src_start": 0.1,
+   "src_end": 2.86
+  },
+  {
+   "id": 2,
+   "text": "But his legs hang from the top berth down to the floor.",
+   "start": 3.06,
+   "words": [
+    {
+     "text": "But",
+     "start": 3.06,
+     "end": 3.343
+    },
+    {
+     "text": "his",
+     "start": 3.343,
+     "end": 3.625
+    },
+    {
+     "text": "legs",
+     "start": 3.625,
+     "end": 3.908
+    },
+    {
+     "text": "hang",
+     "start": 3.908,
+     "end": 4.19
+    },
+    {
+     "text": "from",
+     "start": 4.19,
+     "end": 4.473
+    },
+    {
+     "text": "the",
+     "start": 4.473,
+     "end": 4.755
+    },
+    {
+     "text": "top",
+     "start": 4.755,
+     "end": 5.038
+    },
+    {
+     "text": "berth",
+     "start": 5.038,
+     "end": 5.32
+    },
+    {
+     "text": "down",
+     "start": 5.94,
+     "end": 6.235
+    },
+    {
+     "text": "to",
+     "start": 6.235,
+     "end": 6.53
+    },
+    {
+     "text": "the",
+     "start": 6.53,
+     "end": 6.825
+    },
+    {
+     "text": "floor.",
+     "start": 6.825,
+     "end": 7.12
+    }
+   ],
+   "captions": [
+    {
+     "text": "But his legs hang from the top berth",
+     "start": 3.06,
+     "end": 5.82,
+     "word_idx": 0
+    },
+    {
+     "text": "down to the {floor.}",
+     "start": 5.94,
+     "end": 7.62,
+     "word_idx": 8
+    }
+   ],
+   "end": 7.62,
+   "src_start": 3.06,
+   "src_end": 7.62
+  },
+  {
+   "id": 3,
+   "text": "You are the TTE tonight.",
+   "start": 7.82,
+   "words": [
+    {
+     "text": "You",
+     "start": 7.82,
+     "end": 8.11
+    },
+    {
+     "text": "are",
+     "start": 8.11,
+     "end": 8.4
+    },
+    {
+     "text": "the",
+     "start": 8.4,
+     "end": 8.69
+    },
+    {
+     "text": "TTE",
+     "start": 8.69,
+     "end": 8.98
+    },
+    {
+     "text": "tonight.",
+     "start": 8.98,
+     "end": 9.27
+    }
+   ],
+   "captions": [
+    {
+     "text": "You are the [TTE] tonight.",
+     "start": 7.82,
+     "end": 9.77,
+     "word_idx": 0
+    }
+   ],
+   "end": 9.77,
+   "src_start": 7.82,
+   "src_end": 9.77
+  },
+  {
+   "id": 4,
+   "text": "Rule one: check every berth against the chart.",
+   "start": 9.97,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 9.97,
+     "end": 10.253
+    },
+    {
+     "text": "one:",
+     "start": 10.253,
+     "end": 10.535
+    },
+    {
+     "text": "check",
+     "start": 10.535,
+     "end": 10.818
+    },
+    {
+     "text": "every",
+     "start": 10.818,
+     "end": 11.1
+    },
+    {
+     "text": "berth",
+     "start": 11.1,
+     "end": 11.383
+    },
+    {
+     "text": "against",
+     "start": 11.383,
+     "end": 11.665
+    },
+    {
+     "text": "the",
+     "start": 11.665,
+     "end": 11.948
+    },
+    {
+     "text": "chart.",
+     "start": 11.948,
+     "end": 12.23
+    }
+   ],
+   "captions": [
+    {
+     "text": "Rule one: check every berth against the chart.",
+     "start": 9.97,
+     "end": 12.73,
+     "word_idx": 0
+    }
+   ],
+   "end": 12.73,
+   "src_start": 9.97,
+   "src_end": 12.73
+  },
+  {
+   "id": 5,
+   "text": "Rule two: never wake berth 72.",
+   "start": 12.88,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 12.88,
+     "end": 13.167
+    },
+    {
+     "text": "two:",
+     "start": 13.167,
+     "end": 13.453
+    },
+    {
+     "text": "never",
+     "start": 13.453,
+     "end": 13.74
+    },
+    {
+     "text": "wake",
+     "start": 13.74,
+     "end": 14.027
+    },
+    {
+     "text": "berth",
+     "start": 14.027,
+     "end": 14.313
+    },
+    {
+     "text": "72.",
+     "start": 14.313,
+     "end": 14.6
+    }
+   ],
+   "captions": [
+    {
+     "text": "Rule two: never wake berth {72.}",
+     "start": 12.88,
+     "end": 15.1,
+     "word_idx": 0
+    }
+   ],
+   "end": 15.1,
+   "src_start": 12.88,
+   "src_end": 15.1
+  },
+  {
+   "id": 6,
+   "text": "Every ticket matches the chart. Rule one, kept.",
+   "start": 15.35,
+   "words": [
+    {
+     "text": "Every",
+     "start": 15.35,
+     "end": 15.64
+    },
+    {
+     "text": "ticket",
+     "start": 15.64,
+     "end": 15.93
+    },
+    {
+     "text": "matches",
+     "start": 15.93,
+     "end": 16.22
+    },
+    {
+     "text": "the",
+     "start": 16.22,
+     "end": 16.51
+    },
+    {
+     "text": "chart.",
+     "start": 16.51,
+     "end": 16.8
+    },
+    {
+     "text": "Rule",
+     "start": 17.42,
+     "end": 17.77
+    },
+    {
+     "text": "one,",
+     "start": 17.77,
+     "end": 18.12
+    },
+    {
+     "text": "kept.",
+     "start": 18.12,
+     "end": 18.47
+    }
+   ],
+   "captions": [
+    {
+     "text": "Every ticket matches the chart.",
+     "start": 15.35,
+     "end": 17.3,
+     "word_idx": 0
+    },
+    {
+     "text": "[Rule one, kept.]",
+     "start": 17.42,
+     "end": 18.97,
+     "word_idx": 5
+    }
+   ],
+   "end": 18.97,
+   "src_start": 15.35,
+   "src_end": 18.97
+  },
+  {
+   "id": 7,
+   "text": "Then you reach berth 72.",
+   "start": 19.27,
+   "words": [
+    {
+     "text": "Then",
+     "start": 19.27,
+     "end": 19.56
+    },
+    {
+     "text": "you",
+     "start": 19.56,
+     "end": 19.85
+    },
+    {
+     "text": "reach",
+     "start": 19.85,
+     "end": 20.14
+    },
+    {
+     "text": "berth",
+     "start": 20.14,
+     "end": 20.43
+    },
+    {
+     "text": "72.",
+     "start": 20.43,
+     "end": 20.72
+    }
+   ],
+   "captions": [
+    {
+     "text": "Then you reach berth 72.",
+     "start": 19.27,
+     "end": 21.22,
+     "word_idx": 0
+    }
+   ],
+   "end": 21.22,
+   "src_start": 19.27,
+   "src_end": 21.22
+  },
+  {
+   "id": 8,
+   "text": "The chart says 72 is empty.",
+   "start": 21.42,
+   "words": [
+    {
+     "text": "The",
+     "start": 21.42,
+     "end": 21.707
+    },
+    {
+     "text": "chart",
+     "start": 21.707,
+     "end": 21.993
+    },
+    {
+     "text": "says",
+     "start": 21.993,
+     "end": 22.28
+    },
+    {
+     "text": "72",
+     "start": 22.28,
+     "end": 22.567
+    },
+    {
+     "text": "is",
+     "start": 22.567,
+     "end": 22.853
+    },
+    {
+     "text": "empty.",
+     "start": 22.853,
+     "end": 23.14
+    }
+   ],
+   "captions": [
+    {
+     "text": "The chart says 72 is {empty.}",
+     "start": 21.42,
+     "end": 23.64,
+     "word_idx": 0
+    }
+   ],
+   "end": 23.64,
+   "src_start": 21.42,
+   "src_end": 23.64
+  },
+  {
+   "id": 9,
+   "text": "Every TTE wakes a ticketless sleeper. So you tap his foot.",
+   "start": 23.89,
+   "words": [
+    {
+     "text": "Every",
+     "start": 23.89,
+     "end": 24.177
+    },
+    {
+     "text": "TTE",
+     "start": 24.177,
+     "end": 24.463
+    },
+    {
+     "text": "wakes",
+     "start": 24.463,
+     "end": 24.75
+    },
+    {
+     "text": "a",
+     "start": 24.75,
+     "end": 25.037
+    },
+    {
+     "text": "ticketless",
+     "start": 25.037,
+     "end": 25.323
+    },
+    {
+     "text": "sleeper.",
+     "start": 25.323,
+     "end": 25.61
+    },
+    {
+     "text": "So",
+     "start": 26.23,
+     "end": 26.52
+    },
+    {
+     "text": "you",
+     "start": 26.52,
+     "end": 26.81
+    },
+    {
+     "text": "tap",
+     "start": 26.81,
+     "end": 27.1
+    },
+    {
+     "text": "his",
+     "start": 27.1,
+     "end": 27.39
+    },
+    {
+     "text": "foot.",
+     "start": 27.39,
+     "end": 27.68
+    }
+   ],
+   "captions": [
+    {
+     "text": "Every TTE wakes a ticketless sleeper.",
+     "start": 23.89,
+     "end": 26.11,
+     "word_idx": 0
+    },
+    {
+     "text": "So you tap his foot.",
+     "start": 26.23,
+     "end": 28.18,
+     "word_idx": 6
+    }
+   ],
+   "end": 28.18,
+   "src_start": 23.89,
+   "src_end": 28.18
+  },
+  {
+   "id": 10,
+   "text": "The lights go out.",
+   "start": 28.63,
+   "words": [
+    {
+     "text": "The",
+     "start": 28.63,
+     "end": 28.925
+    },
+    {
+     "text": "lights",
+     "start": 28.925,
+     "end": 29.22
+    },
+    {
+     "text": "go",
+     "start": 29.22,
+     "end": 29.515
+    },
+    {
+     "text": "out.",
+     "start": 29.515,
+     "end": 29.81
+    }
+   ],
+   "captions": [
+    {
+     "text": "The lights go out.",
+     "start": 28.63,
+     "end": 30.31,
+     "word_idx": 0
+    }
+   ],
+   "end": 30.31,
+   "src_start": 28.63,
+   "src_end": 30.31
+  },
+  {
+   "id": 11,
+   "text": "The legs slide up into the dark.",
+   "start": 30.61,
+   "words": [
+    {
+     "text": "The",
+     "start": 30.61,
+     "end": 30.894
+    },
+    {
+     "text": "legs",
+     "start": 30.894,
+     "end": 31.179
+    },
+    {
+     "text": "slide",
+     "start": 31.179,
+     "end": 31.463
+    },
+    {
+     "text": "up",
+     "start": 31.463,
+     "end": 31.747
+    },
+    {
+     "text": "into",
+     "start": 31.747,
+     "end": 32.031
+    },
+    {
+     "text": "the",
+     "start": 32.031,
+     "end": 32.316
+    },
+    {
+     "text": "dark.",
+     "start": 32.316,
+     "end": 32.6
+    }
+   ],
+   "captions": [
+    {
+     "text": "The legs slide up into the dark.",
+     "start": 30.61,
+     "end": 33.1,
+     "word_idx": 0
+    }
+   ],
+   "end": 33.1,
+   "src_start": 30.61,
+   "src_end": 33.1
+  },
+  {
+   "id": 12,
+   "text": "He climbs down. He is taller than the coach.",
+   "start": 33.4,
+   "words": [
+    {
+     "text": "He",
+     "start": 33.4,
+     "end": 33.75
+    },
+    {
+     "text": "climbs",
+     "start": 33.75,
+     "end": 34.1
+    },
+    {
+     "text": "down.",
+     "start": 34.1,
+     "end": 34.45
+    },
+    {
+     "text": "He",
+     "start": 35.07,
+     "end": 35.357
+    },
+    {
+     "text": "is",
+     "start": 35.357,
+     "end": 35.643
+    },
+    {
+     "text": "taller",
+     "start": 35.643,
+     "end": 35.93
+    },
+    {
+     "text": "than",
+     "start": 35.93,
+     "end": 36.217
+    },
+    {
+     "text": "the",
+     "start": 36.217,
+     "end": 36.503
+    },
+    {
+     "text": "coach.",
+     "start": 36.503,
+     "end": 36.79
+    }
+   ],
+   "captions": [
+    {
+     "text": "He climbs down.",
+     "start": 33.4,
+     "end": 34.95,
+     "word_idx": 0
+    },
+    {
+     "text": "He is {taller than the coach.}",
+     "start": 35.07,
+     "end": 37.29,
+     "word_idx": 3
+    }
+   ],
+   "end": 37.29,
+   "src_start": 33.4,
+   "src_end": 37.29
+  },
+  {
+   "id": 13,
+   "text": "He takes the chart from your hand.",
+   "start": 37.59,
+   "words": [
+    {
+     "text": "He",
+     "start": 37.59,
+     "end": 37.874
+    },
+    {
+     "text": "takes",
+     "start": 37.874,
+     "end": 38.159
+    },
+    {
+     "text": "the",
+     "start": 38.159,
+     "end": 38.443
+    },
+    {
+     "text": "chart",
+     "start": 38.443,
+     "end": 38.727
+    },
+    {
+     "text": "from",
+     "start": 38.727,
+     "end": 39.011
+    },
+    {
+     "text": "your",
+     "start": 39.011,
+     "end": 39.296
+    },
+    {
+     "text": "hand.",
+     "start": 39.296,
+     "end": 39.58
+    }
+   ],
+   "captions": [
+    {
+     "text": "He takes the chart from your hand.",
+     "start": 37.59,
+     "end": 40.08,
+     "word_idx": 0
+    }
+   ],
+   "end": 40.08,
+   "src_start": 37.59,
+   "src_end": 40.08
+  },
+  {
+   "id": 14,
+   "text": "He writes a name on 72. Yours.",
+   "start": 40.33,
+   "words": [
+    {
+     "text": "He",
+     "start": 40.33,
+     "end": 40.617
+    },
+    {
+     "text": "writes",
+     "start": 40.617,
+     "end": 40.903
+    },
+    {
+     "text": "a",
+     "start": 40.903,
+     "end": 41.19
+    },
+    {
+     "text": "name",
+     "start": 41.19,
+     "end": 41.477
+    },
+    {
+     "text": "on",
+     "start": 41.477,
+     "end": 41.763
+    },
+    {
+     "text": "72.",
+     "start": 41.763,
+     "end": 42.05
+    },
+    {
+     "text": "Yours.",
+     "start": 42.67,
+     "end": 43.72
+    }
+   ],
+   "captions": [
+    {
+     "text": "He writes a name on 72.",
+     "start": 40.33,
+     "end": 42.55,
+     "word_idx": 0
+    },
+    {
+     "text": "[Yours.]",
+     "start": 42.67,
+     "end": 44.22,
+     "word_idx": 6
+    }
+   ],
+   "end": 44.22,
+   "src_start": 40.33,
+   "src_end": 44.22
+  },
+  {
+   "id": 15,
+   "text": "The lights come back on.",
+   "start": 44.67,
+   "words": [
+    {
+     "text": "The",
+     "start": 44.67,
+     "end": 44.96
+    },
+    {
+     "text": "lights",
+     "start": 44.96,
+     "end": 45.25
+    },
+    {
+     "text": "come",
+     "start": 45.25,
+     "end": 45.54
+    },
+    {
+     "text": "back",
+     "start": 45.54,
+     "end": 45.83
+    },
+    {
+     "text": "on.",
+     "start": 45.83,
+     "end": 46.12
+    }
+   ],
+   "captions": [
+    {
+     "text": "The lights come back on.",
+     "start": 44.67,
+     "end": 46.62,
+     "word_idx": 0
+    }
+   ],
+   "end": 46.62,
+   "src_start": 44.67,
+   "src_end": 46.62
+  },
+  {
+   "id": 16,
+   "text": "You're lying on the top berth.",
+   "start": 46.87,
+   "words": [
+    {
+     "text": "You're",
+     "start": 46.87,
+     "end": 47.157
+    },
+    {
+     "text": "lying",
+     "start": 47.157,
+     "end": 47.443
+    },
+    {
+     "text": "on",
+     "start": 47.443,
+     "end": 47.73
+    },
+    {
+     "text": "the",
+     "start": 47.73,
+     "end": 48.017
+    },
+    {
+     "text": "top",
+     "start": 48.017,
+     "end": 48.303
+    },
+    {
+     "text": "berth.",
+     "start": 48.303,
+     "end": 48.59
+    }
+   ],
+   "captions": [
+    {
+     "text": "You're lying on the top berth.",
+     "start": 46.87,
+     "end": 49.09,
+     "word_idx": 0
+    }
+   ],
+   "end": 49.09,
+   "src_start": 46.87,
+   "src_end": 49.09
+  },
+  {
+   "id": 17,
+   "text": "Your legs reach the floor.",
+   "start": 49.54,
+   "words": [
+    {
+     "text": "Your",
+     "start": 49.54,
+     "end": 49.83
+    },
+    {
+     "text": "legs",
+     "start": 49.83,
+     "end": 50.12
+    },
+    {
+     "text": "reach",
+     "start": 50.12,
+     "end": 50.41
+    },
+    {
+     "text": "the",
+     "start": 50.41,
+     "end": 50.7
+    },
+    {
+     "text": "floor.",
+     "start": 50.7,
+     "end": 50.99
+    }
+   ],
+   "captions": [
+    {
+     "text": "{Your legs reach the floor.}",
+     "start": 49.54,
+     "end": 51.49,
+     "word_idx": 0
+    }
+   ],
+   "end": 51.49,
+   "src_start": 49.54,
+   "src_end": 51.49
+  },
+  {
+   "id": 18,
+   "text": "He checks tickets in your coat.",
+   "start": 51.79,
+   "words": [
+    {
+     "text": "He",
+     "start": 51.79,
+     "end": 52.077
+    },
+    {
+     "text": "checks",
+     "start": 52.077,
+     "end": 52.363
+    },
+    {
+     "text": "tickets",
+     "start": 52.363,
+     "end": 52.65
+    },
+    {
+     "text": "in",
+     "start": 52.65,
+     "end": 52.937
+    },
+    {
+     "text": "your",
+     "start": 52.937,
+     "end": 53.223
+    },
+    {
+     "text": "coat.",
+     "start": 53.223,
+     "end": 53.51
+    }
+   ],
+   "captions": [
+    {
+     "text": "He checks tickets in [your coat.]",
+     "start": 51.79,
+     "end": 54.01,
+     "word_idx": 0
+    }
+   ],
+   "end": 54.01,
+   "src_start": 51.79,
+   "src_end": 54.01
+  },
+  {
+   "id": 19,
+   "text": "Which rule would you break?",
+   "start": 54.31,
+   "words": [
+    {
+     "text": "Which",
+     "start": 54.31,
+     "end": 54.85
+    },
+    {
+     "text": "rule",
+     "start": 54.85,
+     "end": 55.39
+    },
+    {
+     "text": "would",
+     "start": 55.39,
+     "end": 55.93
+    },
+    {
+     "text": "you",
+     "start": 55.93,
+     "end": 56.47
+    },
+    {
+     "text": "break?",
+     "start": 56.47,
+     "end": 57.01
+    }
+   ],
+   "captions": [
+    {
+     "text": "Which rule would you break?",
+     "start": 54.31,
+     "end": 57.51,
+     "word_idx": 0
+    }
+   ],
+   "end": 57.51,
+   "src_start": 54.31,
+   "src_end": 57.51
+  }
+ ],
+ "novoice": true
+}
