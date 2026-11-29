@@ -35,6 +35,31 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-11-30 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-p5 | Instagram | 130 | 923 | 785 | 22 | 0 | 0 / 2 | 22.7 s | 37.2% |
+| night-shift-p6 | Instagram | 106 | 141 | 125 | 1 | 1 | 0 / 0 | 12.5 s | 46.9% |
+| night-shift-p7 | Instagram | 82 | 321 | 279 | 1 | 0 | 0 / 0 | 16.1 s | 41.8% |
+| night-shift-p8 | Instagram | 58 | 1,599 | 1,247 | 27 | 0 | 3 / 2 | 27.3 s | 21.5% |
+| night-shift-2-p1 | Instagram | 34 | 194 | 159 | 2 | 0 | 0 / 0 | 13.9 s | 44.8% |
+| night-shift-2-p2 | Instagram | 10 | **1,291** | 1,023 | **41** | 0 | 2 / **7** | 22.8 s | 36.2% |
+| p5 / p6 / p7 / p8 / S2 p1 / S2 p2 | YouTube @dontletitsee (youtube_regin-mont) | 130-10 | 78 / 195 / 26 / 6 / **0** / **0** | n/a | 3 / 7 / 0 / 0 / 0 / 0 | 0 / 3 / 0 / 0 / 0 / 0 | n/a | n/a | n/a |
+| same six (own uploads) | YouTube @lexter2025 (youtube_rachel-brod; 39 subs, 230 views total) | 130-10 | 0 / 16 / 1 / 1 / 0 / 0 | n/a | 0 | 0 | n/a | n/a | n/a |
+
+Lessons:
+- **S2 Ep 2 (ATM booth) = 2nd-best IG reel at 10 h: 1,291 plays, 41 likes (most ever), 7 shares (most ever)**, although v5 called
+  its bent-backwards woman a "stock creature". What it shares with Ep 8 (1,568 at 10 h) and Ep 5 (751): a BRIGHT opening (it passed
+  hookcheck brightness) on a place everyone has used (an ATM). S2 Ep 1 (dark crossing, job-only place) 187. 4th data point for
+  "bright + familiar place" beating everything else; the creature type matters less than v5 thought.
+- Likes/1,000 views: Ep 2 32, Ep 8 17, Ep 5 24, S2 Ep 1 10. Shares came with the ATM (an everyday errand everyone does at night).
+- **YouTube is dead on BOTH channels for the 4th day: S2 Ep 1 and Ep 2 have 0 views on @dontletitsee and 0 on @lexter2025.**
+  Content can't explain 0 views when the same file gets 1,291 on IG: it is distribution (duplicate uploads / channel flagged /
+  wrong visibility). Owner flagged again; nothing the creator can change from here.
+- No A/B comments again (0 on IG for 6 posts).
+- Applied this run: Ep 5 (sleeper coach, no-voice) keeps the bright warm opening as the No.1 rule and an everyday ritual (the
+  ticket check). Next improvements unchanged.
+
 ## 2026-11-29 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
