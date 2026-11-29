@@ -1,5 +1,37 @@
 # NIGHT SHIFT Season 2 — progress log
 
+**DONE 2026-11-29 ~11:40 IST (creator run): S2 Ep 4 "The baraat band" QUEUED for 2026-12-01 — NO-VOICE episode, 0 credits.**
+ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner (ELEVENLABS.md top) no voice. Story told
+in one serif sentence at a time over a synth brass band (horns + tuba + dhol + tasha) that thins out as the lamps leave, a lone
+trumpet in the dark, the band back at full when the lights return, then the tune slowed and flat under the twist.
+- Output: `outputs/night-shift-2-p4.mp4` (56.8 s, 9.9 MB, -14.5 LUFS) + `.jpg` (cover: the whole procession, the groom's pillar
+  body above every lamp, "The groom is / {too tall.}", "NIGHT SHIFT · the baraat"); jsDelivr @ `30e99ad` (mp4 + jpg 200, bytes match).
+- hookcheck: **V 149 150 149 149 147 147 (PASS), S 139 135 135 135 129 129 (avg 134, PASS)**, so the opening is as bright and
+  colourful as the wedding bride's (V 144-173 / S 137-148).
+- v5 checks: 1 place = a baraat (PASS, peak wedding season); 2 monster = the groom on the white horse, wrong in outline: a 3 m
+  pillar of a sherwani, head + sehra far above the light-carriers' lamps (PASS); 3 trap = the baraat's own ritual, notes circled
+  over the groom's head and handed to the band; the broken rule is the viewer doing the normal thing ("Every band player takes
+  this money. So you take it.") (PASS); 4 twist "You're the groom now." (4 words, PASS); 5 opening bright + warm, groom whole and
+  centred, ~47% of frame height, props = bulb strings, fairy-light curtains, red band uniforms, one italic serif line "The groom is
+  too tall." (PASS); 6 setup "The baraat is still dancing at 3 AM. / But the groom sits taller than the lights." (PASS);
+  7 56.8 s, 2 rules (PASS).
+- Running test (family impersonation, ANALYTICS): NOT applied — no voice. Keep it for the next voiced episode.
+- New files: `engine/sets_baraat.js` (lane with fairy-light curtains + bulb catenaries, `carrier` with roshni lamp frame,
+  `bandsman` (trumpet/drum/tuba/trombone, `tall` + `noFace` for the end), front-view `horse` with jhool + kalgi + kneel,
+  `groom` (pillar sherwani, note garland, long arms, reaching arm), `headSehra`/`sehraClose` (strands part to a blank face),
+  `note` (Masterji's 2 rules), `trumpetPOV`, `longHand`, `money`), `engine/part12.js`, `engine/nv_timeline.py` (writes
+  `p<n>/timeline.json` for no-voice episodes: one caption at a time, even word times so `Wd()` still works), mix.py
+  `part12` + voice now optional (`"novoice": true` in the timeline).
+- 22 shots: bright hook (head jerk 0.3 s, cut closer 1.7 s), low-angle scale past the lamps, trumpet POV, note (1.4 s each rule)
+  + action, garland of notes close, lamps walking off into the side lanes, lights out on "dark", trumpet POV in the dark, your
+  face, his sehra turning (close), strands parting to a blank face, the arm unfolding down, the note circling his turban, the
+  long hand offering it (POV), your hand taking it, smash to light + the horse kneeling, POV through the sehra strands, YOU on the
+  kneeling horse, the faceless pillar in a band uniform raising your trumpet + A/B, loop cut to frame 1.
+- Choice: **Which rule would you break? A) stop playing  B) take the money** ("Just type A or B").
+- YT title: "The groom at my 3 AM baraat sat taller than the lights | NIGHT SHIFT #shorts".
+- Next: Ep 5 (sleeper coach return, 12-02) — no-voice again if still payg (same nv_timeline.py path: add `NV[13]`, write
+  `part13.js`, `mix.py part13`). Build it in the 11-30 run.
+
 **DONE 2026-11-29 01:50 IST (creator run): S2 Ep 3 opening fixed (owner directive v5).** `sets_bus.js` interior got a
 `warm` option (all tubes + warm bulbs, amber-cream walls/ceiling, bright blue seats, red pillars); `part11.js` uses it for
 the hook/rail/arms shots and drains it to the old mint look between 2.9 and 3.7 s (the dark arrives as a beat), plus a
