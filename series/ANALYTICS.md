@@ -29,12 +29,37 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 2. **YouTube title = a hook sentence that states the scary image, no "Part n" — STANDARD** (test #5 confirmed 2026-11-19: P6 314
    views at 34 h vs P5 246 / P4 185; P7 766 at 34 h, P8 273 at 10 h). Series name after the bar, part number only in the
    description. Best shape: first-person "my/your" + one concrete wrong detail in the first 6 words.
-3. **Silhouette rule (new 2026-11-23, from Ep 1-3):** the entity's wrongness must read in its OUTLINE at thumbnail size
+3. **No dark beat inside the first 6 s (new 2026-12-01, from S2 Ep 3: drain to dark at 2.9 s -> 55.9% skip, 70 plays).** Hold the bright warm
+   frame (or cut between bright shots) until >= 6 s; lights-out comes later. Combine with improvement 1.
+   Older rule kept in the bibles: **Silhouette rule (new 2026-11-23, from Ep 1-3):** the entity's wrongness must read in its OUTLINE at thumbnail size
    (pose, size, orientation: upside down, head turned backwards, too tall), never a detail you count (fingers, tags). Frame 1
    and the cover show the whole wrong silhouette, big. Running test (from 2026-11-28; the "Type A or B" card got 0-1 IG comments on Ep 4-8, keep the card but stop judging by it): a **family-impersonation** beat (the monster speaks with or wears a family member's face) named in the YT title, as in the top Indian horror shorts; judge on Season 2 Ep 4-6.
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-01 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-p5 | Instagram | 154 | 923 | 785 | 22 | 0 | 0 / 2 | 22.7 s | 37.2% |
+| night-shift-p6 | Instagram | 130 | 141 | 125 | 1 | 1 | 0 / 0 | 12.5 s | 46.9% |
+| night-shift-p7 | Instagram | 106 | 321 | 279 | 1 | 0 | 0 / 0 | 16.1 s | 41.8% |
+| night-shift-p8 | Instagram | 82 | 1,599 | 1,247 | 27 | 0 | 3 / 2 | 27.3 s | 21.5% |
+| night-shift-2-p1 | Instagram | 58 | 194 | 159 | 2 | 0 | 0 / 0 | 13.9 s | 44.8% |
+| night-shift-2-p2 | Instagram | 34 | 1,328 | 1,056 | 41 | 0 | 2 / 8 | 22.7 s | 36.1% |
+| night-shift-2-p3 | Instagram | 10 | **70** | 57 | 1 | 0 | 0 / 0 | 13.0 s | **55.9%** |
+| p5 ... S2 p3 | YouTube @dontletitsee (youtube_regin-mont) | 154-10 | n/a (API **quotaExceeded** 403 this run) | n/a | n/a | n/a | n/a | n/a | n/a |
+| same seven (own uploads) | YouTube @lexter2025 (youtube_rachel-brod) | 154-10 | 0 / 16 / 1 / 1 / 0 / 0 / 0 | n/a | 0 | 0 | n/a | n/a | n/a |
+
+Lessons:
+- **S2 Ep 3 (night bus) is the weakest IG reel at 10 h: 70 plays, 55.9% skip** (Ep 2 ATM had 1,291 at 10 h, 36%). Its opening
+  passed hookcheck (re-graded warm on 11-29) but the picture **drains to dark at 2.9-3.7 s**, right inside the 3-second skip
+  window, and its title leads with a body detail ("His arms were three metres long") instead of the place. Ep 2 / Ep 8 / Ep 5
+  stayed bright well past 3 s and named an everyday place early ("my ATM", "my empty wedding hall").
+- 5th data point for "bright + familiar place": the 3 reels above 900 plays all kept a lit, readable frame for the first ~5 s.
+- @lexter2025: still 0 views on the last 3 uploads; main channel unreadable (quota). Distribution problem unchanged.
+- Applied this run: Ep 7 (mela giant wheel) stays fully bright + warm until >= 6 s (the dark beat comes later) and its YT title
+  puts the place in the first 5 words ("At my mela ...").
+
 ## 2026-11-30 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
