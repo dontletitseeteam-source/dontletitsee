@@ -1,5 +1,41 @@
 # NIGHT SHIFT Season 2 — progress log
 
+**DONE 2026-11-30 ~11:40 IST (creator run): S2 Ep 6 "The exam hall" QUEUED for 2026-12-03 — NO-VOICE episode, 0 credits.**
+ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner (ELEVENLABS.md top) no voice. Story in one
+serif sentence at a time over the hall's own sound: fans, a wall clock ticking every second, forty pens scratching; a synth
+electric school bell (22 Hz hammer on brass partials) stops the pens, his single pen keeps going, vertebrae cracks as his back
+unfolds, and after the twist one pen (yours) scratches faster and faster.
+- Output: `outputs/night-shift-2-p6.mp4` (59.2 s, 9.9 MB, -14.2 LUFS) + `.jpg` (cover: the bright hall, his white folded back
+  towering over row 2 with knees splayed above the desk, "Too tall for / {his bench.}", "NIGHT SHIFT · the exam hall");
+  jsDelivr @ `8c7f384` (mp4 + jpg 200, bytes match).
+- hookcheck: **V 177 175 174 175 179 163 (PASS), S 115 112 111 111 94 113 (avg 109, PASS)**.
+- v5 checks: 1 place = a board-exam hall (PASS, everyone has sat one); 2 monster = the student bent over his paper, wrong in
+  outline: his folded back towers ~2.5 m over every bench, knees splayed above the desk like a folded insect; standing, bent
+  under the ceiling, head hanging below his shoulders, blank face (PASS); 3 trap = the hall's own ritual: the invigilator checks
+  every face against its hall ticket ("Every invigilator checks the face. / So you lift his head.") (PASS); 4 twist "You can't
+  stop writing." (4 words, PASS); 5 opening bright + warm, him whole and centred (~50% of frame height), props = blackboard
+  "Mathematics · 3 hrs", saffron "BOARD EXAMINATION 2026" banner, rows of benches + white shirts, one serif line "He is too tall
+  for his bench." (PASS); 6 setup "Everyone is writing the board exam. / But one boy is too tall for his bench." (PASS);
+  7 59.2 s, 2 rules, 127 words (PASS).
+- Running test (family impersonation): NOT applied — no voice. Keep for the first voiced episode (12-05 if renewed).
+- New files: `engine/sets_exam.js` (one-point hall from the back: amber walls, red-oxide floor, blackboard + banner + clock,
+  window grilles, notice board, bell, tube lights + fans; `bench`, `student` (bowed, back view, `you` variant), `boy` (seated
+  hump, `rise` 0..1 to standing), `boyFront` (bent under the ceiling, blank face, `badge`), `inv` (you: dark shirt, lanyard,
+  sheet stack), close-ups `desk` (his head on the paper, long grey hand writing, your hand lifting his hair), `ticket` (hall
+  ticket, empty photo box, his fingers pressing YOUR photo in), `note`, `bell` (clock + brass bell), `penGive`, `myWriting`),
+  `engine/part14.js`, `nv_timeline.py` NV[14], mix.py `part14`. Nobody sits on the bench in front of seat 13.
+- 24 shots: bright hook (cut closer 1.7 s), tilt up his back (dutch), knees over the bench, you from behind in the aisle, note +
+  clock at 2:59, note 2 + push in on plate 13, bell ringing, you collecting sheets, you stopping beside him (scale), his desk from
+  above (head on paper, hand writing), the hair close, hall ticket "PHOTO" empty, your face, your hand lifting his head, lights
+  out (blue windows), his back unfolding to the ceiling, SCALE front view (you small, him bent under the roof), his fingers lay
+  the pen in your palm, your face with his hanging head behind, your photo pressed onto his ticket ("Yours."), smash to light:
+  a dark shirt at seat 13, closer, your hand racing across a full sheet (twist), him walking the rows with your badge + A/B,
+  loop cut to frame 1.
+- Choice: **Which rule would you break? A) leave his sheet  B) lift his head** ("Just type A or B").
+- YT title: "The boy in my exam hall was too tall for his bench | NIGHT SHIFT #shorts".
+- Next: Ep 7 (mela giant wheel, 12-04) — no-voice again if still payg (`NV[15]`, `part15.js`, `mix.py part15`). 12-05: check
+  the tier; voiced if renewed. Ep 8 (wedding family photo) = season finale.
+
 **DONE 2026-11-30 ~01:35 IST (creator run): S2 Ep 5 "The sleeper coach" QUEUED for 2026-12-02 — NO-VOICE episode, 0 credits.**
 ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner (ELEVENLABS.md top) no voice. Story in one
 serif sentence at a time over the train itself (rumble + paired rail clacks, caged fans, snores), which drops to clacks alone on
