@@ -1,0 +1,1074 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 61.78,
+ "lines": [
+  {
+   "id": 1,
+   "text": "The giant wheel takes its last round.",
+   "start": 0.1,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.1,
+     "end": 0.384
+    },
+    {
+     "text": "giant",
+     "start": 0.384,
+     "end": 0.669
+    },
+    {
+     "text": "wheel",
+     "start": 0.669,
+     "end": 0.953
+    },
+    {
+     "text": "takes",
+     "start": 0.953,
+     "end": 1.237
+    },
+    {
+     "text": "its",
+     "start": 1.237,
+     "end": 1.521
+    },
+    {
+     "text": "last",
+     "start": 1.521,
+     "end": 1.806
+    },
+    {
+     "text": "round.",
+     "start": 1.806,
+     "end": 2.09
+    }
+   ],
+   "captions": [
+    {
+     "text": "The [giant wheel] takes its last round.",
+     "start": 0.1,
+     "end": 2.59,
+     "word_idx": 0
+    }
+   ],
+   "end": 2.59,
+   "src_start": 0.1,
+   "src_end": 2.59
+  },
+  {
+   "id": 2,
+   "text": "But the girl in the top cabin lets her head hang to the ground.",
+   "start": 2.79,
+   "words": [
+    {
+     "text": "But",
+     "start": 2.79,
+     "end": 3.074
+    },
+    {
+     "text": "the",
+     "start": 3.074,
+     "end": 3.359
+    },
+    {
+     "text": "girl",
+     "start": 3.359,
+     "end": 3.643
+    },
+    {
+     "text": "in",
+     "start": 3.643,
+     "end": 3.927
+    },
+    {
+     "text": "the",
+     "start": 3.927,
+     "end": 4.211
+    },
+    {
+     "text": "top",
+     "start": 4.211,
+     "end": 4.496
+    },
+    {
+     "text": "cabin",
+     "start": 4.496,
+     "end": 4.78
+    },
+    {
+     "text": "lets",
+     "start": 5.4,
+     "end": 5.684
+    },
+    {
+     "text": "her",
+     "start": 5.684,
+     "end": 5.969
+    },
+    {
+     "text": "head",
+     "start": 5.969,
+     "end": 6.253
+    },
+    {
+     "text": "hang",
+     "start": 6.253,
+     "end": 6.537
+    },
+    {
+     "text": "to",
+     "start": 6.537,
+     "end": 6.821
+    },
+    {
+     "text": "the",
+     "start": 6.821,
+     "end": 7.106
+    },
+    {
+     "text": "ground.",
+     "start": 7.106,
+     "end": 7.39
+    }
+   ],
+   "captions": [
+    {
+     "text": "But the girl in the top cabin",
+     "start": 2.79,
+     "end": 5.28,
+     "word_idx": 0
+    },
+    {
+     "text": "lets her head hang {to the ground.}",
+     "start": 5.4,
+     "end": 7.89,
+     "word_idx": 7
+    }
+   ],
+   "end": 7.89,
+   "src_start": 2.79,
+   "src_end": 7.89
+  },
+  {
+   "id": 3,
+   "text": "You run the wheel.",
+   "start": 8.09,
+   "words": [
+    {
+     "text": "You",
+     "start": 8.09,
+     "end": 8.385
+    },
+    {
+     "text": "run",
+     "start": 8.385,
+     "end": 8.68
+    },
+    {
+     "text": "the",
+     "start": 8.68,
+     "end": 8.975
+    },
+    {
+     "text": "wheel.",
+     "start": 8.975,
+     "end": 9.27
+    }
+   ],
+   "captions": [
+    {
+     "text": "You run the [wheel].",
+     "start": 8.09,
+     "end": 9.77,
+     "word_idx": 0
+    }
+   ],
+   "end": 9.77,
+   "src_start": 8.09,
+   "src_end": 9.77
+  },
+  {
+   "id": 4,
+   "text": "Rule one: one ticket, one round.",
+   "start": 9.97,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 9.97,
+     "end": 10.257
+    },
+    {
+     "text": "one:",
+     "start": 10.257,
+     "end": 10.543
+    },
+    {
+     "text": "one",
+     "start": 10.543,
+     "end": 10.83
+    },
+    {
+     "text": "ticket,",
+     "start": 10.83,
+     "end": 11.117
+    },
+    {
+     "text": "one",
+     "start": 11.117,
+     "end": 11.403
+    },
+    {
+     "text": "round.",
+     "start": 11.403,
+     "end": 11.69
+    }
+   ],
+   "captions": [
+    {
+     "text": "Rule one: one ticket, one round.",
+     "start": 9.97,
+     "end": 12.19,
+     "word_idx": 0
+    }
+   ],
+   "end": 12.19,
+   "src_start": 9.97,
+   "src_end": 12.19
+  },
+  {
+   "id": 5,
+   "text": "Rule two: never take a ticket from the top cabin.",
+   "start": 12.34,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 12.34,
+     "end": 12.627
+    },
+    {
+     "text": "two:",
+     "start": 12.627,
+     "end": 12.913
+    },
+    {
+     "text": "never",
+     "start": 12.913,
+     "end": 13.2
+    },
+    {
+     "text": "take",
+     "start": 13.2,
+     "end": 13.487
+    },
+    {
+     "text": "a",
+     "start": 13.487,
+     "end": 13.773
+    },
+    {
+     "text": "ticket",
+     "start": 13.773,
+     "end": 14.06
+    },
+    {
+     "text": "from",
+     "start": 14.68,
+     "end": 14.975
+    },
+    {
+     "text": "the",
+     "start": 14.975,
+     "end": 15.27
+    },
+    {
+     "text": "top",
+     "start": 15.27,
+     "end": 15.565
+    },
+    {
+     "text": "cabin.",
+     "start": 15.565,
+     "end": 15.86
+    }
+   ],
+   "captions": [
+    {
+     "text": "Rule two: never take a ticket",
+     "start": 12.34,
+     "end": 14.56,
+     "word_idx": 0
+    },
+    {
+     "text": "from the {top cabin.}",
+     "start": 14.68,
+     "end": 16.36,
+     "word_idx": 6
+    }
+   ],
+   "end": 16.36,
+   "src_start": 12.34,
+   "src_end": 16.36
+  },
+  {
+   "id": 6,
+   "text": "Everyone gets off. Rule one, kept.",
+   "start": 16.61,
+   "words": [
+    {
+     "text": "Everyone",
+     "start": 16.61,
+     "end": 16.96
+    },
+    {
+     "text": "gets",
+     "start": 16.96,
+     "end": 17.31
+    },
+    {
+     "text": "off.",
+     "start": 17.31,
+     "end": 17.66
+    },
+    {
+     "text": "Rule",
+     "start": 18.28,
+     "end": 18.63
+    },
+    {
+     "text": "one,",
+     "start": 18.63,
+     "end": 18.98
+    },
+    {
+     "text": "kept.",
+     "start": 18.98,
+     "end": 19.33
+    }
+   ],
+   "captions": [
+    {
+     "text": "Everyone gets off.",
+     "start": 16.61,
+     "end": 18.16,
+     "word_idx": 0
+    },
+    {
+     "text": "[Rule one, kept.]",
+     "start": 18.28,
+     "end": 19.83,
+     "word_idx": 3
+    }
+   ],
+   "end": 19.83,
+   "src_start": 16.61,
+   "src_end": 19.83
+  },
+  {
+   "id": 7,
+   "text": "But her cabin stays at the top.",
+   "start": 20.13,
+   "words": [
+    {
+     "text": "But",
+     "start": 20.13,
+     "end": 20.414
+    },
+    {
+     "text": "her",
+     "start": 20.414,
+     "end": 20.699
+    },
+    {
+     "text": "cabin",
+     "start": 20.699,
+     "end": 20.983
+    },
+    {
+     "text": "stays",
+     "start": 20.983,
+     "end": 21.267
+    },
+    {
+     "text": "at",
+     "start": 21.267,
+     "end": 21.551
+    },
+    {
+     "text": "the",
+     "start": 21.551,
+     "end": 21.836
+    },
+    {
+     "text": "top.",
+     "start": 21.836,
+     "end": 22.12
+    }
+   ],
+   "captions": [
+    {
+     "text": "But her cabin stays at the top.",
+     "start": 20.13,
+     "end": 22.62,
+     "word_idx": 0
+    }
+   ],
+   "end": 22.62,
+   "src_start": 20.13,
+   "src_end": 22.62
+  },
+  {
+   "id": 8,
+   "text": "Her neck keeps coming down. Her head stops at your booth.",
+   "start": 22.82,
+   "words": [
+    {
+     "text": "Her",
+     "start": 22.82,
+     "end": 23.11
+    },
+    {
+     "text": "neck",
+     "start": 23.11,
+     "end": 23.4
+    },
+    {
+     "text": "keeps",
+     "start": 23.4,
+     "end": 23.69
+    },
+    {
+     "text": "coming",
+     "start": 23.69,
+     "end": 23.98
+    },
+    {
+     "text": "down.",
+     "start": 23.98,
+     "end": 24.27
+    },
+    {
+     "text": "Her",
+     "start": 24.89,
+     "end": 25.177
+    },
+    {
+     "text": "head",
+     "start": 25.177,
+     "end": 25.463
+    },
+    {
+     "text": "stops",
+     "start": 25.463,
+     "end": 25.75
+    },
+    {
+     "text": "at",
+     "start": 25.75,
+     "end": 26.037
+    },
+    {
+     "text": "your",
+     "start": 26.037,
+     "end": 26.323
+    },
+    {
+     "text": "booth.",
+     "start": 26.323,
+     "end": 26.61
+    }
+   ],
+   "captions": [
+    {
+     "text": "Her neck keeps coming down.",
+     "start": 22.82,
+     "end": 24.77,
+     "word_idx": 0
+    },
+    {
+     "text": "Her head stops at {your booth.}",
+     "start": 24.89,
+     "end": 27.11,
+     "word_idx": 5
+    }
+   ],
+   "end": 27.11,
+   "src_start": 22.82,
+   "src_end": 27.11
+  },
+  {
+   "id": 9,
+   "text": "In her teeth: a ticket.",
+   "start": 27.36,
+   "words": [
+    {
+     "text": "In",
+     "start": 27.36,
+     "end": 27.65
+    },
+    {
+     "text": "her",
+     "start": 27.65,
+     "end": 27.94
+    },
+    {
+     "text": "teeth:",
+     "start": 27.94,
+     "end": 28.23
+    },
+    {
+     "text": "a",
+     "start": 28.23,
+     "end": 28.52
+    },
+    {
+     "text": "ticket.",
+     "start": 28.52,
+     "end": 28.81
+    }
+   ],
+   "captions": [
+    {
+     "text": "In her teeth: a {ticket.}",
+     "start": 27.36,
+     "end": 29.31,
+     "word_idx": 0
+    }
+   ],
+   "end": 29.31,
+   "src_start": 27.36,
+   "src_end": 29.31
+  },
+  {
+   "id": 10,
+   "text": "Every wheel man takes the ticket. So you take it.",
+   "start": 29.56,
+   "words": [
+    {
+     "text": "Every",
+     "start": 29.56,
+     "end": 29.847
+    },
+    {
+     "text": "wheel",
+     "start": 29.847,
+     "end": 30.133
+    },
+    {
+     "text": "man",
+     "start": 30.133,
+     "end": 30.42
+    },
+    {
+     "text": "takes",
+     "start": 30.42,
+     "end": 30.707
+    },
+    {
+     "text": "the",
+     "start": 30.707,
+     "end": 30.993
+    },
+    {
+     "text": "ticket.",
+     "start": 30.993,
+     "end": 31.28
+    },
+    {
+     "text": "So",
+     "start": 31.9,
+     "end": 32.195
+    },
+    {
+     "text": "you",
+     "start": 32.195,
+     "end": 32.49
+    },
+    {
+     "text": "take",
+     "start": 32.49,
+     "end": 32.785
+    },
+    {
+     "text": "it.",
+     "start": 32.785,
+     "end": 33.08
+    }
+   ],
+   "captions": [
+    {
+     "text": "Every wheel man takes the ticket.",
+     "start": 29.56,
+     "end": 31.78,
+     "word_idx": 0
+    },
+    {
+     "text": "So you take it.",
+     "start": 31.9,
+     "end": 33.58,
+     "word_idx": 6
+    }
+   ],
+   "end": 33.58,
+   "src_start": 29.56,
+   "src_end": 33.58
+  },
+  {
+   "id": 11,
+   "text": "The bulbs go out.",
+   "start": 34.03,
+   "words": [
+    {
+     "text": "The",
+     "start": 34.03,
+     "end": 34.325
+    },
+    {
+     "text": "bulbs",
+     "start": 34.325,
+     "end": 34.62
+    },
+    {
+     "text": "go",
+     "start": 34.62,
+     "end": 34.915
+    },
+    {
+     "text": "out.",
+     "start": 34.915,
+     "end": 35.21
+    }
+   ],
+   "captions": [
+    {
+     "text": "The bulbs go out.",
+     "start": 34.03,
+     "end": 35.71,
+     "word_idx": 0
+    }
+   ],
+   "end": 35.71,
+   "src_start": 34.03,
+   "src_end": 35.71
+  },
+  {
+   "id": 12,
+   "text": "The wheel turns by itself. Her neck wraps around it.",
+   "start": 36.01,
+   "words": [
+    {
+     "text": "The",
+     "start": 36.01,
+     "end": 36.3
+    },
+    {
+     "text": "wheel",
+     "start": 36.3,
+     "end": 36.59
+    },
+    {
+     "text": "turns",
+     "start": 36.59,
+     "end": 36.88
+    },
+    {
+     "text": "by",
+     "start": 36.88,
+     "end": 37.17
+    },
+    {
+     "text": "itself.",
+     "start": 37.17,
+     "end": 37.46
+    },
+    {
+     "text": "Her",
+     "start": 38.08,
+     "end": 38.37
+    },
+    {
+     "text": "neck",
+     "start": 38.37,
+     "end": 38.66
+    },
+    {
+     "text": "wraps",
+     "start": 38.66,
+     "end": 38.95
+    },
+    {
+     "text": "around",
+     "start": 38.95,
+     "end": 39.24
+    },
+    {
+     "text": "it.",
+     "start": 39.24,
+     "end": 39.53
+    }
+   ],
+   "captions": [
+    {
+     "text": "The wheel turns by itself.",
+     "start": 36.01,
+     "end": 37.96,
+     "word_idx": 0
+    },
+    {
+     "text": "Her neck {wraps around it.}",
+     "start": 38.08,
+     "end": 40.03,
+     "word_idx": 5
+    }
+   ],
+   "end": 40.03,
+   "src_start": 36.01,
+   "src_end": 40.03
+  },
+  {
+   "id": 13,
+   "text": "It lifts you up to the top.",
+   "start": 40.33,
+   "words": [
+    {
+     "text": "It",
+     "start": 40.33,
+     "end": 40.614
+    },
+    {
+     "text": "lifts",
+     "start": 40.614,
+     "end": 40.899
+    },
+    {
+     "text": "you",
+     "start": 40.899,
+     "end": 41.183
+    },
+    {
+     "text": "up",
+     "start": 41.183,
+     "end": 41.467
+    },
+    {
+     "text": "to",
+     "start": 41.467,
+     "end": 41.751
+    },
+    {
+     "text": "the",
+     "start": 41.751,
+     "end": 42.036
+    },
+    {
+     "text": "top.",
+     "start": 42.036,
+     "end": 42.32
+    }
+   ],
+   "captions": [
+    {
+     "text": "It lifts you up to the top.",
+     "start": 40.33,
+     "end": 42.82,
+     "word_idx": 0
+    }
+   ],
+   "end": 42.82,
+   "src_start": 40.33,
+   "src_end": 42.82
+  },
+  {
+   "id": 14,
+   "text": "It sits you in her cabin. Her seat.",
+   "start": 43.07,
+   "words": [
+    {
+     "text": "It",
+     "start": 43.07,
+     "end": 43.357
+    },
+    {
+     "text": "sits",
+     "start": 43.357,
+     "end": 43.643
+    },
+    {
+     "text": "you",
+     "start": 43.643,
+     "end": 43.93
+    },
+    {
+     "text": "in",
+     "start": 43.93,
+     "end": 44.217
+    },
+    {
+     "text": "her",
+     "start": 44.217,
+     "end": 44.503
+    },
+    {
+     "text": "cabin.",
+     "start": 44.503,
+     "end": 44.79
+    },
+    {
+     "text": "Her",
+     "start": 45.41,
+     "end": 45.935
+    },
+    {
+     "text": "seat.",
+     "start": 45.935,
+     "end": 46.46
+    }
+   ],
+   "captions": [
+    {
+     "text": "It sits you in her cabin.",
+     "start": 43.07,
+     "end": 45.29,
+     "word_idx": 0
+    },
+    {
+     "text": "[Her seat.]",
+     "start": 45.41,
+     "end": 46.96,
+     "word_idx": 6
+    }
+   ],
+   "end": 46.96,
+   "src_start": 43.07,
+   "src_end": 46.96
+  },
+  {
+   "id": 15,
+   "text": "The bulbs come back on.",
+   "start": 47.41,
+   "words": [
+    {
+     "text": "The",
+     "start": 47.41,
+     "end": 47.7
+    },
+    {
+     "text": "bulbs",
+     "start": 47.7,
+     "end": 47.99
+    },
+    {
+     "text": "come",
+     "start": 47.99,
+     "end": 48.28
+    },
+    {
+     "text": "back",
+     "start": 48.28,
+     "end": 48.57
+    },
+    {
+     "text": "on.",
+     "start": 48.57,
+     "end": 48.86
+    }
+   ],
+   "captions": [
+    {
+     "text": "The bulbs come back on.",
+     "start": 47.41,
+     "end": 49.36,
+     "word_idx": 0
+    }
+   ],
+   "end": 49.36,
+   "src_start": 47.41,
+   "src_end": 49.36
+  },
+  {
+   "id": 16,
+   "text": "The wheel turns. Your cabin doesn't.",
+   "start": 49.61,
+   "words": [
+    {
+     "text": "The",
+     "start": 49.61,
+     "end": 49.897
+    },
+    {
+     "text": "wheel",
+     "start": 49.897,
+     "end": 50.183
+    },
+    {
+     "text": "turns.",
+     "start": 50.183,
+     "end": 50.47
+    },
+    {
+     "text": "Your",
+     "start": 50.47,
+     "end": 50.757
+    },
+    {
+     "text": "cabin",
+     "start": 50.757,
+     "end": 51.043
+    },
+    {
+     "text": "doesn't.",
+     "start": 51.043,
+     "end": 51.33
+    }
+   ],
+   "captions": [
+    {
+     "text": "The wheel turns. Your cabin doesn't.",
+     "start": 49.61,
+     "end": 51.83,
+     "word_idx": 0
+    }
+   ],
+   "end": 51.83,
+   "src_start": 49.61,
+   "src_end": 51.83
+  },
+  {
+   "id": 17,
+   "text": "You never come down.",
+   "start": 52.28,
+   "words": [
+    {
+     "text": "You",
+     "start": 52.28,
+     "end": 52.575
+    },
+    {
+     "text": "never",
+     "start": 52.575,
+     "end": 52.87
+    },
+    {
+     "text": "come",
+     "start": 52.87,
+     "end": 53.165
+    },
+    {
+     "text": "down.",
+     "start": 53.165,
+     "end": 53.46
+    }
+   ],
+   "captions": [
+    {
+     "text": "{You never come down.}",
+     "start": 52.28,
+     "end": 53.96,
+     "word_idx": 0
+    }
+   ],
+   "end": 53.96,
+   "src_start": 52.28,
+   "src_end": 53.96
+  },
+  {
+   "id": 18,
+   "text": "She sells tickets in your cap.",
+   "start": 54.26,
+   "words": [
+    {
+     "text": "She",
+     "start": 54.26,
+     "end": 54.61
+    },
+    {
+     "text": "sells",
+     "start": 54.61,
+     "end": 54.96
+    },
+    {
+     "text": "tickets",
+     "start": 54.96,
+     "end": 55.31
+    },
+    {
+     "text": "in",
+     "start": 55.93,
+     "end": 56.28
+    },
+    {
+     "text": "your",
+     "start": 56.28,
+     "end": 56.63
+    },
+    {
+     "text": "cap.",
+     "start": 56.63,
+     "end": 56.98
+    }
+   ],
+   "captions": [
+    {
+     "text": "She sells tickets",
+     "start": 54.26,
+     "end": 55.81,
+     "word_idx": 0
+    },
+    {
+     "text": "[in your cap.]",
+     "start": 55.93,
+     "end": 57.48,
+     "word_idx": 3
+    }
+   ],
+   "end": 57.48,
+   "src_start": 54.26,
+   "src_end": 57.48
+  },
+  {
+   "id": 19,
+   "text": "Which rule would you break?",
+   "start": 57.78,
+   "words": [
+    {
+     "text": "Which",
+     "start": 57.78,
+     "end": 58.32
+    },
+    {
+     "text": "rule",
+     "start": 58.32,
+     "end": 58.86
+    },
+    {
+     "text": "would",
+     "start": 58.86,
+     "end": 59.4
+    },
+    {
+     "text": "you",
+     "start": 59.4,
+     "end": 59.94
+    },
+    {
+     "text": "break?",
+     "start": 59.94,
+     "end": 60.48
+    }
+   ],
+   "captions": [
+    {
+     "text": "Which rule would you break?",
+     "start": 57.78,
+     "end": 60.98,
+     "word_idx": 0
+    }
+   ],
+   "end": 60.98,
+   "src_start": 57.78,
+   "src_end": 60.98
+  }
+ ],
+ "novoice": true
+}

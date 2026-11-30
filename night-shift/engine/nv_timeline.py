@@ -8,6 +8,27 @@ max(1.55, 0.6 + 0.27 * words) seconds (reading time for a sentence you only see,
 import json, re, sys, pathlib
 
 NV = {
+    15: [  # NIGHT SHIFT S2 Ep 7 — the mela giant wheel
+        (0.1, "The [giant wheel] takes its last round."),
+        (0.2, "But the girl in the top cabin|lets her head hang {to the ground.}"),
+        (0.2, "You run the [wheel]."),
+        (0.2, "Rule one: one ticket, one round."),
+        (0.15, "Rule two: never take a ticket|from the {top cabin.}"),
+        (0.25, "Everyone gets off.|[Rule one, kept.]"),
+        (0.3, "But her cabin stays at the top."),
+        (0.2, "Her neck keeps coming down.|Her head stops at {your booth.}"),
+        (0.25, "In her teeth: a {ticket.}"),
+        (0.25, "Every wheel man takes the ticket.|So you take it."),
+        (0.45, "The bulbs go out."),
+        (0.3, "The wheel turns by itself.|Her neck {wraps around it.}"),
+        (0.3, "It lifts you up to the top."),
+        (0.25, "It sits you in her cabin.|[Her seat.]"),
+        (0.45, "The bulbs come back on."),
+        (0.25, "The wheel turns. Your cabin doesn't."),
+        (0.45, "{You never come down.}"),
+        (0.3, "She sells tickets|[in your cap.]"),
+        (0.3, "Which rule would you break?"),
+    ],
     14: [  # NIGHT SHIFT S2 Ep 6 — the exam hall
         (0.1, "Everyone is writing the [board exam.]"),
         (0.2, "But one boy is {too tall}|for his bench."),

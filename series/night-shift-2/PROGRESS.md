@@ -1,5 +1,30 @@
 # NIGHT SHIFT Season 2 — progress log
 
+**IN PROGRESS 2026-12-01 ~02:30 IST (creator run): S2 Ep 7 "The mela giant wheel" for 2026-12-04 (render running; not queued yet) — NO-VOICE episode, 0 credits.**
+ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner (ELEVENLABS.md top) no voice. Story in one
+serif sentence at a time over the mela itself: crowd, a tinny loudspeaker tune (square tones through a horn band-pass) and the
+wheel's motor; everyone leaves and the tune thins out, the neck creaks down, the bulbs die, the wheel turns by itself on a slowed
+creak, and when the bulbs come back the crowd and tune return a semitone flat.
+- Output: `outputs/night-shift-2-p7.mp4` + `.jpg` (cover: the bright wheel, a pale neck hanging from the top cabin down to an
+  upside-down head at the ticket booth, "Her head hangs / {to the ground.}", "NIGHT SHIFT · the mela giant wheel").
+- v5 checks: 1 place = a mela giant wheel at night (PASS, everyone has ridden one); 2 monster = the girl in the top cabin, wrong in
+  outline: her neck hangs over the cabin bar all the way down to the ground, her head upside down at your booth (PASS); 3 trap =
+  the wheel's own ritual: one ticket, one round, and the wheel man takes every ticket ("Every wheel man takes the ticket. / So you
+  take it.") (PASS); 4 twist "You never come down." (4 words, PASS); 5 opening bright + warm, wheel + neck + head centred, one
+  serif line "Her head hangs to the ground." (PASS, see hookcheck); 6 setup "The giant wheel takes its last round. / But the girl
+  in the top cabin lets her head hang to the ground." (PASS); 7 ~61.8 s, 2 rules, 135 words (PASS; 1.8 s over the 60 s target).
+- Applied from ANALYTICS 2026-12-01 (S2 Ep 3 lost viewers when it drained dark at 2.9 s): no dark beat until 34 s; YT title
+  starts with the place ("At my mela ...").
+- New files: `engine/sets_mela.js` (dusk-violet to saffron sky, striped stalls, bunting, the wheel with bulb rims/spokes and 8
+  candy cabins, booth + brake lever, `girl` (neck path to the booth, upside-down head), `coil` (neck wound round the rim, lifting
+  you), `topClose`, `headClose` (inverted face, ticket in her teeth, your hand), `note`, `tickets`, `littleGirl` (your blue cap),
+  `op` (you: dark shirt, blue cap)), `engine/part15.js`, `nv_timeline.py` NV[15], mix.py `part15`.
+- Choice: **Which rule would you break? A) give her a 2nd round  B) take her ticket** ("Just type A or B").
+- YT title: "At my mela, the girl in the top cabin let her head hang to the ground | NIGHT SHIFT #shorts".
+- Next: 12-05 = Ep 8 (wedding family photo, season finale). Check `account_get_usage` first: voiced if the subscription is back
+  (the owner said they renew on 12-05), no-voice if still payg. Build it in the 12-02 runs (it is standalone; no vote needed).
+
+
 **DONE 2026-11-30 ~11:40 IST (creator run): S2 Ep 6 "The exam hall" QUEUED for 2026-12-03 — NO-VOICE episode, 0 credits.**
 ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner (ELEVENLABS.md top) no voice. Story in one
 serif sentence at a time over the hall's own sound: fans, a wall clock ticking every second, forty pens scratching; a synth
