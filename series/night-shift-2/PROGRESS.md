@@ -1,11 +1,13 @@
 # NIGHT SHIFT Season 2 — progress log
 
-**IN PROGRESS 2026-12-01 ~02:30 IST (creator run): S2 Ep 7 "The mela giant wheel" for 2026-12-04 (render running; not queued yet) — NO-VOICE episode, 0 credits.**
+**DONE 2026-12-01 ~02:40 IST (creator run): S2 Ep 7 "The mela giant wheel" QUEUED for 2026-12-04 — NO-VOICE episode, 0 credits.**
 ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner (ELEVENLABS.md top) no voice. Story in one
 serif sentence at a time over the mela itself: crowd, a tinny loudspeaker tune (square tones through a horn band-pass) and the
 wheel's motor; everyone leaves and the tune thins out, the neck creaks down, the bulbs die, the wheel turns by itself on a slowed
 creak, and when the bulbs come back the crowd and tune return a semitone flat.
-- Output: `outputs/night-shift-2-p7.mp4` + `.jpg` (cover: the bright wheel, a pale neck hanging from the top cabin down to an
+- Output: `outputs/night-shift-2-p7.mp4` (61.8 s, 10.5 MB, -14.9 LUFS) + `.jpg`; jsDelivr @ `1a8a8e7` (mp4 + jpg 200, bytes match).
+- hookcheck: **V 174 174 174 173 179 181 (PASS), S 140 137 137 137 138 137 (avg 138, PASS: most colourful opening so far)**.
+- Cover the bright wheel, a pale neck hanging from the top cabin down to an
   upside-down head at the ticket booth, "Her head hangs / {to the ground.}", "NIGHT SHIFT · the mela giant wheel").
 - v5 checks: 1 place = a mela giant wheel at night (PASS, everyone has ridden one); 2 monster = the girl in the top cabin, wrong in
   outline: her neck hangs over the cabin bar all the way down to the ground, her head upside down at your booth (PASS); 3 trap =
