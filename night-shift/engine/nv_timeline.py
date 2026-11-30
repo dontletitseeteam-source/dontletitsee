@@ -8,6 +8,27 @@ max(1.55, 0.6 + 0.27 * words) seconds (reading time for a sentence you only see,
 import json, re, sys, pathlib
 
 NV = {
+    14: [  # NIGHT SHIFT S2 Ep 6 — the exam hall
+        (0.1, "Everyone is writing the [board exam.]"),
+        (0.2, "But one boy is {too tall}|for his bench."),
+        (0.2, "You are the [invigilator.]"),
+        (0.2, "Rule one: collect every sheet at the bell."),
+        (0.15, "Rule two: never lift the head of {seat 13.}"),
+        (0.25, "The bell rings. Pens down.|[Rule one, kept.]"),
+        (0.3, "Then you reach seat 13."),
+        (0.2, "He is still writing.|His head stays {down.}"),
+        (0.25, "His hall ticket has {no photo.}"),
+        (0.25, "Every invigilator checks the face.|So you lift his head."),
+        (0.45, "The lights go out."),
+        (0.3, "His back unfolds.|He is {taller than the hall.}"),
+        (0.3, "He puts his pen in your hand."),
+        (0.25, "He sticks a photo on his ticket.|[Yours.]"),
+        (0.45, "The lights come back on."),
+        (0.25, "You're sitting at seat 13."),
+        (0.45, "{You can't stop writing.}"),
+        (0.3, "He walks the rows|[with your badge.]"),
+        (0.3, "Which rule would you break?"),
+    ],
     13: [  # NIGHT SHIFT S2 Ep 5 — the sleeper coach, return journey
         (0.1, "The [sleeper coach] is asleep at 3 AM."),
         (0.2, "But his legs hang from the top berth|down to the {floor.}"),

@@ -1,0 +1,1028 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 59.17,
+ "lines": [
+  {
+   "id": 1,
+   "text": "Everyone is writing the board exam.",
+   "start": 0.1,
+   "words": [
+    {
+     "text": "Everyone",
+     "start": 0.1,
+     "end": 0.387
+    },
+    {
+     "text": "is",
+     "start": 0.387,
+     "end": 0.673
+    },
+    {
+     "text": "writing",
+     "start": 0.673,
+     "end": 0.96
+    },
+    {
+     "text": "the",
+     "start": 0.96,
+     "end": 1.247
+    },
+    {
+     "text": "board",
+     "start": 1.247,
+     "end": 1.533
+    },
+    {
+     "text": "exam.",
+     "start": 1.533,
+     "end": 1.82
+    }
+   ],
+   "captions": [
+    {
+     "text": "Everyone is writing the [board exam.]",
+     "start": 0.1,
+     "end": 2.32,
+     "word_idx": 0
+    }
+   ],
+   "end": 2.32,
+   "src_start": 0.1,
+   "src_end": 2.32
+  },
+  {
+   "id": 2,
+   "text": "But one boy is too tall for his bench.",
+   "start": 2.52,
+   "words": [
+    {
+     "text": "But",
+     "start": 2.52,
+     "end": 2.807
+    },
+    {
+     "text": "one",
+     "start": 2.807,
+     "end": 3.093
+    },
+    {
+     "text": "boy",
+     "start": 3.093,
+     "end": 3.38
+    },
+    {
+     "text": "is",
+     "start": 3.38,
+     "end": 3.667
+    },
+    {
+     "text": "too",
+     "start": 3.667,
+     "end": 3.953
+    },
+    {
+     "text": "tall",
+     "start": 3.953,
+     "end": 4.24
+    },
+    {
+     "text": "for",
+     "start": 4.86,
+     "end": 5.21
+    },
+    {
+     "text": "his",
+     "start": 5.21,
+     "end": 5.56
+    },
+    {
+     "text": "bench.",
+     "start": 5.56,
+     "end": 5.91
+    }
+   ],
+   "captions": [
+    {
+     "text": "But one boy is {too tall}",
+     "start": 2.52,
+     "end": 4.74,
+     "word_idx": 0
+    },
+    {
+     "text": "for his bench.",
+     "start": 4.86,
+     "end": 6.41,
+     "word_idx": 6
+    }
+   ],
+   "end": 6.41,
+   "src_start": 2.52,
+   "src_end": 6.41
+  },
+  {
+   "id": 3,
+   "text": "You are the invigilator.",
+   "start": 6.61,
+   "words": [
+    {
+     "text": "You",
+     "start": 6.61,
+     "end": 6.905
+    },
+    {
+     "text": "are",
+     "start": 6.905,
+     "end": 7.2
+    },
+    {
+     "text": "the",
+     "start": 7.2,
+     "end": 7.495
+    },
+    {
+     "text": "invigilator.",
+     "start": 7.495,
+     "end": 7.79
+    }
+   ],
+   "captions": [
+    {
+     "text": "You are the [invigilator.]",
+     "start": 6.61,
+     "end": 8.29,
+     "word_idx": 0
+    }
+   ],
+   "end": 8.29,
+   "src_start": 6.61,
+   "src_end": 8.29
+  },
+  {
+   "id": 4,
+   "text": "Rule one: collect every sheet at the bell.",
+   "start": 8.49,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 8.49,
+     "end": 8.773
+    },
+    {
+     "text": "one:",
+     "start": 8.773,
+     "end": 9.055
+    },
+    {
+     "text": "collect",
+     "start": 9.055,
+     "end": 9.338
+    },
+    {
+     "text": "every",
+     "start": 9.338,
+     "end": 9.62
+    },
+    {
+     "text": "sheet",
+     "start": 9.62,
+     "end": 9.902
+    },
+    {
+     "text": "at",
+     "start": 9.902,
+     "end": 10.185
+    },
+    {
+     "text": "the",
+     "start": 10.185,
+     "end": 10.468
+    },
+    {
+     "text": "bell.",
+     "start": 10.468,
+     "end": 10.75
+    }
+   ],
+   "captions": [
+    {
+     "text": "Rule one: collect every sheet at the bell.",
+     "start": 8.49,
+     "end": 11.25,
+     "word_idx": 0
+    }
+   ],
+   "end": 11.25,
+   "src_start": 8.49,
+   "src_end": 11.25
+  },
+  {
+   "id": 5,
+   "text": "Rule two: never lift the head of seat 13.",
+   "start": 11.4,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 11.4,
+     "end": 11.681
+    },
+    {
+     "text": "two:",
+     "start": 11.681,
+     "end": 11.962
+    },
+    {
+     "text": "never",
+     "start": 11.962,
+     "end": 12.243
+    },
+    {
+     "text": "lift",
+     "start": 12.243,
+     "end": 12.524
+    },
+    {
+     "text": "the",
+     "start": 12.524,
+     "end": 12.806
+    },
+    {
+     "text": "head",
+     "start": 12.806,
+     "end": 13.087
+    },
+    {
+     "text": "of",
+     "start": 13.087,
+     "end": 13.368
+    },
+    {
+     "text": "seat",
+     "start": 13.368,
+     "end": 13.649
+    },
+    {
+     "text": "13.",
+     "start": 13.649,
+     "end": 13.93
+    }
+   ],
+   "captions": [
+    {
+     "text": "Rule two: never lift the head of {seat 13.}",
+     "start": 11.4,
+     "end": 14.43,
+     "word_idx": 0
+    }
+   ],
+   "end": 14.43,
+   "src_start": 11.4,
+   "src_end": 14.43
+  },
+  {
+   "id": 6,
+   "text": "The bell rings. Pens down. Rule one, kept.",
+   "start": 14.68,
+   "words": [
+    {
+     "text": "The",
+     "start": 14.68,
+     "end": 14.97
+    },
+    {
+     "text": "bell",
+     "start": 14.97,
+     "end": 15.26
+    },
+    {
+     "text": "rings.",
+     "start": 15.26,
+     "end": 15.55
+    },
+    {
+     "text": "Pens",
+     "start": 15.55,
+     "end": 15.84
+    },
+    {
+     "text": "down.",
+     "start": 15.84,
+     "end": 16.13
+    },
+    {
+     "text": "Rule",
+     "start": 16.75,
+     "end": 17.1
+    },
+    {
+     "text": "one,",
+     "start": 17.1,
+     "end": 17.45
+    },
+    {
+     "text": "kept.",
+     "start": 17.45,
+     "end": 17.8
+    }
+   ],
+   "captions": [
+    {
+     "text": "The bell rings. Pens down.",
+     "start": 14.68,
+     "end": 16.63,
+     "word_idx": 0
+    },
+    {
+     "text": "[Rule one, kept.]",
+     "start": 16.75,
+     "end": 18.3,
+     "word_idx": 5
+    }
+   ],
+   "end": 18.3,
+   "src_start": 14.68,
+   "src_end": 18.3
+  },
+  {
+   "id": 7,
+   "text": "Then you reach seat 13.",
+   "start": 18.6,
+   "words": [
+    {
+     "text": "Then",
+     "start": 18.6,
+     "end": 18.89
+    },
+    {
+     "text": "you",
+     "start": 18.89,
+     "end": 19.18
+    },
+    {
+     "text": "reach",
+     "start": 19.18,
+     "end": 19.47
+    },
+    {
+     "text": "seat",
+     "start": 19.47,
+     "end": 19.76
+    },
+    {
+     "text": "13.",
+     "start": 19.76,
+     "end": 20.05
+    }
+   ],
+   "captions": [
+    {
+     "text": "Then you reach seat 13.",
+     "start": 18.6,
+     "end": 20.55,
+     "word_idx": 0
+    }
+   ],
+   "end": 20.55,
+   "src_start": 18.6,
+   "src_end": 20.55
+  },
+  {
+   "id": 8,
+   "text": "He is still writing. His head stays down.",
+   "start": 20.75,
+   "words": [
+    {
+     "text": "He",
+     "start": 20.75,
+     "end": 21.045
+    },
+    {
+     "text": "is",
+     "start": 21.045,
+     "end": 21.34
+    },
+    {
+     "text": "still",
+     "start": 21.34,
+     "end": 21.635
+    },
+    {
+     "text": "writing.",
+     "start": 21.635,
+     "end": 21.93
+    },
+    {
+     "text": "His",
+     "start": 22.55,
+     "end": 22.845
+    },
+    {
+     "text": "head",
+     "start": 22.845,
+     "end": 23.14
+    },
+    {
+     "text": "stays",
+     "start": 23.14,
+     "end": 23.435
+    },
+    {
+     "text": "down.",
+     "start": 23.435,
+     "end": 23.73
+    }
+   ],
+   "captions": [
+    {
+     "text": "He is still writing.",
+     "start": 20.75,
+     "end": 22.43,
+     "word_idx": 0
+    },
+    {
+     "text": "His head stays {down.}",
+     "start": 22.55,
+     "end": 24.23,
+     "word_idx": 4
+    }
+   ],
+   "end": 24.23,
+   "src_start": 20.75,
+   "src_end": 24.23
+  },
+  {
+   "id": 9,
+   "text": "His hall ticket has no photo.",
+   "start": 24.48,
+   "words": [
+    {
+     "text": "His",
+     "start": 24.48,
+     "end": 24.767
+    },
+    {
+     "text": "hall",
+     "start": 24.767,
+     "end": 25.053
+    },
+    {
+     "text": "ticket",
+     "start": 25.053,
+     "end": 25.34
+    },
+    {
+     "text": "has",
+     "start": 25.34,
+     "end": 25.627
+    },
+    {
+     "text": "no",
+     "start": 25.627,
+     "end": 25.913
+    },
+    {
+     "text": "photo.",
+     "start": 25.913,
+     "end": 26.2
+    }
+   ],
+   "captions": [
+    {
+     "text": "His hall ticket has {no photo.}",
+     "start": 24.48,
+     "end": 26.7,
+     "word_idx": 0
+    }
+   ],
+   "end": 26.7,
+   "src_start": 24.48,
+   "src_end": 26.7
+  },
+  {
+   "id": 10,
+   "text": "Every invigilator checks the face. So you lift his head.",
+   "start": 26.95,
+   "words": [
+    {
+     "text": "Every",
+     "start": 26.95,
+     "end": 27.24
+    },
+    {
+     "text": "invigilator",
+     "start": 27.24,
+     "end": 27.53
+    },
+    {
+     "text": "checks",
+     "start": 27.53,
+     "end": 27.82
+    },
+    {
+     "text": "the",
+     "start": 27.82,
+     "end": 28.11
+    },
+    {
+     "text": "face.",
+     "start": 28.11,
+     "end": 28.4
+    },
+    {
+     "text": "So",
+     "start": 29.02,
+     "end": 29.31
+    },
+    {
+     "text": "you",
+     "start": 29.31,
+     "end": 29.6
+    },
+    {
+     "text": "lift",
+     "start": 29.6,
+     "end": 29.89
+    },
+    {
+     "text": "his",
+     "start": 29.89,
+     "end": 30.18
+    },
+    {
+     "text": "head.",
+     "start": 30.18,
+     "end": 30.47
+    }
+   ],
+   "captions": [
+    {
+     "text": "Every invigilator checks the face.",
+     "start": 26.95,
+     "end": 28.9,
+     "word_idx": 0
+    },
+    {
+     "text": "So you lift his head.",
+     "start": 29.02,
+     "end": 30.97,
+     "word_idx": 5
+    }
+   ],
+   "end": 30.97,
+   "src_start": 26.95,
+   "src_end": 30.97
+  },
+  {
+   "id": 11,
+   "text": "The lights go out.",
+   "start": 31.42,
+   "words": [
+    {
+     "text": "The",
+     "start": 31.42,
+     "end": 31.715
+    },
+    {
+     "text": "lights",
+     "start": 31.715,
+     "end": 32.01
+    },
+    {
+     "text": "go",
+     "start": 32.01,
+     "end": 32.305
+    },
+    {
+     "text": "out.",
+     "start": 32.305,
+     "end": 32.6
+    }
+   ],
+   "captions": [
+    {
+     "text": "The lights go out.",
+     "start": 31.42,
+     "end": 33.1,
+     "word_idx": 0
+    }
+   ],
+   "end": 33.1,
+   "src_start": 31.42,
+   "src_end": 33.1
+  },
+  {
+   "id": 12,
+   "text": "His back unfolds. He is taller than the hall.",
+   "start": 33.4,
+   "words": [
+    {
+     "text": "His",
+     "start": 33.4,
+     "end": 33.75
+    },
+    {
+     "text": "back",
+     "start": 33.75,
+     "end": 34.1
+    },
+    {
+     "text": "unfolds.",
+     "start": 34.1,
+     "end": 34.45
+    },
+    {
+     "text": "He",
+     "start": 35.07,
+     "end": 35.357
+    },
+    {
+     "text": "is",
+     "start": 35.357,
+     "end": 35.643
+    },
+    {
+     "text": "taller",
+     "start": 35.643,
+     "end": 35.93
+    },
+    {
+     "text": "than",
+     "start": 35.93,
+     "end": 36.217
+    },
+    {
+     "text": "the",
+     "start": 36.217,
+     "end": 36.503
+    },
+    {
+     "text": "hall.",
+     "start": 36.503,
+     "end": 36.79
+    }
+   ],
+   "captions": [
+    {
+     "text": "His back unfolds.",
+     "start": 33.4,
+     "end": 34.95,
+     "word_idx": 0
+    },
+    {
+     "text": "He is {taller than the hall.}",
+     "start": 35.07,
+     "end": 37.29,
+     "word_idx": 3
+    }
+   ],
+   "end": 37.29,
+   "src_start": 33.4,
+   "src_end": 37.29
+  },
+  {
+   "id": 13,
+   "text": "He puts his pen in your hand.",
+   "start": 37.59,
+   "words": [
+    {
+     "text": "He",
+     "start": 37.59,
+     "end": 37.874
+    },
+    {
+     "text": "puts",
+     "start": 37.874,
+     "end": 38.159
+    },
+    {
+     "text": "his",
+     "start": 38.159,
+     "end": 38.443
+    },
+    {
+     "text": "pen",
+     "start": 38.443,
+     "end": 38.727
+    },
+    {
+     "text": "in",
+     "start": 38.727,
+     "end": 39.011
+    },
+    {
+     "text": "your",
+     "start": 39.011,
+     "end": 39.296
+    },
+    {
+     "text": "hand.",
+     "start": 39.296,
+     "end": 39.58
+    }
+   ],
+   "captions": [
+    {
+     "text": "He puts his pen in your hand.",
+     "start": 37.59,
+     "end": 40.08,
+     "word_idx": 0
+    }
+   ],
+   "end": 40.08,
+   "src_start": 37.59,
+   "src_end": 40.08
+  },
+  {
+   "id": 14,
+   "text": "He sticks a photo on his ticket. Yours.",
+   "start": 40.33,
+   "words": [
+    {
+     "text": "He",
+     "start": 40.33,
+     "end": 40.614
+    },
+    {
+     "text": "sticks",
+     "start": 40.614,
+     "end": 40.899
+    },
+    {
+     "text": "a",
+     "start": 40.899,
+     "end": 41.183
+    },
+    {
+     "text": "photo",
+     "start": 41.183,
+     "end": 41.467
+    },
+    {
+     "text": "on",
+     "start": 41.467,
+     "end": 41.751
+    },
+    {
+     "text": "his",
+     "start": 41.751,
+     "end": 42.036
+    },
+    {
+     "text": "ticket.",
+     "start": 42.036,
+     "end": 42.32
+    },
+    {
+     "text": "Yours.",
+     "start": 42.94,
+     "end": 43.99
+    }
+   ],
+   "captions": [
+    {
+     "text": "He sticks a photo on his ticket.",
+     "start": 40.33,
+     "end": 42.82,
+     "word_idx": 0
+    },
+    {
+     "text": "[Yours.]",
+     "start": 42.94,
+     "end": 44.49,
+     "word_idx": 7
+    }
+   ],
+   "end": 44.49,
+   "src_start": 40.33,
+   "src_end": 44.49
+  },
+  {
+   "id": 15,
+   "text": "The lights come back on.",
+   "start": 44.94,
+   "words": [
+    {
+     "text": "The",
+     "start": 44.94,
+     "end": 45.23
+    },
+    {
+     "text": "lights",
+     "start": 45.23,
+     "end": 45.52
+    },
+    {
+     "text": "come",
+     "start": 45.52,
+     "end": 45.81
+    },
+    {
+     "text": "back",
+     "start": 45.81,
+     "end": 46.1
+    },
+    {
+     "text": "on.",
+     "start": 46.1,
+     "end": 46.39
+    }
+   ],
+   "captions": [
+    {
+     "text": "The lights come back on.",
+     "start": 44.94,
+     "end": 46.89,
+     "word_idx": 0
+    }
+   ],
+   "end": 46.89,
+   "src_start": 44.94,
+   "src_end": 46.89
+  },
+  {
+   "id": 16,
+   "text": "You're sitting at seat 13.",
+   "start": 47.14,
+   "words": [
+    {
+     "text": "You're",
+     "start": 47.14,
+     "end": 47.43
+    },
+    {
+     "text": "sitting",
+     "start": 47.43,
+     "end": 47.72
+    },
+    {
+     "text": "at",
+     "start": 47.72,
+     "end": 48.01
+    },
+    {
+     "text": "seat",
+     "start": 48.01,
+     "end": 48.3
+    },
+    {
+     "text": "13.",
+     "start": 48.3,
+     "end": 48.59
+    }
+   ],
+   "captions": [
+    {
+     "text": "You're sitting at seat 13.",
+     "start": 47.14,
+     "end": 49.09,
+     "word_idx": 0
+    }
+   ],
+   "end": 49.09,
+   "src_start": 47.14,
+   "src_end": 49.09
+  },
+  {
+   "id": 17,
+   "text": "You can't stop writing.",
+   "start": 49.54,
+   "words": [
+    {
+     "text": "You",
+     "start": 49.54,
+     "end": 49.835
+    },
+    {
+     "text": "can't",
+     "start": 49.835,
+     "end": 50.13
+    },
+    {
+     "text": "stop",
+     "start": 50.13,
+     "end": 50.425
+    },
+    {
+     "text": "writing.",
+     "start": 50.425,
+     "end": 50.72
+    }
+   ],
+   "captions": [
+    {
+     "text": "{You can't stop writing.}",
+     "start": 49.54,
+     "end": 51.22,
+     "word_idx": 0
+    }
+   ],
+   "end": 51.22,
+   "src_start": 49.54,
+   "src_end": 51.22
+  },
+  {
+   "id": 18,
+   "text": "He walks the rows with your badge.",
+   "start": 51.52,
+   "words": [
+    {
+     "text": "He",
+     "start": 51.52,
+     "end": 51.815
+    },
+    {
+     "text": "walks",
+     "start": 51.815,
+     "end": 52.11
+    },
+    {
+     "text": "the",
+     "start": 52.11,
+     "end": 52.405
+    },
+    {
+     "text": "rows",
+     "start": 52.405,
+     "end": 52.7
+    },
+    {
+     "text": "with",
+     "start": 53.32,
+     "end": 53.67
+    },
+    {
+     "text": "your",
+     "start": 53.67,
+     "end": 54.02
+    },
+    {
+     "text": "badge.",
+     "start": 54.02,
+     "end": 54.37
+    }
+   ],
+   "captions": [
+    {
+     "text": "He walks the rows",
+     "start": 51.52,
+     "end": 53.2,
+     "word_idx": 0
+    },
+    {
+     "text": "[with your badge.]",
+     "start": 53.32,
+     "end": 54.87,
+     "word_idx": 4
+    }
+   ],
+   "end": 54.87,
+   "src_start": 51.52,
+   "src_end": 54.87
+  },
+  {
+   "id": 19,
+   "text": "Which rule would you break?",
+   "start": 55.17,
+   "words": [
+    {
+     "text": "Which",
+     "start": 55.17,
+     "end": 55.71
+    },
+    {
+     "text": "rule",
+     "start": 55.71,
+     "end": 56.25
+    },
+    {
+     "text": "would",
+     "start": 56.25,
+     "end": 56.79
+    },
+    {
+     "text": "you",
+     "start": 56.79,
+     "end": 57.33
+    },
+    {
+     "text": "break?",
+     "start": 57.33,
+     "end": 57.87
+    }
+   ],
+   "captions": [
+    {
+     "text": "Which rule would you break?",
+     "start": 55.17,
+     "end": 58.37,
+     "word_idx": 0
+    }
+   ],
+   "end": 58.37,
+   "src_start": 55.17,
+   "src_end": 58.37
+  }
+ ],
+ "novoice": true
+}

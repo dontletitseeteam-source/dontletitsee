@@ -1176,8 +1176,86 @@ def part13():
     return m1, rb
 
 
-music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13}[PART]()
-if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13): sfx *= db(-1.2)
+def part14():
+    """NIGHT SHIFT S2 Ep 6 — the exam hall (NO VOICE). The hall IS the score: fans, a wall clock ticking every second and forty
+    pens scratching while lit; the electric bell rings (hammer at 22 Hz on brass partials), the pens stop, your steps; his pen
+    alone keeps scratching; the lights die, bones crack as his back unfolds, then the lights back on to forty pens + one that
+    scratches faster and faster (yours)."""
+    rng = np.random.default_rng(14)
+    tt = np.arange(N) / SR
+    # forty pens: band-passed noise, amplitude-modulated by many slow random strokes
+    x = rng.standard_normal(N).astype(np.float32)
+    X_ = np.fft.rfft(x); f = np.fft.rfftfreq(N, 1 / SR); X_[(f < 2500) | (f > 7500)] = 0
+    pens_raw = np.fft.irfft(X_, N).astype(np.float32); pens_raw /= (np.abs(pens_raw).max() + 1e-9)
+    env = np.zeros(N, np.float32)
+    for k in range(9):
+        ph = rng.uniform(0, 6.28); fr = rng.uniform(5, 11)
+        env += np.clip(np.sin(tt * fr + ph) * np.sin(tt * rng.uniform(0.3, 0.9) + ph), 0, None).astype(np.float32)
+    pens = np.stack([pens_raw * env, pens_raw * env * 0.9], 1) / 3.0
+    pens = pens * automation([(0, -14), (K["ring"], -14), (K["ring"] + 0.3, -60), (K["on"] - 0.02, -60), (K["on"], -14), (DUR - 0.5, -16), (DUR, -60)])
+    # his pen alone (one stroke pattern), from the bell to the lift
+    one = pens_raw * np.clip(np.sin(tt * 9.0), 0, None).astype(np.float32)
+    hisp = np.stack([one, one], 1) * automation([(0, -60), (K["ring"] + 0.5, -60), (K["reach"], -22), (K["still"], -17), (K["liftW"], -17), (K["liftW"] + 0.3, -60), (DUR, -60)])
+    # yours after the twist: faster and faster
+    fast = pens_raw * np.clip(np.sin(tt * 2 * np.pi * (2.0 + np.clip(tt - K["twist"], 0, None) * 0.25)), 0, None).astype(np.float32)
+    yourp = np.stack([fast, fast], 1) * automation([(0, -60), (K["twist"] - 0.05, -60), (K["twist"], -13), (DUR - 0.6, -13), (DUR, -60)])
+    flut = (0.8 + 0.2 * np.sin(tt * 2 * np.pi * 7)).astype(np.float32)[:, None]
+    room = bed("hum.mp3", "highpass=f=150,lowpass=f=1400") * flut * db(-22)
+    room = room * automation([(0, 0), (K["outW"] - 0.05, 0), (K["outW"], -40), (K["on"] - 0.02, -40), (K["on"], 0), (DUR, 0)])
+    rb = pens + hisp + yourp + room
+    mu = load("music.mp3"); xf = int(2 * SR); ramp = np.linspace(0, 1, xf, dtype=np.float32)[:, None]
+    loop = np.concatenate([mu[:-xf], mu[-xf:] * (1 - ramp) + mu[:xf] * ramp, mu[xf:]])
+    while len(loop) < N: loop = np.concatenate([loop, loop])
+    m1 = loop[:N] * automation([(0, -22), (K["you"], -24), (K["reach"], -20), (K["still"], -18), (K["face"], -16), (K["liftW"], -40),
+                                (K["outW"], -40), (K["outW"] + 0.4, -14), (K["unfold"], -11), (K["tall"], -10), (K["photo"], -11), (K["on"], -40),
+                                (K["on"] + 0.3, -18), (K["twist"], -11), (K["ask"], -13), (DUR - 0.5, -20), (DUR, -40)])
+    # electric school bell: hammer at 22 Hz on inharmonic brass partials
+    bl = int(1.6 * SR); tb = np.arange(bl) / SR
+    tone = sum(a * np.sin(2 * np.pi * fr * tb) for fr, a in ((1180, 1.0), (2710, 0.6), (4350, 0.35), (640, 0.4)))
+    ham = (0.55 + 0.45 * np.abs(np.sin(np.pi * 22 * tb))) * np.minimum(1, (1.6 - tb) * 3)
+    bellS = (tone * ham).astype(np.float32); bellS /= np.abs(bellS).max(); bellS = np.stack([bellS, bellS * 0.95], 1)
+    paper = noise_burst(0.5, 800, 5000, 41, 0.03) * 0.5
+    clock = load("tick.mp3", "highpass=f=1200")
+    # ---- cues
+    place(boom, 0.04, -12, fo=0.8, maxlen=2.0); place(stinger, 0.0, -14, fo=0.5, maxlen=1.2)
+    for i in range(int(DUR)):
+        if not (K["ring"] < i < K["ring"] + 1.5): place(clock, i + 0.5, -21 if (i + 0.5) < K["outW"] or (i + 0.5) > K["on"] else -16, maxlen=0.1)
+    place(boom, 1.7, -15, fo=0.6, maxlen=1.2)
+    place(stinger, K["tallW"] - 0.03, -12, fo=0.4, maxlen=1.0)
+    place(load("stretch.mp3", "asetrate=48000*0.8,aresample=48000"), K["bench"] + 0.1, -16, fo=0.4, maxlen=1.2)
+    for i in range(6): place(load("stairs.mp3", "lowpass=f=1200"), K["you"] + 0.1 + i * 0.32, -22, maxlen=0.25)
+    place(paper, K["r1"], -14); place(tick, K["r1"] + 0.15, -17)
+    place(paper, K["r2"], -15); place(tick, K["r2"] + 0.1, -17)
+    place(stinger, K["r2act"] + 0.4, -14, fo=0.4, maxlen=0.9)
+    place(bellS, K["ring"], -9)
+    for i in range(7): place(paper, K["collect"] + 0.2 + i * 0.5, -18); place(load("stairs.mp3", "lowpass=f=1200"), K["collect"] + 0.1 + i * 0.5, -22, maxlen=0.25)
+    place(stinger, K["down"] + 0.9, -12, fo=0.4, maxlen=1.0)
+    place(stinger, K["noW"] - 0.02, -11, fo=0.4, maxlen=1.0); place(boom, K["noW"], -13, fo=0.6, maxlen=1.4)
+    place(heartbeat, K["face"], -15, fi=0.1, fo=0.3, maxlen=K["liftW"] - K["face"])
+    place(noise_burst(0.6, 300, 3000, 77, 0.05) * 0.6, K["liftW"], -14)
+    place(boom, K["liftW"] + 0.2, -11, fo=0.6, maxlen=1.6)
+    place(load("lights_off.mp3"), K["outW"] - 0.05, -9, maxlen=1.2); place(boom, K["outW"], -12, fo=0.6, maxlen=1.6)
+    for i in range(7): place(load("tick.mp3", "lowpass=f=700,asetrate=48000*0.6,aresample=48000"), K["unfold"] + 0.35 + i * 0.2, -9, maxlen=0.2)   # vertebrae
+    place(load("stretch.mp3", "asetrate=48000*0.7,aresample=48000"), K["unfold"] + 0.3, -11, fo=0.5, maxlen=1.8)
+    place(riser, K["tall"] - len(riser) / SR, -16, fi=1.0, fo=0.004)
+    place(stinger, K["tall"] - 0.02, -7, fo=0.5, maxlen=1.4); place(boom, K["tall"], -8, fo=0.8, maxlen=2.0)
+    place(whisper, K["pen"] + 0.3, -15, fi=0.2, fo=0.5, maxlen=2.0)
+    place(paper, K["photo"] + 0.5, -12)
+    place(stinger, K["yours"] - 0.02, -7, fo=0.5, maxlen=1.4); place(boom, K["yours"], -7, fo=0.8, maxlen=2.4)
+    place(load("lights_off.mp3", "areverse"), K["on"] - 0.25, -14, maxlen=0.3)
+    place(stinger, K["on"] - 0.02, -10, fo=0.5, maxlen=1.2); place(boom, K["on"], -11, fo=0.8, maxlen=1.6)
+    place(load("smile_stinger.mp3"), K["sitting"] + 0.4, -13, fo=0.5, maxlen=1.2)
+    place(riser, K["twist"] - 0.05 - len(riser) / SR, -16, fi=1.0, fo=0.004)
+    place(stinger, K["twist"] - 0.02, -6, fo=0.5, maxlen=1.4); place(boom, K["twist"], -6, fo=0.8, maxlen=2.4)
+    for i in range(8): place(load("stairs.mp3", "lowpass=f=900"), K["badge"] + 0.3 + i * 0.6, -18, maxlen=0.3)
+    place(load("smile_stinger.mp3"), K["badge"] + 0.3, -12, fo=0.5, maxlen=1.3)
+    place(whisper, K["ask"] + 0.4, -15, fi=0.2, fo=0.5, maxlen=2.0)
+    place(boom, K["loop"] - 0.05, -13, fo=0.6, maxlen=1.0)
+    return m1, rb
+
+
+music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13, 14: part14}[PART]()
+if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14): sfx *= db(-1.2)
 music = music * duck_gain
 beds = beds * duck_gain
 sfx = sfx * db(-5 * duck).astype(np.float32)[:, None]  # keep SFX >= 8 dB under the voice
