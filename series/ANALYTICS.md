@@ -29,7 +29,9 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 2. **YouTube title = a hook sentence that states the scary image, no "Part n" — STANDARD** (test #5 confirmed 2026-11-19: P6 314
    views at 34 h vs P5 246 / P4 185; P7 766 at 34 h, P8 273 at 10 h). Series name after the bar, part number only in the
    description. Best shape: first-person "my/your" + one concrete wrong detail in the first 6 words.
-3. **No dark beat inside the first 6 s (new 2026-12-01, from S2 Ep 3: drain to dark at 2.9 s -> 55.9% skip, 70 plays).** Hold the bright warm
+3. **Wedding world wins (2026-12-02): S2 Ep 4 baraat 2,854 plays at 10 h + S1 Ep 8 wedding 1,568 = the top two, both wedding season.**
+   Prefer wedding-season places/rituals for the next season's openers; no-voice serif captions did NOT hurt (Ep 4 was no-voice).
+   Also **no dark beat inside the first 6 s (new 2026-12-01, from S2 Ep 3: drain to dark at 2.9 s -> 55.9% skip, 70 plays).** Hold the bright warm
    frame (or cut between bright shots) until >= 6 s; lights-out comes later. Combine with improvement 1.
    Older rule kept in the bibles: **Silhouette rule (new 2026-11-23, from Ep 1-3):** the entity's wrongness must read in its OUTLINE at thumbnail size
    (pose, size, orientation: upside down, head turned backwards, too tall), never a detail you count (fingers, tags). Frame 1
@@ -37,6 +39,28 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-02 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-p8 | Instagram | 106 | 1,607 | 1,256 | 27 | 0 | 3 / 2 | 27.3 s | 21.4% |
+| night-shift-2-p1 | Instagram | 82 | 196 | 161 | 2 | 0 | 0 / 0 | 13.6 s | 45.5% |
+| night-shift-2-p2 | Instagram | 58 | 1,330 | 1,058 | 41 | 0 | 2 / 8 | 22.6 s | 36.1% |
+| night-shift-2-p3 | Instagram | 34 | 126 | 100 | 1 | 0 | 0 / 0 | 12.4 s | 53.8% |
+| night-shift-2-p4 (baraat, NO-VOICE) | Instagram | 10 | **2,854** | **2,011** | **43** | 1 ("Neither, tf?") | **10** / 3 | **27.9 s** | **23.5%** |
+| S1 p8 / S2 p1 / p2 / p3 / p4 | YouTube @dontletitsee (youtube_regin-mont) | 106-10 | 6 / 0 / 1 / 1 / 1 | n/a | 0 | 0 | n/a | n/a | n/a |
+| S2 p4 (TlYjfocHMJI) | YouTube @lexter2025 (youtube_rachel-brod) | 10 | 1 | n/a | 0 | 0 | n/a | n/a | n/a |
+
+Lessons:
+- **S2 Ep 4 (baraat) is the best IG reel ever at 10 h: 2,854 plays (S1 Ep 8 wedding bride 1,568, S2 Ep 2 ATM 1,291), 23.5% skip,
+  27.9 s avg watch (49% of 56.8 s), 10 saves (most ever).** It is the first NO-VOICE episode: one serif sentence at a time over a
+  synth brass band. So the missing voice did not hurt; serif captions + music carried it.
+- What the top two share (S1 Ep 8, S2 Ep 4): the **wedding world** (wedding hall / baraat, peak wedding season) and the most
+  colourful warm opening (S 134-148). 3rd pattern point with the ATM: bright + familiar place = 1,300+; dark or job-only place
+  (S2 Ep 1 crossing, Ep 3 bus) = <200.
+- YouTube still ~0 views on both channels (5th day); distribution problem, not content (same file: 2,854 on IG).
+- Applied this run: Ep 8 (season finale, wedding family photo, 12-05) is built in the wedding world with the most saturated warm
+  opening yet, no dark beat before 6 s, title opens with the place ("At my cousin's wedding ...").
+
 ## 2026-12-01 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
