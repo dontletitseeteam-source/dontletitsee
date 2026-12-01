@@ -8,6 +8,27 @@ max(1.55, 0.6 + 0.27 * words) seconds (reading time for a sentence you only see,
 import json, re, sys, pathlib
 
 NV = {
+    16: [  # NIGHT SHIFT S2 Ep 8 (season finale) — the wedding family photo
+        (0.1, "The last photo: the whole [family] on stage."),
+        (0.2, "But the man behind the couple|is {taller than the backdrop.}"),
+        (0.2, "You are the [wedding photographer.]"),
+        (0.2, "Rule one: fit everyone in the family photo."),
+        (0.15, "Rule two: never tell anyone|to {bend down.}"),
+        (0.25, "You step back till they all fit.|[Rule one, kept.]"),
+        (0.3, "Flash. On your screen,|his head is {cut off.}"),
+        (0.25, "And nobody in the family|knows {who he is.}"),
+        (0.25, "Every photographer says it.|\"Uncle, bend down a little.\""),
+        (0.45, "The lights go out."),
+        (0.3, "Your flash fires by itself."),
+        (0.25, "Every flash, he bends {closer.}"),
+        (0.3, "His face stops at your lens."),
+        (0.25, "His long hands take your camera."),
+        (0.45, "The lights come back on."),
+        (0.25, "You're standing behind the couple."),
+        (0.45, "{You're in every photo now.}"),
+        (0.3, "He takes the photos|[in your vest.]"),
+        (0.3, "Which rule would you break?"),
+    ],
     15: [  # NIGHT SHIFT S2 Ep 7 — the mela giant wheel
         (0.1, "The [giant wheel] takes its last round."),
         (0.2, "But the girl in the top cabin|lets her head hang {to the ground.}"),

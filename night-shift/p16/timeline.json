@@ -1,0 +1,1043 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 59.21,
+ "lines": [
+  {
+   "id": 1,
+   "text": "The last photo: the whole family on stage.",
+   "start": 0.1,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.1,
+     "end": 0.383
+    },
+    {
+     "text": "last",
+     "start": 0.383,
+     "end": 0.665
+    },
+    {
+     "text": "photo:",
+     "start": 0.665,
+     "end": 0.948
+    },
+    {
+     "text": "the",
+     "start": 0.948,
+     "end": 1.23
+    },
+    {
+     "text": "whole",
+     "start": 1.23,
+     "end": 1.513
+    },
+    {
+     "text": "family",
+     "start": 1.513,
+     "end": 1.795
+    },
+    {
+     "text": "on",
+     "start": 1.795,
+     "end": 2.078
+    },
+    {
+     "text": "stage.",
+     "start": 2.078,
+     "end": 2.36
+    }
+   ],
+   "captions": [
+    {
+     "text": "The last photo: the whole [family] on stage.",
+     "start": 0.1,
+     "end": 2.86,
+     "word_idx": 0
+    }
+   ],
+   "end": 2.86,
+   "src_start": 0.1,
+   "src_end": 2.86
+  },
+  {
+   "id": 2,
+   "text": "But the man behind the couple is taller than the backdrop.",
+   "start": 3.06,
+   "words": [
+    {
+     "text": "But",
+     "start": 3.06,
+     "end": 3.347
+    },
+    {
+     "text": "the",
+     "start": 3.347,
+     "end": 3.633
+    },
+    {
+     "text": "man",
+     "start": 3.633,
+     "end": 3.92
+    },
+    {
+     "text": "behind",
+     "start": 3.92,
+     "end": 4.207
+    },
+    {
+     "text": "the",
+     "start": 4.207,
+     "end": 4.493
+    },
+    {
+     "text": "couple",
+     "start": 4.493,
+     "end": 4.78
+    },
+    {
+     "text": "is",
+     "start": 5.4,
+     "end": 5.69
+    },
+    {
+     "text": "taller",
+     "start": 5.69,
+     "end": 5.98
+    },
+    {
+     "text": "than",
+     "start": 5.98,
+     "end": 6.27
+    },
+    {
+     "text": "the",
+     "start": 6.27,
+     "end": 6.56
+    },
+    {
+     "text": "backdrop.",
+     "start": 6.56,
+     "end": 6.85
+    }
+   ],
+   "captions": [
+    {
+     "text": "But the man behind the couple",
+     "start": 3.06,
+     "end": 5.28,
+     "word_idx": 0
+    },
+    {
+     "text": "is {taller than the backdrop.}",
+     "start": 5.4,
+     "end": 7.35,
+     "word_idx": 6
+    }
+   ],
+   "end": 7.35,
+   "src_start": 3.06,
+   "src_end": 7.35
+  },
+  {
+   "id": 3,
+   "text": "You are the wedding photographer.",
+   "start": 7.55,
+   "words": [
+    {
+     "text": "You",
+     "start": 7.55,
+     "end": 7.84
+    },
+    {
+     "text": "are",
+     "start": 7.84,
+     "end": 8.13
+    },
+    {
+     "text": "the",
+     "start": 8.13,
+     "end": 8.42
+    },
+    {
+     "text": "wedding",
+     "start": 8.42,
+     "end": 8.71
+    },
+    {
+     "text": "photographer.",
+     "start": 8.71,
+     "end": 9.0
+    }
+   ],
+   "captions": [
+    {
+     "text": "You are the [wedding photographer.]",
+     "start": 7.55,
+     "end": 9.5,
+     "word_idx": 0
+    }
+   ],
+   "end": 9.5,
+   "src_start": 7.55,
+   "src_end": 9.5
+  },
+  {
+   "id": 4,
+   "text": "Rule one: fit everyone in the family photo.",
+   "start": 9.7,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 9.7,
+     "end": 9.983
+    },
+    {
+     "text": "one:",
+     "start": 9.983,
+     "end": 10.265
+    },
+    {
+     "text": "fit",
+     "start": 10.265,
+     "end": 10.548
+    },
+    {
+     "text": "everyone",
+     "start": 10.548,
+     "end": 10.83
+    },
+    {
+     "text": "in",
+     "start": 10.83,
+     "end": 11.113
+    },
+    {
+     "text": "the",
+     "start": 11.113,
+     "end": 11.395
+    },
+    {
+     "text": "family",
+     "start": 11.395,
+     "end": 11.678
+    },
+    {
+     "text": "photo.",
+     "start": 11.678,
+     "end": 11.96
+    }
+   ],
+   "captions": [
+    {
+     "text": "Rule one: fit everyone in the family photo.",
+     "start": 9.7,
+     "end": 12.46,
+     "word_idx": 0
+    }
+   ],
+   "end": 12.46,
+   "src_start": 9.7,
+   "src_end": 12.46
+  },
+  {
+   "id": 5,
+   "text": "Rule two: never tell anyone to bend down.",
+   "start": 12.61,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 12.61,
+     "end": 12.9
+    },
+    {
+     "text": "two:",
+     "start": 12.9,
+     "end": 13.19
+    },
+    {
+     "text": "never",
+     "start": 13.19,
+     "end": 13.48
+    },
+    {
+     "text": "tell",
+     "start": 13.48,
+     "end": 13.77
+    },
+    {
+     "text": "anyone",
+     "start": 13.77,
+     "end": 14.06
+    },
+    {
+     "text": "to",
+     "start": 14.68,
+     "end": 15.03
+    },
+    {
+     "text": "bend",
+     "start": 15.03,
+     "end": 15.38
+    },
+    {
+     "text": "down.",
+     "start": 15.38,
+     "end": 15.73
+    }
+   ],
+   "captions": [
+    {
+     "text": "Rule two: never tell anyone",
+     "start": 12.61,
+     "end": 14.56,
+     "word_idx": 0
+    },
+    {
+     "text": "to {bend down.}",
+     "start": 14.68,
+     "end": 16.23,
+     "word_idx": 5
+    }
+   ],
+   "end": 16.23,
+   "src_start": 12.61,
+   "src_end": 16.23
+  },
+  {
+   "id": 6,
+   "text": "You step back till they all fit. Rule one, kept.",
+   "start": 16.48,
+   "words": [
+    {
+     "text": "You",
+     "start": 16.48,
+     "end": 16.764
+    },
+    {
+     "text": "step",
+     "start": 16.764,
+     "end": 17.049
+    },
+    {
+     "text": "back",
+     "start": 17.049,
+     "end": 17.333
+    },
+    {
+     "text": "till",
+     "start": 17.333,
+     "end": 17.617
+    },
+    {
+     "text": "they",
+     "start": 17.617,
+     "end": 17.901
+    },
+    {
+     "text": "all",
+     "start": 17.901,
+     "end": 18.186
+    },
+    {
+     "text": "fit.",
+     "start": 18.186,
+     "end": 18.47
+    },
+    {
+     "text": "Rule",
+     "start": 19.09,
+     "end": 19.44
+    },
+    {
+     "text": "one,",
+     "start": 19.44,
+     "end": 19.79
+    },
+    {
+     "text": "kept.",
+     "start": 19.79,
+     "end": 20.14
+    }
+   ],
+   "captions": [
+    {
+     "text": "You step back till they all fit.",
+     "start": 16.48,
+     "end": 18.97,
+     "word_idx": 0
+    },
+    {
+     "text": "[Rule one, kept.]",
+     "start": 19.09,
+     "end": 20.64,
+     "word_idx": 7
+    }
+   ],
+   "end": 20.64,
+   "src_start": 16.48,
+   "src_end": 20.64
+  },
+  {
+   "id": 7,
+   "text": "Flash. On your screen, his head is cut off.",
+   "start": 20.94,
+   "words": [
+    {
+     "text": "Flash.",
+     "start": 20.94,
+     "end": 21.235
+    },
+    {
+     "text": "On",
+     "start": 21.235,
+     "end": 21.53
+    },
+    {
+     "text": "your",
+     "start": 21.53,
+     "end": 21.825
+    },
+    {
+     "text": "screen,",
+     "start": 21.825,
+     "end": 22.12
+    },
+    {
+     "text": "his",
+     "start": 22.74,
+     "end": 23.03
+    },
+    {
+     "text": "head",
+     "start": 23.03,
+     "end": 23.32
+    },
+    {
+     "text": "is",
+     "start": 23.32,
+     "end": 23.61
+    },
+    {
+     "text": "cut",
+     "start": 23.61,
+     "end": 23.9
+    },
+    {
+     "text": "off.",
+     "start": 23.9,
+     "end": 24.19
+    }
+   ],
+   "captions": [
+    {
+     "text": "Flash. On your screen,",
+     "start": 20.94,
+     "end": 22.62,
+     "word_idx": 0
+    },
+    {
+     "text": "his head is {cut off.}",
+     "start": 22.74,
+     "end": 24.69,
+     "word_idx": 4
+    }
+   ],
+   "end": 24.69,
+   "src_start": 20.94,
+   "src_end": 24.69
+  },
+  {
+   "id": 8,
+   "text": "And nobody in the family knows who he is.",
+   "start": 24.94,
+   "words": [
+    {
+     "text": "And",
+     "start": 24.94,
+     "end": 25.23
+    },
+    {
+     "text": "nobody",
+     "start": 25.23,
+     "end": 25.52
+    },
+    {
+     "text": "in",
+     "start": 25.52,
+     "end": 25.81
+    },
+    {
+     "text": "the",
+     "start": 25.81,
+     "end": 26.1
+    },
+    {
+     "text": "family",
+     "start": 26.1,
+     "end": 26.39
+    },
+    {
+     "text": "knows",
+     "start": 27.01,
+     "end": 27.305
+    },
+    {
+     "text": "who",
+     "start": 27.305,
+     "end": 27.6
+    },
+    {
+     "text": "he",
+     "start": 27.6,
+     "end": 27.895
+    },
+    {
+     "text": "is.",
+     "start": 27.895,
+     "end": 28.19
+    }
+   ],
+   "captions": [
+    {
+     "text": "And nobody in the family",
+     "start": 24.94,
+     "end": 26.89,
+     "word_idx": 0
+    },
+    {
+     "text": "knows {who he is.}",
+     "start": 27.01,
+     "end": 28.69,
+     "word_idx": 5
+    }
+   ],
+   "end": 28.69,
+   "src_start": 24.94,
+   "src_end": 28.69
+  },
+  {
+   "id": 9,
+   "text": "Every photographer says it. \"Uncle, bend down a little.\"",
+   "start": 28.94,
+   "words": [
+    {
+     "text": "Every",
+     "start": 28.94,
+     "end": 29.235
+    },
+    {
+     "text": "photographer",
+     "start": 29.235,
+     "end": 29.53
+    },
+    {
+     "text": "says",
+     "start": 29.53,
+     "end": 29.825
+    },
+    {
+     "text": "it.",
+     "start": 29.825,
+     "end": 30.12
+    },
+    {
+     "text": "\"Uncle,",
+     "start": 30.74,
+     "end": 31.03
+    },
+    {
+     "text": "bend",
+     "start": 31.03,
+     "end": 31.32
+    },
+    {
+     "text": "down",
+     "start": 31.32,
+     "end": 31.61
+    },
+    {
+     "text": "a",
+     "start": 31.61,
+     "end": 31.9
+    },
+    {
+     "text": "little.\"",
+     "start": 31.9,
+     "end": 32.19
+    }
+   ],
+   "captions": [
+    {
+     "text": "Every photographer says it.",
+     "start": 28.94,
+     "end": 30.62,
+     "word_idx": 0
+    },
+    {
+     "text": "\"Uncle, bend down a little.\"",
+     "start": 30.74,
+     "end": 32.69,
+     "word_idx": 4
+    }
+   ],
+   "end": 32.69,
+   "src_start": 28.94,
+   "src_end": 32.69
+  },
+  {
+   "id": 10,
+   "text": "The lights go out.",
+   "start": 33.14,
+   "words": [
+    {
+     "text": "The",
+     "start": 33.14,
+     "end": 33.435
+    },
+    {
+     "text": "lights",
+     "start": 33.435,
+     "end": 33.73
+    },
+    {
+     "text": "go",
+     "start": 33.73,
+     "end": 34.025
+    },
+    {
+     "text": "out.",
+     "start": 34.025,
+     "end": 34.32
+    }
+   ],
+   "captions": [
+    {
+     "text": "The lights go out.",
+     "start": 33.14,
+     "end": 34.82,
+     "word_idx": 0
+    }
+   ],
+   "end": 34.82,
+   "src_start": 33.14,
+   "src_end": 34.82
+  },
+  {
+   "id": 11,
+   "text": "Your flash fires by itself.",
+   "start": 35.12,
+   "words": [
+    {
+     "text": "Your",
+     "start": 35.12,
+     "end": 35.41
+    },
+    {
+     "text": "flash",
+     "start": 35.41,
+     "end": 35.7
+    },
+    {
+     "text": "fires",
+     "start": 35.7,
+     "end": 35.99
+    },
+    {
+     "text": "by",
+     "start": 35.99,
+     "end": 36.28
+    },
+    {
+     "text": "itself.",
+     "start": 36.28,
+     "end": 36.57
+    }
+   ],
+   "captions": [
+    {
+     "text": "Your flash fires by itself.",
+     "start": 35.12,
+     "end": 37.07,
+     "word_idx": 0
+    }
+   ],
+   "end": 37.07,
+   "src_start": 35.12,
+   "src_end": 37.07
+  },
+  {
+   "id": 12,
+   "text": "Every flash, he bends closer.",
+   "start": 37.32,
+   "words": [
+    {
+     "text": "Every",
+     "start": 37.32,
+     "end": 37.61
+    },
+    {
+     "text": "flash,",
+     "start": 37.61,
+     "end": 37.9
+    },
+    {
+     "text": "he",
+     "start": 37.9,
+     "end": 38.19
+    },
+    {
+     "text": "bends",
+     "start": 38.19,
+     "end": 38.48
+    },
+    {
+     "text": "closer.",
+     "start": 38.48,
+     "end": 38.77
+    }
+   ],
+   "captions": [
+    {
+     "text": "Every flash, he bends {closer.}",
+     "start": 37.32,
+     "end": 39.27,
+     "word_idx": 0
+    }
+   ],
+   "end": 39.27,
+   "src_start": 37.32,
+   "src_end": 39.27
+  },
+  {
+   "id": 13,
+   "text": "His face stops at your lens.",
+   "start": 39.57,
+   "words": [
+    {
+     "text": "His",
+     "start": 39.57,
+     "end": 39.857
+    },
+    {
+     "text": "face",
+     "start": 39.857,
+     "end": 40.143
+    },
+    {
+     "text": "stops",
+     "start": 40.143,
+     "end": 40.43
+    },
+    {
+     "text": "at",
+     "start": 40.43,
+     "end": 40.717
+    },
+    {
+     "text": "your",
+     "start": 40.717,
+     "end": 41.003
+    },
+    {
+     "text": "lens.",
+     "start": 41.003,
+     "end": 41.29
+    }
+   ],
+   "captions": [
+    {
+     "text": "His face stops at your lens.",
+     "start": 39.57,
+     "end": 41.79,
+     "word_idx": 0
+    }
+   ],
+   "end": 41.79,
+   "src_start": 39.57,
+   "src_end": 41.79
+  },
+  {
+   "id": 14,
+   "text": "His long hands take your camera.",
+   "start": 42.04,
+   "words": [
+    {
+     "text": "His",
+     "start": 42.04,
+     "end": 42.327
+    },
+    {
+     "text": "long",
+     "start": 42.327,
+     "end": 42.613
+    },
+    {
+     "text": "hands",
+     "start": 42.613,
+     "end": 42.9
+    },
+    {
+     "text": "take",
+     "start": 42.9,
+     "end": 43.187
+    },
+    {
+     "text": "your",
+     "start": 43.187,
+     "end": 43.473
+    },
+    {
+     "text": "camera.",
+     "start": 43.473,
+     "end": 43.76
+    }
+   ],
+   "captions": [
+    {
+     "text": "His long hands take your camera.",
+     "start": 42.04,
+     "end": 44.26,
+     "word_idx": 0
+    }
+   ],
+   "end": 44.26,
+   "src_start": 42.04,
+   "src_end": 44.26
+  },
+  {
+   "id": 15,
+   "text": "The lights come back on.",
+   "start": 44.71,
+   "words": [
+    {
+     "text": "The",
+     "start": 44.71,
+     "end": 45.0
+    },
+    {
+     "text": "lights",
+     "start": 45.0,
+     "end": 45.29
+    },
+    {
+     "text": "come",
+     "start": 45.29,
+     "end": 45.58
+    },
+    {
+     "text": "back",
+     "start": 45.58,
+     "end": 45.87
+    },
+    {
+     "text": "on.",
+     "start": 45.87,
+     "end": 46.16
+    }
+   ],
+   "captions": [
+    {
+     "text": "The lights come back on.",
+     "start": 44.71,
+     "end": 46.66,
+     "word_idx": 0
+    }
+   ],
+   "end": 46.66,
+   "src_start": 44.71,
+   "src_end": 46.66
+  },
+  {
+   "id": 16,
+   "text": "You're standing behind the couple.",
+   "start": 46.91,
+   "words": [
+    {
+     "text": "You're",
+     "start": 46.91,
+     "end": 47.2
+    },
+    {
+     "text": "standing",
+     "start": 47.2,
+     "end": 47.49
+    },
+    {
+     "text": "behind",
+     "start": 47.49,
+     "end": 47.78
+    },
+    {
+     "text": "the",
+     "start": 47.78,
+     "end": 48.07
+    },
+    {
+     "text": "couple.",
+     "start": 48.07,
+     "end": 48.36
+    }
+   ],
+   "captions": [
+    {
+     "text": "You're standing behind the couple.",
+     "start": 46.91,
+     "end": 48.86,
+     "word_idx": 0
+    }
+   ],
+   "end": 48.86,
+   "src_start": 46.91,
+   "src_end": 48.86
+  },
+  {
+   "id": 17,
+   "text": "You're in every photo now.",
+   "start": 49.31,
+   "words": [
+    {
+     "text": "You're",
+     "start": 49.31,
+     "end": 49.6
+    },
+    {
+     "text": "in",
+     "start": 49.6,
+     "end": 49.89
+    },
+    {
+     "text": "every",
+     "start": 49.89,
+     "end": 50.18
+    },
+    {
+     "text": "photo",
+     "start": 50.18,
+     "end": 50.47
+    },
+    {
+     "text": "now.",
+     "start": 50.47,
+     "end": 50.76
+    }
+   ],
+   "captions": [
+    {
+     "text": "{You're in every photo now.}",
+     "start": 49.31,
+     "end": 51.26,
+     "word_idx": 0
+    }
+   ],
+   "end": 51.26,
+   "src_start": 49.31,
+   "src_end": 51.26
+  },
+  {
+   "id": 18,
+   "text": "He takes the photos in your vest.",
+   "start": 51.56,
+   "words": [
+    {
+     "text": "He",
+     "start": 51.56,
+     "end": 51.855
+    },
+    {
+     "text": "takes",
+     "start": 51.855,
+     "end": 52.15
+    },
+    {
+     "text": "the",
+     "start": 52.15,
+     "end": 52.445
+    },
+    {
+     "text": "photos",
+     "start": 52.445,
+     "end": 52.74
+    },
+    {
+     "text": "in",
+     "start": 53.36,
+     "end": 53.71
+    },
+    {
+     "text": "your",
+     "start": 53.71,
+     "end": 54.06
+    },
+    {
+     "text": "vest.",
+     "start": 54.06,
+     "end": 54.41
+    }
+   ],
+   "captions": [
+    {
+     "text": "He takes the photos",
+     "start": 51.56,
+     "end": 53.24,
+     "word_idx": 0
+    },
+    {
+     "text": "[in your vest.]",
+     "start": 53.36,
+     "end": 54.91,
+     "word_idx": 4
+    }
+   ],
+   "end": 54.91,
+   "src_start": 51.56,
+   "src_end": 54.91
+  },
+  {
+   "id": 19,
+   "text": "Which rule would you break?",
+   "start": 55.21,
+   "words": [
+    {
+     "text": "Which",
+     "start": 55.21,
+     "end": 55.75
+    },
+    {
+     "text": "rule",
+     "start": 55.75,
+     "end": 56.29
+    },
+    {
+     "text": "would",
+     "start": 56.29,
+     "end": 56.83
+    },
+    {
+     "text": "you",
+     "start": 56.83,
+     "end": 57.37
+    },
+    {
+     "text": "break?",
+     "start": 57.37,
+     "end": 57.91
+    }
+   ],
+   "captions": [
+    {
+     "text": "Which rule would you break?",
+     "start": 55.21,
+     "end": 58.41,
+     "word_idx": 0
+    }
+   ],
+   "end": 58.41,
+   "src_start": 55.21,
+   "src_end": 58.41
+  }
+ ],
+ "novoice": true
+}

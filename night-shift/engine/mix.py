@@ -1324,8 +1324,112 @@ def part15():
     return m1, rb
 
 
-music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13, 14: part14, 15: part15}[PART]()
-if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15): sfx *= db(-1.2)
+def part16():
+    """NIGHT SHIFT S2 Ep 8 (season finale) — the wedding family photo (NO VOICE). The reception IS the score: a synth shehnai
+    over a dhol groove + the crowd, flash charge whines and shutters at every photo. Lights out = the band and crowd cut;
+    the flash fires by itself (whine, pop, shutter) as he bends closer. Lights back = the band again, slower and a
+    semitone flat (wrong); the gallery twist on a stinger."""
+    tt = np.arange(N) / SR
+    rng = np.random.default_rng(16)
+    TL = {L["id"]: L for L in T["lines"]}
+    # shehnai: saw through a reed band-pass, vibrato, a phrase on a Bhairav-ish scale
+    scale = [0, 1, 4, 5, 7, 8, 11, 12]
+    phrase = [4, 5, 4, 3, 2, 3, 4, 7, 6, 5, 4, 3, 2, 1, 0, 0]
+    wrong = tt > K["onW"]
+    beat = np.where(wrong, 0.52, 0.42)
+    pos = np.cumsum(1.0 / (beat * SR))
+    idx = pos.astype(int) % len(phrase)
+    base = 293.66 * np.where(wrong, 2 ** (-1 / 12), 1.0)
+    fr = base * 2 ** (np.array(scale)[np.array(phrase)[idx]] / 12) * (1 + 0.012 * np.sin(2 * np.pi * 5.5 * tt))
+    ph = np.cumsum(fr / SR)
+    reed = (2 * (ph % 1) - 1) + 0.5 * (2 * ((ph * 2) % 1) - 1)
+    env = 0.55 + 0.45 * np.minimum(1, (pos % 1) / 0.08)
+    sh = (reed * env).astype(np.float32)
+    proc = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af",
+                           "highpass=f=450,lowpass=f=3400,equalizer=f=1200:t=q:w=1:g=5,aecho=0.8:0.4:90:0.25", "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                          input=sh.tobytes(), capture_output=True, check=True)
+    sh = np.frombuffer(proc.stdout, np.float32).copy(); sh = np.pad(sh, (0, max(0, N - len(sh))))[:N]
+    sh /= np.abs(sh).max() + 1e-9; sh = np.stack([sh * 0.95, sh], 1)
+    # dhol: pitch-dropping thumps on the groove (ta . dha ta . dha)
+    def thump(f0=95, dur=0.42):
+        n = int(dur * SR); x = np.arange(n) / SR; f = f0 * (1 + 0.6 * np.exp(-x * 30))
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * 9); y[:200] += rng.standard_normal(200) * 0.3
+        return np.stack([y, y], 1).astype(np.float32)
+    dh, slap = thump(), thump(190, 0.16)
+    dhol = np.zeros((N, 2), np.float32)
+    t0 = 0.0
+    while t0 < DUR:
+        live = t0 < K["outW"] or t0 > K["onW"]
+        if live:
+            b = 0.52 if t0 > K["onW"] else 0.42
+            for k, (x, g) in enumerate([(dh, 0), (slap, -6), (slap, -8), (dh, -3)]):
+                place(x, t0 + k * b / 2, g, buf=dhol)
+            t0 += 2 * b
+        else:
+            t0 += 0.1
+    band_gate = automation([(0, -19), (K["you"], -21), (K["r1"], -25), (K["flash"], -24), (K["nobody"], -28), (K["uncle"], -32),
+                            (K["outW"] - 0.02, -34), (K["outW"], -80), (K["onW"] - 0.02, -80), (K["onW"], -22), (K["twist"], -27), (K["ask"], -28), (DUR, -30)])
+    m0 = (sh + dhol * db(-2)) * band_gate
+    crowdb = bed("crowd.mp3", "highpass=f=120") * automation([(0, -20), (K["you"], -22), (K["nobody"], -26), (K["outW"] - 0.02, -28), (K["outW"], -70),
+                                                              (K["onW"] - 0.02, -70), (K["onW"], -21), (K["twist"], -26), (DUR, -24)])
+    hum = bed("hum.mp3", "lowpass=f=320") * automation([(0, -40), (K["outW"], -40), (K["outW"] + 0.05, -80), (K["onW"], -80), (K["onW"] + 0.05, -40), (DUR, -40)])
+    rb = crowdb + hum
+    mu = load("music.mp3"); xf = int(2 * SR); ramp = np.linspace(0, 1, xf, dtype=np.float32)[:, None]
+    loop = np.concatenate([mu[:-xf], mu[-xf:] * (1 - ramp) + mu[:xf] * ramp, mu[xf:]])
+    while len(loop) < N: loop = np.concatenate([loop, loop])
+    m1 = loop[:N] * automation([(0, -40), (K["cut"], -40), (K["cut"] + 0.4, -24), (K["nobody"], -20), (K["every"], -17), (K["uncle"], -15),
+                                (K["outW"], -40), (K["fires"], -18), (K["closer"], -14), (K["lens"], -11), (K["take"], -12), (K["onW"], -40),
+                                (K["behind"], -22), (K["twist"], -12), (K["vest"], -15), (K["ask"], -16), (DUR - 0.5, -22), (DUR, -40)])
+    # camera: flash charge whine + pop + shutter
+    def charge(dur=0.55):
+        n = int(dur * SR); x = np.arange(n) / SR; f = 2500 + 7000 * (x / dur) ** 0.6
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, x / 0.05) * 0.5
+        return np.stack([y, y], 1).astype(np.float32)
+    ch = charge(); pop = noise_burst(0.12, 2000, 12000, 7, 0.002)
+    def photo(t, g=0):
+        place(ch, t - 0.55, -30 + g, fi=0.05, fo=0.01); place(pop, t, -16 + g); place(shutter, t + 0.01, -12 + g, maxlen=0.5)
+    paper = noise_burst(0.35, 800, 5000, 51, 0.02) * 0.5
+    # ---- cues
+    place(boom, 0.04, -14, fo=0.8, maxlen=2.0); place(stinger, 0.3, -16, fo=0.5, maxlen=1.2)
+    place(boom, 1.7, -16, fo=0.6, maxlen=1.2)
+    place(stinger, K["tallerW"] - 0.03, -12, fo=0.4, maxlen=1.0)
+    photo(K["you"] + 0.9, -2)
+    place(paper, K["r1"], -14); place(tick, K["r1"] + 0.15, -17)
+    for i in range(10): place(tick_soft, K["r1act"] + i * 0.16, -20)
+    place(paper, K["r2"], -15); place(tick, K["r2"] + 0.1, -17)
+    place(stinger, K["r2act"] + 0.6, -14, fo=0.4, maxlen=0.9)
+    for i in range(5): place(load("stairs.mp3", "lowpass=f=1500"), K["step"] + 0.2 + i * 0.4, -22, maxlen=0.25)
+    for i in range(10): place(tick_soft, K["kept"] + i * 0.08, -21)
+    place(load("ding.mp3"), K["kept"] + 1.0, -20)
+    photo(K["flash"] + 0.05, 2)
+    place(stinger, K["cutW"] - 0.02, -10, fo=0.4, maxlen=1.2); place(boom, K["cutW"], -12, fo=0.6, maxlen=1.6)
+    place(whisper, K["nobody"] + 0.5, -18, fi=0.2, fo=0.5, maxlen=1.8)
+    place(stinger, K["who"] + 0.6, -14, fo=0.4, maxlen=1.0)
+    place(heartbeat, K["every"], -16, fi=0.1, fo=0.3, maxlen=K["out"] - K["every"])
+    place(load("stretch.mp3", "asetrate=48000*0.7,aresample=48000"), K["uncle"] + 1.2, -14, fo=0.5, maxlen=2.0)
+    place(load("lights_off.mp3"), K["outW"] - 0.05, -9, maxlen=1.2); place(boom, K["outW"], -12, fo=0.6, maxlen=1.6)
+    strobes = [K["f1"], K["f2"], K["closer"] + 0.25, TL[12]["words"][2]["start"], TL[12]["words"][4]["start"], K["lens"] + 0.1]
+    for i, s in enumerate(strobes): photo(s, -1 + i * 0.8); place(boom, s, -16 + i, fo=0.5, maxlen=1.0)
+    place(load("stretch.mp3", "asetrate=48000*0.6,aresample=48000"), K["closer"] + 0.4, -12, fo=0.5, maxlen=2.2)
+    place(riser, K["lens"] + 0.1 - len(riser) / SR, -15, fi=1.0, fo=0.004)
+    place(stinger, K["lens"] + 0.08, -7, fo=0.5, maxlen=1.4); place(boom, K["lens"] + 0.1, -8, fo=0.8, maxlen=2.0)
+    place(load("smile_stinger.mp3"), K["lens"] + 0.9, -13, fo=0.5, maxlen=1.2)
+    place(load("stretch.mp3"), K["take"] + 0.2, -15, fo=0.5, maxlen=1.2); place(load("button.mp3"), K["take"] + 1.4, -14)
+    place(load("lights_off.mp3", "areverse"), K["onW"] - 0.25, -14, maxlen=0.3)
+    place(stinger, K["onW"] - 0.02, -10, fo=0.5, maxlen=1.2); place(boom, K["onW"], -11, fo=0.8, maxlen=1.6)
+    place(stinger, K["behind"] + 1.3, -10, fo=0.5, maxlen=1.2)
+    place(riser, K["twist"] - 0.05 - len(riser) / SR, -16, fi=1.0, fo=0.004)
+    photo(K["twist"], 0); place(stinger, K["twist"] - 0.02, -6, fo=0.5, maxlen=1.4); place(boom, K["twist"], -6, fo=0.8, maxlen=2.4)
+    for i in range(8): place(tick_soft, K["twist"] + 0.2 + i * 0.15, -19)
+    photo(K["vestW"] + 0.3, 0); place(load("smile_stinger.mp3"), K["vestW"] + 0.5, -12, fo=0.5, maxlen=1.3)
+    photo(K["ask"] + 0.8, -3); photo(K["ask"] + 2.2, -5)
+    place(whisper, K["ask"] + 0.4, -16, fi=0.2, fo=0.5, maxlen=2.0)
+    place(boom, K["loop"] - 0.05, -13, fo=0.6, maxlen=1.0)
+    return m1 + m0, rb
+
+
+music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13, 14: part14, 15: part15, 16: part16}[PART]()
+if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16): sfx *= db(-1.2)
 music = music * duck_gain
 beds = beds * duck_gain
 sfx = sfx * db(-5 * duck).astype(np.float32)[:, None]  # keep SFX >= 8 dB under the voice
