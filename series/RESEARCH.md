@@ -333,6 +333,21 @@ Rules for Season 2: keep the NIGHT SHIFT format and title shape (it is our only 
 the reference: look4.js + sets_wedding.js); a silhouette-wrong monster, shown big in frame 1 and on the cover; 145 words, ~840
 credits per voice (measured: exactly 1 credit per character).
 
+## Post-mortem: NIGHT SHIFT Season 2 (Ep 1-8, 2026-11-28 … 12-05; numbers pulled 2026-12-02 01:15 IST, Ep 5-8 not live yet)
+| Ep | Place | Voice | IG views (age) | Skip | Avg watch | Likes / saves / shares | YouTube (both channels) |
+|---|---|---|---|---|---|---|---|
+| 1 level crossing | job-only, dark | yes | 196 (82 h) | 45.5% | 13.6 s | 2 / 0 / 0 | 0 |
+| 2 ATM booth | everyday, bright | yes | 1,330 (58 h) | 36.1% | 22.6 s | 41 / 2 / 8 | 1 |
+| 3 night bus | everyday, drains dark at 2.9 s | yes | 126 (34 h) | 53.8% | 12.4 s | 1 / 0 / 0 | 1 |
+| 4 baraat | wedding, brightest + most colourful | **no** | **2,854 (10 h)** | **23.5%** | **27.9 s** | 43 / **10** / 3 | 1 |
+| 5 sleeper coach, 6 exam hall, 7 mela wheel, 8 wedding family photo (finale) | v5 places | no | not live yet | | | | |
+Worked: (1) the wedding world (Ep 4 = best reel ever, after S1 Ep 8 wedding bride); (2) a bright, warm, colourful opening that
+stays bright past 6 s; (3) the place's own ritual as the trap. Mistakes: (1) job-only / dark places (Ep 1, Ep 3) lose half the
+viewers in 3 s; (2) the dark beat at 2.9 s (Ep 3); (3) YouTube distribution is still ~0 on both channels (not a content
+problem; owner flagged). Rules for Season 3: wedding-season places and rituals first; no-voice serif captions are allowed
+and did not hurt (Ep 4); hookcheck V >= 130 + S >= 100 and no dark beat before 6 s; twist <= 5 words about "you".
+Finale (Ep 8, wedding family photo): hookcheck V 134-145 / S 133-145 (avg 139), 59.2 s, no-voice.
+
 ## Ideas for the next series (creator decides; all original, none of them a copy)
 Format sketch: **"NIGHT SHIFT"**: each episode is one ordinary night job, the handover note with its rules, the
 rule that breaks, one poster-image entity, a twist. The bible's candidate premises fit as episodes: 24-hour

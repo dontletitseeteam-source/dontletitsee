@@ -1,5 +1,40 @@
 # NIGHT SHIFT Season 2 — progress log
 
+**SEASON 2 COMPLETE (2026-12-02 ~02:00 IST): all 8 episodes queued (last one 2026-12-05). Next series: `series/night-shift-3/SERIES.md`.**
+
+**DONE 2026-12-02 ~02:00 IST (creator run): S2 Ep 8 "The wedding family photo" (SEASON FINALE) QUEUED for 2026-12-05 — NO-VOICE, 0 credits.**
+ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner no voice. (The owner said they renew on 12-05;
+this episode had to be ready before 13:31 IST that day, so it was built now. If a later run on 12-05 morning finds a subscription
+again it MAY re-make Ep 8 voiced and swap `video_url`, but the no-voice baraat is the best reel ever, so this is optional.)
+- Output: `outputs/night-shift-2-p8.mp4` (59.2 s, 10.2 MB, -15.0 LUFS) + `.jpg`; jsDelivr @ `87d87c3` (mp4 + jpg 200, bytes match).
+- hookcheck: **V 134 137 136 137 144 145 (PASS), S 145 140 141 140 134 133 (avg 139, PASS)**.
+- Cover: the bright stage, the whole family in saturated colours, him in a maroon sherwani with his head above the backdrop and
+  the chandelier, long arms on the couple's shoulders, "Too tall for / {the family photo.}", "NIGHT SHIFT · season finale".
+- v5 checks: 1 place = a wedding stage, the family photo (PASS, the top-2 reels are wedding-world); 2 monster = the relative behind
+  the couple, wrong in outline: so tall his head is above the backdrop, arms long enough to rest on the couple's shoulders, a
+  too-wide photo smile, an old camera on his chest (the last photographer) (PASS); 3 trap = the photographer's own line
+  ("Every photographer says it. / 'Uncle, bend down a little.'") (PASS); 4 twist "You're in every photo now." (5 words, PASS);
+  5 opening bright + warm, him whole and centred, title "Too tall for the family photo." (PASS, hookcheck); 6 setup "The last
+  photo: the whole family on stage. / But the man behind the couple is taller than the backdrop." (PASS); 7 59.2 s, 2 rules,
+  130 words (PASS).
+- Applied from ANALYTICS 2026-12-02 (baraat, no-voice, best reel ever): wedding world, most saturated opening (S 139), no dark beat
+  until 33 s; YT title starts with the place ("In every wedding photo ...").
+- New files: `engine/sets_photo.js` (on top of the S1 Ep 8 hall: `relative` (10 family members in saree/kurta colours, bride,
+  groom), `tall` (him: maroon sherwani, long jointed arms, camera on a strap; `you` variant = khaki photographer's vest + your
+  scared face; `vest` = him in your vest), `stage`, `camBack` (camera back + LCD with focus boxes, 02:58 = the only clock),
+  `lcdStage`, `headDown` (his bowed head on a long neck in the flash strobes), `lensRing`, `takeCam`, `gallery` (LCD playback grid,
+  you in every photo), `note`, `photographer`), `engine/part16.js`, `nv_timeline.py` NV[16], mix.py `part16` (synth shehnai on a
+  Bhairav-ish phrase + dhol, crowd, flash charge whine + pop + shutter per photo; after the lights return the band is slower and a
+  semitone flat).
+- 22 shots: bright hook (head jerk 0.3 s, cut closer 1.7 s), tilt up from the couple's shoulders to his head, you from behind in the
+  aisle (flash), note + LCD boxing every face, note 2 + his smiling head close, you stepping back, LCD "ALL IN", flash + push in
+  on the headless photo, the family looking up at him, your face, LCD with a red box on him, him starting to bend, lights out,
+  strobes: his spot behind the couple EMPTY, strobes: his bowed head nearer each time, his grin in your lens ring, his long grey
+  hands take your camera, lights back, tilt up to YOUR face above the backdrop, LCD gallery fills (twist), him in your vest with
+  your camera, flashing + A/B, loop cut to frame 1.
+- Choice: **Which rule would you break? A) leave him out  B) tell him to bend** ("Just type A or B").
+- YT title: "In every wedding photo, a man taller than the backdrop stood behind the couple | NIGHT SHIFT #shorts".
+
 **DONE 2026-12-01 ~02:40 IST (creator run): S2 Ep 7 "The mela giant wheel" QUEUED for 2026-12-04 — NO-VOICE episode, 0 credits.**
 ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner (ELEVENLABS.md top) no voice. Story in one
 serif sentence at a time over the mela itself: crowd, a tinny loudspeaker tune (square tones through a horn band-pass) and the
