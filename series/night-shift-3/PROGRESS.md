@@ -1,0 +1,34 @@
+# NIGHT SHIFT Season 3 "Shaadi Season" — progress log
+
+**DONE 2026-12-03 ~01:40 IST (creator run): S3 Ep 1 "The mehndi night" QUEUED for 2026-12-06 — NO-VOICE, 0 credits.**
+ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner (ELEVENLABS.md top) no voice. The owner said
+they renew on 12-05: the 12-05 / 12-06 runs must check `account_get_usage` again before building Ep 2 (2026-12-07).
+- Output: `outputs/night-shift-3-p1.mp4` (60.3 s, 10.1 MB, -14.3 LUFS, peak -0.4 dBFS) + `.jpg`; jsDelivr @ `f1107ea` (mp4 + jpg 200,
+  bytes match).
+- hookcheck: **V 174 172 171 171 171 171 (PASS), S 159 155 156 156 158 158 (avg 157, PASS: the most colourful opening yet)**.
+- Cover: the bright courtyard under the striped shamiana, the aunty in pink at the back, her arm jointed three times zig-zagging over
+  every head to her palm on your cushion, "Her arm crossed / {the courtyard.}", "NIGHT SHIFT · the mehndi night".
+- v5 checks: 1 place = a mehndi night in a home courtyard (PASS, peak wedding season); 2 monster = the aunty nobody knows, wrong in
+  outline: one arm, bent in three extra places, crossing the whole courtyard (PASS); 3 trap = the ritual itself: every mehndi
+  artist hides the groom's name in the bride's pattern ("Every mehndi artist does it. / You hide the groom's name.") (PASS);
+  4 twist "Her palm says your name." (5 words; the name "Ravi" is planted on your stall sign at 0-7 s) (PASS); 5 opening bright +
+  warm, her whole silhouette centred, the arm swings forward and her palm slaps onto the cushion at 0.2-0.5 s, italic title "Her arm
+  crossed the courtyard." (PASS); 6 setup "Mehndi night. Every aunty wants her turn. / But one aunty's arm reaches across the whole
+  courtyard." (PASS); 7 60.3 s, 2 rules, 122 words (PASS, at the top of the 55-60 s range).
+- Applied from ANALYTICS 2026-12-03 (baraat 8,846 plays / 28 saves; sleeper coach avg watch only 27%): the baraat's recipe (live
+  band score from frame 1: dholak + harmonium + clapping + bangles, colour, one sentence at a time), no dark beat until 32 s, a new
+  shot every <= 2.5 s through the middle (hands row, palm close-ups, guests turning, your face) to lift average watch.
+- 23 shots: bright hook (palm slap 0.3 s, cut closer 1.7 s), camera travels along the arm from palm over the heads to her smile, you
+  (face, cone, the "Ravi" sign), note 1, row of hands getting mehndi, note 2, her bare palm twitching, last hands done, guests
+  admiring, the long arm down to the palm waiting on your cushion, guests turn and look up at her, your face, you draw her palm,
+  "Sameer" written into the pattern, lights out (wide, her eyes glow), diya-lit palm + the cone moving by itself, her fingers
+  wrapping your wrist, POV dragged down the runner to her, her face in the dark, lights on, you sitting beside her at the back, her
+  palm says "Ravi" (twist), her hand holding your hand (your palm in mehndi now), her bright face grinning wider + A/B, loop.
+- New files: `engine/sets_mehndi.js` (courtyard: shamiana, drapes, marigolds, fairy lights, dhurrie runner, seated guests, dholak,
+  stall + sign; `aunty` + jointed `arm`; `bigPalm` (progressive mandala pattern + hidden name), `cone`, `grip`, `face`, `note`,
+  `handsRow`, `diya`, `youBeside`), `engine/part17.js`, `nv_timeline.py` NV[17], mix.py `part17` (dholak groove, reedy harmonium on a
+  Kafi-ish phrase, women's 'ooh' pad, claps, bangles; dark = crickets + her bangles jingling nearer + the drag; lights back = the
+  groove slower and a semitone flat).
+- Choice: **Which rule would you break? A) skip her hand  B) hide the name** ("Just type A or B").
+- YT title: "At my cousin's mehndi, one aunty's arm reached across the whole courtyard | NIGHT SHIFT #shorts".
+- Next: Ep 2 "The haldi morning" for 2026-12-07 (bible). Standalone episode, so it does not wait for votes; log the Ep 1 A/B counts.
