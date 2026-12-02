@@ -29,7 +29,7 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 2. **YouTube title = a hook sentence that states the scary image, no "Part n" — STANDARD** (test #5 confirmed 2026-11-19: P6 314
    views at 34 h vs P5 246 / P4 185; P7 766 at 34 h, P8 273 at 10 h). Series name after the bar, part number only in the
    description. Best shape: first-person "my/your" + one concrete wrong detail in the first 6 words.
-3. **Wedding world wins (2026-12-02): S2 Ep 4 baraat 2,854 plays at 10 h + S1 Ep 8 wedding 1,568 = the top two, both wedding season.**
+3. **Wedding world wins (2026-12-02; 12-03: the baraat reached 8,846 plays / 28 saves at 34 h, 5x anything else): S2 Ep 4 baraat 2,854 plays at 10 h + S1 Ep 8 wedding 1,568 = the top two, both wedding season.**
    Prefer wedding-season places/rituals for the next season's openers; no-voice serif captions did NOT hurt (Ep 4 was no-voice).
    Also **no dark beat inside the first 6 s (new 2026-12-01, from S2 Ep 3: drain to dark at 2.9 s -> 55.9% skip, 70 plays).** Hold the bright warm
    frame (or cut between bright shots) until >= 6 s; lights-out comes later. Combine with improvement 1.
@@ -39,6 +39,30 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-03 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-p8 | Instagram | 130 | 1,619 | 1,266 | 27 | 0 | 3 / 2 | 27.4 s | 21.3% |
+| night-shift-2-p1 | Instagram | 106 | 203 | 167 | 2 | 0 | 0 / 0 | 13.5 s | 46.6% |
+| night-shift-2-p2 | Instagram | 82 | 1,338 | 1,064 | 41 | 0 | 2 / 8 | 22.6 s | 36.3% |
+| night-shift-2-p3 | Instagram | 58 | 140 | 108 | 1 | 0 | 0 / 0 | 12.5 s | 53.9% |
+| night-shift-2-p4 (baraat, NO-VOICE) | Instagram | 34 | **8,846** | **6,252** | **119** | 2 | **28 / 14** | **29.9 s** | **22.6%** |
+| night-shift-2-p5 (sleeper coach, NO-VOICE) | Instagram | 10 | 1,275 | 1,029 | 18 | 0 | 3 / 0 | 15.7 s | 35.2% |
+| S1 p8 / S2 p1 / p2 / p3 / p4 / p5 | YouTube @dontletitsee (youtube_regin-mont) | 130-10 | 6 / 0 / 1 / 1 / 0 / 0 | n/a | 0 | 0 | n/a | n/a | n/a |
+| S1 p8 / S2 p1 / p2 / p3 / p4 / p5 | YouTube @lexter2025 (youtube_rachel-brod) | 130-10 | 1 / 0 / 0 / 0 / 1 / 7 | n/a | 0 | 0 | n/a | n/a | n/a |
+
+Lessons:
+- **The baraat kept growing: 2,854 at 10 h -> 8,846 at 34 h (x3.1), 28 saves, 14 shares, 22.6% skip, 29.9 s avg watch (53%).**
+  It is now 5x our next-best reel. Instagram is pushing it to non-followers (reach 6,252) — the wedding world is the format.
+- S2 Ep 5 (sleeper coach, no-voice, bright) at 10 h: 1,275 plays, 35.2% skip — 2nd-best 10 h start after the baraat, but avg watch
+  15.7 s (27%) is low: the no-voice captions hold the hook but the middle sags outside the wedding world. Two no-voice reels now
+  both >= 1,275 at 10 h: no-voice is confirmed safe.
+- Pattern across 4 reels (S1 Ep 8, S2 Ep 2, Ep 4, Ep 5): bright familiar place + monster whole on frame 1 = skip <= 36%; dark or
+  job-only opener (S2 Ep 1, Ep 3) = skip 46-54%.
+- YouTube: still ~0 views on both channels (6th day); unchanged distribution problem.
+- Applied this run: S3 Ep 1 (mehndi night) leans on what the baraat did best: a band/dhol score from frame 1, crowd + colour, and one
+  short serif sentence every 2-3 s; mid-section kept moving (a new shot every <= 2.5 s) to lift avg watch past 40%.
+
 ## 2026-12-02 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
