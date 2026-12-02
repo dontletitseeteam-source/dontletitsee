@@ -8,6 +8,26 @@ max(1.55, 0.6 + 0.27 * words) seconds (reading time for a sentence you only see,
 import json, re, sys, pathlib
 
 NV = {
+    17: [  # NIGHT SHIFT S3 Ep 1 — the mehndi night
+        (0.1, "Mehndi night. Every [aunty] wants her turn."),
+        (0.2, "But one aunty's arm reaches|{across the whole courtyard.}"),
+        (0.2, "You are the [mehndi artist.]"),
+        (0.2, "Rule one: every hand gets mehndi."),
+        (0.15, "Rule two: never write a name|in {her palm.}"),
+        (0.25, "You finish every hand.|[Rule one, kept.]"),
+        (0.3, "But her palm is still waiting|on {your cushion.}"),
+        (0.25, "And nobody knows|{whose aunty she is.}"),
+        (0.25, "Every mehndi artist does it.|You hide the groom's name."),
+        (0.45, "The lights go out."),
+        (0.3, "Your cone keeps drawing|{by itself.}"),
+        (0.25, "Her fingers close|{around your wrist.}"),
+        (0.25, "The arm pulls you|across the courtyard."),
+        (0.45, "The lights come back on."),
+        (0.25, "You're sitting beside her|at the back."),
+        (0.45, "{Her palm says your name.}"),
+        (0.3, "And she won't|[let go of your hand.]"),
+        (0.3, "Which rule would you break?"),
+    ],
     16: [  # NIGHT SHIFT S2 Ep 8 (season finale) — the wedding family photo
         (0.1, "The last photo: the whole [family] on stage."),
         (0.2, "But the man behind the couple|is {taller than the backdrop.}"),
