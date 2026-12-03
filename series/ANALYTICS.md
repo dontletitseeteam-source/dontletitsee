@@ -39,6 +39,29 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-04 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-p8 | Instagram | 154 | 1,619 | 1,267 | 27 | 0 | 3 / 2 | 27.3 s | 21.4% |
+| night-shift-2-p1 | Instagram | 130 | 203 | 168 | 2 | 0 | 0 / 0 | 13.5 s | 47.1% |
+| night-shift-2-p2 | Instagram | 106 | 1,339 | 1,066 | 41 | 0 | 2 / 8 | 22.5 s | 36.4% |
+| night-shift-2-p3 | Instagram | 82 | 140 | 109 | 1 | 0 | 0 / 0 | 12.3 s | 54.8% |
+| night-shift-2-p4 (baraat, NO-VOICE) | Instagram | 58 | **9,950** | **7,019** | **129** | 2 | **35 / 15** | **30.3 s** | **22.1%** |
+| night-shift-2-p5 (sleeper coach, NO-VOICE) | Instagram | 34 | 1,289 | 1,039 | 18 | 0 | 3 / 0 | 15.5 s | 35.5% |
+| night-shift-2-p6 (exam hall, NO-VOICE) | Instagram | 10 | 656 | 520 | 14 | 0 | 0 / 2 | **22.5 s (38% of 59.2 s)** | **26.6%** |
+| all 7 | YouTube @dontletitsee (youtube_regin-mont) | 154-10 | n/a (quotaExceeded) | | | | | | |
+| all 7 | YouTube @lexter2025 (youtube_rachel-brod) | 154-10 | n/a (quotaExceeded) | | | | | | |
+
+Lessons:
+- The baraat is slowing (8,846 -> 9,950 in 24 h) but still adds saves (35) and shares (15): the wedding world remains the format.
+- S2 Ep 6 exam hall (no-voice) at 10 h: 656 plays, but the 2nd-best skip (26.6%) and 22.5 s avg watch (38%) — far better
+  holding than Ep 5 sleeper coach (15.5 s, 27%). Ep 6 held well in the middle; its reach is just smaller so far.
+- Pattern across the 3 no-voice reels (Ep 4, 5, 6): skip 22-36%, all better than the voiced S2 Ep 1/3 (47-55%). No-voice is safe;
+  the place still decides reach (wedding >> train/exam).
+- YouTube Data API quota exceeded on both channels this run; numbers next run.
+- No build this run: next free slot is 2026-12-07 (S3 Ep 2 haldi morning); ElevenLabs is still `payg`, the owner renews 12-05, so
+  the build is left to the 12-05 run (voice if renewed, otherwise no-voice). Next improvements unchanged.
+
 ## 2026-12-03 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|

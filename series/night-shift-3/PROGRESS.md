@@ -1,5 +1,7 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
+**2026-12-04 ~01:20 IST (creator run): NO BUILD. Queue full to 12-06; next slot 2026-12-07 = Ep 2 "The haldi morning". `account_get_usage` still `payg` (0/10,000, 0 overage); the owner renews on 12-05, so Ep 2 is left to the 12-05 run (voice if a subscription is back, else no-voice). The 12-05 run MUST build it either way; the 12-06 run is the last safe chance.**
+
 **DONE 2026-12-03 ~01:40 IST (creator run): S3 Ep 1 "The mehndi night" QUEUED for 2026-12-06 — NO-VOICE, 0 credits.**
 ElevenLabs `account_get_usage` still **payg** (0/10,000, 0 overage), so per the owner (ELEVENLABS.md top) no voice. The owner said
 they renew on 12-05: the 12-05 / 12-06 runs must check `account_get_usage` again before building Ep 2 (2026-12-07).
