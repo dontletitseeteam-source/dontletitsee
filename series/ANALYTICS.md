@@ -39,6 +39,28 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-05 (IST 01:20 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-p8 | Instagram | 178 | 1,622 | 1,269 | 27 | 0 | 3 / 2 | 27.3 s | 21.3% |
+| night-shift-2-p2 | Instagram | 130 | 1,343 | 1,070 | 41 | 0 | 2 / 8 | 22.5 s | 36.4% |
+| night-shift-2-p4 (baraat, NO-VOICE) | Instagram | 82 | **10,500** | **7,380** | **134** | 2 | **37 / 16** | **30.4 s** | **22.1%** |
+| night-shift-2-p5 (sleeper coach, NO-VOICE) | Instagram | 58 | 1,298 | 1,046 | 18 | 0 | 3 / 0 | 15.5 s | 35.3% |
+| night-shift-2-p6 (exam hall, NO-VOICE) | Instagram | 34 | 1,282 | 1,000 | 24 | 0 | 0 / 2 | 20.9 s | 27.5% |
+| night-shift-2-p7 (giant wheel mela, NO-VOICE) | Instagram | 10 | 1,358 | 1,074 | 18 | 0 | 1 / 1 | 21.4 s | 32.6% |
+| all | YouTube @dontletitsee (youtube_regin-mont) | — | n/a (quotaExceeded, 2nd day) | | | | | | |
+| all | YouTube @lexter2025 (youtube_rachel-brod) | — | n/a (quotaExceeded, 2nd day) | | | | | | |
+(S2 p1/p3 not re-fetched: flat for 3 days at 203 / 140.)
+
+Lessons:
+- S2 Ep 7 mela (no-voice) at 10 h: 1,358 plays, the best 10 h start after the baraat; skip 32.6%, avg watch 21.4 s (~36%).
+- Four no-voice non-wedding reels (Ep 5, 6, 7) settle at ~1,300 plays; only the wedding baraat broke out (10,500, still growing
+  +550/day, 37 saves). Pattern over 3+ posts: the place decides reach; wedding world is the lever (improvement 3 holds).
+- Avg watch is the weak metric: 15.5-21.4 s on Ep 5-7 vs 30.4 s on the baraat. The baraat had the live band score + crowd motion
+  all the way through. Applied to S3 Ep 2 (haldi): continuous dhol/song score, crowd-in-motion shots, a new shot every <= 2.5 s.
+- YouTube Data API quota exceeded for the 2nd day on both channels; no numbers.
+- Next improvements unchanged (one change at a time; S3 Ep 1 mehndi posts 12-06 and is the first test of the wedding-world season).
+
 ## 2026-12-04 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
