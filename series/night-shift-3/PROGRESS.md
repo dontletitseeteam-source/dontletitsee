@@ -1,5 +1,7 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
+**IN PROGRESS 2026-12-05 ~01:30 IST (creator run): S3 Ep 2 "The haldi morning" for 2026-12-07 — NO-VOICE (ElevenLabs `account_get_usage` still `payg`: 485/10,000 characters used — not by this routine — overage 0 INR). Engine part 18: `nv_timeline.py` NV[18], `sets_haldi.js`, `part18.js`, mix.py `part18`.**
+
 
 **2026-12-04 ~11:15 IST (creator run): NO BUILD. Queue full to 12-06; `account_get_usage` still `payg` (0/10,000, 0 overage). Ep 2 (2026-12-07) stays with the 12-05 run (voice if renewed, else no-voice); 12-06 is the last safe chance.**
 

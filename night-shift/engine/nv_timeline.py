@@ -8,6 +8,26 @@ max(1.55, 0.6 + 0.27 * words) seconds (reading time for a sentence you only see,
 import json, re, sys, pathlib
 
 NV = {
+    18: [  # NIGHT SHIFT S3 Ep 2 — the haldi morning
+        (0.1, "Haldi morning. Every cheek goes [yellow.]"),
+        (0.2, "But the cousin on the haldi stool|has her {head upside down.}"),
+        (0.2, "You carry the [haldi bowl.]"),
+        (0.2, "Rule one: haldi on every cheek."),
+        (0.15, "Rule two: never touch|{her face.}"),
+        (0.25, "You do every cheek in the family.|[Rule one, kept.]"),
+        (0.3, "But her smile hangs|{above her eyes.}"),
+        (0.25, "And nobody remembers|{which cousin she is.}"),
+        (0.25, "Every cousin does it.|You smear her cheeks."),
+        (0.45, "The yellow chadar drops|over you both."),
+        (0.3, "Under it, her head|{turns the right way up.}"),
+        (0.25, "Her yellow hands|{cover your face.}"),
+        (0.25, "And your neck|{starts to turn.}"),
+        (0.45, "The chadar lifts."),
+        (0.25, "You're sitting on the haldi stool."),
+        (0.45, "{It won't wash off you.}"),
+        (0.3, "And she carries|[your bowl] now."),
+        (0.3, "Which rule would you break?"),
+    ],
     17: [  # NIGHT SHIFT S3 Ep 1 — the mehndi night
         (0.1, "Mehndi night. Every [aunty] wants her turn."),
         (0.2, "But one aunty's arm reaches|{across the whole courtyard.}"),
