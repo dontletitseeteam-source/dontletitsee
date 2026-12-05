@@ -39,6 +39,31 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-06 (IST 01:20 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-p8 (wedding) | Instagram | 202 | 1,625 | 1,269 | 27 | 0 | 3 / 2 | 27.3 s | 21.3% |
+| night-shift-2-p2 | Instagram | 154 | 1,343 | 1,070 | 41 | 0 | 2 / 8 | 22.5 s | 36.4% |
+| night-shift-2-p4 (baraat, NO-VOICE) | Instagram | 106 | **11,105** | **7,752** | **137** | 2 | **38 / 16** | **30.7 s** | **22.0%** |
+| night-shift-2-p5 (sleeper coach, NO-VOICE) | Instagram | 82 | 1,300 | 1,048 | 18 | 0 | 3 / 0 | 15.5 s | 35.4% |
+| night-shift-2-p6 (exam hall, NO-VOICE) | Instagram | 58 | 1,285 | 1,001 | 24 | 0 | 0 / 2 | 20.8 s | 27.6% |
+| night-shift-2-p7 (giant wheel, NO-VOICE) | Instagram | 34 | 1,371 | 1,085 | 18 | 0 | 1 / 1 | 21.3 s | 32.9% |
+| night-shift-2-p8 (wedding family photo, NO-VOICE) | Instagram | 10 | 1,431 | 1,039 | 27 | 0 | 1 / 3 | **27.4 s** | **26.4%** |
+| all | YouTube @dontletitsee (youtube_regin-mont) | — | n/a (quotaExceeded, 3rd day) | | | | | | |
+| all | YouTube @lexter2025 (youtube_rachel-brod) | — | n/a (quotaExceeded, 3rd day) | | | | | | |
+(S2 p1/p3 flat at 207 / 146.)
+
+Lessons:
+- S2 Ep 8 (wedding family photo) at 10 h: 1,431 plays, the best 10 h start after the baraat, and the best avg watch of any
+  non-baraat reel (27.4 s) with a 26.4% skip. Third wedding-world reel in a row to beat the non-wedding ones on holding:
+  wedding reels skip 21-26% / watch 27-31 s, the non-wedding ones 28-36% / 15-22 s (pattern over 3+ posts). Season 3 stays wedding-only.
+- Saves and shares are still tiny outside the baraat (0-3). The baraat's difference: a group moment everyone has done (dancing in a
+  baraat). The sangeet (dance floor, DJ, "one last song") is the closest ritual to it, so S3 Ep 3 gets the full baraat treatment.
+- ElevenLabs subscription is back (starter): S3 Ep 3 is the first VOICED wedding-season reel. This is the ONE change being tested
+  (voice vs the no-voice Ep 1-2), per the S3 bible; judge on skip + avg watch vs S3 Ep 1-2.
+- YouTube Data API quota exceeded for the 3rd day on both channels; no numbers.
+- Next improvements unchanged.
+
 ## 2026-12-05 (IST 01:20 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
