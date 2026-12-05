@@ -6,6 +6,10 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-06 01:15 IST (creator): SUBSCRIPTION BACK. `account_get_usage`: tier `starter`, status active, 10,404 of 30,835 used
+before this run (20,431 left), next reset 2027-01-06 00:49 IST (unix 1799176799), overage 0. Voice resumes (owner rule). Pace:
+~820-850 per voiced episode -> ~23 voiced episodes left this cycle; keep >= 1 finale's worth (~850) in reserve.**
+
 **OWNER ANSWER (2026-11-28 18:05 IST): the owner will renew the ElevenLabs subscription on 2026-12-05. Until then do NOT spend
 on `payg`. Keep posting every day: episodes due 2026-12-01 to 12-04 are NO-VOICE episodes (story told in on-screen serif captions,
 music + SFX, 0 credits) and must still pass the v5 checks (RESEARCH.md top); keep captions to 1 short sentence on screen at a
@@ -71,3 +75,4 @@ BLOCK C Part 1's voice was already paid before this balance and is saved in `blo
 | 2026-12-02 | NIGHT SHIFT S2 · Episode 8 (finale, wedding family photo; engine part 16) | NO-VOICE episode (tier still payg, owner rule): captions + reception band mix + library SFX. account_get_usage: payg 0/10,000, 0 overage | 0 | payg (0 used) |
 | 2026-12-03 | NIGHT SHIFT S3 · Episode 1 (mehndi night; engine part 17) | NO-VOICE episode (tier still payg, owner rule): captions + sangeet mix + library SFX. account_get_usage: payg 0/10,000, 0 overage | 0 | payg (0 used) |
 | 2026-12-05 | NIGHT SHIFT S3 · Episode 2 (haldi morning; engine part 18) | NO-VOICE episode (tier still payg, owner rule): captions + haldi mix + library SFX. account_get_usage: payg 485/10,000 (not this routine), 0 overage | 0 | payg (485 used, not by us) |
+| 2026-12-06 | NIGHT SHIFT S3 · Episode 3 (sangeet dance floor; engine part 19) | voice (eleven_v4, Jack, 819 chars, 133 words, 8 tags); word timings from the TTS alignment (no scribe call, 0). REAL: account_get_usage 10,404 -> 11,223 used = 819 | 819 | **19,612 (real)** |

@@ -340,5 +340,29 @@ P11 = [  # v4 captions: sentence case; [x] = accent, {x} = red threat
 ]
 P11_HOLD = 1.6
 
-LINES = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10, 11: P11}
-HOLD = {1: P1_HOLD, 2: P2_HOLD, 3: P3_HOLD, 4: P4_HOLD, 5: P5_HOLD, 6: P6_HOLD, 7: P7_HOLD, 8: P8_HOLD, 9: P9_HOLD, 10: P10_HOLD, 11: P11_HOLD}
+P19 = [  # NIGHT SHIFT S3 Ep 3 — the sangeet dance floor (voiced). v4 captions: [x] accent, {x} threat
+    ("Sangeet night. Everyone is dancing. But one dancer's knees bend backwards.", 0.10,
+     [(2, "Sangeet night."), (3, "Everyone is dancing."), (3, "But one dancer's"), (3, "{knees bend backwards.}")]),
+    ("You're the DJ.", 0.45, [(3, "You're the [DJ.]")]),
+    ("Rule one. Play every request.", 0.30, [(2, "Rule one."), (3, "[Play every request.]")]),
+    ("Rule two. Never play one last song.", 0.25, [(2, "Rule two."), (5, "Never play {one last song.}")]),
+    ("Song after song, you play every request. Rule one, kept.", 0.60, [(3, "Song after song,"), (4, "you play every request."), (3, "[Rule one, kept.]")]),
+    ("But every song, he dances taller.", 0.40, [(3, "But every song,"), (3, "he dances {taller.}")]),
+    ("His head is in the fairy lights now.", 0.35, [(3, "His head is"), (5, "{in the fairy lights now.}")]),
+    ("And nobody knows whose side he's from.", 0.45, [(3, "And nobody knows"), (4, "{whose side he's from.}")]),
+    ("Midnight. The aunties shout: one last song!", 0.70, [(1, "Midnight."), (3, "The aunties shout:"), (3, "[One last song!]")]),
+    ("Every DJ does it. You press play. Rule two, broken.", 0.40, [(4, "Every DJ does it."), (3, "You press play."), (3, "{Rule two, broken.}")]),
+    ("The lights go out.", 0.60, [(4, "The lights {go out.}")]),
+    ("In the dark, you hear his knees click closer.", 0.50, [(3, "In the dark,"), (6, "you hear his knees {click closer.}")]),
+    ("Cold hands lift yours off the mixer.", 0.40, [(3, "Cold hands lift"), (4, "{yours off the mixer.}")]),
+    ("The lights come back.", 0.70, [(4, "The lights come back.")]),
+    ("You're in the middle of the floor.", 0.35, [(7, "You're in the {middle of the floor.}")]),
+    ("Your knees bend backwards.", 0.40, [(4, "Your knees {bend backwards.}")]),
+    ("Now you can't stop dancing.", 0.55, [(5, "{Now you can't stop dancing.}")]),
+    ("And he's at the mixer, playing one last song.", 0.45, [(4, "And he's at the mixer,"), (5, "playing [one last song.]")]),
+    ("Which rule would you break? Just type A or B.", 0.80, [(5, "Which rule would you break?"), (5, "Just type [A] or {B.}")]),
+]
+P19_HOLD = 1.6
+
+LINES = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10, 11: P11, 19: P19}
+HOLD = {1: P1_HOLD, 2: P2_HOLD, 3: P3_HOLD, 4: P4_HOLD, 5: P5_HOLD, 6: P6_HOLD, 7: P7_HOLD, 8: P8_HOLD, 9: P9_HOLD, 10: P10_HOLD, 11: P11_HOLD, 19: P19_HOLD}
