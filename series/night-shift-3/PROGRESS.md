@@ -1,7 +1,22 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
-**IN PROGRESS 2026-12-05 ~01:30 IST (creator run): S3 Ep 2 "The haldi morning" for 2026-12-07 — NO-VOICE (ElevenLabs `account_get_usage` still `payg`: 485/10,000 characters used — not by this routine — overage 0 INR). Engine part 18: `nv_timeline.py` NV[18], `sets_haldi.js`, `part18.js`, mix.py `part18`.**
-
+**DONE 2026-12-05 ~11:30 IST (creator run): S3 Ep 2 "The haldi morning" QUEUED for 2026-12-07 — NO-VOICE, 0 credits.**
+ElevenLabs `account_get_usage` at 11:10 IST: still **payg** (485/10,000 characters used, not by this routine; overage 0 INR), so no
+voice per the owner rule. The 12-06 run must check `account_get_usage` again before Ep 3 (2026-12-08).
+- Resumed the 01:30 run's WIP (commit ce69575: NV[18] script, `sets_haldi.js`, `part18.js`, mix.py `part18`); rendered, QA'd, finished.
+- Output: `outputs/night-shift-3-p2.mp4` (60.0 s, 10.6 MB, -14.0 LUFS after +1.6 dB/limiter (was -15.6), peak -0.4 dBFS) + `.jpg`;
+  jsDelivr @ `a7e4e8a` (mp4 + jpg 200, bytes match; jpg gave transient proxy 403s before 200).
+- hookcheck: **V 192 190 190 190 195 193 (PASS, brightest opening yet), S 131 131 131 131 141 146 (avg 135, PASS)**.
+- QA contact sheet (32 stills): bright courtyard under the yellow canopy, the cousin's upside-down head centred from frame 1, captions
+  clear of faces, chadar drop at ~31 s (no dark before 6 s), twist frame = your own face upside down in haldi, A/B over her grin, loop.
+- v5 checks: 1 place = haldi morning (PASS); 2 figure = the cousin on the haldi stool, head upside down (outline, PASS); 3 trap = the
+  ritual, haldi on every cheek / "Every cousin does it. You smear her cheeks." (PASS); 4 twist "It won't wash off you." (5 words,
+  PASS); 5 opening bright+warm, italic title "Her head was upside down." (PASS); 6 two-sentence setup (PASS); 7 60.0 s (PASS).
+- Cover: the canopy + upside-down cousin, "Her head was / {upside down.}", "NIGHT SHIFT · the haldi morning".
+- Choice: **Which rule would you break? A) skip her cheeks  B) touch her face** ("Just type A or B").
+- YT title: "At my cousin's haldi, the girl on the stool had her head upside down | NIGHT SHIFT #shorts".
+- Ep 1 votes: Ep 1 posts 12-06 15:00, so none to count yet (standalone episodes don't wait on votes).
+- Next: Ep 3 "The sangeet dance floor" for 2026-12-08 (engine part 19), build in the 12-06 runs.
 
 **2026-12-04 ~11:15 IST (creator run): NO BUILD. Queue full to 12-06; `account_get_usage` still `payg` (0/10,000, 0 overage). Ep 2 (2026-12-07) stays with the 12-05 run (voice if renewed, else no-voice); 12-06 is the last safe chance.**
 
