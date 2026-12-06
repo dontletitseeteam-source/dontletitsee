@@ -6,6 +6,11 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-06 ~12:10 IST (creator, S3 Ep 3 finish run): `account_get_usage`: starter, 21,627 of 30,835 used (9,208 left), reset 2027-01-06
+00:49 IST, overage 0. This routine spent NOTHING this run (Ep 3's voice was paid at 01:15 and reused). 21,627 - 11,223 = 10,404 characters were
+used outside this routine since 01:15 (not us). At ~830 per voiced episode: ~11 voiced episodes left this cycle; keep ~850 in reserve for a
+finale; if usage outside the routine continues, switch to no-voice rather than leave a day empty.**
+
 **2026-12-06 01:15 IST (creator): SUBSCRIPTION BACK. `account_get_usage`: tier `starter`, status active, 10,404 of 30,835 used
 before this run (20,431 left), next reset 2027-01-06 00:49 IST (unix 1799176799), overage 0. Voice resumes (owner rule). Pace:
 ~820-850 per voiced episode -> ~23 voiced episodes left this cycle; keep >= 1 finale's worth (~850) in reserve.**

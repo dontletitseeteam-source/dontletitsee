@@ -1668,8 +1668,115 @@ def part18():
     return m1 + m0, rb
 
 
-music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13, 14: part14, 15: part15, 16: part16, 17: part17, 18: part18}[PART]()
-if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18): sfx *= db(-1.2)
+def part19():
+    """NIGHT SHIFT S3 Ep 3 — the sangeet dance floor (VOICED). The DJ track IS the score: 100 bpm four-on-the-floor kick under a
+    dhol pattern, off-beat claps, a synth bass and a bright tumbi-like pluck lead, ducked under the voice. "You press play" starts
+    the one last song (new hook, louder, a riser into it). Lights out = everything cuts: crickets of the lawn, the knee CLICKS coming
+    closer, heartbeat. Lights back = the same last song, slower and a semitone flat, and it never ends (it loops under the A/B)."""
+    tt = np.arange(N) / SR
+    rng = np.random.default_rng(19)
+    def lowpass(x, fc):
+        X = np.fft.rfft(x); fq = np.fft.rfftfreq(len(x), 1 / SR); X *= 1 / (1 + (fq / fc) ** 4); return np.fft.irfft(X, len(x)).astype(np.float32)
+    last = tt >= K["pressW"]; wrong = tt >= K["backW"]
+    beat = np.where(wrong, 0.66, 0.6)
+    pos = np.cumsum(1.0 / (beat * SR))                       # in beats
+    base = 220.0 * np.where(wrong, 2 ** (-1 / 12), 1.0)
+    scale = [0, 2, 4, 5, 7, 9, 11, 12, 14, 16]
+    ph_a = [4, 4, 6, 4, 3, 2, 3, 4, 7, 6, 4, 4, 3, 2, 1, 0]
+    ph_b = [7, 7, 9, 7, 6, 4, 6, 7, 9, 9, 7, 6, 4, 6, 4, 2]
+    step = (pos * 2).astype(int) % 16                       # 8th notes
+    notes = np.where(last, np.array(ph_b)[step], np.array(ph_a)[step])
+    fr = base * 2 ** (np.array(scale)[notes] / 12)
+    env8 = np.exp(-((pos * 2) % 1) * 4.5).astype(np.float32)
+    phl = np.cumsum(fr / SR)
+    lead = (np.sign(np.sin(2 * np.pi * phl)) * 0.5 + np.sin(2 * np.pi * 2 * phl) * 0.5).astype(np.float32) * env8
+    lead = lowpass(lead, 3200); lead /= np.abs(lead).max() + 1e-9
+    bass_f = base * 0.25 * 2 ** (np.array([0, 0, 5, 7])[(pos / 4).astype(int) % 4] / 12)
+    bass = np.sin(2 * np.pi * np.cumsum(bass_f / SR)).astype(np.float32) * (0.6 + 0.4 * np.exp(-(pos % 1) * 3)).astype(np.float32)
+    st = lambda x, w=0.96: np.stack([x, x * w], 1)
+    def thump(f0=110, dur=0.3, dec=12):
+        n = int(dur * SR); x = np.arange(n) / SR; f = f0 * (1 + 0.8 * np.exp(-x * 35))
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * dec); y[:200] += rng.standard_normal(200) * 0.2
+        return np.stack([y, y], 1).astype(np.float32)
+    kick, dh, ta = thump(55, 0.35, 9), thump(120), thump(280, 0.12)
+    clap = lambda sd: noise_burst(0.09, 900, 5000, sd, 0.002)
+    hat = lambda sd: noise_burst(0.05, 6000, 12000, sd, 0.001) * 0.5
+    groove = np.zeros((N, 2), np.float32)
+    t0, i = 0.0, 0
+    while t0 < DUR:
+        b = 0.66 if t0 >= K["backW"] else 0.6
+        place(kick, t0, -1, buf=groove); place(hat(700 + i), t0 + b / 2, -12, buf=groove)
+        if i % 2: place(clap(100 + i), t0, -7, buf=groove)
+        place(dh, t0 + b * 0.5, -5, buf=groove); place(ta, t0 + b * 0.75, -8, buf=groove)
+        t0 += b; i += 1
+    off = -80
+    oW, bW = K["outW"] + 0.05, K["backW"]
+    g_band = automation([(0, -16), (K["dj"], -19), (K["note1"], -21), (K["song"], -18), (K["taller"], -20), (K["nobody"], -23), (K["midnight"], -24),
+                         (K["every"], -26), (K["pressW"] - 0.05, -27), (K["pressW"], -16), (K["broken"], -18), (oW - 0.02, -18), (oW, off),
+                         (bW - 0.02, off), (bW, -18), (K["cant"], -19), (K["mixer"], -18), (K["ask"], -19), (DUR, -21)])
+    m0 = (st(lead) * db(-4) + st(bass, 1.0) * db(-3) + groove) * g_band
+    crowdb = bed("crowd.mp3", "highpass=f=150") * automation([(0, -21), (K["dj"], -24), (K["nobody"], -30), (K["aunties"], -20), (K["every"], -26),
+                                                              (K["pressW"], -20), (K["broken"], -30), (oW, -70), (bW, -70), (bW + 0.05, -24), (DUR, -26)])
+    crick = np.zeros((N, 2), np.float32)
+    for j in range(int(DUR * 1.4)):
+        n = int(0.09 * SR); x = np.arange(n) / SR; f = 3200 + 1400 * np.sin(2 * np.pi * (14 + rng.random() * 8) * x)
+        y = (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * 30) * np.minimum(1, x / 0.004)).astype(np.float32)
+        place(np.stack([y, y * 0.8], 1), j / 1.4 + rng.random() * 0.5, -30, buf=crick)
+    dark = automation([(0, -80), (oW, -80), (oW + 0.4, 0), (bW - 0.02, 0), (bW, -80), (DUR, -80)])
+    rb = crick * dark * db(4) + crowdb + bed("hum.mp3", "lowpass=f=260") * dark * db(-24)
+    mu = load("music.mp3"); xf = int(2 * SR); ramp = np.linspace(0, 1, xf, dtype=np.float32)[:, None]
+    loop = np.concatenate([mu[:-xf], mu[-xf:] * (1 - ramp) + mu[:xf] * ramp, mu[xf:]])
+    while len(loop) < N: loop = np.concatenate([loop, loop])
+    m1 = loop[:N] * automation([(0, -40), (K["taller"], -40), (K["taller"] + 0.5, -28), (K["lights"], -24), (K["nobody"], -20), (K["every"], -18),
+                                (K["pressW"], -30), (oW, -24), (K["dark"], -14), (K["grab"], -11), (bW, -40), (K["yours"], -24), (K["cant"], -13),
+                                (K["mixer"], -15), (K["ask"], -16), (DUR - 0.5, -22), (DUR, -40)])
+    click = lambda g: load("tick.mp3", "highpass=f=1400")
+    # ---- cues
+    place(boom, 0.04, -14, fo=0.8, maxlen=2.0)
+    for j in range(2): place(load("tick.mp3", "highpass=f=1200"), 0.2 + j * 0.12, -10, maxlen=0.12)          # knees snapping backwards
+    place(load("stretch.mp3", "asetrate=48000*1.3,aresample=48000"), 0.14, -14, fo=0.3, maxlen=0.6)
+    place(stinger, K["bendW"] + 0.15, -11, fo=0.4, maxlen=1.0)
+    for j in range(3): place(load("tick.mp3", "highpass=f=1200"), K["bendW"] + 0.12 + j * 0.07, -11, maxlen=0.12)
+    place(noise_burst(0.35, 800, 6000, 81, 0.02) * 0.6, K["note1"] + 0.1, -16); place(tick, K["note1"] + 0.2, -18)
+    place(noise_burst(0.35, 800, 6000, 82, 0.02) * 0.6, K["note2"] + 0.05, -16); place(tick, K["note2"] + 0.15, -18)
+    place(load("sent.mp3"), K["lastW"] + 0.3, -18, maxlen=0.6)
+    place(stinger, K["lastW"] + 0.35, -15, fo=0.4, maxlen=0.9)
+    for j in range(6): place(clap(400 + j), K["kept"] + 0.2 + j * 0.3, -14)
+    for j in range(4): place(load("tick.mp3", "highpass=f=1200"), K["taller"] + 0.4 + j * 0.6, -14, maxlen=0.12)   # each song, a click taller
+    place(load("stretch.mp3", "asetrate=48000*0.8,aresample=48000"), K["tallW"] - 0.2, -12, fo=0.5, maxlen=1.4)
+    place(stinger, K["tallW"] + 0.15, -10, fo=0.4, maxlen=1.0)
+    place(load("buzz.mp3", "highpass=f=2000"), K["fairyW"] + 0.1, -22, maxlen=0.8)                            # bulbs fizz on his head
+    place(whisper, K["nobody"] + 0.4, -18, fi=0.2, fo=0.5, maxlen=1.8)
+    place(stinger, K["whose"] + 0.6, -13, fo=0.4, maxlen=1.0)
+    place(load("sent.mp3"), K["midnight"] + 0.1, -16, maxlen=0.6); place(load("sent.mp3"), K["midnight"] + 0.45, -18, maxlen=0.6)
+    for j in range(8): place(clap(800 + j), K["shoutW"] - 0.1 + j * 0.15, -15)
+    place(heartbeat, K["every"], -16, fi=0.1, fo=0.3, maxlen=K["pressW"] - K["every"])
+    place(riser, K["pressW"] - len(riser) / SR, -16, fi=1.0, fo=0.004)
+    place(load("button.mp3"), K["pressW"], -10, maxlen=0.3)
+    place(stinger, K["brokenW"] - 0.03, -8, fo=0.5, maxlen=1.3); place(boom, K["brokenW"], -9, fo=0.8, maxlen=2.0)
+    place(load("lights_off.mp3"), oW - 0.05, -9, maxlen=1.2); place(boom, oW, -8, fo=0.8, maxlen=2.4)
+    for j in range(9):                                                                                       # knees clicking closer
+        tj = K["dark"] + 0.2 + j * 0.32
+        if tj < K["grab"]: place(load("tick.mp3", "highpass=f=1000"), tj, -24 + j * 1.6, maxlen=0.12)
+    place(stinger, K["clickW"] + 0.1, -11, fo=0.4, maxlen=1.0)
+    place(heartbeat, K["dark"] + 0.3, -15, fi=0.2, fo=0.3, maxlen=K["backW"] - K["dark"] - 0.3)
+    place(whisper, K["grab"] + 0.2, -15, fi=0.2, fo=0.5, maxlen=1.6)
+    place(load("stretch.mp3", "asetrate=48000*0.6,aresample=48000"), K["liftW"] - 0.1, -9, fo=0.5, maxlen=1.8)
+    place(stinger, K["liftW"] + 0.1, -9, fo=0.5, maxlen=1.2)
+    place(riser, bW - len(riser) / SR, -15, fi=1.0, fo=0.004)
+    place(stinger, bW - 0.02, -10, fo=0.5, maxlen=1.2); place(boom, bW, -10, fo=0.8, maxlen=1.6)
+    for j in range(8): place(clap(1100 + j), K["middle"] + 0.2 + j * 0.33, -13)                                    # they clap for you
+    for j in range(3): place(load("tick.mp3", "highpass=f=1200"), K["yourBendW"] + j * 0.07, -9, maxlen=0.12)
+    place(stinger, K["yourBendW"] + 0.15, -9, fo=0.4, maxlen=1.1); place(boom, K["yourBendW"] + 0.1, -11, fo=0.6, maxlen=1.4)
+    place(stinger, K["cantW"] - 0.02, -6, fo=0.5, maxlen=1.4); place(boom, K["cantW"], -6, fo=0.8, maxlen=2.4)
+    place(load("smile_stinger.mp3"), K["playingW"], -12, fo=0.5, maxlen=1.3)
+    place(whisper, K["ask"] + 0.4, -16, fi=0.2, fo=0.5, maxlen=2.0)
+    place(boom, K["loop"] - 0.05, -13, fo=0.6, maxlen=1.0)
+    return m1 + m0, rb
+
+
+music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13, 14: part14, 15: part15, 16: part16, 17: part17, 18: part18, 19: part19}[PART]()
+if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19): sfx *= db(-1.2)
 music = music * duck_gain
 beds = beds * duck_gain
 sfx = sfx * db(-5 * duck).astype(np.float32)[:, None]  # keep SFX >= 8 dB under the voice
