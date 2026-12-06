@@ -1,5 +1,27 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
+**DONE 2026-12-06 ~12:15 IST (creator run): S3 Ep 3 "The sangeet dance floor" QUEUED for 2026-12-08 — VOICED (first voiced wedding-season reel).**
+- Voice paid in the 01:15 run (819 credits, eleven_v4 Jack, 133 words, 8 tags; commit 454d59c) and REUSED here (0 spent this run).
+  `account_get_usage` at ~12:05: starter, 21,627/30,835 used (9,208 left); 10,404 used outside this routine since 01:15 (logged in ELEVENLABS.md).
+- New: `night-shift/engine/sets_sangeet.js` (pink-gold drapes, fairy-light canopy, beat-cycling LED floor, colourful crowd dancers, the
+  backwards-knee dancer, DJ console POV, phone, note, aunties, booth front), `part19.js` (28 shots), `mix.py part19` (synth DJ track at
+  100 bpm: kick + dhol + claps + bass + pluck lead; "one last song" switches the hook; lights-out cuts to crickets + knee clicks closer;
+  lights back = the same song slower and a semitone flat).
+- Output: `outputs/night-shift-3-p3.mp4` (57.6 s, 10.3 MB, -14.2 LUFS, peak -1.8 dBFS) + `.jpg`; jsDelivr @ `0126259` (mp4 + jpg 200, bytes match).
+- hookcheck: **V 188 170 169 170 174 180 (PASS), S 137 133 132 132 138 141 (avg 135, PASS)**.
+- QA contact sheet (34 stills): fixed broken crowd figures (own `crowdDancer`), the fairy-light close-up (head off frame), black tops
+  on the console POV shots (blurred hall behind the decks), removed the neon sign behind his head; captions clear of faces.
+- v5 checks: 1 place = sangeet night (PASS); 2 figure = the dancer in the middle, knees bending backwards, taller every song (outline,
+  PASS); 3 trap = the aunties' "one last song!" / "Every DJ does it. You press play." (PASS); 4 twist "Now you can't stop dancing."
+  (5 words, PASS); 5 bright warm opening, knees snap at 0.12-0.47 s, italic title "His knees bent backwards." (PASS); 6 two-sentence
+  setup (PASS); 7 57.6 s (PASS). Lights out at ~35 s (no dark before 6 s).
+- Cover: the floor + the dancer, "His knees bent / {backwards.}", "NIGHT SHIFT · the sangeet dance floor".
+- Choice: **Which rule would you break? A) refuse a request  B) play one last song** ("Just type A or B").
+- YT title: "At my cousin's sangeet, the dancer in the middle had knees that bent backwards | NIGHT SHIFT #shorts".
+- Test running (ANALYTICS 12-06): voiced Ep 3 vs no-voice Ep 1-2 — compare IG skip + avg watch.
+- Votes: Ep 1 posts 12-06 15:00, Ep 2 12-07; standalone episodes do not wait on votes; none to count yet.
+- Next: Ep 4 "The wedding buffet line" for 2026-12-09 (engine part 20). Voice if the balance allows (~830); else no-voice.
+
 **DONE 2026-12-05 ~11:30 IST (creator run): S3 Ep 2 "The haldi morning" QUEUED for 2026-12-07 — NO-VOICE, 0 credits.**
 ElevenLabs `account_get_usage` at 11:10 IST: still **payg** (485/10,000 characters used, not by this routine; overage 0 INR), so no
 voice per the owner rule. The 12-06 run must check `account_get_usage` again before Ep 3 (2026-12-08).
