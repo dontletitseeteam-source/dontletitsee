@@ -364,5 +364,28 @@ P19 = [  # NIGHT SHIFT S3 Ep 3 — the sangeet dance floor (voiced). v4 captions
 ]
 P19_HOLD = 1.6
 
-LINES = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10, 11: P11, 19: P19}
-HOLD = {1: P1_HOLD, 2: P2_HOLD, 3: P3_HOLD, 4: P4_HOLD, 5: P5_HOLD, 6: P6_HOLD, 7: P7_HOLD, 8: P8_HOLD, 9: P9_HOLD, 10: P10_HOLD, 11: P11_HOLD, 19: P19_HOLD}
+P20 = [  # NIGHT SHIFT S3 Ep 4 — the wedding buffet line (voiced). v4 captions: [x] accent, {x} threat
+    ("Wedding buffet. Everyone wants seconds. But the last guest in line is taller than the tent.", 0.10,
+     [(2, "Wedding buffet."), (3, "Everyone wants seconds."), (6, "But the last guest in line"), (5, "is {taller than the tent.}")]),
+    ("You serve the food.", 0.45, [(4, "You serve the [food.]")]),
+    ("Rule one. No guest leaves hungry.", 0.30, [(2, "Rule one."), (4, "[No guest leaves hungry.]")]),
+    ("Rule two. Never give him seconds.", 0.25, [(2, "Rule two."), (4, "Never give him {seconds.}")]),
+    ("Plate after plate, you serve every guest. Rule one, kept.", 0.60, [(3, "Plate after plate,"), (4, "you serve every guest."), (3, "[Rule one, kept.]")]),
+    ("But every plate, he comes back taller.", 0.40, [(3, "But every plate,"), (4, "he comes back {taller.}")]),
+    ("His head pushes up the tent roof now.", 0.35, [(3, "His head pushes"), (5, "{up the tent roof now.}")]),
+    ("And nobody knows whose guest he is.", 0.45, [(3, "And nobody knows"), (4, "{whose guest he is.}")]),
+    ("Midnight. An aunty shouts: give him more!", 0.70, [(1, "Midnight."), (3, "An aunty shouts:"), (3, "[Give him more!]")]),
+    ("Every server does it. You add one more scoop. Rule two, broken.", 0.40, [(4, "Every server does it."), (5, "You add one more scoop."), (3, "{Rule two, broken.}")]),
+    ("The lights go out.", 0.60, [(4, "The lights {go out.}")]),
+    ("In the dark, you hear chewing come closer.", 0.50, [(3, "In the dark,"), (5, "you hear chewing {come closer.}")]),
+    ("A long hand lifts you over the counter.", 0.40, [(4, "A long hand lifts"), (4, "{you over the counter.}")]),
+    ("The lights come back.", 0.70, [(4, "The lights come back.")]),
+    ("You're lying on a silver plate.", 0.35, [(6, "You're lying on {a silver plate.}")]),
+    ("You're on his plate now.", 0.45, [(5, "{You're on his plate now.}")]),
+    ("And he's asking for seconds.", 0.45, [(5, "And he's asking for [seconds.]")]),
+    ("Which rule would you break? Just type A or B.", 0.80, [(5, "Which rule would you break?"), (5, "Just type [A] or {B.}")]),
+]
+P20_HOLD = 1.6
+
+LINES = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10, 11: P11, 19: P19, 20: P20}
+HOLD = {1: P1_HOLD, 2: P2_HOLD, 3: P3_HOLD, 4: P4_HOLD, 5: P5_HOLD, 6: P6_HOLD, 7: P7_HOLD, 8: P8_HOLD, 9: P9_HOLD, 10: P10_HOLD, 11: P11_HOLD, 19: P19_HOLD, 20: P20_HOLD}
