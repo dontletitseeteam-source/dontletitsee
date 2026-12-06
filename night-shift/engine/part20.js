@@ -244,8 +244,8 @@ function overlay(ctx, t, cur) {
   }
 }
 function cover(ctx, t) {
-  ctx.save(); L4.cam(ctx, 540, 960, 1.02, 0, { hand: 0 });
-  B.hall(ctx, 0.3, { him: HIM({ h: 1180, y: 1240, plate: outPlate(1), food: 0, grin: 0.9 }), bulge: 1 });
+  ctx.save(); L4.cam(ctx, 540, 1010, 0.94, 0, { hand: 0 });
+  B.hall(ctx, 0.3, { him: HIM({ h: 1060, y: 1250, plate: outPlate(1), food: 0, grin: 0.9 }), bulge: 1 });
   ctx.restore(); ctx.setTransform(1, 0, 0, 1, 0, 0);
   L4.bloom(ctx, ctx.canvas, 0.3); L4.grade(ctx, '#ffb060', 0.05, 0.45);
   const g = ctx.createLinearGradient(0, 1300, 0, 1920); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.85)'); ctx.fillStyle = g; ctx.fillRect(0, 1300, W, 620);
