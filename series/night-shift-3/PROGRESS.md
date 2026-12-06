@@ -1,5 +1,29 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
+**DONE 2026-12-07 ~01:30 IST (creator run): S3 Ep 4 "The wedding buffet line" QUEUED for 2026-12-09 — VOICED.**
+- Voice: eleven_v4 Jack, 807 chars, 133 words, 8 tags; word timings from the TTS alignment (no scribe). REAL `account_get_usage`
+  23,682 -> 24,489 (807). 6,346 left this cycle (reset 2027-01-06). 2,055 more were used outside this routine since 12-06 12:10.
+- New: `night-shift/engine/sets_buffet.js` (striped saffron/crimson shamiana that bulges over his head, cream kanat walls, marigolds,
+  bulb strings, line of guests with plates, steel chafing dishes with blue burners + steam, the giant guest in a cream Nehru jacket,
+  serve POV with ladle, Halwai ji's menu-card rules, the aunty, dark lift POV, top-view thali with you on it, his face over the plate),
+  `part20.js` (27 shots), `mix.py part20` (80 bpm dhol + shehnai-like lead with vibrato, steel clinks, crowd; lights out = crickets,
+  burner hiss and chewing coming closer; lights back = the band slower and a semitone flat).
+- Output: `outputs/night-shift-3-p4.mp4` (55.8 s, 9.8 MB, -14.0 LUFS, peak -1.5 dBFS) + `.jpg`; jsDelivr @ `ada4497` (mp4 + jpg 200, bytes match).
+- hookcheck: **V 189 188 188 188 186 186 (PASS), S 142 138 136 136 136 135 (avg 137, PASS)**.
+- QA contact sheet (33 stills, then 18 re-check): fixed his head cropped off the top of the wides (h 1120 -> 1020), the arm/plate
+  invisible against the cream walls (dark outline), the twist close-up (face was at the bottom, plate on top), cover head crop.
+- Applied from ANALYTICS 12-07 (mehndi 33.9% skip, thin arm): ONE whole wrong body, centred, head to shoes visible in frame 1; the
+  plate swings out at 0.1-0.5 s and the roof jumps; title "He was taller than the tent." sits low (y 1782) so it never covers his face.
+- v5 checks: 1 place = the wedding buffet (PASS); 2 figure = the last guest in line, taller than the tent (outline, PASS); 3 trap = the
+  aunty's "give him more!" / "Every server does it. You add one more scoop." (PASS); 4 twist "You're on his plate now." (5 words,
+  PASS); 5 bright warm opening, whole silhouette, italic title (PASS); 6 two-sentence setup (PASS); 7 55.8 s (PASS). Lights out ~35.7 s.
+- Choice: **Which rule would you break? A) let him leave hungry  B) give him seconds** ("Just type A or B").
+- YT title: "At my cousin's wedding buffet, the last guest in line was taller than the tent | NIGHT SHIFT #shorts" ("too tall" shape, the
+  @lexter2025 winner pattern).
+- Votes: standalone episodes do not wait on votes; Ep 1 (posted 12-06) had 0 IG comments at 10 h.
+- Next: Ep 5 "The milni hug" for 2026-12-10 (engine part 21). Credits: 6,346 left = ~7 voiced episodes this cycle if nothing else
+  is used; Ep 5-8 fit (~3,300), keep the finale (Ep 8, wedding video) funded first.
+
 **DONE 2026-12-06 ~12:15 IST (creator run): S3 Ep 3 "The sangeet dance floor" QUEUED for 2026-12-08 — VOICED (first voiced wedding-season reel).**
 - Voice paid in the 01:15 run (819 credits, eleven_v4 Jack, 133 words, 8 tags; commit 454d59c) and REUSED here (0 spent this run).
   `account_get_usage` at ~12:05: starter, 21,627/30,835 used (9,208 left); 10,404 used outside this routine since 01:15 (logged in ELEVENLABS.md).
