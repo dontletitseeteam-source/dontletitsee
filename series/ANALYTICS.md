@@ -36,9 +36,34 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
    Older rule kept in the bibles: **Silhouette rule (new 2026-11-23, from Ep 1-3):** the entity's wrongness must read in its OUTLINE at thumbnail size
    (pose, size, orientation: upside down, head turned backwards, too tall), never a detail you count (fingers, tags). Frame 1
    and the cover show the whole wrong silhouette, big. Running test (from 2026-11-28; the "Type A or B" card got 0-1 IG comments on Ep 4-8, keep the card but stop judging by it): a **family-impersonation** beat (the monster speaks with or wears a family member's face) named in the YT title, as in the top Indian horror shorts; judge on Season 2 Ep 4-6.
+   **12-07: wedding place alone is not enough (mehndi 33.9% skip): the monster must be ONE whole wrong body, big and centred, as in
+   the bride / baraat / family photo; "too tall" titles won on @lexter2025 (1,003 / 506).**
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-07 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-2-p4 (baraat, NO-VOICE) | Instagram | 130 | **11,235** | 7,780 | 138 | 2 | 38 / 16 | 30.7 s | 21.9% |
+| night-shift-2-p6 (exam hall, NO-VOICE) | Instagram | 82 | 1,288 | 1,005 | 24 | 0 | 0 / 2 | 20.8 s | 27.7% |
+| night-shift-2-p7 (giant wheel, NO-VOICE) | Instagram | 58 | 1,373 | 1,086 | 18 | 0 | 1 / 1 | 21.3 s | 32.9% |
+| night-shift-2-p8 (wedding family photo, NO-VOICE) | Instagram | 34 | 1,440 | 1,041 | 27 | 0 | 1 / 3 | 27.5 s | 26.5% |
+| night-shift-3-p1 (mehndi, NO-VOICE) | Instagram | 10 | 622 | 446 | 3 | 0 | 0 / 0 | 23.6 s | 33.9% |
+| S2 p4 / p5 / p6 / p7 / p8 / S3 p1 | YouTube @dontletitsee (youtube_regin-mont) | 130-10 | 0 / 0 / 5 / 2 / 0 / 1 | | 0 | 0 | | n/a | n/a |
+| S2 p4 / p5 / p6 / p7 / p8 / S3 p1 | YouTube @lexter2025 (youtube_rachel-brod) | 130-10 | 1 / 11 / **1,003** / 58 / **506** / 0 | | 0 / 0 / 5 / 0 / 2 / 0 | 0 | | n/a | n/a |
+(YouTube quota is back today. All main-channel videos are public + processed, still 0-5 views.)
+
+Lessons:
+- S3 Ep 1 (mehndi) at 10 h: 622 plays, 33.9% skip, 3 likes: the weakest 10 h start since S2 Ep 3 and the first wedding reel to skip
+  like a non-wedding one (S2 Ep 8 at 10 h: 1,431 / 26.4%). Wedding place alone is not enough. What differs from the 3 wedding
+  winners (bride, baraat, family photo): their wrongness was one big whole body; the mehndi's was a thin zigzag arm across the
+  frame. Ep 4 (buffet) therefore leads with ONE whole too-tall body, filling the frame height, centred.
+- @lexter2025 is ALIVE for the first time: exam hall 1,003 views, family photo 506 (titles "The boy in my exam hall was too tall
+  for his bench", "In every wedding photo, a man taller than the backdrop..."). Both are "too tall" titles. The main channel is
+  still ~0 (distribution, not content). Keep "too tall/taller than <place object>" in the YT title when true.
+- Comments still 0 on every reel; the A/B card stays but is not judged.
+- Voiced vs no-voice test: S3 Ep 3 (voiced) posts 12-08; judge on 12-09/10 against Ep 1-2.
+
 ## 2026-12-06 (IST 01:20 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
