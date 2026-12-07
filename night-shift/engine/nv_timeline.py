@@ -8,6 +8,26 @@ max(1.55, 0.6 + 0.27 * words) seconds (reading time for a sentence you only see,
 import json, re, sys, pathlib
 
 NV = {
+    22: [  # NIGHT SHIFT S3 Ep 6 — the vidaai car (no-voice build; the paid voice take could not be downloaded, see PROGRESS)
+        (0.1, "Vidaai. Everyone cries [at the gate.]"),
+        (0.2, "But the bride is {taller than the car.}"),
+        (0.2, "You drive the [doli car.]"),
+        (0.2, "Rule one: don't stop|till the lane ends."),
+        (0.15, "Rule two: never look|{in the mirror.}"),
+        (0.25, "She folds herself|into {the back seat.}"),
+        (0.25, "Hands knock on every window.|[Rule one, kept.]"),
+        (0.3, "But her veil keeps rising.|{The roof bends up.}"),
+        (0.25, "At the lane's end,|her mother taps your window."),
+        (0.2, "\"Bhaiya, let her see us [once more.]\""),
+        (0.25, "Every driver does it.|You look in the mirror."),
+        (0.35, "Her veil is up.|{She has your face.}"),
+        (0.45, "The streetlights go out."),
+        (0.3, "In the dark, a veil|{drops over your face.}"),
+        (0.45, "The lights come back."),
+        (0.25, "You're in the back seat.|{She's driving.}"),
+        (0.45, "{You're the one leaving.}"),
+        (0.3, "Which rule would you break?"),
+    ],
     18: [  # NIGHT SHIFT S3 Ep 2 — the haldi morning
         (0.1, "Haldi morning. Every cheek goes [yellow.]"),
         (0.2, "But the cousin on the haldi stool|has her {head upside down.}"),

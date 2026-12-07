@@ -1,0 +1,1013 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 59.26,
+ "lines": [
+  {
+   "id": 1,
+   "text": "Vidaai. Everyone cries at the gate.",
+   "start": 0.1,
+   "words": [
+    {
+     "text": "Vidaai.",
+     "start": 0.1,
+     "end": 0.387
+    },
+    {
+     "text": "Everyone",
+     "start": 0.387,
+     "end": 0.673
+    },
+    {
+     "text": "cries",
+     "start": 0.673,
+     "end": 0.96
+    },
+    {
+     "text": "at",
+     "start": 0.96,
+     "end": 1.247
+    },
+    {
+     "text": "the",
+     "start": 1.247,
+     "end": 1.533
+    },
+    {
+     "text": "gate.",
+     "start": 1.533,
+     "end": 1.82
+    }
+   ],
+   "captions": [
+    {
+     "text": "Vidaai. Everyone cries [at the gate.]",
+     "start": 0.1,
+     "end": 2.32,
+     "word_idx": 0
+    }
+   ],
+   "end": 2.32,
+   "src_start": 0.1,
+   "src_end": 2.32
+  },
+  {
+   "id": 2,
+   "text": "But the bride is taller than the car.",
+   "start": 2.52,
+   "words": [
+    {
+     "text": "But",
+     "start": 2.52,
+     "end": 2.803
+    },
+    {
+     "text": "the",
+     "start": 2.803,
+     "end": 3.085
+    },
+    {
+     "text": "bride",
+     "start": 3.085,
+     "end": 3.368
+    },
+    {
+     "text": "is",
+     "start": 3.368,
+     "end": 3.65
+    },
+    {
+     "text": "taller",
+     "start": 3.65,
+     "end": 3.933
+    },
+    {
+     "text": "than",
+     "start": 3.933,
+     "end": 4.215
+    },
+    {
+     "text": "the",
+     "start": 4.215,
+     "end": 4.498
+    },
+    {
+     "text": "car.",
+     "start": 4.498,
+     "end": 4.78
+    }
+   ],
+   "captions": [
+    {
+     "text": "But the bride is {taller than the car.}",
+     "start": 2.52,
+     "end": 5.28,
+     "word_idx": 0
+    }
+   ],
+   "end": 5.28,
+   "src_start": 2.52,
+   "src_end": 5.28
+  },
+  {
+   "id": 3,
+   "text": "You drive the doli car.",
+   "start": 5.48,
+   "words": [
+    {
+     "text": "You",
+     "start": 5.48,
+     "end": 5.77
+    },
+    {
+     "text": "drive",
+     "start": 5.77,
+     "end": 6.06
+    },
+    {
+     "text": "the",
+     "start": 6.06,
+     "end": 6.35
+    },
+    {
+     "text": "doli",
+     "start": 6.35,
+     "end": 6.64
+    },
+    {
+     "text": "car.",
+     "start": 6.64,
+     "end": 6.93
+    }
+   ],
+   "captions": [
+    {
+     "text": "You drive the [doli car.]",
+     "start": 5.48,
+     "end": 7.43,
+     "word_idx": 0
+    }
+   ],
+   "end": 7.43,
+   "src_start": 5.48,
+   "src_end": 7.43
+  },
+  {
+   "id": 4,
+   "text": "Rule one: don't stop till the lane ends.",
+   "start": 7.63,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 7.63,
+     "end": 7.925
+    },
+    {
+     "text": "one:",
+     "start": 7.925,
+     "end": 8.22
+    },
+    {
+     "text": "don't",
+     "start": 8.22,
+     "end": 8.515
+    },
+    {
+     "text": "stop",
+     "start": 8.515,
+     "end": 8.81
+    },
+    {
+     "text": "till",
+     "start": 9.43,
+     "end": 9.725
+    },
+    {
+     "text": "the",
+     "start": 9.725,
+     "end": 10.02
+    },
+    {
+     "text": "lane",
+     "start": 10.02,
+     "end": 10.315
+    },
+    {
+     "text": "ends.",
+     "start": 10.315,
+     "end": 10.61
+    }
+   ],
+   "captions": [
+    {
+     "text": "Rule one: don't stop",
+     "start": 7.63,
+     "end": 9.31,
+     "word_idx": 0
+    },
+    {
+     "text": "till the lane ends.",
+     "start": 9.43,
+     "end": 11.11,
+     "word_idx": 4
+    }
+   ],
+   "end": 11.11,
+   "src_start": 7.63,
+   "src_end": 11.11
+  },
+  {
+   "id": 5,
+   "text": "Rule two: never look in the mirror.",
+   "start": 11.26,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 11.26,
+     "end": 11.555
+    },
+    {
+     "text": "two:",
+     "start": 11.555,
+     "end": 11.85
+    },
+    {
+     "text": "never",
+     "start": 11.85,
+     "end": 12.145
+    },
+    {
+     "text": "look",
+     "start": 12.145,
+     "end": 12.44
+    },
+    {
+     "text": "in",
+     "start": 13.06,
+     "end": 13.41
+    },
+    {
+     "text": "the",
+     "start": 13.41,
+     "end": 13.76
+    },
+    {
+     "text": "mirror.",
+     "start": 13.76,
+     "end": 14.11
+    }
+   ],
+   "captions": [
+    {
+     "text": "Rule two: never look",
+     "start": 11.26,
+     "end": 12.94,
+     "word_idx": 0
+    },
+    {
+     "text": "{in the mirror.}",
+     "start": 13.06,
+     "end": 14.61,
+     "word_idx": 4
+    }
+   ],
+   "end": 14.61,
+   "src_start": 11.26,
+   "src_end": 14.61
+  },
+  {
+   "id": 6,
+   "text": "She folds herself into the back seat.",
+   "start": 14.86,
+   "words": [
+    {
+     "text": "She",
+     "start": 14.86,
+     "end": 15.21
+    },
+    {
+     "text": "folds",
+     "start": 15.21,
+     "end": 15.56
+    },
+    {
+     "text": "herself",
+     "start": 15.56,
+     "end": 15.91
+    },
+    {
+     "text": "into",
+     "start": 16.53,
+     "end": 16.825
+    },
+    {
+     "text": "the",
+     "start": 16.825,
+     "end": 17.12
+    },
+    {
+     "text": "back",
+     "start": 17.12,
+     "end": 17.415
+    },
+    {
+     "text": "seat.",
+     "start": 17.415,
+     "end": 17.71
+    }
+   ],
+   "captions": [
+    {
+     "text": "She folds herself",
+     "start": 14.86,
+     "end": 16.41,
+     "word_idx": 0
+    },
+    {
+     "text": "into {the back seat.}",
+     "start": 16.53,
+     "end": 18.21,
+     "word_idx": 3
+    }
+   ],
+   "end": 18.21,
+   "src_start": 14.86,
+   "src_end": 18.21
+  },
+  {
+   "id": 7,
+   "text": "Hands knock on every window. Rule one, kept.",
+   "start": 18.46,
+   "words": [
+    {
+     "text": "Hands",
+     "start": 18.46,
+     "end": 18.75
+    },
+    {
+     "text": "knock",
+     "start": 18.75,
+     "end": 19.04
+    },
+    {
+     "text": "on",
+     "start": 19.04,
+     "end": 19.33
+    },
+    {
+     "text": "every",
+     "start": 19.33,
+     "end": 19.62
+    },
+    {
+     "text": "window.",
+     "start": 19.62,
+     "end": 19.91
+    },
+    {
+     "text": "Rule",
+     "start": 20.53,
+     "end": 20.88
+    },
+    {
+     "text": "one,",
+     "start": 20.88,
+     "end": 21.23
+    },
+    {
+     "text": "kept.",
+     "start": 21.23,
+     "end": 21.58
+    }
+   ],
+   "captions": [
+    {
+     "text": "Hands knock on every window.",
+     "start": 18.46,
+     "end": 20.41,
+     "word_idx": 0
+    },
+    {
+     "text": "[Rule one, kept.]",
+     "start": 20.53,
+     "end": 22.08,
+     "word_idx": 5
+    }
+   ],
+   "end": 22.08,
+   "src_start": 18.46,
+   "src_end": 22.08
+  },
+  {
+   "id": 8,
+   "text": "But her veil keeps rising. The roof bends up.",
+   "start": 22.38,
+   "words": [
+    {
+     "text": "But",
+     "start": 22.38,
+     "end": 22.67
+    },
+    {
+     "text": "her",
+     "start": 22.67,
+     "end": 22.96
+    },
+    {
+     "text": "veil",
+     "start": 22.96,
+     "end": 23.25
+    },
+    {
+     "text": "keeps",
+     "start": 23.25,
+     "end": 23.54
+    },
+    {
+     "text": "rising.",
+     "start": 23.54,
+     "end": 23.83
+    },
+    {
+     "text": "The",
+     "start": 24.45,
+     "end": 24.745
+    },
+    {
+     "text": "roof",
+     "start": 24.745,
+     "end": 25.04
+    },
+    {
+     "text": "bends",
+     "start": 25.04,
+     "end": 25.335
+    },
+    {
+     "text": "up.",
+     "start": 25.335,
+     "end": 25.63
+    }
+   ],
+   "captions": [
+    {
+     "text": "But her veil keeps rising.",
+     "start": 22.38,
+     "end": 24.33,
+     "word_idx": 0
+    },
+    {
+     "text": "{The roof bends up.}",
+     "start": 24.45,
+     "end": 26.13,
+     "word_idx": 5
+    }
+   ],
+   "end": 26.13,
+   "src_start": 22.38,
+   "src_end": 26.13
+  },
+  {
+   "id": 9,
+   "text": "At the lane's end, her mother taps your window.",
+   "start": 26.38,
+   "words": [
+    {
+     "text": "At",
+     "start": 26.38,
+     "end": 26.675
+    },
+    {
+     "text": "the",
+     "start": 26.675,
+     "end": 26.97
+    },
+    {
+     "text": "lane's",
+     "start": 26.97,
+     "end": 27.265
+    },
+    {
+     "text": "end,",
+     "start": 27.265,
+     "end": 27.56
+    },
+    {
+     "text": "her",
+     "start": 28.18,
+     "end": 28.47
+    },
+    {
+     "text": "mother",
+     "start": 28.47,
+     "end": 28.76
+    },
+    {
+     "text": "taps",
+     "start": 28.76,
+     "end": 29.05
+    },
+    {
+     "text": "your",
+     "start": 29.05,
+     "end": 29.34
+    },
+    {
+     "text": "window.",
+     "start": 29.34,
+     "end": 29.63
+    }
+   ],
+   "captions": [
+    {
+     "text": "At the lane's end,",
+     "start": 26.38,
+     "end": 28.06,
+     "word_idx": 0
+    },
+    {
+     "text": "her mother taps your window.",
+     "start": 28.18,
+     "end": 30.13,
+     "word_idx": 4
+    }
+   ],
+   "end": 30.13,
+   "src_start": 26.38,
+   "src_end": 30.13
+  },
+  {
+   "id": 10,
+   "text": "\"Bhaiya, let her see us once more.\"",
+   "start": 30.33,
+   "words": [
+    {
+     "text": "\"Bhaiya,",
+     "start": 30.33,
+     "end": 30.614
+    },
+    {
+     "text": "let",
+     "start": 30.614,
+     "end": 30.899
+    },
+    {
+     "text": "her",
+     "start": 30.899,
+     "end": 31.183
+    },
+    {
+     "text": "see",
+     "start": 31.183,
+     "end": 31.467
+    },
+    {
+     "text": "us",
+     "start": 31.467,
+     "end": 31.751
+    },
+    {
+     "text": "once",
+     "start": 31.751,
+     "end": 32.036
+    },
+    {
+     "text": "more.\"",
+     "start": 32.036,
+     "end": 32.32
+    }
+   ],
+   "captions": [
+    {
+     "text": "\"Bhaiya, let her see us [once more.]\"",
+     "start": 30.33,
+     "end": 32.82,
+     "word_idx": 0
+    }
+   ],
+   "end": 32.82,
+   "src_start": 30.33,
+   "src_end": 32.82
+  },
+  {
+   "id": 11,
+   "text": "Every driver does it. You look in the mirror.",
+   "start": 33.07,
+   "words": [
+    {
+     "text": "Every",
+     "start": 33.07,
+     "end": 33.365
+    },
+    {
+     "text": "driver",
+     "start": 33.365,
+     "end": 33.66
+    },
+    {
+     "text": "does",
+     "start": 33.66,
+     "end": 33.955
+    },
+    {
+     "text": "it.",
+     "start": 33.955,
+     "end": 34.25
+    },
+    {
+     "text": "You",
+     "start": 34.87,
+     "end": 35.16
+    },
+    {
+     "text": "look",
+     "start": 35.16,
+     "end": 35.45
+    },
+    {
+     "text": "in",
+     "start": 35.45,
+     "end": 35.74
+    },
+    {
+     "text": "the",
+     "start": 35.74,
+     "end": 36.03
+    },
+    {
+     "text": "mirror.",
+     "start": 36.03,
+     "end": 36.32
+    }
+   ],
+   "captions": [
+    {
+     "text": "Every driver does it.",
+     "start": 33.07,
+     "end": 34.75,
+     "word_idx": 0
+    },
+    {
+     "text": "You look in the mirror.",
+     "start": 34.87,
+     "end": 36.82,
+     "word_idx": 4
+    }
+   ],
+   "end": 36.82,
+   "src_start": 33.07,
+   "src_end": 36.82
+  },
+  {
+   "id": 12,
+   "text": "Her veil is up. She has your face.",
+   "start": 37.17,
+   "words": [
+    {
+     "text": "Her",
+     "start": 37.17,
+     "end": 37.465
+    },
+    {
+     "text": "veil",
+     "start": 37.465,
+     "end": 37.76
+    },
+    {
+     "text": "is",
+     "start": 37.76,
+     "end": 38.055
+    },
+    {
+     "text": "up.",
+     "start": 38.055,
+     "end": 38.35
+    },
+    {
+     "text": "She",
+     "start": 38.97,
+     "end": 39.265
+    },
+    {
+     "text": "has",
+     "start": 39.265,
+     "end": 39.56
+    },
+    {
+     "text": "your",
+     "start": 39.56,
+     "end": 39.855
+    },
+    {
+     "text": "face.",
+     "start": 39.855,
+     "end": 40.15
+    }
+   ],
+   "captions": [
+    {
+     "text": "Her veil is up.",
+     "start": 37.17,
+     "end": 38.85,
+     "word_idx": 0
+    },
+    {
+     "text": "{She has your face.}",
+     "start": 38.97,
+     "end": 40.65,
+     "word_idx": 4
+    }
+   ],
+   "end": 40.65,
+   "src_start": 37.17,
+   "src_end": 40.65
+  },
+  {
+   "id": 13,
+   "text": "The streetlights go out.",
+   "start": 41.1,
+   "words": [
+    {
+     "text": "The",
+     "start": 41.1,
+     "end": 41.395
+    },
+    {
+     "text": "streetlights",
+     "start": 41.395,
+     "end": 41.69
+    },
+    {
+     "text": "go",
+     "start": 41.69,
+     "end": 41.985
+    },
+    {
+     "text": "out.",
+     "start": 41.985,
+     "end": 42.28
+    }
+   ],
+   "captions": [
+    {
+     "text": "The streetlights go out.",
+     "start": 41.1,
+     "end": 42.78,
+     "word_idx": 0
+    }
+   ],
+   "end": 42.78,
+   "src_start": 41.1,
+   "src_end": 42.78
+  },
+  {
+   "id": 14,
+   "text": "In the dark, a veil drops over your face.",
+   "start": 43.08,
+   "words": [
+    {
+     "text": "In",
+     "start": 43.08,
+     "end": 43.37
+    },
+    {
+     "text": "the",
+     "start": 43.37,
+     "end": 43.66
+    },
+    {
+     "text": "dark,",
+     "start": 43.66,
+     "end": 43.95
+    },
+    {
+     "text": "a",
+     "start": 43.95,
+     "end": 44.24
+    },
+    {
+     "text": "veil",
+     "start": 44.24,
+     "end": 44.53
+    },
+    {
+     "text": "drops",
+     "start": 45.15,
+     "end": 45.445
+    },
+    {
+     "text": "over",
+     "start": 45.445,
+     "end": 45.74
+    },
+    {
+     "text": "your",
+     "start": 45.74,
+     "end": 46.035
+    },
+    {
+     "text": "face.",
+     "start": 46.035,
+     "end": 46.33
+    }
+   ],
+   "captions": [
+    {
+     "text": "In the dark, a veil",
+     "start": 43.08,
+     "end": 45.03,
+     "word_idx": 0
+    },
+    {
+     "text": "{drops over your face.}",
+     "start": 45.15,
+     "end": 46.83,
+     "word_idx": 5
+    }
+   ],
+   "end": 46.83,
+   "src_start": 43.08,
+   "src_end": 46.83
+  },
+  {
+   "id": 15,
+   "text": "The lights come back.",
+   "start": 47.28,
+   "words": [
+    {
+     "text": "The",
+     "start": 47.28,
+     "end": 47.575
+    },
+    {
+     "text": "lights",
+     "start": 47.575,
+     "end": 47.87
+    },
+    {
+     "text": "come",
+     "start": 47.87,
+     "end": 48.165
+    },
+    {
+     "text": "back.",
+     "start": 48.165,
+     "end": 48.46
+    }
+   ],
+   "captions": [
+    {
+     "text": "The lights come back.",
+     "start": 47.28,
+     "end": 48.96,
+     "word_idx": 0
+    }
+   ],
+   "end": 48.96,
+   "src_start": 47.28,
+   "src_end": 48.96
+  },
+  {
+   "id": 16,
+   "text": "You're in the back seat. She's driving.",
+   "start": 49.21,
+   "words": [
+    {
+     "text": "You're",
+     "start": 49.21,
+     "end": 49.5
+    },
+    {
+     "text": "in",
+     "start": 49.5,
+     "end": 49.79
+    },
+    {
+     "text": "the",
+     "start": 49.79,
+     "end": 50.08
+    },
+    {
+     "text": "back",
+     "start": 50.08,
+     "end": 50.37
+    },
+    {
+     "text": "seat.",
+     "start": 50.37,
+     "end": 50.66
+    },
+    {
+     "text": "She's",
+     "start": 51.28,
+     "end": 51.805
+    },
+    {
+     "text": "driving.",
+     "start": 51.805,
+     "end": 52.33
+    }
+   ],
+   "captions": [
+    {
+     "text": "You're in the back seat.",
+     "start": 49.21,
+     "end": 51.16,
+     "word_idx": 0
+    },
+    {
+     "text": "{She's driving.}",
+     "start": 51.28,
+     "end": 52.83,
+     "word_idx": 5
+    }
+   ],
+   "end": 52.83,
+   "src_start": 49.21,
+   "src_end": 52.83
+  },
+  {
+   "id": 17,
+   "text": "You're the one leaving.",
+   "start": 53.28,
+   "words": [
+    {
+     "text": "You're",
+     "start": 53.28,
+     "end": 53.575
+    },
+    {
+     "text": "the",
+     "start": 53.575,
+     "end": 53.87
+    },
+    {
+     "text": "one",
+     "start": 53.87,
+     "end": 54.165
+    },
+    {
+     "text": "leaving.",
+     "start": 54.165,
+     "end": 54.46
+    }
+   ],
+   "captions": [
+    {
+     "text": "{You're the one leaving.}",
+     "start": 53.28,
+     "end": 54.96,
+     "word_idx": 0
+    }
+   ],
+   "end": 54.96,
+   "src_start": 53.28,
+   "src_end": 54.96
+  },
+  {
+   "id": 18,
+   "text": "Which rule would you break?",
+   "start": 55.26,
+   "words": [
+    {
+     "text": "Which",
+     "start": 55.26,
+     "end": 55.8
+    },
+    {
+     "text": "rule",
+     "start": 55.8,
+     "end": 56.34
+    },
+    {
+     "text": "would",
+     "start": 56.34,
+     "end": 56.88
+    },
+    {
+     "text": "you",
+     "start": 56.88,
+     "end": 57.42
+    },
+    {
+     "text": "break?",
+     "start": 57.42,
+     "end": 57.96
+    }
+   ],
+   "captions": [
+    {
+     "text": "Which rule would you break?",
+     "start": 55.26,
+     "end": 58.46,
+     "word_idx": 0
+    }
+   ],
+   "end": 58.46,
+   "src_start": 55.26,
+   "src_end": 58.46
+  }
+ ],
+ "novoice": true
+}
