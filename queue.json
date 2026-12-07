@@ -1083,16 +1083,16 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "uploaded_private",
+        "status": "published",
         "video_id": "ZVZ6GMytV38",
         "url": "https://youtube.com/shorts/ZVZ6GMytV38",
-        "updated": "2026-12-07T08:02:40.175720Z"
+        "updated": "2026-12-07T11:01:54.978302Z"
       },
       "youtube_old": {
-        "status": "uploaded_private",
+        "status": "published",
         "video_id": "mojZCnD4fCc",
         "url": "https://youtube.com/shorts/mojZCnD4fCc",
-        "updated": "2026-12-07T08:02:40.175720Z"
+        "updated": "2026-12-07T11:01:54.978302Z"
       }
     },
     {
