@@ -387,5 +387,29 @@ P20 = [  # NIGHT SHIFT S3 Ep 4 — the wedding buffet line (voiced). v4 captions
 ]
 P20_HOLD = 1.6
 
-LINES = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10, 11: P11, 19: P19, 20: P20}
-HOLD = {1: P1_HOLD, 2: P2_HOLD, 3: P3_HOLD, 4: P4_HOLD, 5: P5_HOLD, 6: P6_HOLD, 7: P7_HOLD, 8: P8_HOLD, 9: P9_HOLD, 10: P10_HOLD, 11: P11_HOLD, 19: P19_HOLD, 20: P20_HOLD}
+P21 = [  # NIGHT SHIFT S3 Ep 5 — the milni hug (voiced). v4 captions: [x] accent, {x} threat
+    ("Milni. The two families hug, one pair at a time. But one uncle's arms drag along the ground.", 0.10,
+     [(1, "Milni."), (4, "The two families hug,"), (5, "one pair at a time."), (4, "But one uncle's arms"), (4, "{drag along the ground.}")]),
+    ("You hold the mic.", 0.45, [(4, "You hold the [mic.]")]),
+    ("Rule one. Every relative gets a hug.", 0.30, [(2, "Rule one."), (5, "[Every relative gets a hug.]")]),
+    ("Rule two. Never let him hug you.", 0.25, [(2, "Rule two."), (5, "Never let him {hug you.}")]),
+    ("Pair after pair, you call the names. Rule one, kept.", 0.60, [(3, "Pair after pair,"), (4, "you call the names."), (3, "[Rule one, kept.]")]),
+    ("But every uncle he hugs walks away smaller.", 0.40, [(3, "But every uncle"), (5, "he hugs walks away {smaller.}")]),
+    ("His arms go around them twice now.", 0.35, [(3, "His arms go"), (4, "{around them twice now.}")]),
+    ("And nobody knows whose uncle he is.", 0.45, [(3, "And nobody knows"), (4, "{whose uncle he is.}")]),
+    ("Then the list ends. He's the only one left.", 0.60, [(4, "Then the list ends."), (5, "He's the [only one left.]")]),
+    ("An aunty shouts: hug the announcer!", 0.40, [(3, "An aunty shouts:"), (3, "[Hug the announcer!]")]),
+    ("Every announcer does it. You open your arms. Rule two, broken.", 0.40, [(4, "Every announcer does it."), (4, "You open your arms."), (3, "{Rule two, broken.}")]),
+    ("The lights go out.", 0.60, [(4, "The lights {go out.}")]),
+    ("In the dark, his arms go around you once.", 0.50, [(3, "In the dark,"), (6, "his arms go around you {once.}")]),
+    ("Then twice.", 0.35, [(2, "{Then twice.}")]),
+    ("The lights come back.", 0.70, [(4, "The lights come back.")]),
+    ("Everyone is clapping. You're wearing his garland.", 0.35, [(3, "Everyone is clapping."), (4, "You're wearing {his garland.}")]),
+    ("Now you're his family.", 0.45, [(4, "{Now you're his family.}")]),
+    ("And your arms touch the ground.", 0.45, [(6, "And your arms {touch the ground.}")]),
+    ("Which rule would you break? Just type A or B.", 0.80, [(5, "Which rule would you break?"), (5, "Just type [A] or {B.}")]),
+]
+P21_HOLD = 1.6
+
+LINES = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10, 11: P11, 19: P19, 20: P20, 21: P21}
+HOLD = {1: P1_HOLD, 2: P2_HOLD, 3: P3_HOLD, 4: P4_HOLD, 5: P5_HOLD, 6: P6_HOLD, 7: P7_HOLD, 8: P8_HOLD, 9: P9_HOLD, 10: P10_HOLD, 11: P11_HOLD, 19: P19_HOLD, 20: P20_HOLD, 21: P21_HOLD}
