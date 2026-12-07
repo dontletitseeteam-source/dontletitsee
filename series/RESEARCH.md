@@ -357,6 +357,24 @@ the one apartment whose lights stay on in a power cut. A/B options: "which rule 
 next?". Stay clear of the @play.malo premises listed in PLAYBOOK section 1.
 
 ## Research log (newest first; PLAYBOOK section 7)
+### 2026-12-08 (creator run, Monday scan; YouTube search quota exceeded, so web + our own analytics only)
+YouTube search (youtube_regin-mont) returned 429 "Search Queries per day" -> the YouTube scan is skipped this run (PLAYBOOK 7.1);
+try again in the Thursday 12-10/11 run. Web (2 pages read):
+- SocialPilot, "Instagram Reels Algorithm: What Changed" (Sept 2026 edition): **sends per reach is the strongest signal for reaching
+  non-followers** (its own estimate: 3-5x a like); then watch time/completion relative to length, likes per reach, rewatches, saves;
+  early skips in the first test group stop expansion; originality is enforced (>= 70% reused visuals/audio is demoted).
+- Virlo "Horror Storytelling" agent (1K videos, 368M views, July 2026): story-tease hooks beat shock statements and POV setups
+  (best tease 4.6M: "It was waiting in the dark to take his place.."); the top video (13.3M) is a relatable everyday scenario that
+  escalates into visceral horror; small accounts (8.5K-30K followers) average 0.7-1.5M on breakout videos.
+YouTube retention (Analytics API works; 11-25..12-07, lags ~2 days): @dontletitsee best = S1 Ep 6 projection room (195 views, 57% stay,
+61.8% viewed, 38 s); @lexter2025 best = S2 Ep 6 exam hall (1,005 views, 57% stay, 43.7% viewed, 26 s), S2 Ep 7 wheel 60 (37% stay).
+Patterns vs our week: (1) our IG reels all stop at ~1,000 reach unless they get sent (baraat 16 shares -> 7,820 reach; the other five
+0-3 shares -> ~1,000): matches "sends decide non-follower reach"; (2) our skip/watch already pass the first test on wedding reels
+(26-34% skip) - the gap is sends, not hooks; (3) "relatable scenario that escalates" = our v5 recipe, keep it; (4) a story-tease line
+("...to take his place") is the strongest hook shape; our serif hook titles are statements ("His arms touched the ground.").
+Next test (ANALYTICS item 3): a "send this to the cousin who ..." line in the IG caption, from S3 Ep 6. Candidate after it: a
+story-tease hook title instead of a statement.
+
 ### 2026-11-28 (creator run, twice-weekly scan; YouTube Data API worked again)
 Search (account youtube_regin-mont, shorts, viewCount, published after 2026-11-14), 4 queries, 78 videos. Most useful hits:
 - 2.43M / 12 s "Chudail Chhipkili dar gai | Bhutiya Daravana Chudail" (Sinotal Team, 24.7k subs) + re-uploads on a 19M channel (2.15M / 7 s, 1.98M / 18 s).

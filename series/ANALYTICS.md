@@ -38,9 +38,41 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
    and the cover show the whole wrong silhouette, big. Running test (from 2026-11-28; the "Type A or B" card got 0-1 IG comments on Ep 4-8, keep the card but stop judging by it): a **family-impersonation** beat (the monster speaks with or wears a family member's face) named in the YT title, as in the top Indian horror shorts; judge on Season 2 Ep 4-6.
    **12-07: wedding place alone is not enough (mehndi 33.9% skip): the monster must be ONE whole wrong body, big and centred, as in
    the bride / baraat / family photo; "too tall" titles won on @lexter2025 (1,003 / 506).**
+   **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS.** Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
+   people sent (16 shares). The IG caption's call to action adds one "Send this to the cousin who ..." line naming the relative the
+   story fits (keep the A/B line and the video unchanged). Judge on shares per 1,000 reach of S3 Ep 6-8 vs S3 Ep 1-5.
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-08 (IST 01:20 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-2-p4 (baraat, NO-VOICE) | Instagram | 154 | **11,309** | 7,820 | 139 | 2 | 38 / 16 | 30.7 s | 22.0% |
+| night-shift-2-p5 (sleeper coach, NO-VOICE) | Instagram | 130 | 1,302 | 1,048 | 18 | 0 | 3 / 0 | 15.5 s | 35.5% |
+| night-shift-2-p6 (exam hall, NO-VOICE) | Instagram | 106 | 1,289 | 1,006 | 24 | 0 | 0 / 2 | 20.8 s | 27.8% |
+| night-shift-2-p7 (giant wheel, NO-VOICE) | Instagram | 82 | 1,374 | 1,086 | 18 | 0 | 1 / 1 | 21.3 s | 32.9% |
+| night-shift-2-p8 (wedding family photo, NO-VOICE) | Instagram | 58 | 1,440 | 1,041 | 27 | 0 | 1 / 3 | 27.5 s | 26.5% |
+| night-shift-3-p1 (mehndi, NO-VOICE) | Instagram | 34 | 1,299 | 982 | 8 | 0 | 2 / 0 | 24.0 s | 33.6% |
+| night-shift-3-p2 (haldi, NO-VOICE) | Instagram | — | **NOT POSTED** (both IG poster tasks failed 12-07 15:13 IST: USAGE_LIMIT_REACHED) | | | | | | |
+| all | YouTube Data API, both channels | — | n/a (quotaExceeded again; search quota too) | | | | | | |
+| S1 Ep 6 / Ep 7 / Ep 4 / S2 Ep 6 | YouTube @dontletitsee, Analytics 11-25..12-07 (lags ~2 d) | | 195 / 28 / 19 / 4 | | | | | 38 s (61.8%) / 30 s / 49 s / 23 s | stay 57% / 46% / 42% / 75% |
+| S2 Ep 6 / Ep 7 / Ep 5 | YouTube @lexter2025, Analytics 11-25..12-07 | | **1,005** / 60 / 11 | | | | | 26 s (43.7%) / 31 s (51%) / 19 s | stay 57% / 37% / 64% |
+
+Lessons:
+- **Instagram reach plateau (pattern over 5 posts):** S2 Ep 5-8 and S3 Ep 1 all settle at 1,290-1,440 plays / 980-1,090 reach,
+  wedding or not. IG tests every reel on ~1,000 accounts; only the baraat escaped, and it is the only reel with real sends (16 shares,
+  38 saves; all others 0-3). Skip and watch decide the first 1,000; sends decide whether it goes past them (research below agrees:
+  sends per reach is the strongest non-follower signal).
+- S3 Ep 1 mehndi final: 1,299 plays, 33.6% skip, 24.0 s, only 8 likes (0.6%, lowest like rate since S2 Ep 3): confirms 12-07 (thin arm
+  < one whole wrong body).
+- **12-07 Instagram post missed:** the haldi (S3 Ep 2) never went up on Instagram (YouTube got it). Not a content problem: the account's
+  Claude usage limit was reached at 15:13 IST and both poster tasks failed. Owner notified. Today's sangeet (voiced test) is unaffected
+  if the limit has reset.
+- YouTube: the Data API quota is used up again; Analytics works. Both channels' best video holds 57% stay; @lexter2025's exam hall
+  (1,005) is the only YouTube reel with real distribution this fortnight.
+- **Applied to S3 Ep 6 (one change): the IG caption's call to action gets a "send this to ..." line naming the relative who fits the
+  story** (the spoken A/B and the video stay as they are). Judge on shares per 1,000 reach for S3 Ep 6-8 vs S3 Ep 1-5 (0-3).
+
 ## 2026-12-07 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
