@@ -1,5 +1,32 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
+**DONE 2026-12-07 ~11:25 IST (creator run): S3 Ep 5 "The milni hug" QUEUED for 2026-12-10 — VOICED.**
+- Voice: eleven_v4 Jack, 832 chars, 139 words, 8 tags (tool cost 832); word timings from a scribe transcript (0 credits, the
+  estimate said 0). `account_get_usage` before: 24,489/30,835 used (6,346 left); it had not updated right after the call, so the
+  ledger says 5,514 = 6,346 - 832. Reset 2027-01-06. ~6 voiced episodes left this cycle if nothing else is used: Ep 6-8 fit, keep
+  the finale (Ep 8) funded first; check the real balance in the next run.
+- New: `night-shift/engine/sets_milni.js` (hot-pink drape wall, marigold + rajnigandha strands, the floral gate, bulb strings, marble
+  floor + red carpet + petals, both families in rows, the uncle in a cream kurta + saffron safa + marigold/rupee mala whose arms
+  hang to the floor, drag, swing open, or spiral round someone N turns; `armsOnly` to draw his arms over a figure in front; you in a
+  white kurta whose arms grow to the floor (`armLong`); milni list card, Pandit ji's rules card, mic, low carpet shot, aunty, your
+  POV arms, dark wrap POV), `part21.js` (29 shots), `mix.py part21` (100 bpm dhol chaal + shehnai-like lead, cheers, back-pats,
+  claps after lights back; dark = crickets + arm-stretch creaks once, twice; band slower + a semitone flat after).
+- Output: `outputs/night-shift-3-p5.mp4` (58.4 s, 10.2 MB, -14.1 LUFS, peak -2.2 dBFS) + `.jpg`; jsDelivr @ `259e079` (mp4 + jpg 200, bytes match).
+- hookcheck: **V 193 192 191 191 194 191 (PASS), S 150 148 148 148 169 174 (avg 156, PASS: brightest + most colourful opening yet)**.
+- QA contact sheet (36 stills, then 2 re-checks): fixed the hugged relative hidden behind his kurta ("twice"), your face hidden under
+  his arms in the twist (now you are drawn in front and only his arms go over you, coils at chest height), twist caption moved off
+  the red carpet; cover retitled "His arms were / too long." (arms are open on the cover, so "touched the ground" did not match).
+- Applied from ANALYTICS 12-07: ONE whole wrong body, centred, head to shoes, from frame 1; the arms lift off the carpet and swing wide
+  open at 0.1-0.5 s (the outline doubles in width); title "His arms touched the ground." low at y 1782, clear of his face.
+- v5 checks: 1 place = the milni at the venue gate (PASS); 2 figure = the groom's-side uncle, arms far too long (outline, PASS);
+  3 trap = the aunty's "hug the announcer!" / "Every announcer does it. You open your arms." (PASS); 4 twist "Now you're his family."
+  (4 words, PASS); 5 bright warm opening, whole silhouette, italic title (PASS); 6 two-sentence setup (PASS); 7 58.4 s (PASS).
+  Lights out ~38.5 s.
+- Choice: **Which rule would you break? A) skip his hug  B) open your arms** ("Just type A or B").
+- YT title: "At my cousin's milni, one uncle's arms were so long they dragged on the ground | NIGHT SHIFT #shorts" (100 chars).
+- Votes: standalone episodes do not wait on votes; analytics 12-07 says comments are still 0 on every reel.
+- Next: Ep 6 "The vidaai car" for 2026-12-11 (engine part 22).
+
 **DONE 2026-12-07 ~01:30 IST (creator run): S3 Ep 4 "The wedding buffet line" QUEUED for 2026-12-09 — VOICED.**
 - Voice: eleven_v4 Jack, 807 chars, 133 words, 8 tags; word timings from the TTS alignment (no scribe). REAL `account_get_usage`
   23,682 -> 24,489 (807). 6,346 left this cycle (reset 2027-01-06). 2,055 more were used outside this routine since 12-06 12:10.
