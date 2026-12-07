@@ -1,5 +1,7 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
+**WIP 2026-12-08 ~01:35 IST (creator run): S3 Ep 6 "The vidaai car" for 2026-12-11 (engine part 22).** Voice PAID (808 credits, generation `RXk3CYJnqFk1akpHvrvZ`, flow `YHXGyGdZN9LOCZNvIo1D`, 53.6 s, script in `night-shift/p22/audio/vo_prompt.txt`) but NOT downloaded: this session's shell has no network to elevenlabsusercontent.com / jsDelivr. Building Ep 6 as a NO-VOICE episode now so 12-11 is not empty; a later run WITH network may rebuild it voiced (download that take, 0 credits) under the one-rebuild rule (RESEARCH.md), before 12-11 13:00 IST.
+
 **DONE 2026-12-07 ~11:25 IST (creator run): S3 Ep 5 "The milni hug" QUEUED for 2026-12-10 — VOICED.**
 - Voice: eleven_v4 Jack, 832 chars, 139 words, 8 tags (tool cost 832); word timings from a scribe transcript (0 credits, the
   estimate said 0). `account_get_usage` before: 24,489/30,835 used (6,346 left); it had not updated right after the call, so the

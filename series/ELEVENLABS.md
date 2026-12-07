@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-08 01:30 IST (creator): `account_get_usage` 26,129 of 30,835 used -> 4,706 left (reset 2027-01-06 00:49 IST). Nothing was used outside this routine since 12-07. NETWORK: this session's shell cannot reach elevenlabsusercontent.com or jsDelivr (account setting "network access for Bash off"); a paid take could not be downloaded. Until network is back, build NO-VOICE episodes (0 credits) and do not generate new voice; reuse generation `RXk3CYJnqFk1akpHvrvZ` (S3 Ep 6) when it is.**
+
 **2026-12-06 ~12:10 IST (creator, S3 Ep 3 finish run): `account_get_usage`: starter, 21,627 of 30,835 used (9,208 left), reset 2027-01-06
 00:49 IST, overage 0. This routine spent NOTHING this run (Ep 3's voice was paid at 01:15 and reused). 21,627 - 11,223 = 10,404 characters were
 used outside this routine since 01:15 (not us). At ~830 per voiced episode: ~11 voiced episodes left this cycle; keep ~850 in reserve for a
@@ -83,3 +85,4 @@ BLOCK C Part 1's voice was already paid before this balance and is saved in `blo
 | 2026-12-06 | NIGHT SHIFT S3 · Episode 3 (sangeet dance floor; engine part 19) | voice (eleven_v4, Jack, 819 chars, 133 words, 8 tags); word timings from the TTS alignment (no scribe call, 0). REAL: account_get_usage 10,404 -> 11,223 used = 819 | 819 | **19,612 (real)** |
 | 2026-12-07 | NIGHT SHIFT S3 · Episode 4 (wedding buffet line; engine part 20) | voice (eleven_v4, Jack, 807 chars, 133 words, 8 tags); word timings from the TTS alignment (no scribe call, 0). REAL: account_get_usage 23,682 -> 24,489 used = 807 (12,459 used outside this routine since 12-06 01:15) | 807 | **6,346 (real)** |
 | 2026-12-07 | NIGHT SHIFT S3 · Episode 5 (milni hug; engine part 21) | voice (eleven_v4, Jack, 832 chars, 139 words, 8 tags; tool cost 832) + scribe word timings (0). account_get_usage before: 24,489 used (6,346 left); right after it still showed 24,489 (usage lags) | 832 | **5,514 (6,346 - 832)** |
+| 2026-12-08 | NIGHT SHIFT S3 · Episode 6 (vidaai car; engine part 22) | voice (eleven_v4, Jack, 808 chars, 141 words, 7 tags; tool cost 808), generation `RXk3CYJnqFk1akpHvrvZ` in flow `YHXGyGdZN9LOCZNvIo1D` (node `hsuHEZ4CJqvSezZMhWHg`). REAL: account_get_usage 25,321 -> 26,129 used = 808. **NOT DOWNLOADED: this run's shell has no network (elevenlabsusercontent.com refused by the proxy); the take is kept on ElevenLabs for a later run to download (creative_get_generations -> fresh signed URL), 0 more credits** | 808 | **4,706 (real)** |
