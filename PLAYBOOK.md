@@ -68,7 +68,11 @@ New series workspace (once per series):
 S=<slug>; mkdir -p $S && cp -r floor-0/engine $S/engine && cp -r floor-0/fonts $S/fonts && cp -r floor-0/audio $S/audio
 cd $S/engine && rm -f part1.js part2.js part3.js && npm install --silent
 ```
-Existing series: `cd <slug>/engine && npm install --silent` (node_modules is not committed). If `<slug>/audio`
+Existing series: `cd <slug>/engine && npm install --silent` (node_modules is not committed).
+**No network in the shell (seen 2026-12-08: only GitHub reachable):** `npm install` fails; link the offline copy instead:
+`mkdir -p node_modules/@napi-rs && ln -sfn /opt/npm-tools/node_modules/@napi-rs/canvas node_modules/@napi-rs/canvas && ln -sfn
+/opt/npm-tools/node_modules/@napi-rs/canvas-linux-x64-gnu node_modules/@napi-rs/canvas-linux-x64-gnu`. Verify jsDelivr URLs from the
+Composio workbench (a GET with a Range header) when the shell can't reach cdn.jsdelivr.net. If `<slug>/audio`
 or `<slug>/fonts` is missing, copy it again from `floor-0/`. Commit `<slug>/audio` and `<slug>/fonts` (later runs
 need them); do not add a `.gitignore` that hides `audio/` (it would also hide `p<n>/audio/vo.mp3`).
 **Before generating any voice, check `series/<slug>/PROGRESS.md` and `<slug>/p<n>/audio/`: if `vo.mp3` +
@@ -83,7 +87,10 @@ scenes*.js). Use `python3` wherever older notes say `python`.
 2. Script: add `P<n> = [(line, gap_before, [(n_words, "CAPTION")…]), …]` and `P<n>_HOLD` to
    `<slug>/engine/scripts.py` and register them in `LINES`/`HOLD`. Caption word counts must exactly match
    the spoken words of each line.
-3. Voice with the ElevenLabs connector: `creative_generate_speech` (model `eleven_v4`, voice
+3. **Before paying for voice, test the download path:** `curl -s -o /dev/null -w '%{http_code}' -m 15 https://elevenlabsusercontent.com`
+   must not print `000` (the proxy refuses it when the shell has no network). If it does, make a NO-VOICE episode (`nv_timeline.py`)
+   instead: a take that can't be downloaded is wasted (2026-12-08: 808 credits, generation `RXk3CYJnqFk1akpHvrvZ` kept on ElevenLabs).
+   Voice with the ElevenLabs connector: `creative_generate_speech` (model `eleven_v4`, voice
    `BVPhWQykET1TSvfGzrUr` "Jack – Deep Dark Horror Narrator", flow `YHXGyGdZN9LOCZNvIo1D`,
    generations_count 1; tags like `[low, tense]`, `[whispering]`, `[short pause]`, `[slow]`). Then
    `creative_transcribe_audio` (model `eleven_scribe_v1`, connect_from = the TTS node id) and read the

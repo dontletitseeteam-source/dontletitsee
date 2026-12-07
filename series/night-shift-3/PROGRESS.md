@@ -1,6 +1,46 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
-**WIP 2026-12-08 ~01:35 IST (creator run): S3 Ep 6 "The vidaai car" for 2026-12-11 (engine part 22).** Voice PAID (808 credits, generation `RXk3CYJnqFk1akpHvrvZ`, flow `YHXGyGdZN9LOCZNvIo1D`, 53.6 s, script in `night-shift/p22/audio/vo_prompt.txt`) but NOT downloaded: this session's shell has no network to elevenlabsusercontent.com / jsDelivr. Building Ep 6 as a NO-VOICE episode now so 12-11 is not empty; a later run WITH network may rebuild it voiced (download that take, 0 credits) under the one-rebuild rule (RESEARCH.md), before 12-11 13:00 IST.
+**DONE 2026-12-08 ~01:55 IST (creator run): S3 Ep 6 "The vidaai car" QUEUED for 2026-12-11 — NO-VOICE (voice paid but not downloadable).**
+- Voice: generated BEFORE the download path was tested (lesson, now in PLAYBOOK 4.3): eleven_v4 Jack, 808 chars, 141 words, 7 tags,
+  generation `RXk3CYJnqFk1akpHvrvZ` in flow `YHXGyGdZN9LOCZNvIo1D`, 53.6 s, script `night-shift/p22/audio/vo_prompt.txt`. REAL
+  `account_get_usage` 25,321 -> 26,129 (808); 4,706 left (reset 2027-01-06). This session's shell has no network (only GitHub): the
+  MP3 could not be fetched, so Ep 6 was built no-voice (`nv_timeline.py` NV[22], 0 more credits). Optional for a later run WITH
+  network, only if the queue is full and before 2026-12-11 13:00 IST: rebuild Ep 6 voiced from that take (0 credits; `scripts.py`
+  P22 from the prompt, prep_vo/build_timeline, re-render, mix), publish as `outputs/night-shift-3-p6-v2.*` and update the 12-11 entry
+  IN PLACE. If in doubt, leave the no-voice version: it passes every check.
+- Environment: `npm install` fails (no registry); linked `/opt/npm-tools/node_modules/@napi-rs/canvas` (+ `-linux-x64-gnu`) into
+  `night-shift/engine/node_modules/@napi-rs/` (PLAYBOOK 3). jsDelivr was verified from the Composio workbench (the shell can't reach it).
+- New: `night-shift/engine/sets_vidaai.js` (the bride's home: cream facades drowned in golden fairy-light cascades, marigold toran,
+  halogen poles, red carpet, rice + petals; the white doli car in profile with rose/rajnigandha strings, rose heart, open rear door,
+  `bulge` roof dome, `fall` flowers, `inside` occupants; the bride: red lehenga, ghoonghat, chooda + kaleere, `throw` / `veil` / `face:
+  'you'`; rice burst; crying/waving family; driver cockpit with mirror + tassel; visor note; back seat with the folded bride and the
+  roof lining rising; window hands; the mother's palm at your window; mirror close-up with your grinning face under her veil; you
+  veiled; veil drop; the lane in one-point perspective with string lights + streetlight; the bride driving seen from the back seat),
+  `part22.js` (28 shots), `mix.py part22` (original Bhairavi-ish shehnai line over a 70 bpm dholak + drone, synthesised family murmur
+  and sobs, rice patter, engine idle, palms on glass, roof creak, mirror click; dark = crickets + veil whoosh; lights back = the
+  shehnai slower and a semitone flat). crowd.mp3 is near-silent (-57 dBFS): later mixes should synthesise crowd beds the same way.
+- Output: `outputs/night-shift-3-p6.mp4` (59.3 s, 10.5 MB, -14.9 LUFS, peak -0.6 dBFS) + `.jpg`; jsDelivr @ `c6cf99b` (mp4 video/mp4
+  10,524,347 B + jpg 528,676 B, bytes match).
+- hookcheck: **V 180 181 181 181 188 173 (PASS), S 129 128 127 127 107 138 (avg 126, PASS)**.
+- QA contact sheets (36 stills, 2 re-checks, then the final MP4 every 2 s): fixed the dupatta drawn over her whole body (now a back
+  drape), the falling-tree "fold" (now she stoops and shrinks into the door), the mother's knuckles reading as a blob (flat palm),
+  the A/B caption over the departing car, the crying shot framed on the car wheel (now on the family).
+- Clarity test: (a) "You drive the wedding car that takes a too-tall bride away. The rules: don't stop till the lane ends, never look
+  in the mirror; her mother begs you to let her see them once more, so you look, and the bride has your face. The lights go out, a
+  veil drops over you, and now you're the bride in the back seat while she drives." (b) captions + 2 s stills alone retell it: PASS.
+- v5 checks: 1 place = the vidaai at the bride's gate (PASS); 2 figure = the bride, far taller than the doli car, whole and centred
+  (outline, PASS); 3 trap = the mother's "Bhaiya, let her see us once more" / "Every driver does it. You look in the mirror." (PASS);
+  4 twist "You're the one leaving." (4 words, PASS); 5 bright warm opening, arms + rice at 0.08-0.5 s, italic title "She was taller
+  than the car." (PASS); 6 two-sentence setup "Vidaai. Everyone cries at the gate. / But the bride is taller than the car." (PASS);
+  7 59.3 s, 2 rules, 124 words on screen (PASS). Lights out ~41.6 s.
+- Applied from ANALYTICS 12-08: the SENDS test: the IG caption adds "Send this to the cousin who cries the most at every vidaai."
+  (the A/B line and the video are unchanged). Also kept: ONE whole wrong body centred from frame 1; "taller than <place object>" title.
+- Choice: **Which rule would you break? A) stop the car  B) look in the mirror** ("Just type A or B").
+- YT title: "At my cousin's vidaai, the bride in the back seat was taller than the car | NIGHT SHIFT #shorts" (95 chars).
+- Votes: standalone episodes do not wait on votes; comments are still 0 on every reel (ANALYTICS 12-08).
+- Instagram missed 12-07 (S3 Ep 2 haldi not posted: both poster tasks failed with USAGE_LIMIT_REACHED); owner notified.
+- Next: Ep 7 "The tent house at dawn" for 2026-12-12 (engine part 23); its twist must be rewritten to <= 5 words about "you". Check
+  the shell's network first (PLAYBOOK 4.3): no network -> no-voice, 0 credits. Keep ~850 for the finale (Ep 8, wedding video).
 
 **DONE 2026-12-07 ~11:25 IST (creator run): S3 Ep 5 "The milni hug" QUEUED for 2026-12-10 — VOICED.**
 - Voice: eleven_v4 Jack, 832 chars, 139 words, 8 tags (tool cost 832); word timings from a scribe transcript (0 credits, the
