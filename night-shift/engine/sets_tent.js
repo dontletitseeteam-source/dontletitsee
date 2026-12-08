@@ -268,6 +268,7 @@ function head(ctx, t, u, lt, o = {}) {
     if (op < 0.05) { ctx.strokeStyle = dk('#2a1408', lt); ctx.lineWidth = 0.8 * u; ctx.beginPath(); ctx.arc(ex, ey - 0.6 * u, 1.6 * u, 0.25 * Math.PI, 0.75 * Math.PI); ctx.stroke(); }
     else {
       ctx.fillStyle = mix('#fbf4ea', '#ffffff', o.eyeGlow || 0); ctx.beginPath(); ctx.ellipse(ex, ey, 1.9 * u, 1.9 * u * op, 0, 0, Math.PI * 2); ctx.fill();
+      if (!me) { ctx.strokeStyle = rgba('#c0102a', 0.7 * op); ctx.lineWidth = 0.35 * u; ctx.stroke(); ctx.lineWidth = 0.15 * u; for (let v = 0; v < 4; v++) { const a = v * 1.6 + sd; ctx.beginPath(); ctx.moveTo(ex + Math.cos(a) * 1.8 * u, ey + Math.sin(a) * 1.8 * u * op); ctx.lineTo(ex + Math.cos(a) * 1.0 * u, ey + Math.sin(a + 0.3) * 1.0 * u * op); ctx.stroke(); } }
       ctx.fillStyle = '#100808'; ctx.beginPath(); ctx.arc(ex, ey + lk * 0.8 * u * op, (me ? 0.9 : 0.45) * u, 0, Math.PI * 2); ctx.fill();
       if (o.eyeGlow) D.glow(ctx, ex, ey, 6 * u, 'rgba(255,240,210,A)', 0.5 * o.eyeGlow);
     }

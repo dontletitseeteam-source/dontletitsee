@@ -59,7 +59,7 @@ shot('asleep', K.asleep, (ctx, t, lt) => {
 shot('snore', K.snore, (ctx, t, lt) => {
   const [sx, sy] = shake(t, K.snoreW + 0.1, 10, 0.4);
   const lag = clamp((t - K.snoreW - 0.35) / 0.6);
-  L4.cam(ctx, 560, headY(Math.min(t, K.snoreW + 0.1)) * (1 - E.inOut(lag)) + headY(t) * E.inOut(lag) + 30, 4.0, t, { hand: 5, seed: 3, sx, sy });
+  L4.cam(ctx, 560, headY(Math.min(t, K.snoreW + 0.1)) * (1 - E.inOut(lag)) + headY(t) * E.inOut(lag) + 30, 3.4, t, { hand: 5, seed: 3, sx, sy });
   wide(ctx, t, { him: { eyes: 0 } });
 }, { capY: () => 1640 });
 // his neck grows a little more. — low wide: the neck shoots up, the crows burst off the roof, the frame rattles
@@ -128,10 +128,10 @@ shot('every', K.every, (ctx, t, lt) => {
 // You pull the chair. — you yank it out from under him; he drops onto the dhurrie, the neck whips
 shot('pull', K.pull, (ctx, t, lt) => {
   const yank = E.out(clamp((t - K.pullW) / 0.3)), fell = t >= K.pullW + 0.12, [sx, sy] = shake(t, K.pullW + 0.15, 16, 0.5);
-  L4.cam(ctx, 600, 1180, 1.45, t, { hand: 4, seed: 14, sx, sy });
+  L4.cam(ctx, 640, 1200, 1.3, t, { hand: 4, seed: 14, sx, sy });
   const whip = fell ? Math.sin((t - K.pullW) * 9) * 90 * Math.exp(-(t - K.pullW) * 2) : 0;
   wide(ctx, t, { sun: 0.55, left: 0, towers: 1, garland: false, him: { fallen: fell, noChair: true, sway: whip, eyes: 0 },
-    extraBack: (x, l) => { T.chair(x, 540 + yank * 300, T.GROUND, 5 * 0.84, l, {}); T.tentMan(x, 760 + yank * 220, T.GROUND + 20, 560, t, { pose: 'pull', k: 1, look: -0.8, fear: 0.3 + yank * 0.5 }); } });
+    extraBack: (x, l) => { T.chair(x, 540 + yank * 260, T.GROUND, 5 * 0.84, l, {}); T.tentMan(x, 700 + yank * 160, T.GROUND + 20, 560, t, { pose: 'pull', k: 1, look: -0.8, fear: 0.3 + yank * 0.5 }); } });
   pulse(ctx, t, K.pullW + 0.1, 0.25);
 }, { capY: () => 1760 });
 // 9. Up in the sky, — tilt up the long neck from the body on the ground to the head among the crows
@@ -183,7 +183,7 @@ shot('wrap', K.wrap, (ctx, t, lt) => {
   const n = clamp((t - K.wrap - 0.1) / 1.6) * 2, [sx, sy] = shake(t, K.wrapW, 10, 0.5);
   L4.cam(ctx, 540, 960, 1.0, t, { hand: 6, seed: 21, sx, sy });
   T.underCloth(ctx, t);
-  ctx.save(); ctx.translate(540, 640); ctx.scale(12, 12); ctx.rotate(Math.PI);                      // his head, upside down, eyes glowing
+  ctx.save(); ctx.translate(540, 600); ctx.scale(19, 19); ctx.rotate(Math.PI);                      // his head, upside down, eyes glowing
   T.head(ctx, t, 1.5, 0.25, { eyes: 1, look: -1, grin: 1, eyeGlow: 1 }); ctx.restore();
   for (let i = 0; i < 2; i++) {
     const k = clamp(n - i); if (k <= 0) continue;
@@ -249,7 +249,7 @@ function post(ctx, canvas, t, cur) {
   const dk = dark(t) || cur.name === 'under' || cur.name === 'wrap' || (cur.name === 'lift' && t < K.liftW);
   L4.bloom(ctx, canvas, dk ? 0.22 : 0.3);
   L4.grade(ctx, dk ? '#6a1a2a' : '#ffb070', 0.05, dk ? 0.72 : 0.38);
-  if (cur.meta.captions !== false) { const cy = (cur.meta.capY && cur.meta.capY(t - cur.start)) || 1530; ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); const g = ctx.createLinearGradient(0, cy - 190, 0, cy + 150); g.addColorStop(0, 'rgba(30,8,10,0)'); g.addColorStop(0.5, `rgba(30,8,10,${dk ? 0.3 : 0.58})`); g.addColorStop(1, 'rgba(30,8,10,0)'); ctx.fillStyle = g; ctx.fillRect(0, cy - 190, W, 340); ctx.restore(); }
+  if (cur.meta.captions !== false) { const cy = (cur.meta.capY && cur.meta.capY(t - cur.start)) || 1530; ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); const g = ctx.createLinearGradient(0, cy - 190, 0, cy + 150); g.addColorStop(0, 'rgba(30,8,10,0)'); g.addColorStop(0.5, `rgba(30,8,10,${dk ? 0.3 : 0.7})`); g.addColorStop(1, 'rgba(30,8,10,0)'); ctx.fillStyle = g; ctx.fillRect(0, cy - 190, W, 340); ctx.restore(); }
   for (const [t0, dir] of [[K.snore, 1], [K.grow, -1], [K.r1, 1], [K.r2, -1], [K.stack, 1], [K.count, -1], [K.missing, 1], [K.every, -1], [K.pull, 1], [K.eyes, -1], [K.bend, 1], [K.face, -1], [K.down, 1], [K.twist, -1], [K.vest, 1], [K.ask, -1]]) { const k = 1 - clamp((t - t0) / 0.14); if (t >= t0 && k > 0) L4.whip(ctx, canvas, k, dir); }
 }
 function overlay(ctx, t, cur) {

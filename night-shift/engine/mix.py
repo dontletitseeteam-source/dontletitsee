@@ -2119,8 +2119,129 @@ def part22():
     return m1 + m0, rb
 
 
-music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13, 14: part14, 15: part15, 16: part16, 17: part17, 18: part18, 19: part19, 20: part20, 21: part21, 22: part22}[PART]()
-if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22): sfx *= db(-1.2)
+def part23():
+    """NIGHT SHIFT S3 Ep 7 — the tent house at dawn (NO VOICE). Morning after the wedding: a lone shehnai on a Bhairav-ish phrase
+    (the morning raga; original notes) over a soft harmonium drone, birds, the clack of plastic chairs, and HIS SNORE: a low
+    rumbling saw-and-noise snore on every growth beat, each one followed by the creak of the neck stretching and the bulbs
+    rattling. Crows burst off the roof. The pull: chair scrape, a body thump, then silence before the eyes open (smile stinger).
+    The tent coming down = bamboo clatter + cloth whoosh; under the cloth = muffled heartbeat, the neck sliding round you.
+    Cloth lifts = bright again, the same shehnai a semitone flat and slower (wrong)."""
+    tt = np.arange(N) / SR
+    rng = np.random.default_rng(23)
+    def lowpass(x, fc):
+        X = np.fft.rfft(x); fq = np.fft.rfftfreq(len(x), 1 / SR); X *= 1 / (1 + (fq / fc) ** 4); return np.fft.irfft(X, len(x)).astype(np.float32)
+    cW, lW = K["cover"], K["liftW"]
+    wrong = tt >= lW
+    beat = np.where(wrong, 1.15, 0.95)
+    pos = np.cumsum(1.0 / (beat * SR))
+    base = 293.66 * np.where(wrong, 2 ** (-1 / 12), 1.0)
+    scale = [0, 1, 4, 5, 7, 8, 11, 12, 13, 16]              # Bhairav-ish
+    ph = [4, 4, 5, 4, 3, 2, 1, 1, 0, 0, 2, 3, 4, 5, 6, 7, 6, 5, 4, 3, 2, 3, 2, 1, 0, 0]
+    step = (pos * 1.5).astype(int) % len(ph)
+    glide = 1 + 0.014 * np.sin(2 * np.pi * 5.2 * tt) * np.minimum(1, (pos * 1.5 % 1) / 0.3)
+    fr = base * 2 ** (np.array(scale)[np.array(ph)[step]] / 12) * glide
+    p1 = np.cumsum(fr / SR)
+    lead = (np.sin(2 * np.pi * p1) + 0.55 * np.sin(4 * np.pi * p1) + 0.35 * np.sin(6 * np.pi * p1) + 0.2 * np.sin(8 * np.pi * p1)).astype(np.float32)
+    lead *= (0.5 + 0.5 * np.minimum(1, (pos * 1.5 % 1) / 0.15)).astype(np.float32)
+    lead = lowpass(lead, 3000); lead /= np.abs(lead).max() + 1e-9
+    dr = base * 0.5
+    drone = lowpass((2 * (np.cumsum(dr / SR) % 1) - 1).astype(np.float32) + 0.6 * (2 * (np.cumsum(dr * 1.5 / SR) % 1) - 1).astype(np.float32), 700)
+    drone /= np.abs(drone).max() + 1e-9
+    st = lambda x, w=0.96: np.stack([x, x * w], 1)
+    off = -80
+    g_band = automation([(0, -17), (K["r1"], -21), (K["stack"], -19), (K["count"], -23), (K["missing"], -25), (K["one"], -29), (K["every"], -32),
+                         (K["pullW"] - 0.05, -34), (K["pullW"], off), (lW - 0.02, off), (lW, -21), (K["twist"], -26), (K["vest"], -23), (K["ask"], -27), (DUR, -30)])
+    m0 = (st(lead) + st(drone, 1.0) * db(-6)) * g_band
+    # birds: short chirps (sine sweeps), only while it is bright and calm
+    birds = np.zeros((N, 2), np.float32)
+    for j in range(int(DUR * 2.2)):
+        t0 = rng.random() * DUR; n = int((0.05 + rng.random() * 0.08) * SR); x = np.arange(n) / SR
+        f = (2600 + rng.random() * 2200) * (1 + 0.35 * np.sin(2 * np.pi * (8 + rng.random() * 10) * x))
+        y = (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * 26) * np.minimum(1, x / 0.004)).astype(np.float32)
+        pan = rng.random(); place(np.stack([y * (1 - pan * 0.6), y * (0.4 + pan * 0.6)], 1), t0, -30 - rng.random() * 6, buf=birds)
+    birds *= automation([(0, 0), (K["every"], -4), (K["pullW"], -80), (lW - 0.02, -80), (lW + 0.3, 0), (K["yourNeck"], -6), (DUR, -6)])
+    hum = bed("hum.mp3", "lowpass=f=260") * db(-24)
+    dark = automation([(0, -80), (cW, -80), (cW + 0.3, 0), (lW - 0.02, 0), (lW, -80), (DUR, -80)])
+    mn = rng.standard_normal(N).astype(np.float32); MX = np.fft.rfft(mn); fq = np.fft.rfftfreq(N, 1 / SR); MX[(fq < 80) | (fq > 900)] = 0
+    wind = np.fft.irfft(MX, N).astype(np.float32); wind /= np.abs(wind).max() + 1e-9
+    sw = np.interp(tt, np.arange(0, DUR + 2, 1.3), rng.random(int((DUR + 2) / 1.3) + 1)).astype(np.float32)
+    air = st(wind * (0.5 + 0.5 * sw)) * automation([(0, -30), (K["pullW"], -30), (K["pullW"] + 0.2, -40), (cW, -80), (lW, -30), (DUR, -30)])
+    rb = birds + air + hum * dark * db(-2)
+    mu = load("music.mp3"); xf = int(2 * SR); ramp = np.linspace(0, 1, xf, dtype=np.float32)[:, None]
+    loop = np.concatenate([mu[:-xf], mu[-xf:] * (1 - ramp) + mu[:xf] * ramp, mu[xf:]])
+    while len(loop) < N: loop = np.concatenate([loop, loop])
+    m1 = loop[:N] * automation([(0, -40), (K["missing"], -40), (K["missing"] + 0.6, -28), (K["one"], -22), (K["every"], -18), (K["pullW"], -14), (K["eyes"], -12),
+                                (K["bend"], -10), (K["face"], -9), (cW, -24), (K["under"], -14), (K["wrap"], -10), (lW, -40), (K["youChair"], -22), (K["yourNeck"], -14),
+                                (K["twist"], -11), (K["vest"], -20), (K["ask"], -16), (DUR - 0.5, -22), (DUR, -40)])
+    # ---- sound makers
+    def snore(dur=0.9, f0=70):
+        n = int(dur * SR); x = np.arange(n) / SR
+        f = f0 * (1 + 0.15 * np.sin(2 * np.pi * 1.2 * x / dur)); sawv = 2 * ((np.cumsum(f) / SR) % 1) - 1
+        rat = 0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 28 * x))                       # the rattle of a snore
+        y = (sawv * rat + rng.standard_normal(n) * 0.5).astype(np.float32)
+        y = lowpass(y, 700) * (np.sin(np.pi * x / dur) ** 1.5).astype(np.float32); y /= np.abs(y).max() + 1e-9
+        return np.stack([y, y * 0.95], 1)
+    creak = lambda r: load("stretch.mp3", f"asetrate=48000*{r},aresample=48000")
+    clack = lambda sd: noise_burst(0.08, 300, 3500, sd, 0.001)
+    patter = lambda sd: noise_burst(0.05, 3000, 9000, sd, 0.001) * 0.5
+    def caw(sd):
+        n = int(0.32 * SR); x = np.arange(n) / SR; f = 520 + 180 * np.sin(2 * np.pi * 9 * x)
+        y = (np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.6 + np.random.default_rng(sd).standard_normal(n) * 0.4).astype(np.float32)
+        y = lowpass(y, 2200) * np.exp(-x * 5).astype(np.float32) * np.minimum(1, x / 0.01).astype(np.float32); y /= np.abs(y).max() + 1e-9
+        return np.stack([y, y * 0.8], 1)
+    whoosh = lambda sd, d=0.8: noise_burst(d, 200, 3500, sd, 0.15) * 0.9
+    # ---- cues: his snores (each one grows the neck: snore, then the creak and the bulbs rattling)
+    SN = [(0.15, -8, 1.0), (2.7, -16, 0.6), (K["snoreW"] + 0.1, -6, 1.0), (K["growW"], -4, 1.2), (K["twitch"] + 0.55, -12, 0.7), (K["higherW"], -4, 1.2), (K["sleeping"] + 0.6, -14, 0.7)]
+    for ts, g, big in SN:
+        place(snore(0.9 * big, 62 + 10 * big), ts - 0.55 * big, g, fi=0.05, fo=0.2)
+        place(creak(0.55 + 0.1 * big), ts, g - 4, fo=0.5, maxlen=1.2 * big)
+        for j in range(int(5 * big)): place(load("tick.mp3", "highpass=f=1800"), ts + 0.05 + j * 0.07, g - 10 - j, maxlen=0.1)     # bulbs rattling
+    place(boom, 0.05, -14, fo=0.8, maxlen=2.0)
+    place(stinger, K["growW"] + 0.02, -12, fo=0.4, maxlen=1.0)
+    for j in range(6): place(caw(300 + j), K["growW"] + 0.1 + j * 0.22, -16 - (j % 3))
+    for j in range(10): place(noise_burst(0.06, 150, 1200, 320 + j, 0.002) * 0.7, K["growW"] + 0.05 + j * 0.05, -16)            # wings
+    place(whoosh(30, 0.5), K["r1"] + 0.05, -14)                                                                            # cover ripped off
+    place(clack(31), K["stackW"] + 0.2, -6); place(clack(32), K["stackW"] + 0.26, -14)
+    place(heartbeat, K["r2"] + 0.2, -22, fi=0.2, fo=0.3, maxlen=1.6)
+    t0 = K["stack"] + 0.1
+    while t0 < K["count"] - 0.1: place(clack(int(t0 * 100)), t0, -12 - rng.random() * 4); t0 += 0.35
+    place(stinger, K["higherW"] + 0.02, -12, fo=0.4, maxlen=1.0)
+    for j in range(10): place(noise_burst(0.07, 2000, 6000, 400 + j, 0.003) * 0.5, K["count"] + 0.05 + j * 0.08, -18)       # pencil strokes
+    place(tick, K["num"], -14); place(load("ding.mp3", "lowpass=f=2500"), K["missing"] - 0.4, -18)
+    place(heartbeat, K["one"], -16, fi=0.1, fo=0.3, maxlen=K["pullW"] - K["one"])
+    for j in range(4): place(load("tick.mp3", "lowpass=f=900"), K["one"] + 0.2 + j * 0.42, -16, maxlen=0.12)                 # your footsteps
+    place(creak(0.4), K["sleeping"] + 0.1, -14, fo=0.5, maxlen=1.4)                                                         # the chair straining
+    place(noise_burst(0.35, 300, 2500, 41, 0.01) * 0.9, K["pullW"] - 0.02, -8)                                              # chair scrape
+    place(load("door_slam_wood.mp3", "lowpass=f=900"), K["pullW"] + 0.12, -6, maxlen=0.8)                                  # he hits the floor
+    place(creak(0.7), K["pullW"] + 0.2, -10, fo=0.4, maxlen=1.0)
+    place(riser, K["eyesW"] - len(riser) / SR, -15, fi=1.0, fo=0.004)
+    place(load("smile_stinger.mp3"), K["eyesW"] - 0.04, -6, fo=0.5, maxlen=1.4); place(boom, K["eyesW"], -8, fo=0.8, maxlen=2.0)
+    place(creak(0.32), K["bend"] + 0.1, -8, fo=0.8, maxlen=2.2)
+    place(noise_burst(0.9, 120, 700, 42, 0.3) * 0.8, K["faceW"] - 0.3, -16, fo=0.5)                                         # his breath on you
+    place(stinger, K["faceW"], -7, fo=0.5, maxlen=1.2)
+    for j in range(9): place(noise_burst(0.12, 150, 1500, 500 + j, 0.002), K["downW"] - 0.1 + j * 0.09 + rng.random() * 0.04, -8 - (j % 3))   # bamboo clatter
+    place(whoosh(43, 1.0), K["downW"] + 0.05, -6, fo=0.4); place(boom, cW, -6, fo=0.8, maxlen=2.4)
+    place(heartbeat, K["under"] + 0.1, -12, fi=0.2, fo=0.3, maxlen=lW - K["under"] - 0.1)
+    place(whisper, K["under"] + 0.4, -16, fi=0.3, fo=0.5, maxlen=1.8)
+    place(noise_burst(1.5, 300, 2500, 44, 0.4) * 0.8, K["wrap"] + 0.1, -12, fo=0.5)                                          # skin sliding over cloth
+    place(creak(0.45), K["wrap"] + 0.2, -10, fo=0.5, maxlen=1.6); place(creak(0.4), K["wrapW"] + 0.2, -9, fo=0.5, maxlen=1.6)
+    place(stinger, K["wrapW"] + 0.05, -8, fo=0.5, maxlen=1.2)
+    place(riser, lW - len(riser) / SR, -14, fi=1.0, fo=0.004)
+    place(whoosh(45, 0.7), lW - 0.1, -8); place(boom, lW, -10, fo=0.8, maxlen=1.6)
+    place(creak(0.5), K["yourNeck"] + 0.3, -9, fo=0.6, maxlen=2.4); place(creak(0.42), K["yourNeck"] + 1.4, -9, fo=0.6, maxlen=2.0)
+    place(riser, K["twist"] - 0.05 - len(riser) / SR, -16, fi=1.0, fo=0.004)
+    place(stinger, K["twist"] - 0.02, -6, fo=0.5, maxlen=1.4); place(boom, K["twist"], -6, fo=0.8, maxlen=2.4)
+    for j in range(5): place(caw(600 + j), K["twist"] + 0.3 + j * 0.3, -18)
+    place(clack(61), K["vest"] + 0.85, -8); place(clack(62), K["vest"] + 0.9, -14)
+    place(load("smile_stinger.mp3", "lowpass=f=3000"), K["vestW"] - 0.3, -14, fo=0.5, maxlen=1.0)
+    place(whisper, K["ask"] + 0.4, -16, fi=0.2, fo=0.5, maxlen=2.0)
+    place(snore(0.8, 70), K["ask"] + 1.0, -16, fi=0.05, fo=0.2)
+    place(boom, K["loop"] - 0.05, -13, fo=0.6, maxlen=1.0)
+    return m1 + m0, rb
+
+
+music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13, 14: part14, 15: part15, 16: part16, 17: part17, 18: part18, 19: part19, 20: part20, 21: part21, 22: part22, 23: part23}[PART]()
+if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23): sfx *= db(-1.2)
 music = music * duck_gain
 beds = beds * duck_gain
 sfx = sfx * db(-5 * duck).astype(np.float32)[:, None]  # keep SFX >= 8 dB under the voice
