@@ -39,6 +39,8 @@ the ritual itself. Each episode still stands alone (a stranger understands it wi
    rising**. Ritual: rice thrown back over the head, never look back. Twist: "You're the one leaving."
 7. **The tent house at dawn** — you take down the shamiana. Monster: **the last guest in the last chair whose neck is longer
    than the tent poles**. Ritual: count and stack every chair. Twist: "One chair is still warm." -> revise to <= 5 words about you.
+   **Made 2026-12-09 (part 23):** the uncle asleep in the last chair, his neck grows on every snore; rules "stack every chair" / "never
+   wake him"; 299 stacked, the last one is under him; you pull it; twist "Now you're the last guest."
 8. **Finale: the wedding video** — you edit wedding videos in a small studio. Monster: **the same too-tall guest standing behind
    every couple in thirty years of wedding videos** (calls back S2 Ep 8). Ritual: "add the family to the final cut". Twist:
    "You're in the next one."

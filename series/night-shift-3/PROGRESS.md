@@ -1,5 +1,50 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
+**DONE 2026-12-09 ~01:45 IST (continuation task, first run after the original creator task ended): S3 Ep 7 "The tent house at dawn" QUEUED
+for 2026-12-12 — NO-VOICE, 0 credits.** The shell still has no network (elevenlabsusercontent.com and jsDelivr refused, PLAYBOOK 4.3), so no
+voice was bought. `account_get_usage`: starter, 26,129/30,835 used (4,706 left, unchanged), reset 2027-01-06 00:49 IST.
+- Applied from ANALYTICS 12-09 (the one video change): the first v5 YouTube curves (exam hall, family photo) lose ~50 pts at 5-12 s on the
+  "You are the ... / Rule one / Rule two" stretch. This episode has NO stand-alone role line and NO note card: line 2 is an escalation ("And
+  every snore, his neck grows a little more.", neck +170 px, crows burst off the roof at 6.2 s), the rules are one 5-word caption each over
+  action (you swinging a chair onto the stack; his sleeping face, eyelids twitching), 8.0-12.1 s, and his neck grows on 7 snores (0.15 s,
+  2.7, 4.8, 6.2, 11.6, 14.7, 21.6 s). Judge on IG avg watch vs Ep 1-6 and the YouTube 5-12 s slope. SENDS caption test continues: "Send this
+  to the uncle who always falls asleep at every wedding."
+- New: `night-shift/engine/sets_tent.js` (dawn sky + city rooftops with water tanks, sun rising over the episode; the half-dismantled
+  shamiana: cream side walls, bamboo frame wrapped red/white, striped gable open in the middle, valance, marigolds, bulb strings; red dhurrie,
+  petals, cups; white chair covers with red-gold sashes; towers of red plastic chairs; THE UNCLE: seated in the last chair, beige shawl,
+  checked muffler, mustard monkey cap, neck as a bezier with creases, `neck` / `head` / `arcY` (bend) / `fallen` / `you` / `part`
+  (head drawn in front of the roof); breath mist on every snore; the tent man in a white vest + gamchha (`tentMan`, poses stand / lift /
+  stack / pull; `him` + `muffler` for the uncle in your vest); `youFace`; the Lucky Tent House register (tally, 299 circled); `clothDrop`;
+  `underCloth`; `scene`), `part23.js` (29 shots), `nv_timeline.py` NV[23], `mix.py part23` (morning shehnai on a Bhairav-ish phrase +
+  harmonium drone, synthesised birds and crows, a synthesised snore + neck creak + bulb rattle on every growth, plastic-chair clacks,
+  pencil tally, chair scrape + body thump, bamboo clatter + cloth whoosh; under the cloth = heartbeat + skin sliding; after = the shehnai a
+  semitone flat and slower).
+- Output: `outputs/night-shift-3-p7.mp4` (56.6 s, 10.2 MB, -14.0 LUFS after +1.4 dB/limiter (was -15.2), peak -1.2 dBFS) + `.jpg`;
+  jsDelivr @ `049bb9c` (mp4 video/mp4 10,162,843 B + jpg 510,064 B, bytes match; checked from the Composio workbench).
+- hookcheck: **V 200 200 200 200 196 197 (PASS, brightest opening yet), S 115 111 111 111 94 93 (avg 106, PASS)** (white chair covers
+  pull saturation below the recent 126-156; still above target).
+- QA: 3 contact sheets (32 + 32 stills, then the final MP4 every 2 s). Fixed: black sky (nested colour mix returned rgb()), rooftop
+  antennas that read as crosses (now dish antennas), the chair under him too big, the neck reading as a bamboo pole (now pink flesh with a
+  shadow side + creases, poles greener-gold), the monkey cap reading as straw, the head hidden behind the rafters (now drawn in front of the
+  roof, 1.8x), close-ups aimed at the wrong height after he falls, caption contrast on the red floor (band 0.7), the tent man cut off in
+  the pull shot, bloodshot eyes for the reveal, the uncle's muffler on him in your vest (so you can tell who he is).
+- Clarity test: (a) "After a wedding you take the tent down at sunrise. One uncle is still asleep in the last chair, and every snore his
+  neck grows until his head is above the tent. The rules: stack every chair, never wake him. 299 chairs are stacked; the last one is
+  under him, so you pull it, his eyes open, his neck bends down to your face, the tent falls on you, and when the cloth lifts you're in the
+  chair with the growing neck while he stacks chairs in your vest." (b) captions + 2 s stills alone retell it: PASS.
+- v5 checks: 1 place = the wedding tent the morning after (PASS); 2 figure = the last guest asleep in his chair (every wedding has him),
+  neck taller than the tent, whole body centred from frame 1 (outline, PASS); 3 trap = the tent house count: "Every tent man does it. You
+  pull the chair." (PASS); 4 twist "Now you're the last guest." (5 words, PASS); 5 bright warm dawn opening, the snore + neck jump +
+  bulb rattle at 0.15 s, italic title "His neck rose above the tent." (PASS); 6 two-sentence setup "The wedding is over. One uncle is
+  still asleep." / "And every snore, his neck grows a little more." (PASS); 7 56.6 s, 2 rules, 112 words on screen (PASS). Dark only under
+  the cloth, 35.3-41.1 s.
+- Choice: **Which rule would you break? A) leave his chair  B) pull the chair** ("Just type A or B").
+- YT title: "At my cousin's wedding, the last guest's neck was taller than the tent | NIGHT SHIFT #shorts" (92 chars, "taller than" shape).
+- Votes: standalone episodes do not wait on votes; comments are still 0 on every reel (ANALYTICS 12-09).
+- Next: **Ep 8 FINALE "The wedding video" for 2026-12-13 (engine part 24)**, build in the 12-10 runs. Test the network first; voice only if
+  the take can be downloaded (4,706 left ≈ 5 voiced episodes), else no-voice. After queuing it: mark this file COMPLETE, write the Season 3
+  post-mortem in RESEARCH.md, design Season 4 (run the competitor scan first: due Thursday 12-10/11, the 12-08 YouTube search hit quota).
+
 **2026-12-08 ~11:15 IST (creator run): NO BUILD. Queue full to 12-11 (Ep 3-6 queued). Today's analytics review and the Monday research
 scan were already done in the 01:20 run. `account_get_usage`: starter, 26,129/30,835 used (4,706 left, unchanged since 01:30), reset
 2027-01-06 00:49 IST. The shell still has no network (elevenlabsusercontent.com and jsDelivr refused by the proxy), so the optional voiced
