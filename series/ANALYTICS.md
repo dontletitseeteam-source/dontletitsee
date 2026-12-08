@@ -22,28 +22,58 @@ losers contact sheets (2c), competitor scan twice a week. First findings (RESEAR
 of viewers at 8-15 s (note ≤ 3 s, then show rules in action); the end card loses half of who's left (A/B over the
 last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face for "you" every episode.
 
-## Next improvements (max 3, read before writing every script)
-1. **Bright, recognizable frame 1 is the STANDARD** (4 bright openers 44.6-53% IG skip vs 3 dark 62.8-71.9%; P7 44.6% + 21.2 s
-   avg watch). Every part opens on a WELL-LIT, everyday wide set readable in 0.5 s, threat present but small; burned-in hook
-   max ~6 words, picture dominates.
-2. **YouTube title = a hook sentence that states the scary image, no "Part n" — STANDARD** (test #5 confirmed 2026-11-19: P6 314
-   views at 34 h vs P5 246 / P4 185; P7 766 at 34 h, P8 273 at 10 h). Series name after the bar, part number only in the
-   description. Best shape: first-person "my/your" + one concrete wrong detail in the first 6 words.
-3. **Wedding world wins (2026-12-02; 12-03: the baraat reached 8,846 plays / 28 saves at 34 h, 5x anything else): S2 Ep 4 baraat 2,854 plays at 10 h + S1 Ep 8 wedding 1,568 = the top two, both wedding season.**
-   Prefer wedding-season places/rituals for the next season's openers; no-voice serif captions did NOT hurt (Ep 4 was no-voice).
-   Also **no dark beat inside the first 6 s (new 2026-12-01, from S2 Ep 3: drain to dark at 2.9 s -> 55.9% skip, 70 plays).** Hold the bright warm
-   frame (or cut between bright shots) until >= 6 s; lights-out comes later. Combine with improvement 1.
-   Older rule kept in the bibles: **Silhouette rule (new 2026-11-23, from Ep 1-3):** the entity's wrongness must read in its OUTLINE at thumbnail size
-   (pose, size, orientation: upside down, head turned backwards, too tall), never a detail you count (fingers, tags). Frame 1
-   and the cover show the whole wrong silhouette, big. Running test (from 2026-11-28; the "Type A or B" card got 0-1 IG comments on Ep 4-8, keep the card but stop judging by it): a **family-impersonation** beat (the monster speaks with or wears a family member's face) named in the YT title, as in the top Indian horror shorts; judge on Season 2 Ep 4-6.
-   **12-07: wedding place alone is not enough (mehndi 33.9% skip): the monster must be ONE whole wrong body, big and centred, as in
-   the bride / baraat / family photo; "too tall" titles won on @lexter2025 (1,003 / 506).**
-   **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS.** Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
+## Next improvements (max 3, read before writing every script; restructured 2026-12-09, nothing dropped)
+1. **STANDARDS (keep in every episode):** a bright, warm, recognizable frame 1 that passes hookcheck (V >= 130, S >= 100) and no dark
+   beat before 6 s (S2 Ep 3 drained at 2.9 s -> 55.9% skip); the wedding world (baraat 11,424 plays, the top 2 reels are wedding);
+   ONE whole wrong body, big and centred, wrong in OUTLINE (too tall, upside down, backwards), never a detail you count; YouTube title
+   = a hook sentence with the place in the first words and "taller than <place object>" when true (the only @lexter2025 winners,
+   1,003 / 510), no "Part n". Keep the A/B card but do not judge by it (0 comments). Family-impersonation beat = optional.
+2. **NEW 2026-12-09, the one VIDEO change from S3 Ep 7: kill the 5-12 s setup leak.** Both v5 YouTube curves (exam hall, family
+   photo) lose ~50 pts at 5-12 s, exactly on "You are the ... / Rule one / Rule two" (note card, back view, inserts; the monster
+   stands still). From Ep 7: no stand-alone role line, no note card; role + 2 rules in <= 5 s of captions over ACTION shots (you
+   doing the ritual, the monster reacting), the monster moves or grows every ~2 s from 4 to 12 s, first escalation by ~7 s. Judge on
+   IG avg watch of Ep 7-8 vs Ep 1-6 and the YouTube 5-12 s slope (target: lose < 30 pts there).
+3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS.** Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
    people sent (16 shares). The IG caption's call to action adds one "Send this to the cousin who ..." line naming the relative the
-   story fits (keep the A/B line and the video unchanged). Judge on shares per 1,000 reach of S3 Ep 6-8 vs S3 Ep 1-5.
+   story fits (keep the A/B line unchanged). Judge on shares per 1,000 reach of S3 Ep 6-8 vs S3 Ep 1-5 (0-3 shares).
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-09 (IST 01:20 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-2-p4 (baraat, NO-VOICE) | Instagram | 178 | **11,424** | 7,898 | 140 | 2 | 38 / 16 | 30.7 s | 22.1% |
+| night-shift-2-p5 (sleeper coach, NO-VOICE) | Instagram | 154 | 1,303 | 1,049 | 18 | 0 | 3 / 0 | 15.5 s | 35.4% |
+| night-shift-2-p6 (exam hall, NO-VOICE) | Instagram | 130 | 1,290 | 1,008 | 24 | 0 | 0 / 2 | 20.8 s | 27.8% |
+| night-shift-2-p7 (giant wheel, NO-VOICE) | Instagram | 106 | 1,375 | 1,086 | 18 | 0 | 1 / 1 | 21.3 s | 32.9% |
+| night-shift-2-p8 (wedding family photo, NO-VOICE) | Instagram | 82 | 1,441 | 1,043 | 27 | 0 | 1 / 3 | 27.5 s | 26.5% |
+| night-shift-3-p1 (mehndi, NO-VOICE) | Instagram | 58 | 1,303 | 985 | 8 | 0 | 2 / 0 | 24.0 s | 33.5% |
+| night-shift-3-p2 (haldi, NO-VOICE) | Instagram | — | not posted (12-07 poster failure; entry still `queued`) | | | | | | |
+| night-shift-3-p3 (sangeet, **VOICED**) | Instagram | 10 | 1,247 | 1,029 | 20 | 0 | 1 / 2 | **28.0 s (48.7%)** | **26.7%** |
+| S2 p4 / p5 / p6 / p7 / p8 / S3 p1 / p2 / p3 | YouTube @dontletitsee (youtube_regin-mont) | 178-10 | 0 / 0 / 5 / 2 / 4 / 1 / 4 / 0 | | 0 | 0 | | n/a | n/a |
+| S2 p4 / p5 / p6 / p7 / p8 / S3 p1 / p2 / p3 | YouTube @lexter2025 (youtube_rachel-brod) | 178-10 | 1 / 11 / **1,003** / 58 / **510** / 0 / 1 / 1 | | 0 / 0 / 5 / 0 / 2 / 0 / 0 / 0 | 0 | | n/a | n/a |
+| S2 p6 exam hall / p8 family photo | @lexter2025 Analytics 11-25..12-08 | | 1,003 / 513 | | | | | 26 s (43.8%) / 25 s (42.5%) | stay 57% / 41% |
+
+Second-by-second retention (PLAYBOOK 2b; the first v5 curves, both @lexter2025, both 59.2 s, no-voice):
+- S2 Ep 8 family photo (NXSc7wZ1NK8): 117% at 1% -> 103% at 8% (4.7 s) -> **drop 1: 103% -> 54% at 8-20% (4.7-11.8 s)** -> 42% at 30% ->
+  flat 33-36% to 66% -> 26% at 80% -> 19% at 100% (end: mild). On screen at 5-12 s: "You are the wedding photographer." over a
+  back-view of you, then "Rule one..." with the note card, the camera LCD, the note again, "Rule two...".
+- S2 Ep 6 exam hall (0Q2pt4FU67c): 108% at 7% -> 100% at 9% (5.3 s) -> **drop 1: 100% -> 52% at 9-20% (5.3-11.8 s)** -> flat 41-31% to 95%
+  -> 18% at 100%. On screen at 5-12 s: "You are the invigilator." (back view), the rules note, clock + bell inserts, the note again.
+- Same cause in BOTH (and in all 5 Season 1 curves): **the "You are the ... / Rule one / Rule two" stretch costs half the viewers.**
+  The monster stands still during it and the screen is a note, a back view or an insert. The end card is fixed (only -6 to -7 pts now).
+
+Lessons:
+- **Voiced vs no-voice (first point):** the voiced sangeet at 10 h: 26.7% skip, 28.0 s avg watch (48.7% of its length: best non-baraat ratio),
+  20 likes on 1,029 reach. No-voice at 10 h: mehndi 33.9% / 23.6 s, family photo 26.4% / 27.4 s. Voice is at least as good; judge again with
+  the voiced S3 Ep 4-5 (12-09/10). Ep 7 must be no-voice anyway (the shell has no network to download a take).
+- Reach is still stuck at ~1,000 for every reel but the baraat (7th post in a row): sends decide; the SENDS caption test starts 12-11 (Ep 6).
+- **New rule from the curves (cause repeats in 2+ videos):** setup must not stop the story. From S3 Ep 7: no "You are the ..." line on its own
+  and no note card; the role and both rules ride on ACTION shots in <= 5 s total, the monster does something new every ~2 s through 4-12 s
+  (a snore that pushes his neck higher, a creak, the roof bulging), and a small escalation lands by ~7 s. Judge on the IG avg watch of Ep 7
+  vs Ep 1-6 and, if YouTube gives a curve, on the 5-12 s slope (target: lose < 30 pts there instead of ~50).
+- YouTube main channel still 0-5 views per upload (distribution, not content); @lexter2025 lives only on "too tall" titles.
+
 ## 2026-12-08 (IST 01:20 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
