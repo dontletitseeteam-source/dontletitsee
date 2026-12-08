@@ -1108,7 +1108,16 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "bLA5GDtcqHU",
+        "url": "https://youtube.com/shorts/bLA5GDtcqHU",
+        "updated": "2026-12-08T13:32:50+05:30"
+      },
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "apsyLurA3yA",
+        "url": "https://youtube.com/shorts/apsyLurA3yA",
+        "updated": "2026-12-08T13:32:50+05:30"
       }
     },
     {
