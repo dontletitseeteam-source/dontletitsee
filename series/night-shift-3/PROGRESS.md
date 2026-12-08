@@ -1,5 +1,11 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
+**2026-12-08 ~11:15 IST (creator run): NO BUILD. Queue full to 12-11 (Ep 3-6 queued). Today's analytics review and the Monday research
+scan were already done in the 01:20 run. `account_get_usage`: starter, 26,129/30,835 used (4,706 left, unchanged since 01:30), reset
+2027-01-06 00:49 IST. The shell still has no network (elevenlabsusercontent.com and jsDelivr refused by the proxy), so the optional voiced
+rebuild of Ep 6 from take `RXk3CYJnqFk1akpHvrvZ` was NOT done; the no-voice Ep 6 stays queued. Next: Ep 7 "The tent house at dawn" for
+2026-12-12 (engine part 23) in the 12-09 runs; test the network first (PLAYBOOK 4.3); no network -> no-voice, 0 credits.**
+
 **DONE 2026-12-08 ~01:55 IST (creator run): S3 Ep 6 "The vidaai car" QUEUED for 2026-12-11 — NO-VOICE (voice paid but not downloadable).**
 - Voice: generated BEFORE the download path was tested (lesson, now in PLAYBOOK 4.3): eleven_v4 Jack, 808 chars, 141 words, 7 tags,
   generation `RXk3CYJnqFk1akpHvrvZ` in flow `YHXGyGdZN9LOCZNvIo1D`, 53.6 s, script `night-shift/p22/audio/vo_prompt.txt`. REAL
