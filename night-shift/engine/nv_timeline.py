@@ -8,6 +8,27 @@ max(1.55, 0.6 + 0.27 * words) seconds (reading time for a sentence you only see,
 import json, re, sys, pathlib
 
 NV = {
+    23: [  # NIGHT SHIFT S3 Ep 7 — the tent house at dawn (no-voice: the shell has no network to fetch a paid take).
+        # ANALYTICS 12-09: no stand-alone "You are the ..." line, no note card; the rules ride on action shots (lines 3-4)
+        # and his neck grows on every snore from 0.2 s on, so something new happens every ~2 s through 4-12 s.
+        (0.1, "The wedding is over.|One uncle is still [asleep.]"),
+        (0.15, "And every snore,|his neck {grows a little more.}"),
+        (0.15, "[Rule one:] stack every chair."),
+        (0.15, "{Rule two:} never wake him."),
+        (0.25, "Chair after chair,|he snores {higher.}"),
+        (0.25, "By sunrise: 299 chairs.|{One is missing.}"),
+        (0.2, "It's the one|{he's sleeping in.}"),
+        (0.25, "Every tent man does it.|You pull the chair."),
+        (0.35, "Up in the sky,|{his eyes open.}"),
+        (0.25, "His neck bends down|{to your face.}"),
+        (0.45, "The tent comes down."),
+        (0.3, "Under the cloth,|his neck {wraps around you.}"),
+        (0.45, "The cloth lifts."),
+        (0.25, "You're in the last chair.|And your neck {keeps growing.}"),
+        (0.45, "{Now you're the last guest.}"),
+        (0.3, "He stacks the chairs|[in your vest.]"),
+        (0.3, "Which rule would you break?"),
+    ],
     22: [  # NIGHT SHIFT S3 Ep 6 — the vidaai car (no-voice build; the paid voice take could not be downloaded, see PROGRESS)
         (0.1, "Vidaai. Everyone cries [at the gate.]"),
         (0.2, "But the bride is {taller than the car.}"),
