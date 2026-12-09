@@ -1,0 +1,970 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 57.75,
+ "lines": [
+  {
+   "id": 1,
+   "text": "Thirty years of wedding videos. The same man behind every couple.",
+   "start": 0.1,
+   "words": [
+    {
+     "text": "Thirty",
+     "start": 0.1,
+     "end": 0.39
+    },
+    {
+     "text": "years",
+     "start": 0.39,
+     "end": 0.68
+    },
+    {
+     "text": "of",
+     "start": 0.68,
+     "end": 0.97
+    },
+    {
+     "text": "wedding",
+     "start": 0.97,
+     "end": 1.26
+    },
+    {
+     "text": "videos.",
+     "start": 1.26,
+     "end": 1.55
+    },
+    {
+     "text": "The",
+     "start": 2.17,
+     "end": 2.457
+    },
+    {
+     "text": "same",
+     "start": 2.457,
+     "end": 2.743
+    },
+    {
+     "text": "man",
+     "start": 2.743,
+     "end": 3.03
+    },
+    {
+     "text": "behind",
+     "start": 3.03,
+     "end": 3.317
+    },
+    {
+     "text": "every",
+     "start": 3.317,
+     "end": 3.603
+    },
+    {
+     "text": "couple.",
+     "start": 3.603,
+     "end": 3.89
+    }
+   ],
+   "captions": [
+    {
+     "text": "Thirty years of [wedding videos.]",
+     "start": 0.1,
+     "end": 2.05,
+     "word_idx": 0
+    },
+    {
+     "text": "The same man {behind every couple.}",
+     "start": 2.17,
+     "end": 4.39,
+     "word_idx": 5
+    }
+   ],
+   "end": 4.39,
+   "src_start": 0.1,
+   "src_end": 4.39
+  },
+  {
+   "id": 2,
+   "text": "1996. 2004. 2019. He never gets older.",
+   "start": 4.54,
+   "words": [
+    {
+     "text": "1996.",
+     "start": 4.54,
+     "end": 4.89
+    },
+    {
+     "text": "2004.",
+     "start": 4.89,
+     "end": 5.24
+    },
+    {
+     "text": "2019.",
+     "start": 5.24,
+     "end": 5.59
+    },
+    {
+     "text": "He",
+     "start": 6.21,
+     "end": 6.505
+    },
+    {
+     "text": "never",
+     "start": 6.505,
+     "end": 6.8
+    },
+    {
+     "text": "gets",
+     "start": 6.8,
+     "end": 7.095
+    },
+    {
+     "text": "older.",
+     "start": 7.095,
+     "end": 7.39
+    }
+   ],
+   "captions": [
+    {
+     "text": "1996. 2004. 2019.",
+     "start": 4.54,
+     "end": 6.09,
+     "word_idx": 0
+    },
+    {
+     "text": "He {never gets older.}",
+     "start": 6.21,
+     "end": 7.89,
+     "word_idx": 3
+    }
+   ],
+   "end": 7.89,
+   "src_start": 4.54,
+   "src_end": 7.89
+  },
+  {
+   "id": 3,
+   "text": "Rule one: cut him out of every tape.",
+   "start": 8.04,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 8.04,
+     "end": 8.323
+    },
+    {
+     "text": "one:",
+     "start": 8.323,
+     "end": 8.605
+    },
+    {
+     "text": "cut",
+     "start": 8.605,
+     "end": 8.888
+    },
+    {
+     "text": "him",
+     "start": 8.888,
+     "end": 9.17
+    },
+    {
+     "text": "out",
+     "start": 9.17,
+     "end": 9.453
+    },
+    {
+     "text": "of",
+     "start": 9.453,
+     "end": 9.735
+    },
+    {
+     "text": "every",
+     "start": 9.735,
+     "end": 10.018
+    },
+    {
+     "text": "tape.",
+     "start": 10.018,
+     "end": 10.3
+    }
+   ],
+   "captions": [
+    {
+     "text": "[Rule one:] cut him out of every tape.",
+     "start": 8.04,
+     "end": 10.8,
+     "word_idx": 0
+    }
+   ],
+   "end": 10.8,
+   "src_start": 8.04,
+   "src_end": 10.8
+  },
+  {
+   "id": 4,
+   "text": "Rule two: never pause on his face.",
+   "start": 10.95,
+   "words": [
+    {
+     "text": "Rule",
+     "start": 10.95,
+     "end": 11.234
+    },
+    {
+     "text": "two:",
+     "start": 11.234,
+     "end": 11.519
+    },
+    {
+     "text": "never",
+     "start": 11.519,
+     "end": 11.803
+    },
+    {
+     "text": "pause",
+     "start": 11.803,
+     "end": 12.087
+    },
+    {
+     "text": "on",
+     "start": 12.087,
+     "end": 12.371
+    },
+    {
+     "text": "his",
+     "start": 12.371,
+     "end": 12.656
+    },
+    {
+     "text": "face.",
+     "start": 12.656,
+     "end": 12.94
+    }
+   ],
+   "captions": [
+    {
+     "text": "{Rule two:} never pause on his face.",
+     "start": 10.95,
+     "end": 13.44,
+     "word_idx": 0
+    }
+   ],
+   "end": 13.44,
+   "src_start": 10.95,
+   "src_end": 13.44
+  },
+  {
+   "id": 5,
+   "text": "But every time you cut him, he stands a little closer.",
+   "start": 13.69,
+   "words": [
+    {
+     "text": "But",
+     "start": 13.69,
+     "end": 13.977
+    },
+    {
+     "text": "every",
+     "start": 13.977,
+     "end": 14.263
+    },
+    {
+     "text": "time",
+     "start": 14.263,
+     "end": 14.55
+    },
+    {
+     "text": "you",
+     "start": 14.55,
+     "end": 14.837
+    },
+    {
+     "text": "cut",
+     "start": 14.837,
+     "end": 15.123
+    },
+    {
+     "text": "him,",
+     "start": 15.123,
+     "end": 15.41
+    },
+    {
+     "text": "he",
+     "start": 16.03,
+     "end": 16.32
+    },
+    {
+     "text": "stands",
+     "start": 16.32,
+     "end": 16.61
+    },
+    {
+     "text": "a",
+     "start": 16.61,
+     "end": 16.9
+    },
+    {
+     "text": "little",
+     "start": 16.9,
+     "end": 17.19
+    },
+    {
+     "text": "closer.",
+     "start": 17.19,
+     "end": 17.48
+    }
+   ],
+   "captions": [
+    {
+     "text": "But every time you cut him,",
+     "start": 13.69,
+     "end": 15.91,
+     "word_idx": 0
+    },
+    {
+     "text": "he stands {a little closer.}",
+     "start": 16.03,
+     "end": 17.98,
+     "word_idx": 6
+    }
+   ],
+   "end": 17.98,
+   "src_start": 13.69,
+   "src_end": 17.98
+  },
+  {
+   "id": 6,
+   "text": "Tonight's tape: your cousin's wedding.",
+   "start": 18.23,
+   "words": [
+    {
+     "text": "Tonight's",
+     "start": 18.23,
+     "end": 18.755
+    },
+    {
+     "text": "tape:",
+     "start": 18.755,
+     "end": 19.28
+    },
+    {
+     "text": "your",
+     "start": 19.9,
+     "end": 20.25
+    },
+    {
+     "text": "cousin's",
+     "start": 20.25,
+     "end": 20.6
+    },
+    {
+     "text": "wedding.",
+     "start": 20.6,
+     "end": 20.95
+    }
+   ],
+   "captions": [
+    {
+     "text": "Tonight's tape:",
+     "start": 18.23,
+     "end": 19.78,
+     "word_idx": 0
+    },
+    {
+     "text": "[your cousin's wedding.]",
+     "start": 19.9,
+     "end": 21.45,
+     "word_idx": 2
+    }
+   ],
+   "end": 21.45,
+   "src_start": 18.23,
+   "src_end": 21.45
+  },
+  {
+   "id": 7,
+   "text": "Your aunty points: \"Pause it! Who is that?\"",
+   "start": 21.7,
+   "words": [
+    {
+     "text": "Your",
+     "start": 21.7,
+     "end": 22.05
+    },
+    {
+     "text": "aunty",
+     "start": 22.05,
+     "end": 22.4
+    },
+    {
+     "text": "points:",
+     "start": 22.4,
+     "end": 22.75
+    },
+    {
+     "text": "\"Pause",
+     "start": 23.37,
+     "end": 23.66
+    },
+    {
+     "text": "it!",
+     "start": 23.66,
+     "end": 23.95
+    },
+    {
+     "text": "Who",
+     "start": 23.95,
+     "end": 24.24
+    },
+    {
+     "text": "is",
+     "start": 24.24,
+     "end": 24.53
+    },
+    {
+     "text": "that?\"",
+     "start": 24.53,
+     "end": 24.82
+    }
+   ],
+   "captions": [
+    {
+     "text": "Your aunty points:",
+     "start": 21.7,
+     "end": 23.25,
+     "word_idx": 0
+    },
+    {
+     "text": "\"Pause it! [Who is that?]\"",
+     "start": 23.37,
+     "end": 25.32,
+     "word_idx": 3
+    }
+   ],
+   "end": 25.32,
+   "src_start": 21.7,
+   "src_end": 25.32
+  },
+  {
+   "id": 8,
+   "text": "Every family does it. You pause on his face.",
+   "start": 25.57,
+   "words": [
+    {
+     "text": "Every",
+     "start": 25.57,
+     "end": 25.865
+    },
+    {
+     "text": "family",
+     "start": 25.865,
+     "end": 26.16
+    },
+    {
+     "text": "does",
+     "start": 26.16,
+     "end": 26.455
+    },
+    {
+     "text": "it.",
+     "start": 26.455,
+     "end": 26.75
+    },
+    {
+     "text": "You",
+     "start": 27.37,
+     "end": 27.66
+    },
+    {
+     "text": "pause",
+     "start": 27.66,
+     "end": 27.95
+    },
+    {
+     "text": "on",
+     "start": 27.95,
+     "end": 28.24
+    },
+    {
+     "text": "his",
+     "start": 28.24,
+     "end": 28.53
+    },
+    {
+     "text": "face.",
+     "start": 28.53,
+     "end": 28.82
+    }
+   ],
+   "captions": [
+    {
+     "text": "Every family does it.",
+     "start": 25.57,
+     "end": 27.25,
+     "word_idx": 0
+    },
+    {
+     "text": "You pause on his face.",
+     "start": 27.37,
+     "end": 29.32,
+     "word_idx": 4
+    }
+   ],
+   "end": 29.32,
+   "src_start": 25.57,
+   "src_end": 29.32
+  },
+  {
+   "id": 9,
+   "text": "Everyone freezes. He turns to the camera.",
+   "start": 29.67,
+   "words": [
+    {
+     "text": "Everyone",
+     "start": 29.67,
+     "end": 30.195
+    },
+    {
+     "text": "freezes.",
+     "start": 30.195,
+     "end": 30.72
+    },
+    {
+     "text": "He",
+     "start": 31.34,
+     "end": 31.63
+    },
+    {
+     "text": "turns",
+     "start": 31.63,
+     "end": 31.92
+    },
+    {
+     "text": "to",
+     "start": 31.92,
+     "end": 32.21
+    },
+    {
+     "text": "the",
+     "start": 32.21,
+     "end": 32.5
+    },
+    {
+     "text": "camera.",
+     "start": 32.5,
+     "end": 32.79
+    }
+   ],
+   "captions": [
+    {
+     "text": "Everyone freezes.",
+     "start": 29.67,
+     "end": 31.22,
+     "word_idx": 0
+    },
+    {
+     "text": "{He turns to the camera.}",
+     "start": 31.34,
+     "end": 33.29,
+     "word_idx": 2
+    }
+   ],
+   "end": 33.29,
+   "src_start": 29.67,
+   "src_end": 33.29
+  },
+  {
+   "id": 10,
+   "text": "The power goes out.",
+   "start": 33.74,
+   "words": [
+    {
+     "text": "The",
+     "start": 33.74,
+     "end": 34.035
+    },
+    {
+     "text": "power",
+     "start": 34.035,
+     "end": 34.33
+    },
+    {
+     "text": "goes",
+     "start": 34.33,
+     "end": 34.625
+    },
+    {
+     "text": "out.",
+     "start": 34.625,
+     "end": 34.92
+    }
+   ],
+   "captions": [
+    {
+     "text": "The power goes out.",
+     "start": 33.74,
+     "end": 35.42,
+     "word_idx": 0
+    }
+   ],
+   "end": 35.42,
+   "src_start": 33.74,
+   "src_end": 35.42
+  },
+  {
+   "id": 11,
+   "text": "The screen stays on. He walks toward the lens.",
+   "start": 35.72,
+   "words": [
+    {
+     "text": "The",
+     "start": 35.72,
+     "end": 36.015
+    },
+    {
+     "text": "screen",
+     "start": 36.015,
+     "end": 36.31
+    },
+    {
+     "text": "stays",
+     "start": 36.31,
+     "end": 36.605
+    },
+    {
+     "text": "on.",
+     "start": 36.605,
+     "end": 36.9
+    },
+    {
+     "text": "He",
+     "start": 37.52,
+     "end": 37.81
+    },
+    {
+     "text": "walks",
+     "start": 37.81,
+     "end": 38.1
+    },
+    {
+     "text": "toward",
+     "start": 38.1,
+     "end": 38.39
+    },
+    {
+     "text": "the",
+     "start": 38.39,
+     "end": 38.68
+    },
+    {
+     "text": "lens.",
+     "start": 38.68,
+     "end": 38.97
+    }
+   ],
+   "captions": [
+    {
+     "text": "The screen stays on.",
+     "start": 35.72,
+     "end": 37.4,
+     "word_idx": 0
+    },
+    {
+     "text": "He walks {toward the lens.}",
+     "start": 37.52,
+     "end": 39.47,
+     "word_idx": 4
+    }
+   ],
+   "end": 39.47,
+   "src_start": 35.72,
+   "src_end": 39.47
+  },
+  {
+   "id": 12,
+   "text": "His hand covers the lens.",
+   "start": 39.72,
+   "words": [
+    {
+     "text": "His",
+     "start": 39.72,
+     "end": 40.01
+    },
+    {
+     "text": "hand",
+     "start": 40.01,
+     "end": 40.3
+    },
+    {
+     "text": "covers",
+     "start": 40.3,
+     "end": 40.59
+    },
+    {
+     "text": "the",
+     "start": 40.59,
+     "end": 40.88
+    },
+    {
+     "text": "lens.",
+     "start": 40.88,
+     "end": 41.17
+    }
+   ],
+   "captions": [
+    {
+     "text": "His hand {covers the lens.}",
+     "start": 39.72,
+     "end": 41.67,
+     "word_idx": 0
+    }
+   ],
+   "end": 41.67,
+   "src_start": 39.72,
+   "src_end": 41.67
+  },
+  {
+   "id": 13,
+   "text": "The power comes back.",
+   "start": 42.12,
+   "words": [
+    {
+     "text": "The",
+     "start": 42.12,
+     "end": 42.415
+    },
+    {
+     "text": "power",
+     "start": 42.415,
+     "end": 42.71
+    },
+    {
+     "text": "comes",
+     "start": 42.71,
+     "end": 43.005
+    },
+    {
+     "text": "back.",
+     "start": 43.005,
+     "end": 43.3
+    }
+   ],
+   "captions": [
+    {
+     "text": "The power comes back.",
+     "start": 42.12,
+     "end": 43.8,
+     "word_idx": 0
+    }
+   ],
+   "end": 43.8,
+   "src_start": 42.12,
+   "src_end": 43.8
+  },
+  {
+   "id": 14,
+   "text": "On the tape, you're behind the couple.",
+   "start": 44.05,
+   "words": [
+    {
+     "text": "On",
+     "start": 44.05,
+     "end": 44.4
+    },
+    {
+     "text": "the",
+     "start": 44.4,
+     "end": 44.75
+    },
+    {
+     "text": "tape,",
+     "start": 44.75,
+     "end": 45.1
+    },
+    {
+     "text": "you're",
+     "start": 45.72,
+     "end": 46.015
+    },
+    {
+     "text": "behind",
+     "start": 46.015,
+     "end": 46.31
+    },
+    {
+     "text": "the",
+     "start": 46.31,
+     "end": 46.605
+    },
+    {
+     "text": "couple.",
+     "start": 46.605,
+     "end": 46.9
+    }
+   ],
+   "captions": [
+    {
+     "text": "On the tape,",
+     "start": 44.05,
+     "end": 45.6,
+     "word_idx": 0
+    },
+    {
+     "text": "[you're behind the couple.]",
+     "start": 45.72,
+     "end": 47.4,
+     "word_idx": 3
+    }
+   ],
+   "end": 47.4,
+   "src_start": 44.05,
+   "src_end": 47.4
+  },
+  {
+   "id": 15,
+   "text": "You're in the next one.",
+   "start": 47.85,
+   "words": [
+    {
+     "text": "You're",
+     "start": 47.85,
+     "end": 48.14
+    },
+    {
+     "text": "in",
+     "start": 48.14,
+     "end": 48.43
+    },
+    {
+     "text": "the",
+     "start": 48.43,
+     "end": 48.72
+    },
+    {
+     "text": "next",
+     "start": 48.72,
+     "end": 49.01
+    },
+    {
+     "text": "one.",
+     "start": 49.01,
+     "end": 49.3
+    }
+   ],
+   "captions": [
+    {
+     "text": "{You're in the next one.}",
+     "start": 47.85,
+     "end": 49.8,
+     "word_idx": 0
+    }
+   ],
+   "end": 49.8,
+   "src_start": 47.85,
+   "src_end": 49.8
+  },
+  {
+   "id": 16,
+   "text": "He edits the tapes in your chair.",
+   "start": 50.1,
+   "words": [
+    {
+     "text": "He",
+     "start": 50.1,
+     "end": 50.395
+    },
+    {
+     "text": "edits",
+     "start": 50.395,
+     "end": 50.69
+    },
+    {
+     "text": "the",
+     "start": 50.69,
+     "end": 50.985
+    },
+    {
+     "text": "tapes",
+     "start": 50.985,
+     "end": 51.28
+    },
+    {
+     "text": "in",
+     "start": 51.9,
+     "end": 52.25
+    },
+    {
+     "text": "your",
+     "start": 52.25,
+     "end": 52.6
+    },
+    {
+     "text": "chair.",
+     "start": 52.6,
+     "end": 52.95
+    }
+   ],
+   "captions": [
+    {
+     "text": "He edits the tapes",
+     "start": 50.1,
+     "end": 51.78,
+     "word_idx": 0
+    },
+    {
+     "text": "[in your chair.]",
+     "start": 51.9,
+     "end": 53.45,
+     "word_idx": 4
+    }
+   ],
+   "end": 53.45,
+   "src_start": 50.1,
+   "src_end": 53.45
+  },
+  {
+   "id": 17,
+   "text": "Which rule would you break?",
+   "start": 53.75,
+   "words": [
+    {
+     "text": "Which",
+     "start": 53.75,
+     "end": 54.29
+    },
+    {
+     "text": "rule",
+     "start": 54.29,
+     "end": 54.83
+    },
+    {
+     "text": "would",
+     "start": 54.83,
+     "end": 55.37
+    },
+    {
+     "text": "you",
+     "start": 55.37,
+     "end": 55.91
+    },
+    {
+     "text": "break?",
+     "start": 55.91,
+     "end": 56.45
+    }
+   ],
+   "captions": [
+    {
+     "text": "Which rule would you break?",
+     "start": 53.75,
+     "end": 56.95,
+     "word_idx": 0
+    }
+   ],
+   "end": 56.95,
+   "src_start": 53.75,
+   "src_end": 56.95
+  }
+ ],
+ "novoice": true
+}

@@ -8,6 +8,27 @@ max(1.55, 0.6 + 0.27 * words) seconds (reading time for a sentence you only see,
 import json, re, sys, pathlib
 
 NV = {
+    24: [  # NIGHT SHIFT S3 Ep 8 (SEASON FINALE) — the wedding video (no-voice: the shell still has no network for a paid take).
+        # Keeps the 12-09 setup-leak fix: no stand-alone role line, no note card; the tapes switch on every date word (4-8 s) and
+        # the rules ride on action at the edit desk, while he turns / moves on the screen every ~2 s.
+        (0.1, "Thirty years of [wedding videos.]|The same man {behind every couple.}"),
+        (0.15, "1996. 2004. 2019.|He {never gets older.}"),
+        (0.15, "[Rule one:] cut him out of every tape."),
+        (0.15, "{Rule two:} never pause on his face."),
+        (0.25, "But every time you cut him,|he stands {a little closer.}"),
+        (0.25, "Tonight's tape:|[your cousin's wedding.]"),
+        (0.25, "Your aunty points:|\"Pause it! [Who is that?]\""),
+        (0.25, "Every family does it.|You pause on his face."),
+        (0.35, "Everyone freezes.|{He turns to the camera.}"),
+        (0.45, "The power goes out."),
+        (0.3, "The screen stays on.|He walks {toward the lens.}"),
+        (0.25, "His hand {covers the lens.}"),
+        (0.45, "The power comes back."),
+        (0.25, "On the tape,|[you're behind the couple.]"),
+        (0.45, "{You're in the next one.}"),
+        (0.3, "He edits the tapes|[in your chair.]"),
+        (0.3, "Which rule would you break?"),
+    ],
     23: [  # NIGHT SHIFT S3 Ep 7 — the tent house at dawn (no-voice: the shell has no network to fetch a paid take).
         # ANALYTICS 12-09: no stand-alone "You are the ..." line, no note card; the rules ride on action shots (lines 3-4)
         # and his neck grows on every snore from 0.2 s on, so something new happens every ~2 s through 4-12 s.
