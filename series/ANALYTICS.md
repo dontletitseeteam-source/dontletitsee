@@ -39,6 +39,38 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-10 (IST 01:20 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-2-p4 (baraat, NO-VOICE) | Instagram | 202 | **11,482** | 7,939 | 141 | 2 | 38 / 16 | 30.8 s | 22.1% |
+| night-shift-2-p5 (sleeper coach, NO-VOICE) | Instagram | 178 | 1,303 | 1,049 | 18 | 0 | 3 / 0 | 15.5 s | 35.4% |
+| night-shift-2-p6 (exam hall, NO-VOICE) | Instagram | 154 | 1,290 | 1,008 | 24 | 0 | 0 / 2 | 20.8 s | 27.8% |
+| night-shift-2-p7 (giant wheel, NO-VOICE) | Instagram | 130 | 1,375 | 1,086 | 18 | 0 | 1 / 1 | 21.3 s | 32.9% |
+| night-shift-2-p8 (wedding family photo, NO-VOICE) | Instagram | 106 | 1,441 | 1,043 | 27 | 0 | 1 / 3 | 27.5 s | 26.5% |
+| night-shift-3-p1 (mehndi, NO-VOICE) | Instagram | 82 | 1,303 | 985 | 8 | 0 | 2 / 0 | 24.0 s | 33.5% |
+| night-shift-3-p2 (haldi, NO-VOICE) | Instagram | — | not posted (entry still `queued` since the 12-07 poster failure) | | | | | | |
+| night-shift-3-p3 (sangeet, **VOICED**) | Instagram | 34 | 1,261 | 1,036 | 20 | 0 | 1 / 2 | 27.9 s (48.4%) | 26.7% |
+| night-shift-3-p4 (buffet, **VOICED**) | Instagram | 10 | **1,893** | **1,493** | 16 | **1** | **5** / 0 | 26.5 s (47.4%) | 28.0% |
+| all S2/S3 | YouTube Data API, both channels | — | n/a (403 quotaExceeded on both accounts at 01:15 IST) | | | | | | |
+| S2 Ep 6 exam hall / S2 Ep 8 family photo / S2 Ep 7 wheel | @lexter2025 Analytics 11-25..12-09 | | 1,004 / 517 / 59 | | 5 / 2 / 0 | | 1 / 0 / 0 shares | 26 s (43.8%) / 25 s (42.1%) / 29 s | stay 57% / 42% / 37% |
+| S3 Ep 1-4 | @dontletitsee + @lexter2025 Analytics 11-25..12-09 | | 0-1 each (main-channel top is still S1 Ep 6: 195) | | | | | | |
+
+No new second-by-second curves: every main-channel video 3-10 days old has <= 5 views (rows would be empty), and the @lexter2025 v5
+curves (exam hall, family photo) were logged on 12-09.
+
+Lessons:
+- **The buffet (voiced) broke the ~1,000 reach plateau inside 10 h**: 1,893 plays / 1,493 reach / 5 saves / 1 comment, the first reel since the
+  baraat to pass 1,000 reach at any age. Same recipe as the plateau reels (wedding place, ONE whole too-tall body, "taller than the tent"); what
+  is new is voice + the most food-centred ritual (every viewer has stood in that line). One post: watch whether it keeps climbing on 12-11.
+- **Voiced vs no-voice, now 2 voiced points:** voiced Ep 3/4 skip 26.7% / 28.0%, avg watch 48.4% / 47.4% of length; no-voice S2 Ep 5-8 + S3 Ep 1
+  skip 26.5-35.4% (median 32.9%), avg watch 26-46% of length (median 36%). Voice holds about 10 points more of the video. Voice is blocked only
+  because this account's shell has no network (a take can't be downloaded); 4,706 credits (~5 voiced episodes) are waiting, reset 2027-01-06.
+- Shares are still 0-3 on every reel but the baraat; the SENDS caption line starts posting 12-11 (Ep 6): nothing to judge yet.
+- The setup-leak fix (no role line, no note card) starts posting 12-12 (Ep 7): nothing to judge yet. Ep 8 keeps both changes (no new test).
+- YouTube: Data API quota exceeded again (4th time in 7 days); Analytics still works. Main channel ~0 per upload; @lexter2025 lives only on
+  the two "too tall" titles. No YouTube change (distribution, not content).
+- Next improvements unchanged (each test needs its posts live first).
+
 ## 2026-12-09 (IST 01:20 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
