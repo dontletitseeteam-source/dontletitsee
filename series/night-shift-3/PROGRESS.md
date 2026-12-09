@@ -1,5 +1,13 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
+**2026-12-09 ~11:15 IST (continuation task, second run of the day): NO BUILD. Queue full to 12-12 (Ep 4-7 queued; Ep 8 is for 12-13 =
+today+4, outside the build window). Today's analytics review (01:20) and the Monday research scan (12-08) are already done.
+`account_get_usage`: starter, 26,129/30,835 used (4,706 left, unchanged), reset 2027-01-06 00:49 IST. The shell still has no network
+(elevenlabsusercontent.com and jsDelivr both `000`), so the optional voiced rebuild of Ep 6 from take `RXk3CYJnqFk1akpHvrvZ` was NOT done;
+the no-voice Ep 6 stays queued for 12-11. No pre-11-22 episode is queued, so no RESEARCH.md rebuild applies. Still open: the haldi reel
+(night-shift-3-p2, 12-07) is `queued` on Instagram (poster failure, logged in ANALYTICS 12-09); posting is the Instagram task's job.
+Next: Ep 8 FINALE "The wedding video" for 2026-12-13 (engine part 24) in the 12-10 runs; network test first; no network -> no-voice.**
+
 **DONE 2026-12-09 ~01:45 IST (continuation task, first run after the original creator task ended): S3 Ep 7 "The tent house at dawn" QUEUED
 for 2026-12-12 — NO-VOICE, 0 credits.** The shell still has no network (elevenlabsusercontent.com and jsDelivr refused, PLAYBOOK 4.3), so no
 voice was bought. `account_get_usage`: starter, 26,129/30,835 used (4,706 left, unchanged), reset 2027-01-06 00:49 IST.
