@@ -2240,8 +2240,140 @@ def part23():
     return m1 + m0, rb
 
 
-music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13, 14: part14, 15: part15, 16: part16, 17: part17, 18: part18, 19: part19, 20: part20, 21: part21, 22: part22, 23: part23}[PART]()
-if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23): sfx *= db(-1.2)
+def part24():
+    """NIGHT SHIFT S3 Ep 8 (SEASON FINALE) — the wedding video (NO VOICE). The score is the TAPE: a wedding band as a camcorder
+    recorded it (a shehnai-like lead on a Kafi-ish phrase, original notes, over a 92 bpm dhol), squeezed into VHS sound: band-passed,
+    wobbling with wow and flutter, under tape hiss. Every tape switch = a burst of static and the VCR head clunk. In the studio the band
+    comes from the CRT (thinner, quieter) under the tube light's hum; CUT and PAUSE are hard plastic clicks. FF = the band squealing at
+    triple speed. PAUSE = the band stops dead: only the paused tape's buzz and the tube hum, a heartbeat; his neck creaks as his head turns.
+    Power out = tube flicker clicks, the room hum dies, the CRT keeps whining; every step he takes = a frame-advance click and a thud.
+    Power back = the same band, slower and a semitone flat (wrong), with you on the tape."""
+    tt = np.arange(N) / SR
+    rng = np.random.default_rng(24)
+    def lowpass(x, fc):
+        X = np.fft.rfft(x); fq = np.fft.rfftfreq(len(x), 1 / SR); X *= 1 / (1 + (fq / fc) ** 4); return np.fft.irfft(X, len(x)).astype(np.float32)
+    def band(x, lo, hi):
+        X = np.fft.rfft(x, axis=0); fq = np.fft.rfftfreq(len(x), 1 / SR); X[(fq < lo) | (fq > hi)] = 0; return np.fft.irfft(X, len(x), axis=0).astype(np.float32)
+    pW, bW, oW, cW = K["pressW"], K["backW"], K["outW"], K["coverW"]
+    wrong = tt >= bW
+    wow = 1 + 0.005 * np.sin(2 * np.pi * 0.55 * tt) + 0.0015 * np.sin(2 * np.pi * 7.1 * tt)
+    beat = np.where(wrong, 0.78, 0.652)                     # 92 bpm, slower after the power comes back
+    pos = np.cumsum(1.0 / (beat * SR))
+    base = 311.13 * np.where(wrong, 2 ** (-1 / 12), 1.0) * wow
+    scale = [0, 2, 3, 5, 7, 9, 10, 12, 14, 15]              # Kafi-ish
+    ph = [4, 4, 5, 6, 7, 6, 5, 4, 3, 4, 2, 1, 0, 1, 2, 4, 5, 4, 3, 2, 3, 1, 0, 0, 7, 8, 7, 6, 5, 4, 2, 1]
+    step = (pos * 2).astype(int) % len(ph)
+    glide = 1 + 0.013 * np.sin(2 * np.pi * 5.4 * tt) * np.minimum(1, (pos * 2 % 1) / 0.3)
+    fr = base * 2 ** (np.array(scale)[np.array(ph)[step]] / 12) * glide
+    p1 = np.cumsum(fr / SR)
+    lead = (np.sin(2 * np.pi * p1) + 0.6 * np.sin(4 * np.pi * p1) + 0.4 * np.sin(6 * np.pi * p1) + 0.25 * np.sin(8 * np.pi * p1)).astype(np.float32)
+    lead *= (0.55 + 0.45 * np.minimum(1, (pos * 2 % 1) / 0.12)).astype(np.float32)
+    lead /= np.abs(lead).max() + 1e-9
+    dr = base * 0.5
+    drone = lowpass((2 * (np.cumsum(dr / SR) % 1) - 1).astype(np.float32) + 0.6 * (2 * (np.cumsum(dr * 1.5 / SR) % 1) - 1).astype(np.float32), 900)
+    drone /= np.abs(drone).max() + 1e-9
+    st = lambda x, w=0.96: np.stack([x, x * w], 1)
+    def thump(f0=100, dur=0.3, dec=12):
+        n = int(dur * SR); x = np.arange(n) / SR; f = f0 * (1 + 0.6 * np.exp(-x * 35))
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * dec); y[:200] += rng.standard_normal(200) * 0.4
+        return np.stack([y, y], 1).astype(np.float32)
+    dh, ta = thump(), thump(260, 0.1, 20)
+    groove = np.zeros((N, 2), np.float32)
+    t0 = 0.0
+    while t0 < DUR:
+        b = 0.78 if t0 > bW else 0.652
+        place(dh, t0, -2, buf=groove); place(ta, t0 + b * 0.5, -7, buf=groove); place(ta, t0 + b * 0.75, -9, buf=groove); place(dh, t0 + b, -4, buf=groove); place(ta, t0 + b * 1.5, -8, buf=groove)
+        t0 += 2 * b
+    hissn = rng.standard_normal((N, 2)).astype(np.float32)
+    tapeband = band(st(lead) + st(drone, 1.0) * db(-7) + groove * db(-1), 320, 3600)
+    tapeband /= np.abs(tapeband).max() + 1e-9
+    tapeband = tapeband + band(hissn, 4000, 12000) * 0.05
+    off = -80
+    room = -7                                                  # heard from the CRT in the studio
+    tons = K["tonight"] + 1.45
+    g_tape = automation([(0, -14), (K["r1"] - 0.02, -14), (K["r1"], -14 + room), (K["r2"] - 0.02, -14 + room), (K["r2"], off), (K["every"] - 0.02, off), (K["every"], -14 + room),
+                         (K["back1"] - 0.02, -14 + room), (K["back1"], -14), (K["tonight"] - 0.02, -15), (K["tonight"], off), (tons - 0.02, off), (tons, -15 + room), (K["cousin"] - 0.02, -15 + room),
+                         (K["cousin"], -15), (K["aunty"] - 0.02, -15), (K["aunty"], -15 + room), (pW - 0.01, -16 + room), (pW, off), (bW - 0.02, off), (bW + 0.4, -17 + room),
+                         (K["behind"] - 0.02, -17 + room), (K["behind"], -16), (K["edits"] - 0.02, -16), (K["edits"], -17 + room), (K["ask"] - 0.02, -17 + room), (K["ask"], -18), (DUR, -20)])
+    m0 = tapeband * g_tape
+    # FF: the same band at triple speed, squealing, plus the transport whirr
+    ffl = np.sin(2 * np.pi * np.cumsum(fr * 3.1 / SR)).astype(np.float32) + 0.5 * np.sin(4 * np.pi * np.cumsum(fr * 3.1 / SR)).astype(np.float32)
+    ffm = band(st(ffl), 600, 5000) * automation([(0, off), (K["r2"] - 0.01, off), (K["r2"] + 0.08, -22), (K["every"] - 0.08, -22), (K["every"], off), (DUR, off)])
+    whirr = load("motor.mp3", "asetrate=48000*1.8,aresample=48000,highpass=f=300")
+    # paused tape: a jittery low buzz (the frozen frame) from PAUSE to the power coming back
+    pz = band(st(rng.standard_normal(N).astype(np.float32)), 90, 1300) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 30 * tt)))[:, None].astype(np.float32)
+    pz = pz / (np.abs(pz).max() + 1e-9) * automation([(0, off), (pW, off), (pW + 0.05, -34), (oW, -34), (oW + 0.4, -30), (cW + 0.3, -28), (cW + 0.5, off), (DUR, off)])
+    # the studio: tube light hum while it is on; CRT whine in the dark
+    studio_on = automation([(0, off), (K["r1"] - 0.02, off), (K["r1"], 0), (K["r2"] - 0.02, 0), (K["r2"], -6), (K["back1"] - 0.02, -6), (K["back1"], off), (K["tonight"] - 0.02, off),
+                            (K["tonight"], 0), (K["cousin"] - 0.02, 0), (K["cousin"], off), (K["aunty"] - 0.02, off), (K["aunty"], 0), (K["freeze"] - 0.02, 0), (K["freeze"], off),
+                            (K["out"] - 0.02, off), (K["out"], 0), (oW, 0), (oW + 0.5, off), (bW - 0.02, off), (bW, 0), (K["behind"] - 0.02, 0), (K["behind"], off),
+                            (K["edits"] - 0.02, off), (K["edits"], 0), (K["ask"] - 0.02, 0), (K["ask"], off), (DUR, off)])
+    hum = bed("hum.mp3", "lowpass=f=320") * db(-21) * studio_on
+    wh = st(np.sin(2 * np.pi * 7850 * tt).astype(np.float32) * 0.3 + lowpass(rng.standard_normal(N).astype(np.float32), 200) * 0.4)
+    whine = wh * automation([(0, off), (oW + 0.3, off), (oW + 0.8, -36), (cW + 0.3, -32), (cW + 0.6, off), (DUR, off)])
+    rb = hum + whine + pz + ffm
+    mu = load("music.mp3"); xf = int(2 * SR); ramp = np.linspace(0, 1, xf, dtype=np.float32)[:, None]
+    loop = np.concatenate([mu[:-xf], mu[-xf:] * (1 - ramp) + mu[:xf] * ramp, mu[xf:]])
+    while len(loop) < N: loop = np.concatenate([loop, loop])
+    m1 = loop[:N] * automation([(0, -40), (K["closer"], -40), (K["closer"] + 0.5, -26), (K["tonight"], -30), (K["aunty"], -28), (K["fam"], -24), (pW, -18), (K["freeze"], -16),
+                                (K["turnW"], -12), (oW, -12), (K["stays"], -11), (K["walks"], -9), (cW, -8), (cW + 0.6, -30), (bW - 0.1, -40), (bW, -24), (K["behind"], -16),
+                                (K["twist"], -11), (K["edits"], -18), (K["chairW"], -12), (K["ask"], -16), (DUR - 0.5, -22), (DUR, -40)])
+    # ---- sound makers
+    def static(sd, d=0.18):
+        x = band(np.random.default_rng(sd).standard_normal((int(d * SR), 2)).astype(np.float32), 300, 9000)
+        return x / (np.abs(x).max() + 1e-9) * np.exp(-np.linspace(0, 3, len(x)))[:, None].astype(np.float32)
+    head = load("door_slam_wood.mp3", "lowpass=f=700,highpass=f=80")              # the VCR head clunk
+    def key(sd):                                                                   # a hard plastic key: click + body knock
+        a = noise_burst(0.06, 200, 1200, sd + 1, 0.001) * 0.6; b = noise_burst(0.035, 1500, 7000, sd, 0.0005) * 0.9
+        a[: len(b)] += b; return a
+    creak = lambda r: load("stretch.mp3", f"asetrate=48000*{r},aresample=48000")
+    # ---- cues
+    place(boom, 0.05, -14, fo=0.8, maxlen=2.0)
+    place(static(1, 0.14), 0.2, -14); place(load("smile_stinger.mp3", "lowpass=f=2500"), 0.24, -16, fo=0.5, maxlen=1.0)
+    for i, ts in enumerate([K["same"], K["y96"], K["y04"], K["y19"]]): place(static(10 + i, 0.14), ts, -12); place(head, ts, -16, maxlen=0.3)
+    place(creak(0.6), K["same"] + 1.1, -16, fo=0.4, maxlen=0.9)
+    place(load("smile_stinger.mp3"), K["older"] + 0.7, -12, fo=0.5, maxlen=1.2)
+    place(key(20), K["cutW"] - 0.02, -6); place(static(21, 0.2), K["r1scr"] + 0.2, -12)
+    place(key(22), K["r2"] + 0.05, -10)
+    place(whirr, K["r2"], -20, fi=0.1, fo=0.2, maxlen=K["every"] - K["r2"])
+    place(stinger, K["r2W"], -14, fo=0.4, maxlen=0.9)
+    place(key(23), K["cutA"] - 0.02, -6); place(static(24), K["back1"], -10); place(head, K["back1"], -16, maxlen=0.3)
+    place(static(25), K["closer"], -10); place(riser, K["closerW"] - len(riser) / SR, -18, fi=1.0, fo=0.004)
+    place(stinger, K["closerW"] + 0.02, -9, fo=0.4, maxlen=1.0); place(boom, K["closerW"], -10, fo=0.8, maxlen=2.0)
+    place(load("motor.mp3", "lowpass=f=1200"), K["tonight"] + 0.25, -16, fi=0.05, fo=0.2, maxlen=1.2)              # tape loading
+    place(head, K["tonight"] + 1.4, -8, maxlen=0.4); place(key(26), K["tonight"] + 1.42, -10)
+    place(static(27), K["cousin"], -12)
+    for j in range(6): place(load("tick.mp3", "highpass=f=2500"), K["pauseIt"] + 0.05 + j * 0.06, -16 - j)          # her bangles
+    place(heartbeat, K["fam"] + 0.2, -16, fi=0.2, fo=0.3, maxlen=pW - K["fam"] - 0.2)
+    place(key(28), pW - 0.02, -5); place(head, pW + 0.02, -12, maxlen=0.25)
+    place(heartbeat, K["freeze"] + 0.2, -12, fi=0.1, fo=0.3, maxlen=K["turnW"] - K["freeze"])
+    place(creak(0.38), K["turnW"], -6, fo=0.6, maxlen=1.6)
+    place(riser, K["turnW"] + 0.4 - len(riser) / SR, -16, fi=1.0, fo=0.004)
+    place(load("smile_stinger.mp3"), K["turnW"] + 0.38, -5, fo=0.5, maxlen=1.4); place(boom, K["turnW"] + 0.4, -7, fo=0.8, maxlen=2.2)
+    for j in range(5): place(load("buzz.mp3", "highpass=f=400"), oW + j * 0.1, -14 - j * 2, maxlen=0.06)            # tube flicker
+    place(load("lights_off.mp3"), oW + 0.45, -8, maxlen=1.2); place(boom, oW + 0.5, -10, fo=0.8, maxlen=2.0)
+    place(whisper, K["stays"] + 0.5, -18, fi=0.3, fo=0.5, maxlen=1.8)
+    for j, ts in enumerate([K["walkW"], K["walkW"] + 0.42, K["walkW"] + 0.84, K["walkW"] + 1.26, K["walkW"] + 1.68]):
+        place(load("tick.mp3", "lowpass=f=3000"), ts, -10, maxlen=0.1)                                             # frame advance
+        place(load("door_slam_wood.mp3", "lowpass=f=500"), ts + 0.02, -12 + j, maxlen=0.35)                         # his step
+    place(riser, cW + 0.2 - len(riser) / SR, -13, fi=1.0, fo=0.004)
+    place(stinger, cW + 0.2, -5, fo=0.5, maxlen=1.4); place(boom, cW + 0.22, -5, fo=0.8, maxlen=2.6)
+    for j in range(3): place(load("button.mp3"), bW - 0.12 + j * 0.06, -12, maxlen=0.08)                              # tube starter clicks
+    place(boom, bW, -9, fo=0.8, maxlen=1.8); place(load("buzz.mp3", "highpass=f=300"), bW, -18, maxlen=0.4)
+    place(creak(0.9), bW + 0.3, -18, fo=0.5, maxlen=1.2)                                                              # the empty chair turning
+    place(static(30), K["behind"], -12); place(whisper, K["behind"] + 0.4, -18, fi=0.2, fo=0.5, maxlen=1.6)
+    place(riser, K["twist"] - len(riser) / SR, -15, fi=1.0, fo=0.004)
+    place(static(31, 0.22), K["twist"], -8); place(stinger, K["twist"] + 0.12, -5, fo=0.5, maxlen=1.4); place(boom, K["twist"] + 0.15, -6, fo=0.8, maxlen=2.4)
+    place(key(32), K["editW"] - 0.02, -6)
+    place(creak(0.5), K["chairW"] - 0.15, -8, fo=0.5, maxlen=1.2)
+    place(load("smile_stinger.mp3"), K["chairW"] + 0.25, -7, fo=0.5, maxlen=1.2)
+    place(whisper, K["ask"] + 0.4, -16, fi=0.2, fo=0.5, maxlen=2.0)
+    place(static(33, 0.14), K["loop"] - 0.02, -14); place(boom, K["loop"] - 0.05, -13, fo=0.6, maxlen=1.0)
+    return m1 + m0, rb
+
+
+music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13, 14: part14, 15: part15, 16: part16, 17: part17, 18: part18, 19: part19, 20: part20, 21: part21, 22: part22, 23: part23, 24: part24}[PART]()
+if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24): sfx *= db(-1.2)
 music = music * duck_gain
 beds = beds * duck_gain
 sfx = sfx * db(-5 * duck).astype(np.float32)[:, None]  # keep SFX >= 8 dB under the voice
