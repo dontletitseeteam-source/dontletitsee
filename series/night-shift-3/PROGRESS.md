@@ -1,5 +1,58 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
+**SEASON 3 COMPLETE (2026-12-10 ~01:55 IST): all 8 episodes queued (last one 2026-12-13). Post-mortem in `series/RESEARCH.md`. Next series:
+`series/night-shift-4/SERIES.md` (Season 4 "Every Family Has One"), Ep 1 for 2026-12-14 (engine part 25).**
+
+**DONE 2026-12-10 ~01:50 IST (continuation task): S3 Ep 8 FINALE "The wedding video" QUEUED for 2026-12-13 — NO-VOICE, 0 credits.**
+The shell still has no network (elevenlabsusercontent.com and jsDelivr both `000`, PLAYBOOK 4.3), so no voice was bought.
+`account_get_usage`: starter, 26,129/30,835 used (4,706 left, unchanged), reset 2027-01-06 00:49 IST.
+- Story: you edit wedding videos at "Lucky Video Mixing". Thirty years of tapes (1996, 2004, 2011, 2019), each a different family on the
+  stage, and the same man behind every couple, taller than the backdrop, never older (the S2 finale's man, now a callback). Rules: cut him
+  out of every tape / never pause on his face. Every cut, he stands closer (stage front, then the aisle, his long neck stooping his face
+  towards the lens). Tonight's tape is your cousin's wedding; he's nearest the camera with his back to it. Your aunty: "Pause it! Who is
+  that?" "Every family does it. You pause on his face." Everyone on the tape freezes; he turns his head round to the camera, grinning. The
+  studio's power goes out, the CRT stays on, he walks towards the lens frame by frame, his palm covers it. Power back: your chair is empty,
+  spinning; on the tape YOU stand behind the couple; it jumps to a wedding that hasn't happened yet (FEB 14 2027): "You're in the next one."
+  He edits the tapes in your chair (his long grey neck out of your khaki collar, head turning round to grin).
+- Applied from ANALYTICS (12-09 / 12-10): no stand-alone role line and no note card (the setup-leak fix from Ep 7 is kept, not re-tested):
+  the tapes switch on every date word (4.5 / 4.9 / 5.2 s), all three faces turn to the lens at 7.0 s, the rules ride on the CUT key, the
+  CRT and fast-forward; ONE whole wrong body centred in frame 1 with his head snapping to the camera at 0.25 s; YT title "taller than the
+  backdrop" shape; SENDS caption line "Send this to the cousin whose wedding is next."
+- New: `night-shift/engine/sets_video.js` (YEARS: per-tape family palettes + tints + camcorder date stamps; `tape()` = the S2 Ep 8 stage
+  (sets_photo) with the family re-coloured per year; `man()` = the tall man with legs, stoop (`head` on a bending neck), `turn` (back of
+  the head -> face, with whorl, strands, ears), `grin`, `glow`, `you` (your khaki shirt + scared face); `pose(c)` = behind the couple ->
+  stage front -> aisle -> filling the lens; `vhs()` = scanlines, tracking band, PAUSE jitter, FF bands, static, PLAY/PAUSE/FF labels with
+  drawn icons (the mono font has no ▶/❙❙), orange date stamp; the studio: mint wall, tube light, "LUCKY VIDEO MIXING" sign, tape shelf,
+  framed wedding photos (each with a tall figure behind the couple), calendar, desk, two VCRs, beige CRT with a marigold garland, edit
+  controller; `chairBack` (you / empty + spinning / him with his neck out of your collar); `controls` (CUT / pause / play / FF keys, your
+  hand or his long grey finger); `cassette` ("Riya weds Karan 12.12.2026"); `face`; `aunty` (pointing, shouting); `palm`), `part24.js`
+  (31 shots), `nv_timeline.py` NV[24], `mix.py part24` (the band as a camcorder recorded it: Kafi-ish shehnai line over a 92 bpm dhol,
+  band-passed with wow/flutter + hiss; static + VCR head clunk on every tape switch; plastic key clicks; FF squeal + whirr; PAUSE = band
+  stops dead, a jittery pause buzz + tube hum + heartbeat; neck creak + smile stinger on the turn; tube flicker + lights-off; frame-advance
+  click + thud on each of his 5 steps; power back = the band slower and a semitone flat).
+- Output: `outputs/night-shift-3-p8.mp4` (57.75 s, 10.4 MB, -14.8 LUFS, peak -0.7 dBFS) + `.jpg`; jsDelivr @ `dc29d0f` (mp4 206 video/mp4
+  10,438,907 B; jpg 200 image/jpeg 553,063 B, bytes match; the jpg gave one transient 403 "Package size exceeded the configured limit of
+  50 MB" before 200; checked from the Composio workbench).
+- hookcheck: **V 153 154 154 154 148 149 (PASS), S 161 157 156 156 164 142 (avg 156, PASS)**.
+- QA: test sheet of every set piece, then 42 stills, 8 re-checks, then the final MP4 every 2 s. Fixed: ▶/❙❙ rendered as boxes (drawn icons
+  now), the stooped neck reading as a pole/handle (short hump into the top of the head), the back of his head reading as a black hole
+  (whorl, strands, ears, nape), the cassette starting off-frame, the CUT finger between keys, the hook stacking caption + title + date
+  (caption raised to y 1430), the triptych date stamps under the caption, the red twist caption on the red stage (caption band 0.8 on tapes).
+- Clarity test: (a) "You edit wedding videos; in thirty years of tapes the same too-tall man stands behind every couple and never gets
+  older. The rules: cut him out, never pause on his face, but every cut he stands closer. Your aunty asks you to pause your cousin's wedding
+  tape to see who he is; you pause, he turns to the camera, the power goes out, he walks up to the lens and covers it, and when the lights
+  come back your chair is empty and you're the man behind the couple in the tapes, even in next year's wedding, while he edits in your
+  chair." (b) captions + 2 s stills alone retell it: PASS.
+- v5 checks: 1 place = the wedding stage, seen in the wedding videos every family watches (PASS); 2 figure = the relative behind the couple,
+  taller than the backdrop, whole and centred from frame 1 (outline, PASS); 3 trap = the family ritual of watching the wedding video: "Pause
+  it! Who is that?" / "Every family does it. You pause on his face." (PASS); 4 twist "You're in the next one." (5 words, PASS); 5 bright
+  warm opening, head snaps to the camera at 0.25 s with a tracking glitch, italic title "He's in every wedding video." (PASS); 6 two-sentence
+  setup "Thirty years of wedding videos. / The same man behind every couple." (PASS); 7 57.75 s, 2 rules, 119 words on screen (PASS).
+  Dark only 34.6-43.0 s (studio power cut).
+- Choice: **Which rule would you break? A) cut him out  B) pause on his face** ("Just type A or B").
+- YT title: "In every wedding video since 1996, one man was taller than the backdrop | NIGHT SHIFT #shorts" (93 chars).
+- Votes: standalone episodes do not wait on votes; comments: 1 on the buffet (IG), 0 elsewhere (ANALYTICS 12-10).
+
 **2026-12-09 ~11:15 IST (continuation task, second run of the day): NO BUILD. Queue full to 12-12 (Ep 4-7 queued; Ep 8 is for 12-13 =
 today+4, outside the build window). Today's analytics review (01:20) and the Monday research scan (12-08) are already done.
 `account_get_usage`: starter, 26,129/30,835 used (4,706 left, unchanged), reset 2027-01-06 00:49 IST. The shell still has no network

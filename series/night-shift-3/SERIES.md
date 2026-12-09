@@ -43,7 +43,8 @@ the ritual itself. Each episode still stands alone (a stranger understands it wi
    wake him"; 299 stacked, the last one is under him; you pull it; twist "Now you're the last guest."
 8. **Finale: the wedding video** — you edit wedding videos in a small studio. Monster: **the same too-tall guest standing behind
    every couple in thirty years of wedding videos** (calls back S2 Ep 8). Ritual: "add the family to the final cut". Twist:
-   "You're in the next one."
+   "You're in the next one." **Made 2026-12-10 (part 24):** ritual changed to the family watching the tape ("Pause it! Who is that?");
+   rules "cut him out of every tape" / "never pause on his face"; every cut he stands closer; queued for 2026-12-13. SEASON COMPLETE.
 
 ## Credit plan
 - 2026-12-02: tier `payg`, 0 credits available without owner consent; owner said they renew on 2026-12-05. Ep 1 (12-06) is built
