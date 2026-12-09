@@ -348,6 +348,27 @@ problem; owner flagged). Rules for Season 3: wedding-season places and rituals f
 and did not hurt (Ep 4); hookcheck V >= 130 + S >= 100 and no dark beat before 6 s; twist <= 5 words about "you".
 Finale (Ep 8, wedding family photo): hookcheck V 134-145 / S 133-145 (avg 139), 59.2 s, no-voice.
 
+## Post-mortem: NIGHT SHIFT Season 3 "Shaadi Season" (Ep 1-8, 2026-12-06 … 12-13; numbers pulled 2026-12-10 01:15 IST, Ep 5-8 not live yet)
+| Ep | Place / figure wrong in outline | Voice | IG views (age) | Skip | Avg watch (% of length) | Likes / saves / shares | YouTube main / @lexter2025 |
+|---|---|---|---|---|---|---|---|
+| 1 mehndi | aunty's arm across the courtyard (thin, jointed) | no | 1,303 (82 h) | 33.5% | 24.0 s (40%) | 8 / 2 / 0 | 1 / 0 |
+| 2 haldi | cousin's head upside down | no | not posted on IG (12-07 poster usage limit; entry still `queued`) | | | | 4 / 1 |
+| 3 sangeet | dancer's knees bend backwards | **yes** | 1,261 (34 h) | 26.7% | 27.9 s (48%) | 20 / 1 / 2 | 0 / 1 |
+| 4 buffet | last guest taller than the tent | **yes** | **1,893 (10 h)** | 28.0% | 26.5 s (47%) | 16 / **5** / 0, 1 comment | 0-1 / 0-1 |
+| 5 milni (voiced), 6 vidaai, 7 tent house, 8 wedding video (no-voice; setup-leak fix from 7) | | | not live yet | | | | |
+Worked: (1) voice: the two voiced reels hold ~48% of their length vs a ~36% median for the no-voice reels of the same fortnight, with
+26.7-28.0% skip; (2) ONE whole too-tall body centred in frame 1 (buffet) beat the thin jointed arm (mehndi: 33.5% skip, 0.6% likes); (3) the
+most everyday ritual (the food line) is the first reel since the baraat to pass ~1,000 reach (1,493 at 10 h, 5 saves, the first comment).
+Mistakes: (1) reach is still capped at ~1,000 on 6 of 7 reels: almost nobody SENDS them (0-2 shares); (2) operations cost us: the haldi never
+reached Instagram (poster usage limit 12-07) and the shell lost network on 12-08, so a paid take (808 credits) could not be downloaded and Ep 6-8
+went out without voice; (3) every twist is the same role swap ("now you're the X"), and the stretch-the-body monster (arm, neck, neck) repeats:
+returning viewers can predict the ending.
+Rules for Season 4: (1) build the SEND into the format: every episode is about one relative every family has, named in the title, the hook and
+the caption's send line; (2) keep the v5 checks, ONE whole wrong body in frame 1 and the no-role-line / no-note-card setup; (3) vary the wrong
+outline (too many arms, backwards feet, a face on both sides, a shadow too tall, too wide) and vary the twist (not only "now you're him");
+(4) voice whenever the shell can download a take (test `curl` first), otherwise no-voice; (5) keep the "taller/longer than <place object>"
+YouTube title shape.
+
 ## Ideas for the next series (creator decides; all original, none of them a copy)
 Format sketch: **"NIGHT SHIFT"**: each episode is one ordinary night job, the handover note with its rules, the
 rule that breaks, one poster-image entity, a twist. The bible's candidate premises fit as episodes: 24-hour
@@ -357,6 +378,11 @@ the one apartment whose lights stay on in a power cut. A/B options: "which rule 
 next?". Stay clear of the @play.malo premises listed in PLAYBOOK section 1.
 
 ## Research log (newest first; PLAYBOOK section 7)
+### 2026-12-10 (creator run, Season 3 finale queued, Season 4 designed): no new scan
+The 12-08 entry is inside the 6-day window, and the YouTube Data API returned 403 quotaExceeded on both accounts at 01:15 IST (videos.list;
+search costs more), so no competitor scan this run. Season 4 is designed from our own numbers (S3 post-mortem above) and the 12-08 findings
+(sends decide non-follower reach; a relatable scenario that escalates). The one finding turned into the format: the send line names the
+relative the episode is about. Next scan: the first run on/after Monday 2026-12-14, YouTube quota permitting.
 ### 2026-12-08 (creator run, Monday scan; YouTube search quota exceeded, so web + our own analytics only)
 YouTube search (youtube_regin-mont) returned 429 "Search Queries per day" -> the YouTube scan is skipped this run (PLAYBOOK 7.1);
 try again in the Thursday 12-10/11 run. Web (2 pages read):
