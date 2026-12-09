@@ -1137,7 +1137,18 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "T_7Q3MB217k",
+        "url": "https://youtube.com/shorts/T_7Q3MB217k",
+        "updated": "2026-12-09T13:34:07+05:30",
+        "note": "uploaded private; publish at 14:55 IST or later"
+      },
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "1GDUSoaHKlA",
+        "url": "https://youtube.com/shorts/1GDUSoaHKlA",
+        "updated": "2026-12-09T13:34:07+05:30",
+        "note": "uploaded private; publish at 14:55 IST or later"
       }
     },
     {
