@@ -411,5 +411,22 @@ P21 = [  # NIGHT SHIFT S3 Ep 5 — the milni hug (voiced). v4 captions: [x] acce
 ]
 P21_HOLD = 1.6
 
-LINES = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10, 11: P11, 19: P19, 20: P20, 21: P21}
-HOLD = {1: P1_HOLD, 2: P2_HOLD, 3: P3_HOLD, 4: P4_HOLD, 5: P5_HOLD, 6: P6_HOLD, 7: P7_HOLD, 8: P8_HOLD, 9: P9_HOLD, 10: P10_HOLD, 11: P11_HOLD, 19: P19_HOLD, 20: P20_HOLD, 21: P21_HOLD}
+P101 = [  # IN THIS TOWN #1 "Everyone got GTA 6" (P1 x P5; voiced, Tate Dalton deadpan). Meme captions: [x] yellow key, {x} red threat
+    ("In this town, everyone got GTA Six.", 0.10, [(3, "In this town,"), (2, "everyone got"), (2, "[GTA 6.]")]),
+    ("Nobody's been outside in three weeks.", 0.10, [(3, "Nobody's been outside"), (3, "in [three weeks.]")]),
+    ("Except me. The night chowkidar.", 0.15, [(2, "[Except me.]"), (3, "The night [chowkidar.]")]),
+    ("Huss. Huss. Huss.", 0.20, [(1, "Huss."), (1, "Huss."), (1, "Huss.")]),
+    ("I blow my whistle at every door, so they know someone's still out here.", 0.15,
+     [(4, "I blow my [whistle]"), (3, "at every door,"), (3, "so they know"), (4, "someone's still {out here.}")]),
+    ("Nobody looks up.", 0.15, [(3, "Nobody [looks up.]")]),
+    ("Tonight, at the last house, I stopped to breathe.", 0.35, [(1, "Tonight,"), (4, "at the [last house,]"), (4, "I stopped to breathe.")]),
+    ("But the huss, huss, huss didn't stop.", 1.05, [(2, "But the"), (1, "huss,"), (1, "huss,"), (1, "huss..."), (2, "{didn't stop.}")]),
+    ("It was right behind me. In my rhythm.", 0.30, [(3, "It was right"), (2, "{behind me.}"), (3, "In my {rhythm.}")]),
+    ("Then every window in town paused.", 0.60, [(3, "Then every window"), (3, "in town [paused.]")]),
+    ("They weren't playing. They were hiding.", 0.30, [(3, "They weren't playing."), (3, "They were {hiding.}")]),
+    ("And I just stopped running.", 0.55, [(3, "And I just"), (2, "{stopped running.}")]),
+]
+P101_HOLD = 2.4
+
+LINES = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10, 11: P11, 19: P19, 20: P20, 21: P21, 101: P101}
+HOLD = {1: P1_HOLD, 2: P2_HOLD, 3: P3_HOLD, 4: P4_HOLD, 5: P5_HOLD, 6: P6_HOLD, 7: P7_HOLD, 8: P8_HOLD, 9: P9_HOLD, 10: P10_HOLD, 11: P11_HOLD, 19: P19_HOLD, 20: P20_HOLD, 21: P21_HOLD, 101: P101_HOLD}

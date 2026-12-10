@@ -54,7 +54,7 @@ function renderV4(ctx, t) {
   const m = cur.meta || {};
   if (m.captions !== false) {
     for (const Ln of TL.lines) for (const c of Ln.captions) {
-      if (t >= c.start - 0.02 && t < c.end) L4.caption(ctx, c.text, t - c.start + 0.02, { y: (m.capY && m.capY(lt)) || P.capY || 1530 });
+      if (t >= c.start - 0.02 && t < c.end) (P.caption || L4.caption)(ctx, c.text, t - c.start + 0.02, { y: (m.capY && m.capY(lt)) || P.capY || 1530 });
     }
   }
   if (P.overlay) P.overlay(ctx, t, cur, lt);

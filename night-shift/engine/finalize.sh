@@ -6,7 +6,7 @@ set -e
 P=$1; NAME=${2:-REEL}
 R="$(cd "$(dirname "$0")/.." && pwd)"
 ffmpeg -v error -y -i "$R/p$P/out/video_noaudio.mp4" -i "$R/p$P/out/mix.wav" \
-  -vf "noise=c0s=3:c0f=t+u,format=yuv420p" \
+  -vf "${VF_EXTRA:-}noise=c0s=3:c0f=t+u,format=yuv420p" \
   -c:v libx264 -preset slow -b:v 1300k -maxrate 1800k -bufsize 3600k -profile:v high \
   -c:a aac -b:a 160k -ar 48000 -movflags +faststart -shortest "$R/${NAME}_part$P.mp4"
 ls -la "$R/${NAME}_part$P.mp4"

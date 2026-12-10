@@ -59,7 +59,7 @@ class Renderer {
     this.amb = [0.42, 0.45, 0.62]; this.sun = norm([-0.45, 0.8, -0.35]); this.sunCol = [0.55, 0.58, 0.75];
     this.fogCol = [0.45, 0.42, 0.85]; this.fog0 = 40; this.fog1 = 140; this.outline = 0.5; this.lineW = 3;
     this.shadowDir = norm([0.5, -1, 0.3]); this.shadowA = 0.32; this.shadowCol = '#1a1440';
-    this.sh = createCanvas(W, H); this.shx = this.sh.getContext('2d');
+    this.sh = createCanvas(W, H); this.shx = this.sh.getContext('2d'); this.lights = []; this.lightK = 1.0;
   }
   setCam(c) {
     this.c = c; this.f = (H / 2) / Math.tan((c.fov || 55) * Math.PI / 360);
@@ -90,15 +90,15 @@ class Renderer {
     }
     return out.map(v => this.proj(v));
   }
-  shade(base, n, p, emit = 0) {
+  shade(base, n, p, emit = 0, nol = false) {
     let c = [base[0] * this.amb[0], base[1] * this.amb[1], base[2] * this.amb[2]];
     const l = Math.max(0, dot(n, this.sun));
     c = [c[0] + base[0] * this.sunCol[0] * l, c[1] + base[1] * this.sunCol[1] * l, c[2] + base[2] * this.sunCol[2] * l];
-    for (const L of this.lights) {
+    if (!nol) for (const L of this.lights) {
       const d = [L.pos[0] - p[0], L.pos[1] - p[1], L.pos[2] - p[2]]; const dd = Math.hypot(d[0], d[1], d[2]);
       if (dd > L.rad * 3) continue;
       const k = Math.max(0, dot(n, [d[0] / dd, d[1] / dd, d[2] / dd])) * L.int / (1 + (dd * dd) / (L.rad * L.rad));
-      c[0] += base[0] * L.col[0] * k * 1.6 + L.col[0] * k * 0.12; c[1] += base[1] * L.col[1] * k * 1.6 + L.col[1] * k * 0.12; c[2] += base[2] * L.col[2] * k * 1.6 + L.col[2] * k * 0.12;
+      c[0] += base[0] * L.col[0] * k * this.lightK + L.col[0] * k * 0.05; c[1] += base[1] * L.col[1] * k * this.lightK + L.col[1] * k * 0.05; c[2] += base[2] * L.col[2] * k * this.lightK + L.col[2] * k * 0.05;
     }
     if (emit) c = lerp3(c, base, emit);
     const dist = Math.hypot(p[0] - this.c.x, p[1] - this.c.y, p[2] - this.c.z);
@@ -107,14 +107,14 @@ class Renderer {
   }
   polyPath(ctx, pts) { ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i][0], pts[i][1]); ctx.closePath(); }
   render(ctx, sc, cam) {
-    this.setCam(cam);
+    this.setCam(cam); this.lights = sc.lights;
     const camP = [cam.x, cam.y, cam.z];
     // flats (ground)
     for (const F of sc.flats) {
       const vs = F.pts.map(p => this.view(p)); const pts = this.clipPoly(vs); if (pts.length < 3) continue;
       const cx = F.pts.reduce((a, p) => [a[0] + p[0] / F.pts.length, a[1] + p[1] / F.pts.length, a[2] + p[2] / F.pts.length], [0, 0, 0]);
       const near = F.lit === false ? cx : [Math.min(Math.max(cam.x, Math.min(...F.pts.map(p => p[0]))), Math.max(...F.pts.map(p => p[0]))), cx[1], Math.min(Math.max(cam.z + 6, Math.min(...F.pts.map(p => p[2]))), Math.max(...F.pts.map(p => p[2])))];
-      const col = F.raw ? hexc(F.col) : this.shade(hexc(F.col), [0, 1, 0], near, F.emit || 0);
+      const col = F.raw ? hexc(F.col) : this.shade(hexc(F.col), [0, 1, 0], near, F.emit || 0, true);
       ctx.fillStyle = css(col, F.a ?? 1); this.polyPath(ctx, pts); ctx.fill();
       if (F.draw) F.draw(ctx, this);
     }
@@ -138,16 +138,21 @@ class Renderer {
       const v = this.view(c); if (v[2] < -Math.max(b[3] - b[0], b[4] - b[1], b[5] - b[2]) * 2) continue;
       items.push({ B, d: Math.hypot(c[0] - camP[0], c[1] - camP[1], c[2] - camP[2]) + (B.bias || 0) });
     }
-    items.sort((a, b) => b.d - a.d);
-    for (const { B } of items) this.drawBox(ctx, B, camP);
-    // wires
-    ctx.save(); ctx.lineCap = 'round';
-    for (const L of sc.lines) {
-      ctx.strokeStyle = L.col; ctx.lineWidth = L.w; ctx.beginPath(); let pen = false;
-      for (const p of L.pts) { const s = this.P(p); if (!s) { pen = false; continue; } if (!pen) { ctx.moveTo(s[0], s[1]); pen = true; } else ctx.lineTo(s[0], s[1]); }
-      ctx.stroke();
+    for (const L of sc.lines) for (let i = 0; i + 1 < L.pts.length; i++) {
+      const a = L.pts[i], c = L.pts[i + 1], m = [(a[0] + c[0]) / 2, (a[1] + c[1]) / 2, (a[2] + c[2]) / 2];
+      items.push({ seg: [a, c], L, d: Math.hypot(m[0] - camP[0], m[1] - camP[1], m[2] - camP[2]) - 0.3 });
     }
-    ctx.restore();
+    items.sort((a, b) => b.d - a.d);
+    ctx.lineCap = 'round';
+    for (const it of items) {
+      if (!it.seg) { this.drawBox(ctx, it.B, camP); continue; }
+      const va = this.view(it.seg[0]), vc = this.view(it.seg[1]); if (va[2] < 0.06 && vc[2] < 0.06) continue;
+      const N = 0.06; let A = va, C = vc;
+      if (A[2] < N) { const k = (N - A[2]) / (C[2] - A[2]); A = [A[0] + (C[0] - A[0]) * k, A[1] + (C[1] - A[1]) * k, N]; }
+      if (C[2] < N) { const k = (N - C[2]) / (A[2] - C[2]); C = [C[0] + (A[0] - C[0]) * k, C[1] + (A[1] - C[1]) * k, N]; }
+      const sa = this.proj(A), sc2 = this.proj(C);
+      ctx.strokeStyle = it.L.col; ctx.lineWidth = it.L.w; ctx.beginPath(); ctx.moveTo(sa[0], sa[1]); ctx.lineTo(sc2[0], sc2[1]); ctx.stroke();
+    }
     // glow sprites (additive)
     ctx.save(); ctx.globalCompositeOperation = 'lighter';
     for (const G of sc.sprites) {

@@ -2372,7 +2372,164 @@ def part24():
     return m1 + m0, rb
 
 
-music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13, 14: part14, 15: part15, 16: part16, 17: part17, 18: part18, 19: part19, 20: part20, 21: part21, 22: part22, 23: part23, 24: part24}[PART]()
+def part101():
+    """IN THIS TOWN #1 (P1 x P5) - an ORIGINAL phonk / Jersey-club style beat at 140 bpm built here from synthesized parts (808 kick
+    with a long sub tail, clap, hats, a detuned cowbell riff), with OUR OWN "huss" breaths (cut from this episode's voice take) chopped
+    in as percussion. Intro: the cowbell riff muffled as if from behind the windows + chiptune bleeps (everyone gaming) + two sets of
+    footsteps, his and a much heavier one in the same rhythm. The beat drops on the first HUSS, sinks when he stops, a record scratch
+    freezes it on "didn't stop", it DROPS again on "behind me" with the giant's huss in sync, tape-stops on "paused", and comes back
+    for the loop. No samples from any other creator or song."""
+    rng = np.random.default_rng(101)
+    BPM = 140.0; b = 60 / BPM; s16 = b / 4
+    st = lambda x, w=0.94: np.stack([x, x * w], 1).astype(np.float32)
+    def lowpass(x, fc):
+        X = np.fft.rfft(x, axis=0); fq = np.fft.rfftfreq(len(x), 1 / SR); X *= (1 / (1 + (fq / fc) ** 4))[:, None]; return np.fft.irfft(X, len(x), axis=0).astype(np.float32)
+    def kick(dur=0.62, f0=48, drive=2.2, click=0.35):
+        n = int(dur * SR); x = np.arange(n) / SR; f = f0 * (1 + 4.5 * np.exp(-x * 45))
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * 3.2); y = np.tanh(y * drive) / np.tanh(drive)
+        y[:240] += rng.standard_normal(240) * click * np.linspace(1, 0, 240); return st(y, 1.0)
+    def clap():
+        n = int(0.32 * SR); x = np.arange(n) / SR; nz = noise_burst(0.32, 900, 7000, 7, 0.001)[:, 0]
+        env = np.exp(-x * 22) + 0.6 * np.exp(-np.maximum(0, x - 0.011) * 30) * (x > 0.011) + 0.5 * np.exp(-np.maximum(0, x - 0.023) * 26) * (x > 0.023)
+        return st(nz * env * 0.9, 0.9)
+    def hat(op=False):
+        n = int((0.25 if op else 0.06) * SR); nz = noise_burst(n / SR, 7000, 16000, 11 + op, 0.0005)[:, 0]
+        return st(nz * np.exp(-np.arange(n) / SR * (12 if op else 70)) * 0.5, 0.8)
+    def bell(semi, dur=0.32):
+        f1 = 587.33 * 2 ** (semi / 12); f2 = f1 * 1.4835; n = int(dur * SR); x = np.arange(n) / SR
+        y = (np.sign(np.sin(2 * np.pi * f1 * x)) + np.sign(np.sin(2 * np.pi * f2 * x * 1.003))) * 0.5
+        y = y * (np.exp(-x * 14) * 0.85 + np.exp(-x * 3.5) * 0.15)
+        return st(y.astype(np.float32), 0.97)
+    def sub(semi, dur):
+        n = int(dur * SR); x = np.arange(n) / SR; f = 38.9 * 2 ** (semi / 12)
+        y = np.tanh(1.8 * np.sin(2 * np.pi * f * x)) * np.minimum(1, x / 0.005) * np.exp(-x * 1.4); return st(y, 1.0)
+    vo_src = load(PD / "audio" / "vo_fast.wav", mono=True)
+    def huss_s(i, pitch=1.0, cut=0.42):
+        a = [8.391, 9.28, 10.08][i]; seg = vo_src[int(a * SR): int((a + cut) * SR)].copy()
+        seg *= np.minimum(1, np.arange(len(seg)) / (0.004 * SR)) * np.exp(-np.arange(len(seg)) / SR * 5)
+        x = st(seg, 1.0)
+        if pitch != 1.0:
+            n2 = int(len(seg) / pitch); xi = np.linspace(0, len(seg) - 1, n2); y = np.interp(xi, np.arange(len(seg)), seg).astype(np.float32); x = st(y, 1.0)
+        return x / (np.abs(x).max() + 1e-9)
+    riff = [(0, 0), (3, 0), (6, 3), (8, 0), (10, 5), (11, 3), (14, -2)]           # (16th step, semitone) - our own 1-bar riff
+    riff2 = [(0, 0), (3, 0), (6, 3), (8, 7), (10, 5), (12, 3), (14, 2)]
+    bass = [(0, 0, 6), (6, 0, 2), (8, 3, 3), (11, 3, 3), (14, -2, 2)]
+    kicks = [0, 6, 8, 11, 14]; claps = [4, 12]
+    def beat(t0, t1, grid0, buf_d, buf_m, hard=False, huss=True, muff=False):
+        k = int(np.floor((t0 - grid0) / s16)); bar_i = 0
+        while True:
+            tt = grid0 + k * s16
+            if tt >= t1: break
+            if tt >= t0 - 1e-6:
+                step = k % 16; bar = (k // 16)
+                if not muff:
+                    if step in kicks: place(kick(drive=3.2 if hard else 2.2), tt, -3 if hard else -5, buf=buf_d)
+                    if step in claps: place(clap(), tt, -9, buf=buf_d)
+                    if step % 2 == 0: place(hat(), tt, -19 + (3 if step % 4 == 2 else 0), buf=buf_d)
+                    elif bar % 2 == 1 and step in (13, 15): place(hat(), tt, -22, buf=buf_d)
+                    if step == 2 and bar % 4 == 3: place(hat(True), tt, -20, buf=buf_d)
+                    for (sp, semi, ln) in bass:
+                        if step == sp: place(sub(semi, ln * s16 + 0.05), tt, -6, buf=buf_d)
+                    if huss and step in (7, 15): place(huss_s(bar % 3, 1.0, 0.3), tt - 0.03, -12, buf=buf_d)
+                for (sp, semi) in (riff2 if bar % 4 == 3 else riff):
+                    if step == sp: place(bell(semi), tt, -14 if not muff else -16, buf=buf_m)
+            k += 1
+    drums = np.zeros((N, 2), np.float32); bells = np.zeros((N, 2), np.float32)
+    TS = K["stopped"] - 0.05
+    beat(0.0, K["h1"], K["h1"], drums, bells, muff=True)                                    # intro: bells only (muffled)
+    bells[: int(K["h1"] * SR)] = lowpass(bells[: int(K["h1"] * SR)], 900) * 1.4
+    beat(K["h1"], TS + 0.45, K["h1"], drums, bells)
+    secB = (drums + bells).copy()
+    d2 = np.zeros((N, 2), np.float32); b2 = np.zeros((N, 2), np.float32)
+    beat(K["behind"], K["paused"] + 0.4, K["behind"], d2, b2, hard=True, huss=False)
+    for s in K["sync"]: place(huss_s(0, 1.0, 0.34), s - 0.03, -9, buf=d2); place(huss_s(1, 0.72, 0.42), s + 0.01, -10, buf=d2)
+    secC = d2 + b2
+    d3 = np.zeros((N, 2), np.float32); b3 = np.zeros((N, 2), np.float32)
+    beat(K["outro"], DUR, K["outro"], d3, b3, hard=True)
+    for s in K["endHuss"]: place(huss_s(2, 0.72, 0.42), s, -10, buf=d3)
+    secD = d3 + b3
+    # section B sinks when he stops: crossfade to a low-passed copy, then fade
+    i0, i1 = int(TS * SR), int((TS + 0.9) * SR)
+    lp = lowpass(secB[i0 - SR // 2: i1 + SR // 2], 380)[SR // 2: SR // 2 + (i1 - i0)]
+    ramp = np.linspace(0, 1, i1 - i0, dtype=np.float32)[:, None]
+    secB[i0:i1] = secB[i0:i1] * (1 - ramp) + lp * ramp * (1 - ramp)
+    secB[i1:] = 0
+    # section C tape-stops on "paused"
+    p0 = int((K["paused"] - 0.02) * SR); L = int(0.42 * SR)
+    seg = secC[p0: p0 + int(0.6 * SR)].copy(); rate = np.linspace(1, 0, L) ** 1.3; pos = np.cumsum(rate)
+    ts = np.stack([np.interp(pos, np.arange(len(seg)), seg[:, c]) for c in (0, 1)], 1).astype(np.float32) * np.linspace(1, 0, L)[:, None] ** 0.5
+    secC[p0:p0 + L] = ts; secC[p0 + L:] = 0
+    music = (secB + secC + secD) * automation([(0, 2), (K["h1"] - 0.05, 2), (K["h1"], -15), (K["gap"], -15), (K["behind"] - 0.05, -15), (K["behind"], -14.5), (K["rhythm"] - 0.1, -14.5), (K["rhythm"], -15), (Ln_end9 := K["rhythm"] + 0.9, -15), (K["windows"] - 0.1, -11), (K["windows"], -15), (K["outro"] - 0.05, -15), (K["outro"], -9), (DUR, -9)])
+    # ---- beds: night crickets + muffled chiptune from the windows (until the pause) + hum
+    crick = np.zeros((N, 2), np.float32)
+    for j in range(int(DUR * 1.3)):
+        n = int(0.09 * SR); x = np.arange(n) / SR; f = 3300 + 1300 * np.sin(2 * np.pi * (14 + rng.random() * 8) * x)
+        y = (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * 30) * np.minimum(1, x / 0.004)).astype(np.float32)
+        place(np.stack([y, y * 0.7], 1), j / 1.3 + rng.random() * 0.5, -32, buf=crick)
+    chip = np.zeros((N, 2), np.float32)
+    tc = 0.0
+    while tc < K["paused"]:
+        n = int(0.07 * SR); x = np.arange(n) / SR; f = 220 * 2 ** (rng.integers(0, 24) / 12)
+        y = np.sign(np.sin(2 * np.pi * f * x)) * np.exp(-x * 25) * 0.6
+        place(np.stack([y, y * 0.6], 1).astype(np.float32), tc, -20, buf=chip); tc += 0.09 + rng.random() * 0.2
+    chip = lowpass(chip, 1300)
+    beds = crick + chip * automation([(0, 8), (K["h1"] - 0.1, 8), (K["h1"], -6), (K["looks"], 0), (K["tonight"], -8), (K["paused"], -8), (K["paused"] + 0.02, -80), (DUR, -80)]) \
+        + bed("hum.mp3", "lowpass=f=220") * db(-30)
+    # ---- footsteps: his (light) and the giant's (heavy, same rhythm) while running
+    def thud(f0=70, dur=0.25, dec=18, nz=0.3, sd=0):
+        n = int(dur * SR); x = np.arange(n) / SR; y = np.sin(2 * np.pi * f0 * x * (1 + np.exp(-x * 30))) * np.exp(-x * dec)
+        y = y + noise_burst(dur, 300, 3000, sd, 0.002)[:, 0] * nz * np.exp(-x * 30); return st(y.astype(np.float32), 0.9)
+    stepT = 1 / 2.5; tk = 0.12; j = 0
+    while tk < TS:
+        place(thud(120, 0.15, 30, 0.5, 200 + j), tk, -20)
+        place(thud(42, 0.5, 7, 0.15, 300 + j), tk + 0.02, -12 if tk < K["h1"] else -16)
+        tk += stepT; j += 1
+    for s in K["sync"]: place(thud(40, 0.5, 7, 0.1, 400), s, -14)
+    for s in [K["outro"] + 0.1 + i * stepT for i in range(6)]: place(thud(42, 0.5, 7, 0.15, 500), s, -13)
+    # ---- cues
+    place(boom, 0.0, -10, fo=0.8, maxlen=1.6)
+    place(huss_s(1, 0.72, 0.42), 0.55, -16)                                              # the giant's breath under "In this town"
+    place(load("sent.mp3"), K["gta"] + 0.05, -14, maxlen=0.5)                            # sticker pop
+    place(noise_burst(0.25, 600, 4000, 21, 0.005) * 0.6, K["weeks"] + 0.15, -16)            # calendar pop
+    place(load("button.mp3"), K["except"] + 0.36, -10, maxlen=0.2)                          # freeze-zoom hit
+    place(load("sent.mp3"), K["chow"] - 0.1, -14, maxlen=0.5)                              # name card
+    def whistle(dur=0.42, sd=0):
+        n = int(dur * SR); x = np.arange(n) / SR; f = 2900 + 260 * np.sign(np.sin(2 * np.pi * 34 * x)) * 0.5 + 120 * np.sin(2 * np.pi * 34 * x)
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, x / 0.01) * np.minimum(1, (dur - x) / 0.04) * 0.6
+        y = y + noise_burst(dur, 2500, 6000, sd, 0.01)[:, 0] * 0.1; return st(y.astype(np.float32), 0.9)
+    place(whistle(0.5, 1), K["whistle"] - 0.05, -12)
+    for i in range(3): place(whistle(0.22, 2 + i), K["doors"] + i * 0.34, -14)
+    place(load("sent.mp3"), K["someone"] + 0.05, -16, maxlen=0.4)                          # red circle
+    place(load("stretch.mp3", "asetrate=48000*0.7,aresample=48000"), K["looks"] + 0.2, -16, fo=0.4, maxlen=0.9)
+    place(stinger, K["looks"] + 0.55, -15, fo=0.4, maxlen=0.9)
+    # his panting after the stop, then held breath (silence) while the giant's breaths come from behind (pitched down, echo)
+    for i, s in enumerate([TS + 0.25, TS + 0.7]): place(huss_s(i, 1.0, 0.36), s, -14)
+    gb = lambda i: load(PD / "audio" / "vo_fast.wav", f"atrim={[8.391, 9.28, 10.08][i]}:{[8.391, 9.28, 10.08][i] + 0.45},asetrate=48000*0.74,aresample=48000,aecho=0.8:0.5:60|140:0.35|0.2,lowpass=f=2600")
+    place(gb(0), K["gh"][0], -6, fo=0.2); place(gb(1), K["gh"][1], -5, fo=0.2)
+    for s in (K["g1"] + 0.5, K["g2"] + 0.45): place(gb(2), s, -12, fo=0.2)
+    place(heartbeat, K["gap"], -17, fi=0.2, fo=0.3, maxlen=K["didnt"] - K["gap"])
+    # record scratch + freeze on "didn't stop"
+    n = int(0.32 * SR); x = np.arange(n) / SR; fsw = 250 + 700 * np.sin(np.pi * x / 0.32) ** 2
+    scr = np.sign(np.sin(2 * np.pi * np.cumsum(fsw) / SR)) * 0.4 + noise_burst(0.32, 800, 5000, 31, 0.002)[:, 0] * 0.6
+    place(st((scr * np.exp(-x * 4)).astype(np.float32)), K["didnt"] - 0.02, -8)
+    tone = st((np.sin(2 * np.pi * 6000 * np.arange(int(1.1 * SR)) / SR) * 0.08).astype(np.float32))
+    place(tone, K["didnt"] + 0.25, -26, fi=0.3, fo=0.3)
+    place(riser, K["behind"] - len(riser) / SR, -12, fi=0.8, fo=0.004)
+    place(boom, K["behind"] - 0.02, -5, fo=0.8, maxlen=2.2); place(stinger, K["behind"], -8, fo=0.5, maxlen=1.2)
+    # paused: a pause blip; hiding: curtains + door locks rolling towards us
+    for i, f in enumerate((880, 660)):
+        n = int(0.09 * SR); x = np.arange(n) / SR; y = np.sin(2 * np.pi * f * x) * np.exp(-x * 20); place(st(y.astype(np.float32)), K["paused"] + 0.05 + i * 0.09, -12)
+    place(noise_burst(0.35, 1500, 8000, 41, 0.05) * 0.7, K["hidingW"] + 0.02, -12)
+    for i in range(7): place(load("button.mp3"), K["hidingW"] + 0.3 + i * 0.09, -14 - i * 0.5, maxlen=0.12)
+    place(heartbeat, K["and"], -14, fi=0.1, fo=0.2, maxlen=K["black"] - K["and"])
+    place(load("stretch.mp3", "asetrate=48000*0.6,aresample=48000"), K["and"] + 0.1, -12, fo=0.4, maxlen=1.2)
+    place(stinger, K["stopRun"], -9, fo=0.4, maxlen=1.0)
+    place(boom, K["black"], -4, fo=0.9, maxlen=2.4); place(load("smile_stinger.mp3"), K["black"] + 0.05, -12, fo=0.5, maxlen=1.0)
+    place(boom, K["loop"] + 0.1, -14, fo=0.4, maxlen=0.6)
+    return music, beds
+
+
+music, beds = {1: part1, 2: part2, 3: part3, 4: part4, 5: part5, 6: part6, 7: part7, 8: part8, 9: part9, 10: part10, 11: part11, 12: part12, 13: part13, 14: part14, 15: part15, 16: part16, 17: part17, 18: part18, 19: part19, 20: part20, 21: part21, 22: part22, 23: part23, 24: part24, 101: part101}[PART]()
 if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24): sfx *= db(-1.2)
 music = music * duck_gain
 beds = beds * duck_gain
