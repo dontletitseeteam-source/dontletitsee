@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-11 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000 characters, overage 0, payg period resets 2027-01-10 12:08 IST (unix 1799563130). The past-due Starter subscription has lapsed: the 1,354 credits are gone, and the owner's rule of 2026-11-28 applies again: DO NOT spend on payg (it bills real money). This run spent 0: In This Town #2 was made from the paid #1 pictures + the paid #1 huss take + a free local Kokoro voice. Each run: check `account_get_usage`; only when the tier is a subscription again, spend (In This Town #3 with new pictures first). Not 'CREDITS USED UP': the owner may renew.**
+
 **Owner session 2026-12-11 00:20 IST: built In This Town #1 in the session (images, Adam takes, voice tests, two rejected
 image batches in blocky styles): about 2,600 credits. Real balance 1,354 (29,481 / 30,835), reset 2027-01-06, subscription status
 PAST DUE (owner told). Only one more episode fits; see RESEARCH.md v8.**
@@ -103,3 +105,4 @@ BLOCK C Part 1's voice was already paid before this balance and is saved in `blo
 | 2026-12-10 | NIGHT SHIFT S3 · Episode 8 FINALE (the wedding video; engine part 24) | NO-VOICE episode (the shell still has no network: elevenlabsusercontent.com `000`): captions + camcorder-band mix + synthesised SFX. account_get_usage: starter 26,129/30,835 (unchanged), reset 2027-01-06 | 0 | **4,706 (real)** |
 | 2026-12-10 11:18 IST | IN THIS TOWN #1 (P1, engine part 101) | voice (eleven_v4, Tate Dalton `QZ1okeFI43NQd6lXAzQ5`, 545 chars, 8 tags; generation `B2ILuWGB8ulrDXgJgXmV`, 33.0 s); word timings from the TTS alignment, no scribe run | 545 | 4,161 (account_get_usage before: 26,129/30,835) |
 | 2026-12-10 12:05 IST | NIGHT SHIFT S3 · Episode 6 (vidaai; engine part 22) | VOICED rebuild from the already-paid take `RXk3CYJnqFk1akpHvrvZ` + scribe transcript (0) | 0 | 4,161 (account_get_usage: 26,674/30,835 used; reset 2027-01-06 00:49 IST) |
+| 2026-12-11 01:30 IST | IN THIS TOWN #2 "The Better Son" (for 12-14) | 0-credit build: Kokoro `am_michael` voice (local), the #1 Adam huss take and the #1 seedream pictures reused; account_get_usage: payg 0/10,000, overage 0 | 0 | payg (0 used) |

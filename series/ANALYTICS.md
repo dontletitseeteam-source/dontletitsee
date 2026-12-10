@@ -32,17 +32,51 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
    ONE whole wrong body, big and centred, wrong in OUTLINE (too tall, upside down, backwards), never a detail you count; YouTube title
    = a hook sentence with the place in the first words and "taller than <place object>" when true (the only @lexter2025 winners,
    1,003 / 510), no "Part n". Keep the A/B card but do not judge by it (0 comments). Family-impersonation beat = optional.
-2. **NEW 2026-12-09, the one VIDEO change from S3 Ep 7: kill the 5-12 s setup leak.** Both v5 YouTube curves (exam hall, family
-   photo) lose ~50 pts at 5-12 s, exactly on "You are the ... / Rule one / Rule two" (note card, back view, inserts; the monster
-   stands still). From Ep 7: no stand-alone role line, no note card; role + 2 rules in <= 5 s of captions over ACTION shots (you
-   doing the ritual, the monster reacting), the monster moves or grows every ~2 s from 4 to 12 s, first escalation by ~7 s. Judge on
-   IG avg watch of Ep 7-8 vs Ep 1-6 and the YouTube 5-12 s slope (target: lose < 30 pts there).
+2. **NEW 2026-12-11: IN THIS TOWN is the main show (owner v8).** #1 (12-12, AI pictures + Adam) and #2 (12-14, same pictures re-cut +
+   free Kokoro voice) are the first posts of a numbered series with one recurring hero. Judge them at 24 h / 72 h against the P0 control
+   (median ~1,376 IG views, ~27-33% skip, ~40-48% watched) AND on Instagram follows gained those days (6 followers on 12-11). Every new
+   episode keeps the v8 recipe: rule in the first words, the whole wrong body (the tall copy) visible in frame 1, no setup line, 28-32 s.
+   (The 12-09 setup-leak fix lives on inside this format: In This Town has no role line and no rule card; S3 Ep 8 still posts 12-13.)
 3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS.** Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
    people sent (16 shares). The IG caption's call to action adds one "Send this to the cousin who ..." line naming the relative the
    story fits (keep the A/B line unchanged). Judge on shares per 1,000 reach of S3 Ep 6-8 vs S3 Ep 1-5 (0-3 shares).
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-11 (IST 01:20 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-2-p5 (sleeper coach, NO-VOICE) | Instagram | 202 | 1,304 | 1,049 | 18 | 0 | 3 / 0 | 15.5 s | 35.5% |
+| night-shift-2-p6 (exam hall, NO-VOICE) | Instagram | 178 | 1,291 | 1,010 | 24 | 0 | 0 / 2 | 20.8 s | 27.8% |
+| night-shift-2-p7 (giant wheel, NO-VOICE) | Instagram | 154 | 1,376 | 1,086 | 18 | 0 | 1 / 1 | 21.3 s | 33.0% |
+| night-shift-2-p8 (wedding family photo, NO-VOICE) | Instagram | 130 | 1,443 | 1,043 | 27 | 0 | 1 / 3 | 27.5 s | 26.6% |
+| night-shift-3-p1 (mehndi, NO-VOICE) | Instagram | 106 | 1,309 | 987 | 8 | 0 | 2 / 0 | 24.1 s | 33.5% |
+| night-shift-3-p3 (sangeet, **VOICED**) | Instagram | 58 | 1,265 | 1,038 | 20 | 0 | 1 / 2 | 27.9 s | 26.7% |
+| night-shift-3-p4 (buffet, **VOICED**) | Instagram | 34 | **2,013** | **1,582** | 18 | 1 | **5** / 0 | 26.7 s (47.7%) | 27.4% |
+| night-shift-3-p5 (milni hug, **VOICED**) | Instagram | 10 | **247** | 209 | 4 | 0 | 0 / 1 | 17.2 s (31%) | 34.4% |
+| (baraat night-shift-2-p4 not re-read this run; 11,482 on 12-10) | | | | | | | | | |
+| S2 p5 / p6 / p7 / p8 / S3 p1 / p2 / p3 / p4 / p5 | YouTube @dontletitsee (youtube_regin-mont) | 202-10 | 0 / 5 / 2 / 4 / 2 / 4 / 0 / 0 / 0 | | 0 | 0 | | n/a | n/a |
+| all | YouTube @lexter2025 (youtube_rachel-brod) Data API | — | n/a (403 quotaExceeded) | | | | | | |
+| S2 Ep 6 exam hall / S2 Ep 8 family photo / S2 Ep 7 wheel / S2 Ep 5 coach | @lexter2025 Analytics 11-25..12-10 | | 1,004 / 511 / 58 / 11 | | 5 / 2 / 0 / 0 | | 1 / 0 / 0 / 0 shares | 26 s (43.8%) / 25 s (41.9%) / 30 s / 19 s | stay 57% / 41% / 36% / 64% |
+| Instagram followers | | | **6** (6 on 12-10: 0 gained) | | | | | | |
+
+No second-by-second curves: every main-channel video 3-10 days old has <= 5 views.
+
+Lessons:
+- **The voiced buffet kept climbing: 2,013 plays / 1,582 reach at 34 h**, the best reel since the baraat. The voiced reels hold ~47-48% of
+  their length vs a ~36% median for no-voice (3 voiced points now).
+- **The milni (voiced, 12-10) is the weakest start in weeks: 247 plays at 10 h** vs 1,247-1,893 for Ep 3-4 at the same age; skip 34.4%,
+  31% watched. What differs from the buffet/sangeet: the wrong thing is one body PART (an uncle's arms dragging on the carpet), not a
+  whole too-tall body, and the hook word is a ritual name many viewers don't know ("Milni."). One post, but both point at standard 1:
+  keep a whole wrong body in frame 1 and a hook everyone understands (In This Town #2 opens on the full tall copy). Re-check at 34 h.
+- **Followers: still 6, 0 gained in 24 h** with ~9,000 plays across the week: watching does not turn into following. In This Town is a
+  numbered series with one recurring hero; #2's caption sends people to the page for Part 1 ("Part 1 is on our page"). Judge on follows
+  gained on 12-12 and 12-14.
+- YouTube: @lexter2025 Data API quota exceeded again (5th time); Analytics works. Only the two "too tall" titles ever got views there.
+- **ElevenLabs: the account is now `payg` (the past-due subscription lapsed): owner rule = no spend on payg.** In This Town #2 (12-14)
+  was built at 0 credits (paid #1 pictures + local Kokoro voice + paid #1 huss). Keep/kill: no lab package has posted yet (P1 #1 posts
+  12-12); P0 control median (last 5 P0) ~1,376 IG views.
+
 ## 2026-12-10 (IST 01:20 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|

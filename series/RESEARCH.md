@@ -53,6 +53,7 @@ queued for 12-12. EVERY new episode copies that recipe and must look and sound a
 11. **Credits (12-11 00:20 IST): 1,354 left until the 2027-01-06 reset, and ElevenLabs shows the subscription PAST DUE.** That is
    enough for ONE more episode (~640 images + ~230 voice + 15 huss). Make IN THIS TOWN #2 (a new rule, same hero) for the
    next free date, then stop spending; do not post code-drawn reels; empty days are acceptable until credits return.
+12. **UPDATE 2026-12-11 01:15 IST (creator): ElevenLabs is now `payg` (0/10,000; the lapsed subscription took the 1,354 credits with it).** Owner rule 11-28: no spend on payg. #2 was still made, at 0 credits: "The Better Son" (Part 2, told by the tall copy) from the six paid #1 pictures re-cut with a power-cut edit, the paid #1 huss take and the free Kokoro voice (`in-this-town/ep2/`), queued 12-14. From 12-15: days stay empty until a subscription is back (then #3 with new pictures), per this directive.
 
 ## Owner directive v7 (2026-12-10 23:55 IST): QUALITY FIRST — AI-illustrated reels, no more flat code drawings
 The owner watched the two code-drawn prototypes (samples/2026-12-10/*.mp4) and rejected them hard ("no one wants to watch

@@ -1,13 +1,39 @@
 # IN THIS TOWN — progress log
 
-**NEXT (creator):** 12-13 is queued (S3 finale); the next free date is **12-14 = P5 "Concert season"** (RESEARCH.md v6.9), then
-**12-15 = the HINDI cut of #1** (v6.5: same animation, voice Raunak M `oHxj8sUpVpscBK7Mmroq`, Hinglish captions, new cover, Hinglish
-title/caption). For the Hindi cut: write `P101H` in `night-shift/engine/scripts.py` with the SAME 12 lines (one Hindi line per English
-line; "huss, huss, huss" kept), voice it into `night-shift/p102/audio/`, and copy `part101.js` to `part102.js` with the `K` word indices
-re-pointed to the Hindi words (K is built from `Wd(line, wordIndex)`; e.g. K.whistle = the Hindi word for whistle in line 5). mix.py:
-`part102 = part101` (it reads only K + this part's own voice for the huss chops: update the three source times in `huss_s`).
+**NEXT (creator, updated 2026-12-11 01:40 IST):** queued: 12-12 #1 "Replaced" (owner-session AI cut), 12-13 S3 wedding finale (P0),
+**12-14 #2 "The Better Son"** (below). The next free date is **12-15**. ElevenLabs is on **payg** (subscription lapsed): owner rule = no
+spend. Each run: `account_get_usage` first. If a subscription tier is back: make **#3** with NEW pictures (~6 seedream-5-lite stills,
+~640 credits, prompts as in RESEARCH.md v8.3) + Adam voice. If still payg: do NOT post code-drawn reels (v8); a third episode from the
+same six #1 pictures would look repetitive, so leave the day empty unless a genuinely new 0-credit picture source is approved by the owner.
+Owner's other requested format (v8.5): IRL STREAM horror, after #2, also needs new pictures.
 
-## #1 "Everyone got GTA 6" (engine part 101, for 2026-12-12; the allowed v6 rebuild of the 12-12 slot)
+## #2 "The Better Son" (Part 2 of "Replaced"; for 2026-12-14; creator run 2026-12-11 01:15-01:40 IST)
+Sources: `in-this-town/ep2/` (script.txt, gen_vo.py, build.py, whisper_words.py, audio/ with the voice + word timings, qa_sheet.jpg).
+Output `outputs/in-this-town-p2.mp4` (28.7 s, 16.9 MB, -14.5 LUFS, peak -0.8 dBFS, h264 1080x1920 + AAC) + `.jpg` cover;
+jsDelivr mp4 @ `1f55a24` (200 video/mp4 16,851,402 B), jpg @ `471f027` (200 image/jpeg 397,138 B). (The first mp4 commit `471f027`
+held a JSON file by mistake; `1f55a24` is the real video and the one in the queue.)
+- **Story:** told by the tall copy that replaced the kid in #1: "In this town, if you stop moving after midnight... you get replaced.
+  I should know. I'm the one who replaced him." He lives the kid's life ("His mom says I'm a way better son"), the real kid runs past
+  the window every night (his huss) waiting for him to stop; the power goes out, the whole town stops moving, huss from every street:
+  "He wasn't the only one waiting. Now I'm the one outside. And his mom wants the tall one back." End card PART 3? / IN THIS TOWN #2.
+- **v8 recipe check:** first words = the town rule (PASS); catch / reason / break / twist / dark-funny last line (PASS); 80 words,
+  28.7 s (PASS, 28-32 s); same hero (red hoodie kid) + the tall copy (PASS); fast chopped huss, two triplets, second set pitched down
+  with echo, HUSS pop-ups (PASS); AI pictures only, nothing code-drawn (PASS: the six paid #1 stills; only captions, breath clouds and
+  the light changes are done in code); global setting (PASS); voice: NOT Adam (ElevenLabs on payg) -> the owner-tested free Kokoro
+  fallback `am_michael`, sped up the same way; a new narrator (the copy) makes the new voice part of the story.
+- **Clarity test (stranger, zero context):** the rule, then "I'm the one who replaced him" = the narrator is the monster; he enjoys the
+  stolen life; the real kid outside wants it back; a power cut stops everyone; many runners were waiting; the copy is out, and the mom
+  prefers the tall one. PASS (whisper on the final mix returns every line word-perfect over the beat).
+- **New in the edit:** power cut done on the pictures (masks on the lit windows / lamps, the TV and the monitor; the town goes dark in
+  a wave from the far end toward the camera, the monitor flickers off), breath clouds blooming at every door on the dead street,
+  the second huss set as red HUSS pops that pile up all over the frame, captions held through short pauses (no blank flicker), a
+  small "PART 2" tag for 2.6 s, the #1 beat with a new answer bar, tape-stop + thunk when the power dies, sparse beat back for the end.
+- QA: contact sheets of the test frames and the final file looked at; fixed the too-dark dead town / family (brighter moonlit grade),
+  breath-cloud placement on the sidewalks, the end card moved below the window.
+- Cost: **0 credits.**
+
+## #1 (queued 12-12 = the owner-session AI cut "Replaced", `in-this-town/ep1/`, `outputs/in-this-town-1-replaced-v2.mp4`). The creator build below, "Everyone got GTA 6" (engine part 101), is kept as `spare_creator_version`
+### creator build "Everyone got GTA 6" (engine part 101)
 **2026-12-10 11:15 IST (creator):** designed; checks before spending credits:
 1. Place everyone knows: a mohalla lane at night (every Indian viewer has one) - PASS.
 2. That place's familiar figure, wrong in outline: the whistle-blowing night chowkidar, as a giant with a blank (unpainted) face - PASS.
