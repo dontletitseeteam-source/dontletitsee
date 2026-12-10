@@ -123,7 +123,8 @@ percussion hook, built in mix.py (free) or, if better, one ElevenLabs music gene
 drops on the reveal. If the owner chooses to post a huss reel by hand from the Instagram app with the real trending sound
 (licensed inside the app), the creator also exports a "no music" version (voice + SFX only) as
 `outputs/<id>-nomusic.mp4`, and that date's queue entry gets `"instagram": {"status": "manual_owner"}` so the auto-poster
-skips Instagram that day (YouTube still uploads the normal version).
+skips Instagram that day (YouTube still uploads the normal version). **Owner's answer (12-10 06:27 IST): auto-post everything with our own beats; no manual posts for now.** Make the
+own tracks catchy enough to become a reusable "original audio" on Instagram.
 
 **v6.8 (owner, 2026-12-10 06:22 IST): "sped-up audio" (the sped-up song edits trending on Reels).** Same rule: no real
 songs. Make the sped-up SOUND with our own music: generate one short original track with ElevenLabs music (a catchy eerie
