@@ -6,6 +6,10 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**Owner session 2026-12-10 23:50 IST: 2 test images (seedream-5-lite, 9:16 2K) = 212 credits; balance ~3,950 (30,835 limit,
+reset 2027-01-06). Video estimates per 5 s clip: ltx-v2-fast 1,454, kling-2.5-turbo 2,121, seedance-v2-mini 2,835, wan-2.6
+3,030, seedance-v2.5 8,670 (nothing generated).**
+
 **NETWORK FIXED (owner session, 2026-12-10 06:05 IST): the owner allowed all domains. From this shell elevenlabsusercontent.com
 now serves files (a signed voice thumbnail: HTTP 200; the paid S3 Ep 6 take `RXk3CYJnqFk1akpHvrvZ` downloaded: 53.6 s, saved as
 `night-shift/p22/audio/vo.mp3`, 0 new credits). Fresh sessions pick up the setting, so voiced episodes are back: still run the

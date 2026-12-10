@@ -4,6 +4,29 @@ Owner's order (2026-11-18): "post after analysing mistakes, improve stories and 
 different channels like this which are actually gaining something." This file is the creator's standing brief.
 Read it before designing a series and before writing every script. PLAYBOOK section 7 says how to keep it fresh.
 
+## Owner directive v7 (2026-12-10 23:55 IST): QUALITY FIRST — AI-illustrated reels, no more flat code drawings
+The owner watched the two code-drawn prototypes (samples/2026-12-10/*.mp4) and rejected them hard ("no one wants to watch
+this AI slop... will we get famous with this quality?"). Flat shapes drawn in code are below the bar of the reels that get
+millions. From now on EVERY new reel's pictures come from AI image generation; the engine only animates them.
+- **Look reference (approved direction, 2026-12-10):** `samples/2026-12-10/ai/huss_hook.jpg` (stylized 3D animated-film
+  look: the chowkidar jogging, game-lit windows, tall figure far behind) and `samples/2026-12-10/ai/uncanny_late.jpg`
+  (cinematic horror look). Model: `bytedance-seedream-5-lite`, `aspect_ratio` 9:16, `resolution` 2K, generations_count 1,
+  **106 credits per image** (measured). Keep the recurring chowkidar consistent by wiring huss_hook.jpg into the model's
+  `images` input (upload it to the flow once, reuse the asset node).
+- **Per reel:** 5-8 images (one per beat of the script), animated in the engine with real motion: slow push-ins and pans,
+  2-layer parallax (cut the character out with `birefnet-v2-bg-removal` if the estimate is cheap, else fake depth with a
+  masked foreground), breath/haze/rain particles, light flicker on windows and bulbs, impact shakes, hard cuts on the beat,
+  meme captions. Voice as planned per package. Budget ~600-850 credits of images + the voice.
+- **Hook upgrade when credits allow:** the first 3-5 s become one real AI video clip made FROM the reel's first image
+  (image-to-video): `ltx-v2-fast` ~1,454 credits or `kling-2.5-turbo` ~2,121 credits per 5 s clip (estimates 2026-12-10).
+- **Reuse:** the Hindi cut of an In This Town episode reuses the English cut's images (only the Hindi voice is new).
+- Code-drawn styles (style library v6.4) are retired as main visuals; only small overlays (captions, UI, particles) are
+  drawn in code.
+- **Credits now: ~3,950 until the 2027-01-06 reset; the owner is being asked whether to upgrade.** Until the answer:
+  spend on, in this order, 12-12 In This Town #1 (AI images + English voice), 12-15 its Hindi cut (voice only), 12-14 concert
+  reel, 12-16 uncanny tiers (images, no voice). Do not post code-drawn reels; if a day has no affordable AI-illustrated reel,
+  leave it empty (already-queued reels still post).
+
 ## Owner directive v6 (2026-12-10 06:00 IST): EXPERIMENT LAB — keep changing style, voice and format
 The owner: "Keep on changing animation style and voices and everything after observing what's working for the people who are
 getting millions of views. Try different things like that huss huss huss thing, it is very viral nowadays. Try all of that."
