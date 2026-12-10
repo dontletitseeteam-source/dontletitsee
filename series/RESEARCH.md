@@ -57,6 +57,16 @@ original loud-streamer character is fine); NO game footage, logos, characters, m
 the topic only); NO Skibidi Toilet characters or other meme characters someone owns (the words are fine); no other creator's
 audio. The twice-weekly scan now also checks the week's top memes/trends (Know Your Meme weekly roundup, trending sounds,
 gaming news) and picks the P5 topic.
+**v6.2 (owner, 2026-12-10 06:10 IST): the owner asked for cameos of famous YouTubers (MrBeast, IShowSpeed, Sourav Joshi and
+family, Ashish Chanchlani, Bhuvan Bam) in Hindi. Answer given: no real people in our reels, ever (no likeness, look-alike,
+voice, name, catchphrase or channel branding): platforms remove impersonation and fake-celebrity content and strike the channel.
+What we take from it instead is the FORMAT those creators made famous, with our own original characters:** new package **P6
+VLOG HORROR (Hindi/Hinglish)**: an original family-vlog channel ("Daily vlog #1,247"), front-camera framing, vlog captions and
+jump cuts, a cheerful Hinglish vlogger voice (Indian-English or Hindi voice from `creative_list_voices`, e.g. Samar
+`1htfrMbB2wb5mE8rbDPD` for the cheerful host, Tanmay J for the dark turn), and the horror is our proven motif: one family member
+too many in every vlog, or something behind the vlogger that the comments section noticed. 30-50 s. Slots: from 12-18, then by
+the keep/kill rule. Original names and looks only; nothing that points at a real creator.
+
 **12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
 The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
 the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
