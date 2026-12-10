@@ -1,5 +1,8 @@
 # Series 6 — NIGHT SHIFT · Season 4 "Every Family Has One" (standalone episodes, from 2026-12-14)
 
+**Owner directive v6 (2026-12-10): Season 4 episodes are now the P0 (control) slots of the experiment rotation (12-14, 12-19, ...),
+and any of them can be made as a P2 BHOOT KAHANI (Hindi) episode instead. The other days go to P1/P3/P4. See RESEARCH.md v6.**
+
 Slug: `night-shift-4` · Workspace: reuse `night-shift/engine` (same v4 engine). Season 4 episode n = engine part 24+n
 (`night-shift/p25` = S4 Ep 1 ...); outputs `outputs/night-shift-4-p<n>.mp4/.jpg`. Render: `cd night-shift/engine && node render.js
 <24+n> ...`, `python3 mix.py <24+n>`, `bash finalize.sh <24+n> NIGHTSHIFT4`. Caption name: `NIGHT SHIFT`. Designed 2026-12-10 from the

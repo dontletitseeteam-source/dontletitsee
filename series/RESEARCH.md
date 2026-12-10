@@ -4,6 +4,76 @@ Owner's order (2026-11-18): "post after analysing mistakes, improve stories and 
 different channels like this which are actually gaining something." This file is the creator's standing brief.
 Read it before designing a series and before writing every script. PLAYBOOK section 7 says how to keep it fresh.
 
+## Owner directive v6 (2026-12-10 06:00 IST): EXPERIMENT LAB — keep changing style, voice and format
+The owner: "Keep on changing animation style and voices and everything after observing what's working for the people who are
+getting millions of views. Try different things like that huss huss huss thing, it is very viral nowadays. Try all of that."
+So from 2026-12-12 the channel stops being one format. Every day is a slot in a rotation of PACKAGES (a package = one animation
+style + one voice + one story format). Each package gets at least 2 posts, then the numbers decide how many slots it gets next.
+Log every post in `series/EXPERIMENTS.md` (create the row when the episode is queued; fill the numbers in the daily review).
+
+**What gets millions right now (owner session research, 2026-12-10):**
+1. **"In this town..." stories (the huss huss huss lineage).** The meme: a blocky game-style animation (TikTok, 2026-11-13) where a
+   character says, flat and deadpan, "in this town everybody goes out partying except me", panting "huss, huss, huss" while he
+   practises alone; tens of millions of views in its first week, then remixes, lip-syncs, dances and ORIGINAL "In this town"
+   stories. A trend tracker (virlo.ai, 2026-12-03) counts 2.6K "Roblox storytelling" videos with 2.6B views; the #1 pattern is
+   "open with an impossible town rule, phrased 'In this town...'", conflict inside 5 s, blocky avatars + dark atmospheric audio,
+   recurring town mysteries as a series, cliffhangers. Hooks with 4-13M views: "In this town, every seven years, we throw one kid
+   into the sea for the sea monster...", "In this town, every time someone says your name, you get $1. Here's the catch...".
+   Horror versions in our 12-10 YouTube search: "In This Town, When It Waves, You Have to Wave Back" (Kip Stories, serial horror,
+   ~2.1M average views on Instagram), "HUSS HUSS HUSS Has AWAKENED!" (The Block Towns).
+2. **Hindi "bhoot / chudail" cartoons.** The most-viewed horror Shorts of the last 5 weeks in our search are Hindi-narrated cartoons
+   ("bhoot wala cartoon", "True Horror Story"), many about a ghost wearing a family member's form ("Khidki par bhi Maa, bagal mein
+   bhi Maa", "Maa ke roop mein chudail", "chhat se ulti latki chudail") and one about the same unknown woman in every wedding
+   photo. Channel trackers: Scary Pumpkin / Khooni Monday ~1.4M median views; CJ Horror Toons ~675K median views on 58K subs.
+   Look: bold outlines, bright flat colours, big expressive faces, comic + scary; voice: a grave Hindi storyteller.
+3. **Short rule/warning clips:** "If your fish ever follows your finger... DON'T TAP THE GLASS"; "3:33 message"; "caught on
+   camera" clips. 20-40 s, one rule, one image, loops.
+4. Our own numbers: the v5 recipe lifted every reel from ~150 to ~1,300 IG views; the baraat (no voice) hit 11,486 with 16
+   shares; voice holds ~10 points more of the video. BUT the account has 6 followers: people watch and leave. A recurring
+   character/place in a numbered mini-series is how the "In this town" channels turn views into follows.
+
+**The packages** (code-drawn in the engine unless the network is back; every package keeps a familiar Indian place, a bright
+opening that shows the threat inside 1 s, and the A/B or a question at the end):
+| Code | Package | Look (new engine style) | Voice (ElevenLabs `eleven_v4`, voice ids from `creative_list_voices`, 2026-12-10) | Format / length |
+|---|---|---|---|---|
+| P0 | NIGHT SHIFT classic (control) | v4 look (as now) | Jack (as now), or no-voice | v5 recipe + Season 4 "Every Family Has One", 55-60 s |
+| P1 | IN THIS TOWN | **blocky toy-town**: every character and house built from shaded boxes (3 visible faces, flat light, hard shadows), square heads with simple painted faces, bright toy palette, game-like camera (fast follow, snap zooms). Our own designs: no Roblox name, logo, UI or default avatars, and NOT the meme's basketball character. | deadpan English: **Tate Dalton** `QZ1okeFI43NQd6lXAzQ5` (tag `[flat, deadpan]`); breathing "huss, huss, huss" written into the script (or synthesized in mix.py from filtered-noise bursts if no voice) | first line "In this town, <impossible rule>." Recurring hero = the mohalla's night chowkidar; one town, one new rule per episode, numbered ("In This Town #2"); 30-45 s |
+| P2 | BHOOT KAHANI (Hindi) | **bold cartoon**: thick black outlines (6-8 px), flat saturated fills, big eyes and mouths, squash-and-stretch, comic faces that turn scary | Hindi horror narrator **Tanmay J** `xbyehr71iWJTb7UvGkRT` (alt **Neel** `q4KoKwFyTWQ0Fvvsl9LW`); the relative's sweet voice: **Dulari Didi** `wSMP2ehaozb5I36yi8vg`; female storyteller alt **Anushri** `mrqRjBf64FNHRBZ9tPdQ` | Hindi script (Devanagari for the voice; Hinglish captions on screen), the Season 4 relatives and the "two mothers" family-impersonation shape ("Which one is real? A or B"); YT title + IG caption in Hinglish; 45-60 s |
+| P3 | CAUGHT ON CAMERA | **CCTV / phone footage**: fixed high camera, wide lens barrel, timestamp + "CAM 02", scanlines, noise, 12 fps stutter, sudden glitch; place LIT (wedding hall, ATM lobby, shop) so hookcheck passes | no narrator: diegetic sound + one whispered line at most (0-150 credits) | the thing is already in frame 0; one wrong move; caption "Watch the back row" / "Did you see it?"; 15-30 s, loops seamlessly |
+| P4 | DON'T (warning clip) | **paper cut-out / shadow puppet**: jointed silhouettes on pivots, warm backlight, paper texture | English whisper **Blondie - Whispery** `NNlPuk2Pv2RnraA6G8yp` or Indian-English **Viraj** `tSVwqkJGEKjLklhiN0Nx` | "If your <everyday Indian thing> ever <wrong thing>... don't <normal action>." One rule, one consequence; 20-35 s |
+Library voices may need adding to the workspace first (10 voice slots, 0 used). If a voice id fails, pick the closest match with
+`creative_list_voices` (same filters) and log the swap.
+
+**Rotation (IST post dates):**
+- **12-12: P1 "In This Town" #1 — allowed rebuild of the 12-12 slot.** The queued tent-house reel repeats the buffet's "taller
+  than the tent" and the trend is hot now. Build P1 #1 in the next creator run (11:12 IST 12-10 or 01:12 IST 12-11), replace the
+  12-12 queue entry with it (keep the tent-house files in the repo as a spare for any empty day). If P1 #1 is not hosted and
+  queued by 12-11 23:59 IST, leave the tent house in place and move P1 #1 to the next free date.
+  Seed (the creator writes the final script): "In this town, everybody is asleep by ten. Except me." The chowkidar runs his round
+  with a lathi and whistle, "huss, huss, huss", blowing the whistle at every door so they know someone's awake. At the last house
+  he stops to breathe. The "huss, huss, huss" keeps going, behind him, in his rhythm... Twist <= 6 words.
+- 12-13: P0 wedding-video finale (already queued).
+- 12-14: P0 Season 4 Ep 1 (naagin-dance uncle), the control.
+- 12-15: P3 Caught on camera #1 (0 credits).
+- 12-16: P2 Bhoot Kahani #1 ("Shaadi kab hai?" aunty in Hindi, or the two-mothers shape).
+- 12-17: P1 In This Town #2.
+- 12-18: P4 Don't #1.
+- 12-19: P0 Season 4 Ep 2.  12-20: P2 #2.  12-21: P3 #2.  12-22: P1 #3.  12-23: P4 #2.
+- From 12-24 the review decides the mix (below). Season 4 episodes are the P0 slots and can be re-voiced as P2.
+
+**Keep / kill rule (daily review, numbers at 72 h, Instagram first):** control = median of the last 5 P0 reels (now ~1,300 views,
+~28-33% skip, ~40-48% watched). A package that beats the control median by 2x on 2 posts, or has one post >= 5,000 views, gets
+2 slots a week more. A package below the control on 2 posts in a row is retired (log why in EXPERIMENTS.md). Keep at least
+1 P0 slot a week until something beats it. Track followers gained per day (INSTAGRAM_GET_USER_INFO followers_count) next to
+each post: the package that brings follows wins ties. Also log YouTube @lexter2025 views (the main channel shows ~0 for all).
+New ideas found in the twice-weekly scan become new packages (P5, P6...), max one new package a week.
+
+**Credits and network:** 4,706 credits until the 2027-01-06 reset. Budget: P1 ~450, P2 ~800, P3 0-150, P4 ~350, P0 ~850 per
+episode; the 12-12 -> 12-23 plan costs ~4,500 with voice. The shell still cannot download ElevenLabs takes (proxy 403 on
+elevenlabsusercontent.com, 12-10); the owner has been asked to allow that domain. Until the PLAYBOOK 4.3 curl test passes:
+P1 with on-screen text + synthesized "huss" breathing, P2 moved later (Hindi narration is the point), P3/P4/P0 no-voice.
+Never pay for a take before the download test passes.
+
 ## Owner directive v5 (2026-11-28 18:00 IST): "check why the wedding worked and make accordingly" — THE WEDDING RECIPE
 Every new episode must pass the 7 checks below before any voice or art is spent. They come from comparing the
 wedding bride (Season 1 Ep 8) with every other NIGHT SHIFT episode on Instagram (YouTube showed none of them, see

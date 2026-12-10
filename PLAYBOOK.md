@@ -24,6 +24,11 @@ poster. They communicate only through `queue.json` in this repo. **Always `git p
   stranger understands with zero context (complete story, a scare you can SEE, twist inside the video); a series
   is a repeatable format, not one continuing plot; no "previously" recap; one nameable poster-image entity per
   episode, shown, on the cover and in the title.
+- **Owner directive v6 (2026-12-10): EXPERIMENT LAB. From 2026-12-12 every day is a slot in a rotation of packages (style +
+  voice + format): P0 NIGHT SHIFT classic (control), P1 IN THIS TOWN (the "huss huss huss" trend, blocky toy-town look, deadpan
+  voice), P2 BHOOT KAHANI (Hindi narration, bold cartoon), P3 CAUGHT ON CAMERA (CCTV look), P4 DON'T (warning clip, paper
+  cut-out). Packages may run 15-60 s (this overrides "55-70 s" for P1/P3/P4). Rotation, voices, keep/kill rule and the 12-12
+  allowed rebuild: top of `series/RESEARCH.md`; log every post in `series/EXPERIMENTS.md`.**
 - **Owner directive v5 (2026-11-28): THE WEDDING RECIPE. The wedding bride (Season 1 Ep 8) is the best reel
   ever; every new episode must pass its 7 checks (familiar place, that place's familiar figure wrong in outline,
   the place's ritual as the trap, a <= 5-word twist about "you", a bright warm opening that passes

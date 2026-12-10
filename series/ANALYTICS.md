@@ -12,6 +12,10 @@ Episode 6: one place, one monster, 2 rules, a plainly-stated twist, 120–145 wo
 Measure it: IG skip rate + avg watch and YouTube stay rate of Ep 6+ vs Ep 1-5.
 **v4 (2026-11-23 22:00):** the owner says the animation looks template/Claude-made: overhaul the look (RESEARCH.md
 v4). Credits: the REAL balance was 3,893 until the 2026-11-30 reset (ELEVENLABS.md top).
+**v6 (2026-12-10 06:00):** the owner wants the style, voice and format to keep changing, copying what gets millions now
+(the "huss huss huss" / "In this town" trend, Hindi bhoot cartoons, short warning and CCTV clips). From 12-12 the posts rotate
+packages P0-P4 (RESEARCH.md v6). Each daily review fills `series/EXPERIMENTS.md` and applies the keep/kill rule; log followers
+gained per day (6 followers on 12-10 despite 11K-view reels: follows are now a target).
 **v5 (2026-11-28 18:00):** the owner asked why the wedding worked. Answer (RESEARCH.md v5): a place everyone has been
 to, that place's most familiar figure made wrong in outline, the place's own ritual as the trap, a 4-word twist about
 "you", and the only bright AND warm-colourful opening (hookcheck V 144-173, S 137-148). Correction to the 11-28
