@@ -563,6 +563,12 @@ the one apartment whose lights stay on in a power cut. A/B options: "which rule 
 next?". Stay clear of the @play.malo premises listed in PLAYBOOK section 1.
 
 ## Research log (newest first; PLAYBOOK section 7)
+### 2026-12-10 11:15 IST (creator run, Thursday): scan covered by the owner session's research at 06:00 (v6)
+The owner's 12-10 session already logged this week's hits (In this town / huss trend, Hindi bhoot cartoons, warning and CCTV clips,
+GTA 6, concert season), so no new scan this run (log entries inside 3 days). Applied: P1 x P5 #1 built with the trend's #1 pattern
+(impossible town fact in the first words, conflict inside 5 s, blocky avatars, dark-funny twist) plus our recipe (threat whole in frame 1,
+bright palette). Next scan: first run on/after Monday 12-14, also refreshing the P5 topic pool.
+
 ### 2026-12-10 (creator run, Season 3 finale queued, Season 4 designed): no new scan
 The 12-08 entry is inside the 6-day window, and the YouTube Data API returned 403 quotaExceeded on both accounts at 01:15 IST (videos.list;
 search costs more), so no competitor scan this run. Season 4 is designed from our own numbers (S3 post-mortem above) and the 12-08 findings

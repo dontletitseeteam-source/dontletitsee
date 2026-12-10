@@ -1,3 +1,5 @@
+**2026-12-10 ~12:00 IST (creator): Ep 7 (tent house, `night-shift-3-p7`) no longer posts on 12-12: owner directive v6 allowed rebuilding that slot, and In This Town #1 took it. Ep 7 is unchanged under `spares` in queue.json (date "spare"), ready for any empty day.**
+
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
 **OWNER SESSION 2026-12-10 06:05 IST: network is back (owner allowed all domains). The paid Ep 6 take `RXk3CYJnqFk1akpHvrvZ` is now
