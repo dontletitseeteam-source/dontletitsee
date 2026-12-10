@@ -4,6 +4,37 @@ Owner's order (2026-11-18): "post after analysing mistakes, improve stories and 
 different channels like this which are actually gaining something." This file is the creator's standing brief.
 Read it before designing a series and before writing every script. PLAYBOOK section 7 says how to keep it fresh.
 
+## Owner directive v8 (2026-12-11 00:20 IST): IN THIS TOWN is the main show. No more Indian stories.
+Owner, 2026-12-10 23:51-00:02: "I don't want these Indian stories, I want that Roblox In This Town thing exactly like those ones,
+with that exact voice... sped up... it's HUUUUS HUUUUS not hus hus... use the creative skills I gave you." The owner session built
+the reference episode: `in-this-town/ep1/` (script.txt, build.py, images, raw takes) -> `outputs/in-this-town-1-replaced.mp4`,
+queued for 12-12. EVERY new episode copies that recipe and must look and sound at least that good:
+1. **Format:** first line "In this town, <impossible rule>." Then the catch, the hero's reason to break it, the moment he breaks
+   it, a twist line, and a dark-funny last line (ep1: "And my mom says he's a way better son."). ~70-80 words, 28-32 s after
+   speed-up, Gen-Z deadpan tone, no over-explaining. Global/neutral setting (suburban town, school, mall, game world), NOT India.
+   Recurring hero: the kid in the bright red hoodie with messy black hair (same prompt wording every time). End card "PART 2?".
+2. **Voice:** Adam (premade `pNInz6obpgDQGcFmaJgB`, eleven_v4, no tags), sped up in post: `asetrate=44100*1.06,aresample=44100,
+   atempo=1.18`. The "huss" is a SEPARATE short Adam take "Huuuuuss. Huuuuuss. Huuuuuss." (15 credits) spliced in long; never use
+   [breathing] tags (the owner heard them as moaning). Creepy repeats are pitched down (asetrate 0.82) with echo.
+3. **Pictures:** `bytedance-seedream-5-lite`, 9:16, 2K, generations_count 1, 106 credits each, prompts start "Stylized 3D animated
+   feature-film still, vertical frame." 6-7 images per episode. NEVER prompt "blocky"/"voxel"/"plastic toy avatar": the model
+   then draws Minecraft (and an Enderman-like monster) or LEGO minifigures, which are other companies' designs. No real people,
+   no logos, no game footage.
+4. **Edit (build.py):** word timestamps from faster-whisper (base.en, pass numpy audio), 1-3-word captions (Inter Display Bold,
+   thick black stroke, yellow on key words, red after the reveal), "HUUUSS" pop-ups one at a time, Ken Burns + punch-ins + shake,
+   white flash on the reveal, own trap beat (140 BPM, 808, bell melody) that drops out before the scare, 1080x1920, -14 LUFS,
+   re-encode under 19 MB (crf 25, maxrate 4.5M, light hqdn3d).
+5. **Second format the owner asked for: IRL STREAM horror.** An ORIGINAL loud streamer character (never Kai, Speed or any real
+   streamer, no look-alikes) live-streaming somewhere he shouldn't be; live chat overlay notices the thing before he does
+   ("BRO BEHIND YOU", donation alerts); same AI-image + Adam/other-voice pipeline. Build after IN THIS TOWN #2.
+6. **Paused by the owner:** NIGHT SHIFT (Indian settings), BHOOT KAHANI, the Hindi cut of In This Town, Uncanny Tiers with the
+   chowkidar. Already-queued posts still go out (12-13 wedding-video finale).
+7. **Audio the owner named ("Numbers" by Temporex, trending sounds):** never in our files. Only if the owner posts a reel by
+   hand from the Instagram app.
+8. **Credits (12-11 00:20 IST): 1,354 left until the 2027-01-06 reset, and ElevenLabs shows the subscription PAST DUE.** That is
+   enough for ONE more episode (~640 images + ~230 voice + 15 huss). Make IN THIS TOWN #2 (a new rule, same hero) for the
+   next free date, then stop spending; do not post code-drawn reels; empty days are acceptable until credits return.
+
 ## Owner directive v7 (2026-12-10 23:55 IST): QUALITY FIRST — AI-illustrated reels, no more flat code drawings
 The owner watched the two code-drawn prototypes (samples/2026-12-10/*.mp4) and rejected them hard ("no one wants to watch
 this AI slop... will we get famous with this quality?"). Flat shapes drawn in code are below the bar of the reels that get

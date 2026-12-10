@@ -6,6 +6,10 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**Owner session 2026-12-11 00:20 IST: built In This Town #1 in the session (images, Adam takes, voice tests, two rejected
+image batches in blocky styles): about 2,600 credits. Real balance 1,354 (29,481 / 30,835), reset 2027-01-06, subscription status
+PAST DUE (owner told). Only one more episode fits; see RESEARCH.md v8.**
+
 **Owner session 2026-12-10 23:50 IST: 2 test images (seedream-5-lite, 9:16 2K) = 212 credits; balance ~3,950 (30,835 limit,
 reset 2027-01-06). Video estimates per 5 s clip: ltx-v2-fast 1,454, kling-2.5-turbo 2,121, seedance-v2-mini 2,835, wan-2.6
 3,030, seedance-v2.5 8,670 (nothing generated).**

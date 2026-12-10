@@ -24,6 +24,9 @@ poster. They communicate only through `queue.json` in this repo. **Always `git p
   stranger understands with zero context (complete story, a scare you can SEE, twist inside the video); a series
   is a repeatable format, not one continuing plot; no "previously" recap; one nameable poster-image entity per
   episode, shown, on the cover and in the title.
+- **Owner directive v8 (2026-12-11): IN THIS TOWN is the main show (global stories, AI-illustrated 3D look, Adam sped up,
+  long HUUUSS, reference episode in `in-this-town/ep1/`). Indian series paused. Top of `series/RESEARCH.md`. v8 overrides v5-v7
+  wherever they disagree.**
 - **Owner directive v6 (2026-12-10): EXPERIMENT LAB. From 2026-12-12 every day is a slot in a rotation of packages (style +
   voice + format): P0 NIGHT SHIFT classic (control), P1 IN THIS TOWN (the "huss huss huss" trend, blocky toy-town look, deadpan
   voice), P2 BHOOT KAHANI (Hindi narration, bold cartoon), P3 CAUGHT ON CAMERA (CCTV look), P4 DON'T (warning clip, paper
