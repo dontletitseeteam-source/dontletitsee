@@ -1,3 +1,5 @@
+**2026-12-10 ~12:10 IST (creator): Ep 6 (vidaai, posts 12-11) is now VOICED** (RESEARCH v6's optional step after the 12-12 P1 rebuild): the paid 12-08 take `RXk3CYJnqFk1akpHvrvZ` + a scribe transcript (0 credits) -> `P22` in scripts.py with the same 18-line structure as NV[22], so part22.js re-timed itself; 55.0 s, -14.2 LUFS, peak -1.2 dBFS, hookcheck V 178-185 / S avg 122 PASS; SFX pulled 4-9 dB under the voice in mix.py. Output `outputs/night-shift-3-p6v.mp4` (jsDelivr @ `936e733`, 200 video/mp4 9,857,054 B); the 12-11 queue entry's video URLs now point to it (caption, cover, statuses unchanged). The no-voice file `outputs/night-shift-3-p6.mp4` and `p22/timeline_nv.json` are kept.
+
 **2026-12-10 ~12:00 IST (creator): Ep 7 (tent house, `night-shift-3-p7`) no longer posts on 12-12: owner directive v6 allowed rebuilding that slot, and In This Town #1 took it. Ep 7 is unchanged under `spares` in queue.json (date "spare"), ready for any empty day.**
 
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
