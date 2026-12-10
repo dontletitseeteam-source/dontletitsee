@@ -1217,18 +1217,23 @@
     {
       "id": "in-this-town-p1",
       "date": "2026-12-12",
-      "video_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@65bc975bf263cde43142e406a4417c1f84a9fb5b/outputs/in-this-town-p1.mp4",
-      "cover_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@65bc975bf263cde43142e406a4417c1f84a9fb5b/outputs/in-this-town-p1.jpg",
-      "video_url_fallback": "https://raw.githubusercontent.com/dontletitseeteam-source/dontletitsee/65bc975bf263cde43142e406a4417c1f84a9fb5b/outputs/in-this-town-p1.mp4",
-      "ig_caption": "In this town, everyone got GTA 6. Nobody's been outside in three weeks. Except me, the night chowkidar. Huss, huss, huss... Tonight, at the last house, I stopped to breathe. But the huss, huss, huss didn't stop.\n\nIN THIS TOWN #1 · NIGHT SHIFT\nWould you open your door for him? Just type A (open) or B (hide) 👇\nSend this to the friend who hasn't left the house since GTA 6 came out.\nNew story tomorrow, 3 PM.\n\n#horror #scarystories #horrorstory",
-      "yt_title": "In this town, everyone's playing GTA 6. Except me | NIGHT SHIFT #shorts",
-      "yt_description": "In this town, everyone got GTA 6, and nobody has been outside in three weeks. Except the night chowkidar, jogging his round alone and blowing his whistle at every door. Huss, huss, huss. Tonight, at the last house, he stopped to breathe... and the huss, huss, huss didn't stop.\n\nIN THIS TOWN #1 · NIGHT SHIFT: one town, one impossible rule per episode. Would you open your door for him? Just type A (open) or B (hide). New story every day at 3 PM IST.\n\n#horror #scarystories #horrorstory #shorts",
+      "video_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@24b6f4590bd8970b3127e431e537647292f45b3d/outputs/in-this-town-1-replaced.mp4",
+      "cover_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@24b6f4590bd8970b3127e431e537647292f45b3d/outputs/in-this-town-1-replaced.jpg",
+      "video_url_fallback": "https://raw.githubusercontent.com/dontletitseeteam-source/dontletitsee/24b6f4590bd8970b3127e431e537647292f45b3d/outputs/in-this-town-1-replaced.mp4",
+      "ig_caption": "In this town, if you stop moving after midnight... you get replaced. That's why everyone stays inside gaming all night. Everyone except me. I don't have a console. 😶\n\nIN THIS TOWN #1\nWould you survive one night here? Part 2 tomorrow 👀\nSend this to the friend who hasn't left the house since GTA 6 came out.\n\n#horror #scarystories #horrorstory",
+      "yt_title": "In this town, if you stop moving after midnight, you get replaced | IN THIS TOWN #1 #shorts",
+      "yt_description": "In this town, if you stop moving after midnight, you get replaced. That's why everyone stays inside gaming all night. Everyone except me... I don't have a console. So every night, I run.\n\nIN THIS TOWN #1: one town, one impossible rule. Part 2 tomorrow.\n\n#horror #scarystories #horrorstory #shorts",
       "instagram": {
         "status": "queued"
       },
       "youtube": {
         "status": "queued"
-      }
+      },
+      "spare_creator_version": {
+        "video_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@65bc975bf263cde43142e406a4417c1f84a9fb5b/outputs/in-this-town-p1.mp4",
+        "cover_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@65bc975bf263cde43142e406a4417c1f84a9fb5b/outputs/in-this-town-p1.jpg"
+      },
+      "note": "Owner session 2026-12-11 00:15 IST: replaced the creator build with the owner-approved AI-illustrated cut (Adam sped up, long huss)."
     }
   ],
   "spares": [
