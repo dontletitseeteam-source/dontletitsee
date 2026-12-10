@@ -69,10 +69,11 @@ each post: the package that brings follows wins ties. Also log YouTube @lexter20
 New ideas found in the twice-weekly scan become new packages (P5, P6...), max one new package a week.
 
 **Credits and network:** 4,706 credits until the 2027-01-06 reset. Budget: P1 ~450, P2 ~800, P3 0-150, P4 ~350, P0 ~850 per
-episode; the 12-12 -> 12-23 plan costs ~4,500 with voice. The shell still cannot download ElevenLabs takes (proxy 403 on
-elevenlabsusercontent.com, 12-10); the owner has been asked to allow that domain. Until the PLAYBOOK 4.3 curl test passes:
-P1 with on-screen text + synthesized "huss" breathing, P2 moved later (Hindi narration is the point), P3/P4/P0 no-voice.
-Never pay for a take before the download test passes.
+episode; the 12-12 -> 12-23 plan costs ~4,500 with voice. UPDATE 12-10 06:05 IST: the owner allowed
+all domains and downloads work again (ELEVENLABS.md top), so every package gets its voice as planned. Still run the PLAYBOOK 4.3
+curl test first in each run; if it ever prints `000` again: P1 with on-screen text + synthesized "huss" breathing, P2 moved
+later, P3/P4/P0 no-voice. Never pay for a take before the download test passes. The 808-credit S3 Ep 6 take is now in the repo
+(`night-shift/p22/audio/vo.mp3`): a voiced rebuild of Ep 6 (posts 12-11) is OPTIONAL and comes AFTER the 12-12 P1 rebuild.
 
 ## Owner directive v5 (2026-11-28 18:00 IST): "check why the wedding worked and make accordingly" — THE WEDDING RECIPE
 Every new episode must pass the 7 checks below before any voice or art is spent. They come from comparing the

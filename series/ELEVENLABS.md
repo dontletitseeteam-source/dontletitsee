@@ -6,6 +6,11 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**NETWORK FIXED (owner session, 2026-12-10 06:05 IST): the owner allowed all domains. From this shell elevenlabsusercontent.com
+now serves files (a signed voice thumbnail: HTTP 200; the paid S3 Ep 6 take `RXk3CYJnqFk1akpHvrvZ` downloaded: 53.6 s, saved as
+`night-shift/p22/audio/vo.mp3`, 0 new credits). Fresh sessions pick up the setting, so voiced episodes are back: still run the
+PLAYBOOK 4.3 curl test first (a 403/200 from the server is fine; `000` means blocked) and never pay before it passes.**
+
 **2026-12-08 01:30 IST (creator): `account_get_usage` 26,129 of 30,835 used -> 4,706 left (reset 2027-01-06 00:49 IST). Nothing was used outside this routine since 12-07. NETWORK: this session's shell cannot reach elevenlabsusercontent.com or jsDelivr (account setting "network access for Bash off"); a paid take could not be downloaded. Until network is back, build NO-VOICE episodes (0 credits) and do not generate new voice; reuse generation `RXk3CYJnqFk1akpHvrvZ` (S3 Ep 6) when it is.**
 
 **2026-12-06 ~12:10 IST (creator, S3 Ep 3 finish run): `account_get_usage`: starter, 21,627 of 30,835 used (9,208 left), reset 2027-01-06

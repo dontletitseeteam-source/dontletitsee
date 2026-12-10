@@ -1,5 +1,9 @@
 # NIGHT SHIFT Season 3 "Shaadi Season" — progress log
 
+**OWNER SESSION 2026-12-10 06:05 IST: network is back (owner allowed all domains). The paid Ep 6 take `RXk3CYJnqFk1akpHvrvZ` is now
+saved as `night-shift/p22/audio/vo.mp3` (53.6 s; script `night-shift/p22/audio/vo_prompt.txt`; transcript not made yet). A voiced
+rebuild of Ep 6 for 12-11 is optional and only after the 12-12 P1 "In This Town" rebuild (RESEARCH.md v6).**
+
 **SEASON 3 COMPLETE (2026-12-10 ~01:55 IST): all 8 episodes queued (last one 2026-12-13). Post-mortem in `series/RESEARCH.md`. Next series:
 `series/night-shift-4/SERIES.md` (Season 4 "Every Family Has One"), Ep 1 for 2026-12-14 (engine part 25).**
 
