@@ -93,6 +93,17 @@ look can change). Our own code-drawn versions only, never another game's or show
 Log the look in every EXPERIMENTS.md row; the keep/kill rule applies to looks too (a look that lifts skip and watch time on 2
 posts stays in rotation). The original loud-streamer character must not copy any real streamer's signature traits.
 
+**v6.5 (owner, 2026-12-10 06:19 IST): "let's try a Hindi version of huss huss huss too."** Make a HINDI cut of the 12-12
+"In this town / GTA 6 / huss" reel and post it on **12-15** (the P5 slot; P3 moves to 12-16 as in v6.1). Same animation and
+timing, so it is a clean ENGLISH vs HINDI test: re-voice only (Hindi script in Devanagari for the voice, Hinglish captions on
+screen in the same meme-caption style, the "huss, huss, huss" kept as is), then re-cut shots to the new line timings where
+needed. Voice: **Raunak M - Viral & Relatable Reel Voice** `oHxj8sUpVpscBK7Mmroq` (Hinglish meme-reel delivery; tag
+`[flat, deadpan]`), alt **Bunty - Funny Best Friend** `7b9mYhmnp0y2qSH1FnBL`. Seed lines (the creator polishes them): "Is
+shehar mein sab GTA 6 khel rahe hain. Teen hafte se koi ghar se bahar nahi nikla. Siwaay mere. Huss. Huss. Huss." ... "Aakhri
+ghar pe main ruka, saans lene. Par huss, huss, huss... ruka nahi. Mere peeche." Twist line in <= 6 words, e.g. "Toh peeche kaun
+bhaag raha hai?" YT title + IG caption in Hinglish ("Is shehar mein sab GTA 6 khel rahe hain... siwaay mere | NIGHT SHIFT
+#shorts"). Log both rows in EXPERIMENTS.md with "language" in the hook column, and compare them at 72 h.
+
 **12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
 The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
 the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
