@@ -125,6 +125,15 @@ drops on the reveal. If the owner chooses to post a huss reel by hand from the I
 `outputs/<id>-nomusic.mp4`, and that date's queue entry gets `"instagram": {"status": "manual_owner"}` so the auto-poster
 skips Instagram that day (YouTube still uploads the normal version).
 
+**v6.8 (owner, 2026-12-10 06:22 IST): "sped-up audio" (the sped-up song edits trending on Reels).** Same rule: no real
+songs. Make the sped-up SOUND with our own music: generate one short original track with ElevenLabs music (a catchy eerie
+hook; vocals allowed, Hindi or English, our own words, e.g. a lullaby-like "so ja, so ja" line or a chant built from the town's
+rule), then speed it up the way those edits do: about 1.25-1.35x with the pitch going up with it (ffmpeg `asetrate` +
+`aresample`, or `rubberband` if installed), bright and bass-light, cut so the hook lands on the reveal. Use it under P5
+trendjacks and the In This Town reels (alternate with the phonk beat and log which audio each post used in EXPERIMENTS.md).
+One music generation per track (log credits); reuse a good track across 2-3 reels as our own "sound". The real sped-up songs
+only via the owner posting by hand in the Instagram app (v6.7).
+
 **12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
 The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
 the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
