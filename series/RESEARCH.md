@@ -15,7 +15,9 @@ queued for 12-12. EVERY new episode copies that recipe and must look and sound a
    Recurring hero: the kid in the bright red hoodie with messy black hair (same prompt wording every time). End card "PART 2?".
 2. **Voice:** Adam (premade `pNInz6obpgDQGcFmaJgB`, eleven_v4, no tags), sped up in post: `asetrate=44100*1.06,aresample=44100,
    atempo=1.18`. The "huss" is a SEPARATE short Adam take "Huuuuuss. Huuuuuss. Huuuuuss." (15 credits) spliced in long; never use
-   [breathing] tags (the owner heard them as moaning). Creepy repeats are pitched down (asetrate 0.82) with echo.
+   [breathing] tags (the owner heard them as moaning). Owner 00:08: the huss must be VERY FAST like the meme: speed the huss
+   take ~3.2x (atempo=2.0,atempo=1.6), chop each syllable, 0.07 s gaps, two triplets in a row ("huss-huss-huss huss-huss-huss")
+   on the beat, quick "HUSS" pop-ups alternating left/right. Creepy repeats are pitched down (asetrate 0.82) with light echo.
 3. **Pictures:** `bytedance-seedream-5-lite`, 9:16, 2K, generations_count 1, 106 credits each, prompts start "Stylized 3D animated
    feature-film still, vertical frame." 6-7 images per episode. NEVER prompt "blocky"/"voxel"/"plastic toy avatar": the model
    then draws Minecraft (and an Enderman-like monster) or LEGO minifigures, which are other companies' designs. No real people,
@@ -31,7 +33,11 @@ queued for 12-12. EVERY new episode copies that recipe and must look and sound a
    chowkidar. Already-queued posts still go out (12-13 wedding-video finale).
 7. **Audio the owner named ("Numbers" by Temporex, trending sounds):** never in our files. Only if the owner posts a reel by
    hand from the Instagram app.
-8. **Credits (12-11 00:20 IST): 1,354 left until the 2027-01-06 reset, and ElevenLabs shows the subscription PAST DUE.** That is
+8. **Owner 00:08: "these are just photos, I need a VIDEO."** Real motion = image-to-video from each still. Measured estimates
+   (12-11): seedance-v2.5-flash 9:16 4 s ≈ 1,200 credits at 480p and ≈ 2,450 at 720p; ltx-v2-fast 6 s ≈ 1,450. A fully moving
+   30 s reel ≈ 7 clips ≈ 8,500-17,000 credits. Not affordable until the owner upgrades; when credits allow, animate the hook
+   and the reveal shots first (start_frame = the still, 9:16, generate_audio false), stills with camera moves for the rest.
+9. **Credits (12-11 00:20 IST): 1,354 left until the 2027-01-06 reset, and ElevenLabs shows the subscription PAST DUE.** That is
    enough for ONE more episode (~640 images + ~230 voice + 15 huss). Make IN THIS TOWN #2 (a new rule, same hero) for the
    next free date, then stop spending; do not post code-drawn reels; empty days are acceptable until credits return.
 
