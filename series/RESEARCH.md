@@ -104,6 +104,17 @@ ghar pe main ruka, saans lene. Par huss, huss, huss... ruka nahi. Mere peeche." 
 bhaag raha hai?" YT title + IG caption in Hinglish ("Is shehar mein sab GTA 6 khel rahe hain... siwaay mere | NIGHT SHIFT
 #shorts"). Log both rows in EXPERIMENTS.md with "language" in the hook column, and compare them at 72 h.
 
+**v6.6 (owner, 2026-12-10 06:19 IST): "the same In This Town stories in Hindi."** P1 becomes a BILINGUAL series: every
+"In This Town" episode gets two cuts from one animation, English first and the Hindi cut ("Is shehar mein...") 3 days later in
+the next P1/P5 slot, with a new cover frame and Hinglish caption/title so it is not a duplicate post. Hindi voice: Raunak M
+`oHxj8sUpVpscBK7Mmroq` (alt Bunty `7b9mYhmnp0y2qSH1FnBL`). The Hindi script is written as Hindi from the start (natural
+Hinglish, not a word-for-word translation); the "huss, huss, huss" stays. After 3 pairs, the language with more views and
+watch time becomes P1's main language; keep the other cut only if it also beats the control. Hindi-first "Is shehar mein" rule
+seeds (original; the creator picks and polishes): "Is shehar mein har shaadi mein ek baraati zyada aata hai, aur khana sabse
+pehle usi ko milta hai." / "Is shehar mein raat ko koi seeti nahi bajata. Agar seeti suno, toh jawab mat dena." / "Is shehar
+mein har ghar ke bahar ek joota zyada rakha hota hai." / "Is shehar mein light jaane pe sab ginti karte hain. Ek, do, teen...
+aur hamesha ek awaaz zyada aati hai."
+
 **12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
 The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
 the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
