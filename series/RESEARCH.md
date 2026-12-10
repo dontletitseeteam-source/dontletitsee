@@ -44,6 +44,27 @@ opening that shows the threat inside 1 s, and the A/B or a question at the end):
 Library voices may need adding to the workspace first (10 voice slots, 0 used). If a voice id fails, pick the closest match with
 `creative_list_voices` (same filters) and log the swap.
 
+**v6.1 addendum (owner, 2026-12-10 06:06 IST): "post something like that which gets views. Latest things, latest stories like
+GTA 6 or anything... huss huss huss, weird aah, ball knowledge, skibidi."** New package **P5 TRENDJACK**: every P5 episode is
+built on the single hottest topic of that week, said in the title's first words, told as our kind of story (horror/creepy twist,
+an Indian setting where it fits) in Gen-Z/meme language. Right now the hottest topic is **GTA 6**: it launched 2026-11-19 with a
+record $3.79B first day and ~45M copies in its launch weekend, so "everyone is playing GTA 6" is a shared experience this month.
+Look: fast meme edit (cut every 0.5-1.5 s, punch-in zooms, bold white captions with black outline, 1-3 words at a time, emoji
+stickers, freeze-frame + record-scratch beats), any of our engine styles underneath (blocky toy-town works best with P1).
+Voice: the P1 deadpan voice or a hyped young voice; slang allowed in moderation ("weird aah", "aura", "ball knowledge", "huss").
+15-35 s, loops. Hard limits: NO real people (no IShowSpeed or any streamer/celebrity likeness, voice or name on screen; an
+original loud-streamer character is fine); NO game footage, logos, characters, maps or UI from GTA or any game (say "GTA 6" as
+the topic only); NO Skibidi Toilet characters or other meme characters someone owns (the words are fine); no other creator's
+audio. The twice-weekly scan now also checks the week's top memes/trends (Know Your Meme weekly roundup, trending sounds,
+gaming news) and picks the P5 topic.
+**12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
+The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
+the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
+NIGHT SHIFT #shorts". Then P5 slots: 12-15 (moves P3 to 12-16 and P2 to 12-17; the rest of the list shifts one day), and every
+third day after that until the keep/kill rule says otherwise. Owner also pointed at @thedrizzleshow on Instagram as a model:
+Instagram refuses automated reads (robots / API), so its format is pending the owner's screenshots or screen recording; when
+they arrive, its patterns go here.
+
 **Rotation (IST post dates):**
 - **12-12: P1 "In This Town" #1 — allowed rebuild of the 12-12 slot.** The queued tent-house reel repeats the buffet's "taller
   than the tent" and the trend is hot now. Build P1 #1 in the next creator run (11:12 IST 12-10 or 01:12 IST 12-11), replace the
