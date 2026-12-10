@@ -175,6 +175,12 @@ Captions Hinglish or English (alternate and log). Slots: 12-16 then by keep/kill
 square jaws or round heads, flat pastel-and-orange palette, atomic-age interiors, bold rim light, smooth squash-and-stretch,
 jazzy-spy music sting) with our own characters only.
 
+**Prototypes (owner session, 2026-12-10 23:50 IST):** `samples/2026-12-10/` holds two 0-credit prototypes shown to the owner:
+`sample_huss.mp4` (In This Town #1 timing, blocky toy-town look, own phonk beat + synthesized huss breaths, follower snaps closer
+on each huss, 18.8 s) and `sample_uncanny.mp4` ("Chowkidar becoming uncanny", 8 phases, 22.6 s), with their Python/cairo
+sources. They set the MINIMUM bar: the real episodes must look better (more detail, camera moves, real voice where planned,
+proper mix), not the same.
+
 **12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
 The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
 the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
