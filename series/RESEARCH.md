@@ -67,6 +67,15 @@ jump cuts, a cheerful Hinglish vlogger voice (Indian-English or Hindi voice from
 too many in every vlog, or something behind the vlogger that the comments section noticed. 30-50 s. Slots: from 12-18, then by
 the keep/kill rule. Original names and looks only; nothing that points at a real creator.
 
+**v6.3 (owner, 2026-12-10 06:12 IST): "no deepfakes, just funny animated cameos." Still no real people, even as cartoons: no
+caricature, name, catchphrase, signature look or voice-alike of any real creator (Indian courts protect name, likeness,
+catchphrases and meme use, not only AI fakes). Use ORIGINAL INFLUENCER ARCHETYPES instead, with our own names and designs that do
+not pun on or resemble anyone real:** the challenge-video king who gives away crores ("survive one night in the haunted haveli,
+win 1 crore"), the screaming gamer streamer (live chat flying, donation alerts), the family vlogger ("Daily vlog #1,247"), the
+prank channel, the motivational reels guy. They can appear in P1 (In This Town), P5 (Trendjack) and P6 (Vlog Horror) as
+recurring comic characters; a recurring cast gives viewers a reason to follow. First use: a P5 episode, "A YouTuber offered 1
+crore to whoever survives a night in our town's haunted haveli" (gamer-streamer chat + huss breathing + the haveli's own rule).
+
 **12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
 The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
 the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
