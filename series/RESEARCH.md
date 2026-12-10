@@ -162,6 +162,19 @@ toh shaadi mein gayi hai" > "Awaaz phir aayi... tumhare kamre ke andar se" > ...
 ruk jaate?" Variants later: "becoming canny" (the face gets happier as things get better) for contrast, exam-season and hostel
 ladders. First P8 post by 12-16 (fits any free slot; it is the cheapest package), then by the keep/kill rule.
 
+**v6.10 (owner, 2026-12-10 23:38 IST): "the Incredible style animation."** Two readings, do both, never draw any Pixar/Disney
+character, costume or logo:
+(a) New package **P7 UNCANNY TIERS** (the "becoming uncanny" meme format): black background, one ORIGINAL face (our chowkidar,
+or the S4 aunty) in the centre, a caption per tier ("Phase 1: ... Phase 10: ..."), each tier a scarier version of one
+everyday Indian situation, and the face gets darker, more distorted and more hollow-eyed at every step (grade, smear, eye
+sockets, grain), over a low piano drone that degrades with it; 8-12 tiers, 1.5-2.5 s each, 20-30 s, no narrator needed (0-200
+credits). Example: "Mummy calls you from the kitchen" -> "...but the kitchen light is off" -> "...but Mummy is sitting next to
+you" -> "...and the voice knows your full name". The reverse ("becoming canny", happier each tier) is the comedy variant.
+Captions Hinglish or English (alternate and log). Slots: 12-16 then by keep/kill.
+(b) Style library entry 11: **retro 60s mid-century cartoon** (stylized 3D-ish look: chunky geometric characters, big
+square jaws or round heads, flat pastel-and-orange palette, atomic-age interiors, bold rim light, smooth squash-and-stretch,
+jazzy-spy music sting) with our own characters only.
+
 **12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
 The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
 the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
