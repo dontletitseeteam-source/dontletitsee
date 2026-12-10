@@ -150,6 +150,18 @@ a person." Crowd of phone torches in a dark field (P5 meme edit over the VHS / p
 card top-up queue that never moves, everyone singing the drop except one figure facing the wrong way; twist <= 6 words. Our
 own sped-up track or phonk beat (v6.7/v6.8). Hinglish caption ("Concert mein sab aaye... ek extra bhi").
 
+**v6.10 (owner, 2026-12-10 23:38 IST): "can you do Mr Incredible style animation?" = the "becoming uncanny" meme format.**
+We never draw that character (it belongs to Pixar/Disney) or copy its frames; we use the FORMAT with our own face. New package
+**P8 BECOMING UNCANNY:** one original face (our chowkidar's, drawn big and front-on, our own design), shown in numbered phases
+("Phase 1 ... Phase 10"). Each phase = one short escalating line on screen (and spoken, optional) + the face getting more
+wrong: smile drops, eyes hollow, colour drains to grey, then black and white, grain, the face stretches and darkens until the
+last phase is almost only eyes. Hard cuts on each phase, a low drone that deepens each time, a sting on the last phase. 0-300
+credits, 20-35 s, built fast. Write the ladder from our proven motifs (family impersonation, one extra person, the ritual
+trap), in Hinglish, e.g.: "Raat ko light chali gayi" > "Inverter bhi band" > "Mummy ne awaaz di: 'beta, idhar aao'" > "Mummy
+toh shaadi mein gayi hai" > "Awaaz phir aayi... tumhare kamre ke andar se" > ... End with a comment bait: "Tum kaunse phase pe
+ruk jaate?" Variants later: "becoming canny" (the face gets happier as things get better) for contrast, exam-season and hostel
+ladders. First P8 post by 12-16 (fits any free slot; it is the cheapest package), then by the keep/kill rule.
+
 **12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
 The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
 the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
