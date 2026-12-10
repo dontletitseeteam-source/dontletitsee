@@ -76,6 +76,23 @@ prank channel, the motivational reels guy. They can appear in P1 (In This Town),
 recurring comic characters; a recurring cast gives viewers a reason to follow. First use: a P5 episode, "A YouTuber offered 1
 crore to whoever survives a night in our town's haunted haveli" (gamer-streamer chat + huss breathing + the haveli's own rule).
 
+**v6.4 (owner, 2026-12-10 06:15 IST): "different animation styles like Roblox, and explore more." STYLE LIBRARY: every week
+at least 2 posts use a look we have never used before; rotate looks across the packages (a package is the story format, the
+look can change). Our own code-drawn versions only, never another game's or show's assets, logos, UI or characters:**
+1. blocky toy-town (game-avatar style: shaded boxes, square heads, painted faces; P1 default)
+2. voxel cube world (everything built from small cubes, chunky terrain, torch light)
+3. PS1 low-poly 3D horror (simple software 3D in the engine: flat-shaded triangles, vertex jitter, fog, dithering, 320x240 look
+   scaled up)
+4. VHS analog horror (tracking lines, colour bleed, timestamp, emergency-broadcast title cards, tape warble in the mix)
+5. 8-bit / 16-bit pixel art (low-res canvas scaled with nearest-neighbour, chiptune stings)
+6. crude MS-Paint doodle (wobbly marker lines, flat fills, deliberately "badly drawn" meme look that turns creepy)
+7. bold Hindi cartoon (thick outlines, big expressive faces; P2 default)
+8. paper cut-out / shadow puppet (P4 default)
+9. CCTV / phone footage (P3 default)
+10. comic / manga ink panels (panel-by-panel reveals, screentone, speed lines)
+Log the look in every EXPERIMENTS.md row; the keep/kill rule applies to looks too (a look that lifts skip and watch time on 2
+posts stays in rotation). The original loud-streamer character must not copy any real streamer's signature traits.
+
 **12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
 The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
 the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
