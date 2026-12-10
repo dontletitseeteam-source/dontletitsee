@@ -1,0 +1,22 @@
+IN THIS TOWN #2 - "The Better Son" (Part 2 of "Replaced"; creator run 2026-12-11 01:20 IST, for 2026-12-14)
+Narrator: the tall copy that replaced the kid in #1 (a new voice fits a new narrator).
+Voice: Kokoro TTS am_michael (local, 0 credits; ElevenLabs is on payg = owner rule: no spend), sped up in post like #1:
+  asetrate=24000*1.06,aresample=44100,atempo=1.18
+Huss: the PAID #1 Adam huss take (in-this-town/ep1/huss_adam_raw.mp3) = the real kid's breathing, 0 credits.
+  Set 1 = him running past (fast, chopped, two triplets); set 2 = from every street (pitched down 0.82, echo).
+Pictures: the 6 paid #1 images (seedream-5-lite), re-cut, re-graded and edited in code (power cut: lit windows / TV / monitor go dark).
+
+A1 In this town, if you stop moving after midnight... you get replaced.
+A2 I should know. I'm the one who replaced him.
+A3 Now I live in his room. Gaming. All night.
+A4 His mom says I'm a way better son.
+A5 But every night, he runs past my window.
+   [HUSS x6, his, fast]
+B1 Waiting for me to stop.
+B2 Tonight, the power went out.
+B3 The whole town stopped moving.
+   [HUSS x6, from everywhere, low + echo]
+C1 He wasn't the only one waiting.
+C2 Now I'm the one outside.
+C3 And his mom wants the tall one back.
+   [end card: PART 3? / IN THIS TOWN #2]
