@@ -37,7 +37,20 @@ queued for 12-12. EVERY new episode copies that recipe and must look and sound a
    (12-11): seedance-v2.5-flash 9:16 4 s ≈ 1,200 credits at 480p and ≈ 2,450 at 720p; ltx-v2-fast 6 s ≈ 1,450. A fully moving
    30 s reel ≈ 7 clips ≈ 8,500-17,000 credits. Not affordable until the owner upgrades; when credits allow, animate the hook
    and the reveal shots first (start_frame = the still, 9:16, generate_audio false), stills with camera moves for the rest.
-9. **Credits (12-11 00:20 IST): 1,354 left until the 2027-01-06 reset, and ElevenLabs shows the subscription PAST DUE.** That is
+9. **FREE VOICE FALLBACK (tested 12-11 00:15 IST): Kokoro TTS runs locally at 0 credits.** `pip install --break-system-packages
+   kokoro-onnx soundfile`; model files from github.com/thewh1teagle/kokoro-onnx/releases (model-files-v1.0: kokoro-v1.0.onnx,
+   voices-v1.0.bin); `Kokoro(...).create(text, voice="am_michael" or "am_puck", speed=1.0, lang="en-us")` (24 kHz), then the same
+   speed-up (asetrate=24000*1.06,aresample=44100,atempo=1.18). Whisper understood all four test voices cleanly. Use it whenever
+   ElevenLabs credits are short or the subscription is blocked, so every credit goes to pictures. (The free Pollinations image
+   API was tested too: rate-limited and low quality, do NOT use it.)
+10. **Owner left until January (12-11 00:17 IST): "do whatever you can and get me 100000 views this month."** Plan to Jan 6:
+   12-12 IN THIS TOWN #1 (queued), 12-13 wedding finale (queued), then IN THIS TOWN #2 = "Part 2" of Replaced (the replaced kid's
+   side: the taller copy now lives his life; reuse ep1 images where they fit, ~5 new images, Kokoro or Adam voice by budget,
+   fast huss, same edit) on the next free date, then #3 if credits allow. Spend every remaining credit on pictures for
+   IN THIS TOWN; nothing code-drawn; empty days are fine. When credits return (reset 2027-01-06, if the owner fixes the past-due
+   payment), go daily with IN THIS TOWN and add the IRL STREAM horror format. Check followers and views daily (ANALYTICS) and
+   push whatever gets the most shares.
+11. **Credits (12-11 00:20 IST): 1,354 left until the 2027-01-06 reset, and ElevenLabs shows the subscription PAST DUE.** That is
    enough for ONE more episode (~640 images + ~230 voice + 15 huss). Make IN THIS TOWN #2 (a new rule, same hero) for the
    next free date, then stop spending; do not post code-drawn reels; empty days are acceptable until credits return.
 
