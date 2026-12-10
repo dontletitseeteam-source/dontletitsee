@@ -10,4 +10,5 @@ for path in sys.argv[1:]:
     words = [(round(w.start,2), round(w.end,2), w.word.strip(), round(w.probability,2)) for s in segs for w in s.words]
     print(path, " ".join(w[2] for w in words))
     print("  low-prob:", [w for w in words if w[3] < 0.6])
-    json.dump([[w[0], w[1], w[2]] for w in words], open(path.replace(".wav", "_words.json"), "w"))
+    import os
+    json.dump([[w[0], w[1], w[2]] for w in words], open(os.path.splitext(path)[0] + "_words.json", "w"))
