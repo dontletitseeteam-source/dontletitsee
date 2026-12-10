@@ -411,6 +411,29 @@ P21 = [  # NIGHT SHIFT S3 Ep 5 — the milni hug (voiced). v4 captions: [x] acce
 ]
 P21_HOLD = 1.6
 
+P22 = [  # NIGHT SHIFT S3 Ep 6 — the vidaai car, VOICED rebuild (2026-12-10) of the no-voice build, from the paid take RXk3CYJnqFk1akpHvrvZ.
+    # Same 18-line structure as nv_timeline NV[22] (part22.js K keys: S0/C2/Wd indices unchanged).
+    ("Vidaai. Everyone cries at the gate.", 0.10, [(1, "Vidaai."), (5, "Everyone cries [at the gate.]")]),
+    ("But the bride is taller than the car.", 0.20, [(4, "But the bride is"), (4, "{taller than the car.}")]),
+    ("You drive the doli car.", 0.20, [(5, "You drive the [doli car.]")]),
+    ("Rule one. Don't stop till the lane ends.", 0.20, [(4, "Rule one: don't stop"), (4, "till the lane ends.")]),
+    ("Rule two. Never look in the mirror.", 0.15, [(4, "Rule two: never look"), (3, "{in the mirror.}")]),
+    ("She throws rice back over her head. She folds into the back seat.", 0.25, [(7, "She throws rice back over her head."), (6, "She folds into {the back seat.}")]),
+    ("Hands knock on every window. You don't stop. Rule one, kept.", 0.25, [(5, "Hands knock on every window."), (3, "You don't stop."), (3, "[Rule one, kept.]")]),
+    ("But her veil keeps rising. The roof bends up.", 0.30, [(5, "But her veil keeps rising."), (4, "{The roof bends up.}")]),
+    ("At the lane's end, her mother taps your window.", 0.25, [(4, "At the lane's end,"), (5, "her mother taps your window.")]),
+    ("Bhaiya, let her see us once more.", 0.20, [(5, "\"Bhaiya, let her see us"), (2, "[once more.]\"")]),
+    ("Every driver does it. You look in the mirror. Rule two, broken.", 0.25, [(4, "Every driver does it."), (5, "You look in the mirror."), (3, "{Rule two, broken.}")]),
+    ("Her veil is up. She has your face.", 0.50, [(4, "Her veil is up."), (4, "{She has your face.}")]),
+    ("The streetlights go out.", 0.70, [(4, "The streetlights go out.")]),
+    ("In the dark, a veil drops over your face.", 0.30, [(5, "In the dark, a veil"), (4, "{drops over your face.}")]),
+    ("The lights come back.", 0.70, [(4, "The lights come back.")]),
+    ("You're in the back seat. She's driving.", 0.25, [(5, "You're in the back seat."), (2, "{She's driving.}")]),
+    ("You're the one leaving.", 0.65, [(4, "{You're the one leaving.}")]),
+    ("Which rule would you break? Just type A or B.", 0.30, [(5, "Which rule would you break?"), (5, "Just type [A] or {B.}")]),
+]
+P22_HOLD = 1.6
+
 P101 = [  # IN THIS TOWN #1 "Everyone got GTA 6" (P1 x P5; voiced, Tate Dalton deadpan). Meme captions: [x] yellow key, {x} red threat
     ("In this town, everyone got GTA Six.", 0.10, [(3, "In this town,"), (2, "everyone got"), (2, "[GTA 6.]")]),
     ("Nobody's been outside in three weeks.", 0.10, [(3, "Nobody's been outside"), (3, "in [three weeks.]")]),
@@ -428,5 +451,5 @@ P101 = [  # IN THIS TOWN #1 "Everyone got GTA 6" (P1 x P5; voiced, Tate Dalton d
 ]
 P101_HOLD = 2.4
 
-LINES = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10, 11: P11, 19: P19, 20: P20, 21: P21, 101: P101}
-HOLD = {1: P1_HOLD, 2: P2_HOLD, 3: P3_HOLD, 4: P4_HOLD, 5: P5_HOLD, 6: P6_HOLD, 7: P7_HOLD, 8: P8_HOLD, 9: P9_HOLD, 10: P10_HOLD, 11: P11_HOLD, 19: P19_HOLD, 20: P20_HOLD, 21: P21_HOLD, 101: P101_HOLD}
+LINES = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10, 11: P11, 19: P19, 20: P20, 21: P21, 22: P22, 101: P101}
+HOLD = {1: P1_HOLD, 2: P2_HOLD, 3: P3_HOLD, 4: P4_HOLD, 5: P5_HOLD, 6: P6_HOLD, 7: P7_HOLD, 8: P8_HOLD, 9: P9_HOLD, 10: P10_HOLD, 11: P11_HOLD, 19: P19_HOLD, 20: P20_HOLD, 21: P21_HOLD, 22: P22_HOLD, 101: P101_HOLD}

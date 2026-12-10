@@ -2534,6 +2534,9 @@ if PART in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21,
 music = music * duck_gain
 beds = beds * duck_gain
 sfx = sfx * db(-5 * duck).astype(np.float32)[:, None]  # keep SFX >= 8 dB under the voice
+if PART == 22 and not NOVOICE:  # voiced rebuild of S3 Ep 6 (2026-12-10): the hits were mixed for the no-voice cut; pull them under the voice
+    L14 = T["lines"][13]
+    sfx = sfx * automation([(0, -4), (L14["start"] - 0.1, -4), (L14["start"], -9), (L14["end"], -9), (L14["end"] + 0.1, -4), (DUR, -4)])
 mix = vo2 + music + beds + sfx
 np.save(str(OUT / "stems.npy"), np.stack([vo2[:, 0], music[:, 0], beds[:, 0], sfx[:, 0]]))
 peak = float(np.max(np.abs(mix)))
