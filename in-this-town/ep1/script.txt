@@ -1,0 +1,13 @@
+IN THIS TOWN #1 - "Replaced" (owner session 2026-12-11 00:10 IST)
+Voice: Adam (premade, pNInz6obpgDQGcFmaJgB), eleven_v4, sped up in post: asetrate=44100*1.06,aresample=44100,atempo=1.18
+Huss: separate Adam take "Huuuuuss. Huuuuuss. Huuuuuss." (long, NOT breathing tags), set 1 pitched +6%, set 2 pitched down (asetrate 0.82) + echo
+Images: bytedance-seedream-5-lite 9:16 2K, "Stylized 3D animated feature-film still" prompts (see build.py / RESEARCH.md v8)
+
+In this town, if you stop moving after midnight... you get replaced.
+That's why everyone stays inside gaming. Thumbs moving. All night.
+Everyone except me. I don't have a console.
+So every night, I run. HUUUSS. HUUUSS. HUUUSS. Till sunrise.
+Tonight, at the last house, I stopped. One second. Just to breathe.
+HUUUSS. HUUUSS. HUUUSS. ...That wasn't me.
+Now a taller kid in my hoodie lives in my room.
+And my mom says he's a way better son.
