@@ -25,8 +25,8 @@ def ff(src, dst, af):
 # ---------------- audio assembly ----------------
 vo = rd(D + "vo2.wav")
 words = json.load(open(D + "words2.json"))
-ff(D + "huss.wav", D + "huss_me.wav", "asetrate=44100*1.06,aresample=44100,atempo=0.95")
-ff(D + "huss.wav", D + "huss_it.wav", "asetrate=44100*0.82,aresample=44100,atempo=1.08,aecho=0.8:0.7:60|140:0.35|0.2")
+ff(D + "huss.wav", D + "huss_me.wav", "asetrate=44100*1.06,aresample=44100,atempo=2.0,atempo=1.6")
+ff(D + "huss.wav", D + "huss_it.wav", "asetrate=44100*0.82,aresample=44100,atempo=2.0,atempo=1.45,aecho=0.8:0.6:40|90:0.3|0.15")
 hm, hi = rd(D + "huss_me.wav"), rd(D + "huss_it.wav")
 
 
@@ -39,18 +39,18 @@ def chop_huss(a):
         if v and s is None:
             s = i
         if not v and s is not None:
-            if i - s > SR * 0.25:
+            if i - s > SR * 0.08:
                 segs.append((s, i))
             s = None
     if s is not None:
         segs.append((s, len(a)))
-    segs = segs[:3]
+    segs = (segs[:3]) * 2
     out, starts = [], []
-    gap = np.zeros(int(0.22 * SR), np.float32)
+    gap = np.zeros(int(0.07 * SR), np.float32)
     t = 0
     for a0, a1 in segs:
         starts.append(t / SR)
-        piece = a[max(0, a0 - 300):a1 + 600].copy()
+        piece = a[max(0, a0 - 200):a1 + 250].copy()
         piece[:300] *= np.linspace(0, 1, 300)
         out += [piece, gap]
         t += len(piece) + len(gap)
@@ -212,8 +212,8 @@ def shot(t):
     """returns frame for time t (no captions)"""
     pulse = 0.0
     for ht in HUSS1:
-        if 0 <= t - ht < 0.35:
-            pulse = max(pulse, (1 - (t - ht) / 0.35) * 0.07)
+        if 0 <= t - ht < 0.2:
+            pulse = max(pulse, (1 - (t - ht) / 0.2) * 0.06)
     if t < T_THATS:  # town
         u = t / T_THATS
         f = cam(IM[1], 0.5, 0.52 - 0.04 * u, 1.0 + 0.12 * ease(u))
@@ -306,18 +306,18 @@ def captions(f, t):
             if 0 <= t - h < dur:
                 best = (k, h)
         return [best] if best else []
-    for k, ht in latest(HUSS1, 0.7):
+    for k, ht in latest(HUSS1, 0.45):
         a = t - ht
         if True:
-            sc = 0.6 + 0.6 * min(1, a / 0.07) - 0.15 * min(1, max(0, a - 0.07) / 0.2)
-            draw_text(ctx, "HUUUSS", W / 2, 820, 150 + 12 * k, (1, 1, 1), scale=sc)
-    for k, ht in latest(HUSS2, 0.75):
+            sc = 0.6 + 0.6 * min(1, a / 0.05) - 0.15 * min(1, max(0, a - 0.05) / 0.15)
+            draw_text(ctx, "HUSS", W / 2 + (-140 if k % 2 else 140), 800 + 60 * (k % 3), 140, (1, 1, 1), scale=sc)
+    for k, ht in latest(HUSS2, 0.45):
         a = t - ht
         if True:
-            sc = 0.6 + 0.6 * min(1, a / 0.07) - 0.15 * min(1, max(0, a - 0.07) / 0.2)
+            sc = 0.6 + 0.6 * min(1, a / 0.05) - 0.15 * min(1, max(0, a - 0.05) / 0.15)
             jx = math.sin(t * 90) * 8
-            draw_text(ctx, "HUUUSS", W / 2 + jx, 820, 140 + 22 * k, (1, 0.15, 0.15), scale=sc)
-    in_huss = any(0 <= t - h < 0.75 for h in HUSS1 + HUSS2)
+            draw_text(ctx, "HUSS", W / 2 + jx + (-140 if k % 2 else 140), 800 + 60 * (k % 3), 130 + 10 * k, (1, 0.15, 0.15), scale=sc)
+    in_huss = any(0 <= t - h < 0.45 for h in HUSS1 + HUSS2)
     if not in_huss:
         for g in GROUPS:
             if g[0][0] - 0.03 <= t < g[-1][1] + 0.12:
