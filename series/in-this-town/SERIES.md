@@ -1,0 +1,35 @@
+# IN THIS TOWN (package P1 of the v6 experiment lab; RESEARCH.md v6, v6.1, v6.5-v6.8)
+
+Slug: `in-this-town` · Workspace: `night-shift/engine` (shared engine). In This Town #n = engine part 100+n (`night-shift/p101` = #1).
+Render: `cd night-shift/engine && node render.js <100+n> ...`, `python3 mix.py <100+n>`, `bash finalize.sh <100+n> INTHISTOWN`.
+Outputs: `outputs/in-this-town-p<n>.mp4/.jpg` (English) and `outputs/in-this-town-p<n>-hi.mp4/.jpg` (Hindi cut, v6.6).
+
+## Format
+- One town (our mohalla), one recurring hero: the night **chowkidar** (khaki uniform, cap, lathi, whistle, big moustache). One new
+  impossible town fact/rule per episode, said in the first words: "In this town, ..." (Hindi cut: "Is shehar mein ...").
+- 30-45 s, ~75-90 words, deadpan delivery, "huss, huss, huss" breathing written into the script (it is also the beat's hook).
+- Twist <= 6 words. The threat is in frame 1 (bright, game-night toy palette that passes `hookcheck.py`); dramatic irony is fine
+  (the viewer sees it, the chowkidar doesn't).
+- A or B question as on-screen text over the last shot, then a loop cut to frame 1. Numbered: "In This Town #n".
+
+## Look: BLOCKY TOY-TOWN (new; `night-shift/engine/box3d.js` + `sets_town.js`)
+- Our own small software-3D renderer: every house, person, prop is a shaded box (3 visible faces, flat Lambert light + coloured
+  point lights from lamps and windows, dark toon outline, hard moon shadows on the road, distance fog).
+- Square heads with simple painted faces (decals), candy-pastel houses (mint, pink, yellow, sky, lilac, orange), black water
+  tanks, balconies, shop shutters, signboards, street lamps, overhead wires, game-light flicker in every window.
+- Game camera: third-person follow, orbit, snap zooms (FOV jumps), drone top-downs, whip pans. Meme edit on top (P5): a cut or
+  punch-in every 0.5-1.5 s, bold white captions with a thick black outline (1-3 words, yellow key word), drawn stickers, freeze
+  frames with a record scratch.
+- NOT allowed: any real game's name on screen except as the topic words, logos, UI, maps, characters or default avatars.
+
+## Sound (v6.7/v6.8)
+- Original phonk / Jersey-club beat built in `mix.py` (808 kick pattern, cowbell riff, sub bass) with OUR "huss" breaths chopped
+  in as the hook; the beat cuts out on the freeze and DROPS on the reveal. Alternate with an own sped-up ElevenLabs track later.
+
+## Episodes
+1. **Everyone got GTA 6** (12-12, P1 x P5): everyone stays in gaming; the chowkidar jogs his round alone, whistling at every
+   door; at the last house he stops to breathe and the "huss, huss, huss" keeps going behind him: a giant faceless chowkidar,
+   jogging in his rhythm. Every window pauses. "They weren't playing. They were hiding." "And I just stopped running."
+   Hindi cut (v6.5): 12-15, voice Raunak M `oHxj8sUpVpscBK7Mmroq`, same 12-line structure so `part101.js` re-times by K.
+2. Next (12-17): pick from the Hindi-first seeds in RESEARCH.md v6.6 (the extra baraati who is served first; never answer a
+   whistle at night; one extra shoe outside every house; the power-cut count that always has one voice too many).
