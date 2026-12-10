@@ -115,6 +115,16 @@ pehle usi ko milta hai." / "Is shehar mein raat ko koi seeti nahi bajata. Agar s
 mein har ghar ke bahar ek joota zyada rakha hota hai." / "Is shehar mein light jaane pe sab ginti karte hain. Ek, do, teen...
 aur hamesha ek awaaz zyada aati hai."
 
+**v6.7 (owner, 2026-12-10 06:20 IST): "use that trending audio."** We cannot put the meme's original audio or its remixes into
+our files (they belong to their creators; copied audio gets muted or struck, and the Instagram/YouTube APIs cannot attach an
+in-app library sound). So every huss reel gets an ORIGINAL track in the same genre: a phonk / Jersey-club style beat (fast 808
+kick pattern, cowbell or pluck riff, sub bass) with OUR "huss, huss, huss" breaths (from our voice take) chopped in as the
+percussion hook, built in mix.py (free) or, if better, one ElevenLabs music generation (one take, log the credits). The beat
+drops on the reveal. If the owner chooses to post a huss reel by hand from the Instagram app with the real trending sound
+(licensed inside the app), the creator also exports a "no music" version (voice + SFX only) as
+`outputs/<id>-nomusic.mp4`, and that date's queue entry gets `"instagram": {"status": "manual_owner"}` so the auto-poster
+skips Instagram that day (YouTube still uploads the normal version).
+
 **12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
 The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
 the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
