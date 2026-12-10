@@ -134,6 +134,21 @@ trendjacks and the In This Town reels (alternate with the phonk beat and log whi
 One music generation per track (log credits); reuse a good track across 2-3 reels as our own "sound". The real sped-up songs
 only via the owner posting by hand in the Instagram app (v6.7).
 
+**v6.9 (owner, 2026-12-10 06:25 IST): the owner saw a viral animated reel riffing on this week's big-DJ concert in Mumbai
+("narc van alert") and wants more reels on CURRENT GEN Z life.** P5 TRENDJACK now has a second topic pool: what Indian Gen Z
+is living through this week, told as horror-comedy in our animation. Pool (refresh it in every scan): concert season (this week:
+a huge international DJ's first India tour, Gurugram 12-05 with phones not working, endless card top-up queues and no ticket
+checks; Mumbai 12-08/09; Bengaluru 12-12/13), the year-end music-app "Wrapped" recaps, 10-minute grocery delivery at 3 AM,
+Instagram notes / close-friends stories / "seen" at 2 AM, ticket-queue websites crashing, end-sem exams and placement season,
+New Year's Eve and Goa-trip plans, screen-time reports, "aura points". Rules: NEVER name, draw or sound like the real artist
+or any real person, never use their music, and no drug jokes or tips on dodging police; the story is about the crowd, the queue,
+the phone, the app, the van parked outside, never about a real person.
+**12-14 = P5 "Concert season" (moved up while it is topical; Season 4 Ep 1 moves to the next P0 slot).** Seed: "Biggest
+concert of the year. Phones stopped working. No one checked tickets. Forty thousand people walked in... and one of them wasn't
+a person." Crowd of phone torches in a dark field (P5 meme edit over the VHS / phone-footage look or the bold cartoon), the
+card top-up queue that never moves, everyone singing the drop except one figure facing the wrong way; twist <= 6 words. Our
+own sped-up track or phonk beat (v6.7/v6.8). Hinglish caption ("Concert mein sab aaye... ek extra bhi").
+
 **12-12 seed upgraded to P1 x P5:** "In this town, everybody got GTA 6. Nobody has gone outside in three weeks. Except me."
 The chowkidar jogs empty streets, every window flickering with game light, "huss, huss, huss"... at the last house he stops;
 the "huss, huss, huss" keeps going behind him, in his rhythm. Title idea: "In this town, everyone's playing GTA 6. Except me |
