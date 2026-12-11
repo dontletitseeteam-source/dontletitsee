@@ -1,0 +1,20 @@
+IN THIS TOWN #3 - "Fire Watch" (Christmas; creator run 2026-12-12 01:15 IST, for 2026-12-15)
+Narrator: the red-hoodie kid (the series hero). Standalone story, new rule, same town.
+Voice: Kokoro TTS am_michael (local, 0 credits; ElevenLabs is on payg = owner rule: no spend), sped up in post like #1/#2:
+  asetrate=24000*1.06,aresample=44100,atempo=1.18
+Huss: the PAID #1 Adam huss take, pitched down (asetrate 0.80) + echo = the thing breathing in the chimney (0 credits).
+Pictures: NEW, made locally on the cloud CPU at 0 credits (localgen.py: DreamShaper XL Lightning, an SDXL fine-tune under
+  openrail++; Euler trailing, 5 steps, CFG 1.5, 768x1344; the hook and the chimney from rough layouts via img2img, sketches.py).
+
+A  In this town, Christmas week, you keep the fire burning all night.
+   Because what comes down the chimney... isn't Santa. It's taller.
+   We take shifts. Last night, the four o'clock shift was mine.
+   Easy. I'd just game till sunrise.
+   Then my controller died. So I closed my eyes. One second.
+   The fire went out.
+   [HUSS x6, from the chimney, low + echo]
+B  Something was squeezing down the chimney.
+   In the morning, Dad was gone.
+   But we had a new one.
+   Mom says he doesn't even need a ladder for the star.
+   [end card: PART 2? / IN THIS TOWN #3]

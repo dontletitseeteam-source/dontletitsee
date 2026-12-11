@@ -43,6 +43,41 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-12 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| night-shift-2-p4 (baraat, NO-VOICE) | Instagram | 250 | **11,541** | 7,962 | 141 | 2 | 38 / 16 | 30.8 s | 22.1% |
+| night-shift-2-p5 (sleeper coach, NO-VOICE) | Instagram | 226 | 1,306 | 1,049 | 18 | 0 | 3 / 0 | 15.5 s | 35.6% |
+| night-shift-2-p6 (exam hall, NO-VOICE) | Instagram | 202 | 1,292 | 1,010 | 24 | 0 | 0 / 2 | 20.9 s | 27.8% |
+| night-shift-2-p7 (giant wheel, NO-VOICE) | Instagram | 178 | 1,377 | 1,086 | 18 | 0 | 1 / 1 | 21.3 s | 33.0% |
+| night-shift-2-p8 (wedding family photo, NO-VOICE) | Instagram | 154 | 1,444 | 1,043 | 27 | 0 | 1 / 3 | 27.5 s | 26.6% |
+| night-shift-3-p1 (mehndi, NO-VOICE) | Instagram | 130 | 1,310 | 987 | 8 | 0 | 2 / 0 | 24.2 s | 33.6% |
+| night-shift-3-p3 (sangeet, **VOICED**) | Instagram | 82 | 1,265 | 1,038 | 20 | 0 | 1 / 2 | 27.9 s (48%) | 26.7% |
+| night-shift-3-p4 (buffet, **VOICED**) | Instagram | 58 | **2,022** | **1,593** | 18 | 1 | 5 / 0 | 26.6 s (48%) | 27.5% |
+| night-shift-3-p5 (milni hug, **VOICED**) | Instagram | 34 | 316 | 270 | 5 | 0 | 0 / 1 | 18.4 s (33%) | 33.2% |
+| night-shift-3-p6 (vidaai, **VOICED** rebuild) | Instagram | 10 | 987 | 825 | 11 | 0 | 1 / 1 | 20.6 s (37%) | 35.5% |
+| S2 p5..p8 / S3 p1..p6 | YouTube @dontletitsee (youtube_regin-mont) | — | n/a (Data API 403 quotaExceeded) | | | | | | |
+| baraat / S2 p5 / S2 p6 exam hall / S2 p7 / S2 p8 family photo / S3 p1-p6 | YouTube @lexter2025 (youtube_rachel-brod) Data API | 250-10 | 1 / 11 / **1,003** / 58 / **510** / 0 each | | 0 / 0 / 5 / 0 / 2 / 0 | 0 | | n/a | n/a |
+| Instagram followers | | | **5** (6 on 12-11: **-1**) | | | | | | |
+
+No second-by-second curves: every main-channel video 3-10 days old has ~0 views.
+
+Lessons:
+- **The milni stalled at 316 plays / 270 reach at 34 h** (the buffet had 2,013 at the same age): the weakest P0 reel since 11-30. The vidaai
+  (whole too-tall bride, voiced) started better, 987 at 10 h, but with the worst skip of the voiced set (35.5%). Voiced S3 Ep 3-6 skip
+  26.7 / 27.5 / 33.2 / 35.5%: voice alone does not hold the first 3 s; the hook image + first words do (pattern across 4 posts).
+- **Reach plateau, 10 posts:** every P0 reel but two lands at 1,000-1,600 reach and stops; the 2 that broke out (baraat 7,962, buffet 1,593)
+  are the most familiar crowd rituals. The wedding motif is worn out (milni, vidaai below the median): the switch to IN THIS TOWN (posts today)
+  is the right one; judge it on reach at 24 h vs this ~1,000 ceiling.
+- **Followers fell to 5 (-1)** with ~1,300 plays/day: the P0 reels do not make followers. In This Town #1 (today) and #2 (12-14) are the first
+  test of a numbered recurring-hero series; log follows on 12-13 and 12-15.
+- YouTube: main-channel Data API quota exceeded (6th time); @lexter2025 S3 Ep 1-6 have **0 views each**: YouTube gives these uploads no
+  distribution at all; no content change can be judged there yet.
+- Keep/kill: no lab package has 72 h numbers yet (P1 #1 posts 12-12 15:15). P0 control median (last 5 P0 at 34 h+: 1,444 / 1,310 / 1,265 /
+  2,022 / 316) = **1,310 IG views**.
+- Applied to the next build (12-15): a frame 1 that a stranger reads in under a second (Christmas street + the tall figure on the roof), the
+  rule in the first words, a whole wrong body, no ritual names; and ElevenLabs is still `payg`, so the build is 0 credits.
+
 ## 2026-12-11 (IST 01:20 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
