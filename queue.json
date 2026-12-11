@@ -1264,6 +1264,23 @@
         "status": "queued"
       },
       "note": "Creator 2026-12-11 01:35 IST: 0-credit build (ElevenLabs is on payg: owner rule, no spend). Pictures = the paid #1 images re-cut with a power-cut edit; voice = local Kokoro am_michael sped up like #1; huss = the paid #1 Adam take."
+    },
+    {
+      "id": "in-this-town-p3",
+      "date": "2026-12-15",
+      "video_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@9431d3f2894c0e18516bf8d74fa03342f2566001/outputs/in-this-town-p3.mp4",
+      "cover_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@9431d3f2894c0e18516bf8d74fa03342f2566001/outputs/in-this-town-p3.jpg",
+      "video_url_fallback": "https://raw.githubusercontent.com/dontletitseeteam-source/dontletitsee/9431d3f2894c0e18516bf8d74fa03342f2566001/outputs/in-this-town-p3.mp4",
+      "ig_caption": "In this town, Christmas week, you keep the fire burning all night. Because what comes down the chimney isn't Santa. It's taller. 🎄\n\nIN THIS TOWN #3\nWould you take the four o'clock shift? YES or NO 👇\nSend this to the friend who always falls asleep first.\n\n#horror #scarystories #horrorstory",
+      "yt_title": "In this town, what comes down the chimney at Christmas isn't Santa. It's taller. #shorts",
+      "yt_description": "In this town, Christmas week, you keep the fire burning all night. Because what comes down the chimney isn't Santa. It's taller. We take shifts. Last night, the four o'clock shift was mine...\n\nIN THIS TOWN #3: one town, one impossible rule. Want Part 2?\n\n#horror #scarystories #horrorstory #shorts",
+      "instagram": {
+        "status": "queued"
+      },
+      "youtube": {
+        "status": "queued"
+      },
+      "note": "Creator 2026-12-12 02:35 IST: 0-credit build (ElevenLabs still payg). NEW pictures made locally on the cloud CPU (DreamShaper XL Lightning, openrail++; in-this-town/ep3/localgen.py), local Kokoro am_michael voice sped up like #1, the paid #1 Adam huss take pitched down."
     }
   ],
   "spares": [
