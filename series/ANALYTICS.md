@@ -36,6 +36,8 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
    free Kokoro voice) are the first posts of a numbered series with one recurring hero. Judge them at 24 h / 72 h against the P0 control
    (median ~1,376 IG views, ~27-33% skip, ~40-48% watched) AND on Instagram follows gained those days (6 followers on 12-11). Every new
    episode keeps the v8 recipe: rule in the first words, the whole wrong body (the tall copy) visible in frame 1, no setup line, 28-32 s.
+   **12-12:** #3 "Fire Watch" (12-15, Christmas) is the first episode with NEW pictures made locally at 0 credits (RESEARCH v8 item 13):
+   compare its skip / avg watch with #1 (paid pictures) before making local pictures the daily default; days need not stay empty now.
    (The 12-09 setup-leak fix lives on inside this format: In This Town has no role line and no rule card; S3 Ep 8 still posts 12-13.)
 3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS.** Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
    people sent (16 shares). The IG caption's call to action adds one "Send this to the cousin who ..." line naming the relative the
