@@ -1,7 +1,7 @@
 # IN THIS TOWN (package P1 of the v6 experiment lab; RESEARCH.md v6, v6.1, v6.5-v6.8)
 
 **UPDATE 2026-12-11 (owner v8, top of `series/RESEARCH.md`): the show is now the AI-illustrated global version: red-hoodie kid, the tall copy, Adam sped up (or the free Kokoro fallback), fast chopped huss, `in-this-town/ep1/` = the reference episode, `in-this-town/ep<n>/` = each episode's sources, outputs `outputs/in-this-town-p<n>.mp4`. The blocky-chowkidar notes below describe the retired creator build of #1.**
-Episodes: #1 "Replaced" (12-12), #2 "The Better Son" = Part 2, told by the copy (12-14). Next: #3 needs new pictures (credits).
+Episodes: #1 "Replaced" (12-12), #2 "The Better Son" = Part 2, told by the copy (12-14), #3 "Fire Watch" (Christmas: the thing that comes down the chimney replaces Dad; 12-15; first episode with pictures made locally at 0 credits, `in-this-town/ep3/`). Next: #4, same recipe.
 
 Slug: `in-this-town` · Workspace: `night-shift/engine` (shared engine). In This Town #n = engine part 100+n (`night-shift/p101` = #1).
 Render: `cd night-shift/engine && node render.js <100+n> ...`, `python3 mix.py <100+n>`, `bash finalize.sh <100+n> INTHISTOWN`.

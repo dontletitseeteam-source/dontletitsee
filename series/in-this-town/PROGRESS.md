@@ -1,11 +1,41 @@
 # IN THIS TOWN — progress log
 
-**NEXT (creator, updated 2026-12-11 01:40 IST):** queued: 12-12 #1 "Replaced" (owner-session AI cut), 12-13 S3 wedding finale (P0),
-**12-14 #2 "The Better Son"** (below). The next free date is **12-15**. ElevenLabs is on **payg** (subscription lapsed): owner rule = no
-spend. Each run: `account_get_usage` first. If a subscription tier is back: make **#3** with NEW pictures (~6 seedream-5-lite stills,
-~640 credits, prompts as in RESEARCH.md v8.3) + Adam voice. If still payg: do NOT post code-drawn reels (v8); a third episode from the
-same six #1 pictures would look repetitive, so leave the day empty unless a genuinely new 0-credit picture source is approved by the owner.
-Owner's other requested format (v8.5): IRL STREAM horror, after #2, also needs new pictures.
+**NEXT (creator, updated 2026-12-12 02:40 IST):** queued: 12-12 #1 "Replaced", 12-13 S3 wedding finale (P0), 12-14 #2 "The Better Son",
+**12-15 #3 "Fire Watch"** (below). The next free date is **12-16**. ElevenLabs is still **payg** (owner rule: no spend). Each run:
+`account_get_usage` first. **New 0-credit picture source works** (RESEARCH.md v8 item 13: `in-this-town/ep3/localgen.py`, SDXL Lightning on the
+cloud CPU, ~2.5 min a picture, + paint-then-img2img for anything the model won't draw from text). So days no longer need to stay empty:
+next = #4 (new rule, same kid, new pictures made locally, Kokoro voice, the paid huss take), or the owner's IRL STREAM format (v8.5) once
+#3's numbers show whether the local pictures hold viewers as well as #1's paid ones. Rebuild: `IMGDIR=in-this-town/ep3/img python3
+in-this-town/ep3/build.py <work_dir> video` (work_dir = segA/segB wav from gen_vo.py + whisper word files).
+
+## #3 "Fire Watch" (Christmas; for 2026-12-15; creator run 2026-12-12 01:15-02:40 IST)
+Sources: `in-this-town/ep3/` (script.txt, gen_vo.py, whisper_words.py, localgen.py, prompts.json, edit_newdad.py, clean_chimney.py,
+sketches.py (rejected roof layouts), build.py, shots.json, spots.json, img/ (the 7 final pictures), audio/, qa_sheet.jpg).
+Output `outputs/in-this-town-p3.mp4` (29.7 s, 17.9 MB, -14.6 LUFS, peak -1.4 dBFS, h264 1080x1920 + AAC) + `.jpg` cover; jsDelivr @ `9431d3f`
+(mp4 200 video/mp4 17,876,409 B; jpg 200 image/jpeg 418,405 B).
+- **Story (standalone, topical: Christmas):** "In this town, Christmas week, you keep the fire burning all night. Because what comes down the
+  chimney... isn't Santa. It's taller." The family takes shifts; the kid's 4 o'clock shift, he games, the controller dies, he closes his eyes
+  "one second", the fire goes out, huss from the chimney, "In the morning, Dad was gone. But we had a new one. Mom says he doesn't even need a
+  ladder for the star." End card PART 2? / IN THIS TOWN #3.
+- **v8 recipe check:** rule in the first words (PASS); catch / reason / break / twist / dark-funny last line echoing #1's "mom says" (PASS);
+  82 words, 29.7 s (PASS, 28-32 s); same hero, the red-hoodie kid (PASS); the whole wrong figure in frame 1: the faceless thing in a Santa hat and
+  an ugly Christmas sweater, tight then pulling out (PASS); fast chopped huss, two triplets, pitched down with echo, red HUSS pops (PASS); AI
+  pictures only (PASS: 7 new pictures made locally; only captions, eyelids, soot, fire flicker/die and the light twinkle are done in code);
+  global setting (PASS); voice: Kokoro `am_michael` (ElevenLabs payg), same as #2.
+- **Clarity test:** whisper on the final mix returns every line word for word (after ducking the beat ~5 dB under the words; before that
+  "shifts" came out as "ships"). A stranger gets: rule, why, his shift, he dozes, the fire dies, it comes down, Dad replaced, the joke. PASS.
+- **New in the edit:** the POV blink (eyelids close twice over the fire, open on a dead fire), the fire dying on the picture (mask + cold
+  grade), living fire flicker, twinkling tree lights, falling soot in the flue, match of the faceless head (hook) and the reveal (loop to
+  frame 1), an original 140 bpm trap beat with a music-box figure on the public-domain "Shchedryk" (Leontovych, 1916) bell motif and
+  sleigh-bell hats, tape-stop + hiss when the fire dies, a slow detuned music box for the morning, music ducked under the voice.
+- **Pictures (all 0 credits, made on this machine):** B_fire, D_game, E_sleep, H_morning straight from text; I_newdad2 + J_star = the model's
+  ordinary man re-painted (blank egg face, grey hands) then img2img 0.42; G_chimney = img2img of a rough flue layout, face blanked, model's
+  "fingers" painted out. Rejected: roof shots (cute snowman / grinning cartoon ghost), a real-looking man's face, an "asleep" picture whose
+  eyes stayed open (replaced by the POV blink).
+- QA: contact sheets of the test frames and the final file looked at; fixed: mirrored edges at the top of the star shot (camera now clamped
+  inside the picture), the stove fire still burning in the morning shot, the over-bright chimney face (highlights compressed, zoom eased),
+  the caption sitting on the kid's mouth (framing), cover title over the hat.
+- Cost: **0 credits.**
 
 ## #2 "The Better Son" (Part 2 of "Replaced"; for 2026-12-14; creator run 2026-12-11 01:15-01:40 IST)
 Sources: `in-this-town/ep2/` (script.txt, gen_vo.py, build.py, whisper_words.py, audio/ with the voice + word timings, qa_sheet.jpg).
