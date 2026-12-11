@@ -66,6 +66,7 @@ for k in keys:
                        **kw).images
         else:
             lat = pipe(width=s.get("w", dW), height=s.get("h", dH), num_inference_steps=s.get("steps", steps), **kw).images
+        pipe.vae.to(torch.float32)  # img2img casts the VAE back to bf16 after encoding
         lat = lat.to(torch.float32) / pipe.vae.config.scaling_factor
         img = pipe.vae.decode(lat).sample
     img = (img / 2 + 0.5).clamp(0, 1)[0].permute(1, 2, 0).float().numpy()

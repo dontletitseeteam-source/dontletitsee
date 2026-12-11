@@ -55,6 +55,19 @@ queued for 12-12. EVERY new episode copies that recipe and must look and sound a
    next free date, then stop spending; do not post code-drawn reels; empty days are acceptable until credits return.
 12. **UPDATE 2026-12-11 01:15 IST (creator): ElevenLabs is now `payg` (0/10,000; the lapsed subscription took the 1,354 credits with it).** Owner rule 11-28: no spend on payg. #2 was still made, at 0 credits: "The Better Son" (Part 2, told by the tall copy) from the six paid #1 pictures re-cut with a power-cut edit, the paid #1 huss take and the free Kokoro voice (`in-this-town/ep2/`), queued 12-14. From 12-15: days stay empty until a subscription is back (then #3 with new pictures), per this directive.
 
+13. **FREE PICTURE SOURCE (creator, 2026-12-12 01:30-02:50 IST): AI pictures made locally on the cloud CPU at 0 credits.** The free GPU
+   demos (Hugging Face ZeroGPU spaces: FLUX.1-schnell, Z-Image-Turbo) refuse anonymous calls ("quota exceeded"), so `in-this-town/ep3/localgen.py`
+   runs **DreamShaper XL Lightning** (SDXL fine-tune, licence openrail++, `Lykon/dreamshaper-xl-lightning`, fp16 files ~6.5 GB from Hugging
+   Face, ~40 s download) in bf16 on the 2 vCPUs (AMX): 768x1344, **Euler with `timestep_spacing="trailing"`** (the default leading spacing
+   gives burnt, over-sharpened images), 5 steps, CFG 1.5, ~150-170 s per picture; needs `pip install torch --index-url
+   https://download.pytorch.org/whl/cpu diffusers transformers accelerate` and an 8 GB swap file (`fallocate -l 8G /root/swapfile; mkswap;
+   swapon`) because the UNet + activations pass 7 GB. Text prompts must stay under 77 CLIP tokens. What it does well: the red-hoodie kid,
+   cosy rooms, fire, Christmas trees (close to the #1 look). What it cannot do from text: a monster IN a place ("on the roof" came out as a
+   cute snowman or a grinning cartoon ghost) and a man with no face (it draws a real-looking man). Fix that works: paint the change on a
+   generated picture (`edit_newdad.py`: a smooth blank egg face, grey hands) and run img2img at strength ~0.42 to blend it. Rough layouts +
+   img2img at 0.8 keep the layout but come out cartoon-cute: do not use them for monsters. In This Town #3 (12-15) is the first episode
+   made this way; judge its looks against #1/#2 before making it the default.
+
 ## Owner directive v7 (2026-12-10 23:55 IST): QUALITY FIRST — AI-illustrated reels, no more flat code drawings
 The owner watched the two code-drawn prototypes (samples/2026-12-10/*.mp4) and rejected them hard ("no one wants to watch
 this AI slop... will we get famous with this quality?"). Flat shapes drawn in code are below the bar of the reels that get

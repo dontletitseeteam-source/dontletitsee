@@ -1,11 +1,57 @@
 {
- "A_roof": {"seed": 301, "prompt": "3D animated horror movie still. Night, a snowy suburban house glowing with colorful Christmas lights under the moon. On the snowy roof, a gaunt pale grey creature, far too tall and thin, with a long smooth white blank face with no eyes, crouches and reaches one long arm into the brick chimney. Cinematic, creepy"},
- "B_fire": {"seed": 102, "prompt": "3D animated movie still, stylized cartoon. Cozy living room at night, a big brick fireplace with a roaring bright fire, Christmas stockings hanging on the mantel, a decorated Christmas tree with warm lights beside it, dark chimney above. Warm orange glow, cinematic lighting"},
- "D_game": {"seed": 103, "prompt": "3D animated movie still, stylized cartoon. A 12 year old boy with messy black hair in a bright red hoodie sits on the rug in front of a burning fireplace at night, holding a game controller, face lit blue by a TV screen, Christmas tree lights behind him. Cinematic lighting"},
- "E_sleep": {"seed": 304, "prompt": "3D animated movie still, stylized cartoon. A boy with messy black hair wearing a bright red hoodie, fast asleep on a couch at night, a game controller in his hand, behind him a brick fireplace with only faint red embers, dark living room, dim Christmas tree lights. Moody blue light"},
- "G_chimney": {"seed": 305, "prompt": "3D animated horror movie still. Looking straight up a narrow sooty brick chimney from the fireplace: a long smooth pale white blank face with no eyes squeezes down toward the camera, long thin grey fingers grip the bricks. Falling ash, dark, terrifying"},
- "H_morning": {"seed": 306, "prompt": "3D animated movie still, stylized cartoon. Christmas morning living room in soft daylight, presents under the Christmas tree, an empty armchair with a coffee mug and reading glasses on it, a trail of long narrow black sooty footprints on the cream carpet leading from the fireplace. Quiet, eerie"},
- "I_newdad": {"seed": 307, "prompt": "3D animated horror comedy movie still. Christmas morning, bright cozy living room. A gaunt pale grey man, far too tall, his head bent against the ceiling, long smooth white blank face with no eyes, wearing an ugly green Christmas sweater, stands beside the Christmas tree next to a smiling mom holding a mug"},
- "I_newdad2": {"seed": 317, "prompt": "3D animated horror comedy movie still. Christmas morning, bright cozy living room. A gaunt pale grey man, far too tall, his head bent against the ceiling, long smooth white blank face with no eyes, wearing an ugly green Christmas sweater, stands beside the Christmas tree next to a smiling mom holding a mug"},
- "J_star": {"seed": 308, "prompt": "3D animated horror comedy movie still. Bright living room, Christmas morning. A gaunt pale grey man, far too tall, with a long smooth white blank face and an ugly green Christmas sweater, reaches up with one very long thin arm and places the gold star on top of a tall Christmas tree"}
+ "A_roof": {
+  "seed": 301,
+  "prompt": "3D animated horror movie still. Night, a snowy suburban house glowing with colorful Christmas lights under the moon. On the snowy roof, a gaunt pale grey creature, far too tall and thin, with a long smooth white blank face with no eyes, crouches and reaches one long arm into the brick chimney. Cinematic, creepy"
+ },
+ "B_fire": {
+  "seed": 102,
+  "prompt": "3D animated movie still, stylized cartoon. Cozy living room at night, a big brick fireplace with a roaring bright fire, Christmas stockings hanging on the mantel, a decorated Christmas tree with warm lights beside it, dark chimney above. Warm orange glow, cinematic lighting"
+ },
+ "D_game": {
+  "seed": 103,
+  "prompt": "3D animated movie still, stylized cartoon. A 12 year old boy with messy black hair in a bright red hoodie sits on the rug in front of a burning fireplace at night, holding a game controller, face lit blue by a TV screen, Christmas tree lights behind him. Cinematic lighting"
+ },
+ "E_sleep": {
+  "seed": 304,
+  "prompt": "3D animated movie still, stylized cartoon. A boy with messy black hair wearing a bright red hoodie, fast asleep on a couch at night, a game controller in his hand, behind him a brick fireplace with only faint red embers, dark living room, dim Christmas tree lights. Moody blue light"
+ },
+ "G_chimney": {
+  "seed": 305,
+  "prompt": "3D animated horror movie still. Looking straight up a narrow sooty brick chimney from the fireplace: a long smooth pale white blank face with no eyes squeezes down toward the camera, long thin grey fingers grip the bricks. Falling ash, dark, terrifying"
+ },
+ "H_morning": {
+  "seed": 316,
+  "prompt": "3D animated movie still, stylized cartoon. Christmas morning, soft daylight in a cozy living room. An empty armchair beside a cold dark fireplace full of grey ash, a pair of reading glasses and a coffee mug left on the armrest, black soot spilled out of the fireplace across the floor toward the chair. Quiet, eerie"
+ },
+ "I_newdad": {
+  "seed": 307,
+  "prompt": "3D animated horror comedy movie still. Christmas morning, bright cozy living room. A gaunt pale grey man, far too tall, his head bent against the ceiling, long smooth white blank face with no eyes, wearing an ugly green Christmas sweater, stands beside the Christmas tree next to a smiling mom holding a mug"
+ },
+ "I_newdad2": {
+  "seed": 327,
+  "strength": 0.42,
+  "prompt": "3D animated horror comedy movie still. Christmas morning living room. A faceless pale creature with a long smooth blank white egg-shaped face, no eyes, no nose, no mouth, wearing a red Santa hat and an ugly green Christmas sweater, standing beside the Christmas tree. Uncanny, funny"
+ },
+ "J_star": {
+  "seed": 328,
+  "strength": 0.42,
+  "prompt": "3D animated horror comedy movie still. Bright living room, Christmas morning. Seen from behind, a far too tall thin pale grey creature with a smooth bald white head, long thin legs and an ugly green Christmas sweater, reaches up with very long arms to place a gold star high above the Christmas tree"
+ },
+ "E_sleep2": {
+  "seed": 314,
+  "strength": 0.55,
+  "prompt": "3D animated movie still, stylized cartoon. A boy with messy black hair wearing a bright red hoodie, fast asleep on the couch, eyes closed, head tilted back, mouth slightly open, a game controller loose in his hands, dim living room at night, Christmas tree lights"
+ },
+ "A_roof2": {
+  "seed": 331,
+  "strength": 0.5,
+  "neg": "cute, smiling, eyes, mouth, teeth, goofy, toy, photo, blurry, lowres, deformed, text, watermark, logo",
+  "prompt": "3D animated horror movie still. Night. On the snowy roof of a suburban house with glowing windows and colorful Christmas lights, a gaunt dark grey creature, far too tall and thin, with a long smooth white blank face, no eyes, no mouth, grips the brick chimney. Moonlight, creepy, cinematic"
+ },
+ "G_chimney2": {
+  "seed": 335,
+  "strength": 0.45,
+  "neg": "eyes, mouth, mask, cute, cartoon face, photo, blurry, lowres, text, watermark, logo",
+  "prompt": "3D animated horror movie still. Looking up a narrow sooty brick chimney in the dark: a long smooth pale white blank head with no face squeezes down toward the camera, long thin grey bony fingers with knuckles grip the bricks on both sides. Falling soot, terrifying"
+ }
 }
