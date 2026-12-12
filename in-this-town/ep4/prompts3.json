@@ -1,0 +1,22 @@
+{
+ "L_ladder2": {
+  "seed": 451,
+  "neg": "rocks, stones, black, top hat, photo, blurry, lowres, deformed, text, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Sunny winter day, blue sky. A boy with messy black hair in a bright red hoodie climbs a tall wooden ladder leaning against a huge snowman made of three giant snowballs, twice his height, in a snowy front yard"
+ },
+ "L_ladder3": {
+  "seed": 452,
+  "neg": "rocks, stones, black, top hat, photo, blurry, lowres, deformed, text, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Bright winter afternoon. A boy in a bright red hoodie stands on a wooden ladder next to an enormous white snowman taller than a garage, patting snow onto its round head. Snowy suburban yard, blue sky"
+ },
+ "W_bg": {
+  "seed": 461,
+  "neg": "snowman, creature, face, people, photo, blurry, lowres, deformed, text, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Night, a dark cozy bedroom seen from the bed, a big window with a wooden frame in the middle, snowy yard outside, cold blue moonlight, frost on the corners of the glass. Cinematic, moody"
+ },
+ "K_bg": {
+  "seed": 462,
+  "neg": "snowman, creature, photo, blurry, lowres, deformed, text, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Bright kitchen in the morning, a boy with messy black hair in a red hoodie sits at the table holding a fan of dollar bills, a big window behind him shows a snowy yard. Warm sunlight"
+ }
+}

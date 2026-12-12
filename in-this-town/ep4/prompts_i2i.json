@@ -1,0 +1,32 @@
+{
+ "H_hook": {
+  "seed": 471,
+  "strength": 0.42,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, watermark, logo",
+  "prompt": "3D animated horror comedy movie still. Bright sunny winter morning. A gigantic snowman of five stacked snowballs with a red knit hat and red scarf, taller than the red two-story house, coal eyes, carrot nose, coal-stone smile, stick arms. A boy in a red hoodie seen from behind looks up"
+ },
+ "G_reveal": {
+  "seed": 472,
+  "strength": 0.42,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, watermark, logo",
+  "prompt": "3D animated horror comedy movie still. Sunny winter morning, low angle. A gigantic snowman of five stacked snowballs with a red knit hat and red scarf towers over a blue two-story house, coal eyes, carrot nose, coal-stone smile, long stick arms. Blue sky, sun flare"
+ },
+ "L_built": {
+  "seed": 473,
+  "strength": 0.35,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Sunny winter day. A boy in a red hoodie builds a very tall snowman of six snowballs with two ladders, the snowman wears a red knit hat and red scarf, coal eyes, carrot nose, coal-stone smile. Blue sky"
+ },
+ "W_win": {
+  "seed": 474,
+  "strength": 0.4,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo, cute",
+  "prompt": "3D animated horror movie still. Night, dark bedroom seen from the bed: a huge round snowman head with a red knit hat presses against the big window, two coal eyes, carrot nose, coal-stone smile, cold blue moonlight, frost on the glass. Terrifying"
+ },
+ "K_end": {
+  "seed": 475,
+  "strength": 0.38,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo",
+  "prompt": "3D animated horror comedy movie still. Bright kitchen morning, a smug boy with messy black hair in a plain red hoodie holds a fan of dollar bills, behind him through the window a snowman head in a red knit hat with coal eyes peeks over his head"
+ }
+}

@@ -1,0 +1,4 @@
+{
+ "BG_yard": {"seed": 441, "neg": "snowman, people, photo, blurry, lowres, deformed, text, watermark, logo", "prompt": "3D animated movie still, stylized cartoon. Bright sunny winter morning, wide view of a snowy suburban front yard and a small two-story house with a snowy roof, big blue sky, a small boy in a red hoodie seen from behind standing in the snow, looking up. Cinematic"},
+ "BG_low": {"seed": 442, "neg": "snowman, people, photo, blurry, lowres, deformed, text, watermark, logo", "prompt": "3D animated movie still, stylized cartoon. Sunny winter morning, low angle from a snowy front yard up at a two-story suburban house with a snowy roof and warm windows, huge empty blue sky above it, bright sunlight, cinematic"}
+}

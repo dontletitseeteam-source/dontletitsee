@@ -1,0 +1,28 @@
+IN THIS TOWN #4 - "Snow Day" (creator run 2026-12-13 01:15 IST, for 2026-12-16)
+Narrator: the red-hoodie kid (the series hero). Standalone story, new rule, same town. Winter / snow-day topical (mid-December).
+Why this story: the 12-13 review found #1 died at the first 3 s (dark wide street, no threat in view, 42.5% skip). #4 opens in
+  BRIGHT daylight on the wrong body, whole and centred: a snowman taller than the house (the "taller than <place object>" shape).
+Voice: Kokoro TTS am_michael (local, 0 credits; ElevenLabs is on payg = owner rule: no spend), sped up in post like #1-#3:
+  asetrate=24000*1.06,aresample=44100,atempo=1.18
+Huss: the PAID #1 Adam huss take, pitched down + echo = the snowman breathing on the glass (0 credits).
+Pictures: NEW, made locally on the cloud CPU at 0 credits (localgen.py: DreamShaper XL Lightning, openrail++; Euler trailing,
+  5 steps, CFG 1.5, 768x1344).
+
+A  In this town, you never build a snowman taller than you.
+   Because they don't stay in the yard.
+   But the biggest snowman won five hundred bucks.
+   So I got a ladder.
+   Ten feet. Coal eyes. Coal smile.
+   That night, I woke up at three.
+   My room was dark.
+   Something tall was blocking the window.
+   Breathing.
+   [HUSS x6, outside the glass, low + echo; frost spreads on the window]
+B  By morning, it was back in the yard.
+   Same smile. Just... taller than the house.
+   Anyway, I won the five hundred bucks.
+   It wants half.
+   [end card: PART 2? / IN THIS TOWN #4]
+
+80 words. v8 recipe: rule in the first words / catch / reason to break it (prize money) / the break (ladder, ten feet) / the night /
+twist (back in the yard, taller than the house) / dark-funny last line ("It wants half.").

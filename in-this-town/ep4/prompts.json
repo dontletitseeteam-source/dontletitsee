@@ -1,0 +1,41 @@
+{
+ "H_giant": {
+  "seed": 421,
+  "cfg": 2.0,
+  "neg": "olaf, twig hair, hair, eyebrows, teeth, open mouth, tongue, carrot nose, hat, cute, cheerful, toy, photo, blurry, lowres, deformed, extra limbs, text, watermark, logo",
+  "prompt": "3D animated horror comedy still. Bright snowy morning, blue sky. In a suburban front yard stands a gigantic snowman of three snowballs, two small black coal eyes, a long thin smile of coal stones, no nose, no hat, long bare stick arms, taller than the two-story house. A small boy in a red hoodie stands below, looking up"
+ },
+ "H_giant2": {
+  "seed": 432,
+  "cfg": 2.0,
+  "neg": "olaf, twig hair, hair, eyebrows, teeth, open mouth, tongue, carrot nose, hat, cute, cheerful, toy, photo, blurry, lowres, deformed, extra limbs, text, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Sunny winter morning, low angle. a gigantic snowman of three snowballs, two small black coal eyes, a long thin smile of coal stones, no nose, no hat, long bare stick arms, towering over a snowy two-story house, blank eerie stare. Blue sky, bright sunlight, cinematic"
+ },
+ "S_street": {
+  "seed": 403,
+  "neg": "olaf, twig hair, hair, eyebrows, teeth, open mouth, tongue, carrot nose, hat, cute, cheerful, toy, photo, blurry, lowres, deformed, extra limbs, text, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. A snowy suburban street in late afternoon sun, a small snowman in every front yard, all of them turned to face the same house at the end of the street. Soft golden light, eerie, cinematic"
+ },
+ "L_ladder": {
+  "seed": 404,
+  "cfg": 2.0,
+  "neg": "olaf, twig hair, hair, eyebrows, teeth, open mouth, tongue, carrot nose, hat, cute, cheerful, toy, photo, blurry, lowres, deformed, extra limbs, text, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Sunny winter day, a boy with messy black hair in a bright red hoodie on top of a tall ladder in a snowy front yard, pressing black coal stones into the round head of an enormous snowman. Blue sky, bright"
+ },
+ "B_bed": {
+  "seed": 405,
+  "prompt": "3D animated movie still, stylized cartoon. Night, a boy with messy black hair in a red hoodie lies awake in bed under a blanket, eyes wide open, staring at the window, dark bedroom lit by cold blue moonlight. Moody, cinematic lighting"
+ },
+ "W_window": {
+  "seed": 406,
+  "cfg": 2.0,
+  "neg": "olaf, twig hair, hair, eyebrows, teeth, open mouth, tongue, carrot nose, hat, cute, cheerful, toy, photo, blurry, lowres, deformed, extra limbs, text, watermark, logo",
+  "prompt": "3D animated horror movie still. Night, inside a dark bedroom looking at the window: outside, a huge round white snow head fills the whole window, two black coal eyes, a thin smile of coal stones, the glass fogged with frost. Cold blue light, terrifying"
+ },
+ "K_cash": {
+  "seed": 407,
+  "cfg": 2.0,
+  "neg": "olaf, twig hair, hair, eyebrows, teeth, open mouth, tongue, carrot nose, hat, cute, cheerful, toy, photo, blurry, lowres, deformed, extra limbs, text, watermark, logo",
+  "prompt": "3D animated horror comedy movie still. Bright kitchen in the morning, a boy with messy black hair in a red hoodie sits at the table holding a fan of dollar bills, behind him through the big window a giant snow head stares in with two coal eyes and a thin coal smile"
+ }
+}
