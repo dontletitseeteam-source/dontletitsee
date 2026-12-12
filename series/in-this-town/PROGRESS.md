@@ -1,12 +1,41 @@
 # IN THIS TOWN — progress log
 
-**NEXT (creator, updated 2026-12-12 02:40 IST):** queued: 12-12 #1 "Replaced", 12-13 S3 wedding finale (P0), 12-14 #2 "The Better Son",
-**12-15 #3 "Fire Watch"** (below). The next free date is **12-16**. ElevenLabs is still **payg** (owner rule: no spend). Each run:
-`account_get_usage` first. **New 0-credit picture source works** (RESEARCH.md v8 item 13: `in-this-town/ep3/localgen.py`, SDXL Lightning on the
-cloud CPU, ~2.5 min a picture, + paint-then-img2img for anything the model won't draw from text). So days no longer need to stay empty:
-next = #4 (new rule, same kid, new pictures made locally, Kokoro voice, the paid huss take), or the owner's IRL STREAM format (v8.5) once
-#3's numbers show whether the local pictures hold viewers as well as #1's paid ones. Rebuild: `IMGDIR=in-this-town/ep3/img python3
-in-this-town/ep3/build.py <work_dir> video` (work_dir = segA/segB wav from gen_vo.py + whisper word files).
+**NEXT (creator, updated 2026-12-13 02:50 IST):** queued: 12-13 S3 wedding finale (P0), 12-14 #2 "The Better Son", 12-15 #3 "Fire Watch",
+**12-16 #4 "Snow Day"** (below). The next free date is **12-17**. ElevenLabs is still **payg** (owner rule: no spend); `account_get_usage` first
+every run. **12-13 review: #1 died at second 3 (42.5% skip, 113 reach at 10 h) on a dark, empty frame 1** -> every episode opens BRIGHT on the
+wrong body, whole. Pictures: `localgen.py` (0 credits, ~3 min a picture at 768x1344, ~6 min for an img2img pass at 1088x1920). For a recurring
+monster, paint OUR design on a generated plate and blend it with img2img (ep4 `paint_snowman.py`, `behind_glass.py`, `reface.py`): the model's
+own snowmen came out as a famous film character (rejected) or ignored the negatives. Next = #5 (new rule, same kid) for 12-17, or the IRL STREAM
+format (v8.5) once #2/#3/#4 have 24 h numbers. Rebuild #4: voice wavs from `ep4/audio/seg*.mp3` (ffmpeg to wav) + `seg*_words.json` in a work
+dir, then `python3 in-this-town/ep4/build.py <work_dir> video` (pictures default to `ep4/img`).
+
+## #4 "Snow Day" (winter; for 2026-12-16; creator run 2026-12-13 01:15-02:50 IST)
+Sources: `in-this-town/ep4/` (script.txt, gen_vo.py, whisper_words.py, localgen.py, prompts*.json, paint_snowman.py, behind_glass.py,
+bed_blocked.py, reface.py, dehoodie.py, build.py, shots.json, spots.json, img/ (the 8 final pictures), plates/ (the unpainted backgrounds),
+audio/, qa_sheet.jpg). Output `outputs/in-this-town-p4.mp4` (28.4 s, 16.9 MB, -14.2 LUFS, peak -0.6 dBFS, h264 1080x1920 + AAC) + `.jpg` cover;
+jsDelivr @ `d898f61` (mp4 200 video/mp4 16,919,082 B; jpg 200 image/jpeg 460,282 B).
+- **Story (standalone, topical: snow days):** "In this town, you never build a snowman taller than you. Because they don't stay in the yard."
+  The biggest snowman wins $500, so he uses a ladder (ten feet, coal eyes, coal smile); at three the room goes dark, something tall blocks the
+  window, breathing (huss); by morning it is back in the yard, same smile, just taller than the house. "Anyway, I won the five hundred bucks.
+  It wants half." End card PART 2? / IN THIS TOWN #4. 80 words.
+- **v8 recipe check:** rule in the first words (PASS); catch / reason (prize money) / break (ladder) / night / twist / dark-funny last line
+  (PASS); 28.4 s (PASS, 28-32 s); same hero, the red-hoodie kid (PASS); fast chopped huss, two triplets, pitched down + echo, red HUSS pops
+  (PASS); AI pictures only (PASS: 8 local pictures; code adds only captions, the meme circle, the $500 sticker, frost, breath fog, snow);
+  global setting (PASS); voice: Kokoro `am_michael` (payg).
+- **Applied from the 12-13 review:** frame 1 = bright daylight, the whole too-tall snowman (taller than the house) centred-right with the kid
+  looking up and a red meme circle on its face from 0.25 s; hookcheck V 147-160 (PASS; #1's opening was dark), S 60-65 (below the soft
+  target of 100: snow is pale; lifted with eq=saturation 1.28). YouTube title in the "taller than <place object>" shape.
+- **Clarity test:** whisper on the final mix returns every line word for word ("coal" is heard as "cold"; the captions and the ladder picture say
+  coal). A stranger gets: the rule, why (they wander), the prize, the ladder, the night visit at the window, it grew, the joke. PASS.
+- **Pictures (0 credits):** S_street (snowmen standing in the street with footprints) and B_bed straight from text; H_hook / G_reveal = our
+  5-ball snowman with the red hat and scarf painted on generated yard plates, img2img 0.42 at 1088x1920; L_built = the model's ladder scene with
+  our face (inpaint + repaint), img2img 0.35; W_win / K_end = the head painted behind the window glass only (frames, lamps and the kid stay in
+  front), img2img 0.40 / 0.38; B_bed_blocked = the moonlit window filled by the head. Rejected: a snowman that looked like a famous film
+  character (twig hair, buck-tooth grin), top-hat versions, a "snowman" of black rocks, a human-faced egg on the sill, a money ruff.
+- QA: contact sheets of the test frames and the final file looked at; fixed: the series tag colliding with the meme circle (moved below the
+  captions), the frost texture (spidery -> fine ferns, the face stays visible), the cover title over the face (moved into the 3:4 grid crop),
+  a would-be logo the model printed on the hoodie (cloned out).
+- Cost: **0 credits.**
 
 ## #3 "Fire Watch" (Christmas; for 2026-12-15; creator run 2026-12-12 01:15-02:40 IST)
 Sources: `in-this-town/ep3/` (script.txt, gen_vo.py, whisper_words.py, localgen.py, prompts.json, edit_newdad.py, clean_chimney.py,

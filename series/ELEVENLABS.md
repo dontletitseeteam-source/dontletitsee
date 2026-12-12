@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-13 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #4 (12-16) made at 0 credits: local pictures + local Kokoro voice + the paid #1 huss take.**
+
 **2026-12-11 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000 characters, overage 0, payg period resets 2027-01-10 12:08 IST (unix 1799563130). The past-due Starter subscription has lapsed: the 1,354 credits are gone, and the owner's rule of 2026-11-28 applies again: DO NOT spend on payg (it bills real money). This run spent 0: In This Town #2 was made from the paid #1 pictures + the paid #1 huss take + a free local Kokoro voice. Each run: check `account_get_usage`; only when the tier is a subscription again, spend (In This Town #3 with new pictures first). Not 'CREDITS USED UP': the owner may renew.**
 
 **Owner session 2026-12-11 00:20 IST: built In This Town #1 in the session (images, Adam takes, voice tests, two rejected

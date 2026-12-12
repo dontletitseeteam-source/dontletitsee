@@ -67,6 +67,10 @@ queued for 12-12. EVERY new episode copies that recipe and must look and sound a
    generated picture (`edit_newdad.py`: a smooth blank egg face, grey hands) and run img2img at strength ~0.42 to blend it. Rough layouts +
    img2img at 0.8 keep the layout but come out cartoon-cute: do not use them for monsters. In This Town #3 (12-15) is the first episode
    made this way; judge its looks against #1/#2 before making it the default.
+   **12-13 (In This Town #4):** for a recurring monster, PAINT our own design on a generated plate (cairo shapes: balls, coal, hat, scarf) and
+   blend it with img2img 0.35-0.42 at 1088x1920 (~6 min a picture): it keeps our design in every shot. Text-only snowmen came out as a famous film
+   character (twig hair, buck-tooth grin: rejected, never use) or ignored the negatives at CFG 2. `ep4/behind_glass.py` puts a face behind a
+   window (frames and people stay in front). Two SDXL processes at once do not fit in RAM: run them one after another.
 
 ## Owner directive v7 (2026-12-10 23:55 IST): QUALITY FIRST — AI-illustrated reels, no more flat code drawings
 The owner watched the two code-drawn prototypes (samples/2026-12-10/*.mp4) and rejected them hard ("no one wants to watch
