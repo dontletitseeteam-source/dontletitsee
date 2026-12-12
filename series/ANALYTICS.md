@@ -38,6 +38,9 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
    episode keeps the v8 recipe: rule in the first words, the whole wrong body (the tall copy) visible in frame 1, no setup line, 28-32 s.
    **12-12:** #3 "Fire Watch" (12-15, Christmas) is the first episode with NEW pictures made locally at 0 credits (RESEARCH v8 item 13):
    compare its skip / avg watch with #1 (paid pictures) before making local pictures the daily default; days need not stay empty now.
+   **12-13: #1 died at the first 3 s (42.5% skip, 113 reach at 10 h) because its frame 1 is a dark, wide street with no threat in view.
+   Every In This Town episode from #4: frame 1 BRIGHT (daylight or warm light) with the wrong body whole, big and centred, hook line
+   spoken over it in the first second; no dark establishing shot before 6 s. Skip > 40% = no distribution (3 of 3 cases).**
    (The 12-09 setup-leak fix lives on inside this format: In This Town has no role line and no rule card; S3 Ep 8 still posts 12-13.)
 3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS.** Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
    people sent (16 shares). The IG caption's call to action adds one "Send this to the cousin who ..." line naming the relative the
@@ -45,6 +48,38 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-13 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| **in-this-town-p1 (#1 "Replaced", owner cut, Adam voice)** | Instagram | 10 | **157** | **113** | 0 | 0 | 1 / 0 | 12.8 s (44% of 29.2 s) | **42.5%** |
+| night-shift-3-p6 (vidaai, VOICED rebuild) | Instagram | 34 | 1,177 | 972 | 13 | 0 | 1 / 1 | 20.1 s (37%) | 36.9% |
+| night-shift-3-p5 (milni hug, VOICED) | Instagram | 58 | 316 | 270 | 5 | 0 | 0 / 1 | 18.4 s (33%) | 33.2% |
+| night-shift-3-p4 (buffet, VOICED) | Instagram | 82 | **2,036** | **1,604** | 18 | 1 | 5 / 0 | 26.7 s (48%) | 27.5% |
+| night-shift-3-p3 (sangeet, VOICED) | Instagram | 106 | 1,265 | 1,038 | 20 | 0 | 1 / 2 | 27.9 s (48%) | 26.7% |
+| night-shift-3-p1 (mehndi, NO-VOICE) | Instagram | 154 | 1,310 | 987 | 8 | 0 | 2 / 0 | 24.2 s | 33.6% |
+| night-shift-2-p8 / p7 / p6 / p5 (NO-VOICE) | Instagram | 178-250 | 1,444 / 1,377 / 1,292 / 1,306 | 1,043 / 1,086 / 1,010 / 1,049 | 27 / 18 / 24 / 18 | 0 | 1/3, 1/1, 0/2, 3/0 | 27.5 / 21.3 / 20.9 / 15.5 s | 26.6 / 33.0 / 27.8 / 35.6% |
+| night-shift-2-p4 (baraat, NO-VOICE) | Instagram | 274 | **11,582** | 8,021 | 141 | 2 | 37 / 16 | 30.8 s | 22.0% |
+| S2 p6 .. ITT #1 | YouTube @dontletitsee (youtube_regin-mont) | — | Data API 403 quotaExceeded (7th time); Analytics 12-01..12-12: <= 5 views on every video | | | | | | |
+| S2 p6 exam hall / S2 p8 family photo / S2 p7 / S3 p1-p6 / ITT #1 (12 h) | YouTube @lexter2025 (youtube_rachel-brod) | 12-226 | 1,003 / 510 / 58 / 0 each / **0** | | 5 / 2 / 0 / 0 / 0 | 0 | | 26 s / 25 s (Analytics) | stay 57% / 41% |
+| Instagram followers | | | **5** (5 on 12-12: 0 gained) | | | | | | |
+
+No second-by-second curves: no main-channel video 3-10 days old has more than 5 views.
+
+Lessons:
+- **In This Town #1 (the owner's main show) started worst since 11-30: 157 plays / 113 reach at 10 h, skip 42.5%, 0 likes** (P0 at the same
+  age: vidaai 987, milni 247, buffet 1,893). A contact sheet of its first 3 s next to the buffet shows why: frame 1 is a DARK wide night
+  street with the red-hoodie kid tiny in the middle and nothing scary on screen; the buffet opens bright with the whole too-tall figure
+  centred. #1 broke standard 1 (it was cut in the owner session, outside these checks).
+- **Skip rate is the gate (pattern across 14 IG posts):** every reel with > 40% skip died under 250 plays (11-28 47.2% -> 208, 11-30 55.3%
+  -> 148, 12-12 42.5% -> 157), and all three open dark/small with no threat in view; every reel at <= 28% skip reached 1,265-11,582.
+- Watch time is not the problem: #1 kept 44% of its length (P0 range 33-48%), so the story holds whoever gets past second 3.
+  Followers 5 (0 gained); YouTube gives nothing to judge (main: quota; @lexter2025: 0 views on every upload since 12-06).
+- Keep/kill: P1 has no 72 h number yet; #1 is far below the control median (1,310) for a fixable reason (frame 1), so P1 stays (v8 main
+  show). #2 (12-14, the kid's face + the tall copy, night) and #3 (12-15, bright faceless Santa thing) test the fix; if both also land
+  below the control at 72 h, flag P1 for the owner instead of retiring it alone (v8 overrides the v6 rule).
+- **Applied to #4 (12-16):** frame 1 in bright daylight with the wrong body whole, big and centred (a snowman taller than the house),
+  the hook line said over it in the first second, and the "taller than <place object>" YouTube title shape (our only @lexter2025 winners).
+
 ## 2026-12-12 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
