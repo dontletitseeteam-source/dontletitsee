@@ -504,6 +504,18 @@ def shake(t, amp):
 
 
 
+CAM_NOW = {}
+
+
+def to_screen(px, py, cx, cy, zz):
+    """where a point of the picture (normalized) lands on screen for cam(cx, cy, zz) (same clamping as cam)"""
+    s_ = zz * W / (SW * 0.8333)
+    hw, hh = W / 2 / s_, H / 2 / s_
+    cx = min(max(cx * SW, hw), SW - hw) / SW if hw < SW / 2 else 0.5
+    cy = min(max(cy * SH, hh), SH - hh) / SH if hh < SH / 2 else 0.5
+    return (px - cx) * SW * s_ + W / 2, (py - cy) * SH * s_ + H / 2, s_
+
+
 def lerp2(a, b, u):
     return a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u
 
@@ -512,12 +524,12 @@ def frosted(f, amt, t):
     """frost closes in from the frame edges as amt goes 0 -> 1, the veins sparkle a little"""
     if amt <= 0.001:
         return f
-    reach = 1.0 - 0.62 * amt  # where the frost front is (1 = only the very edge)
+    reach = 1.0 - 0.5 * amt  # where the frost front is (1 = only the very edge); the face stays visible
     m = smooth(FE + 0.10 * (FF - 0.75) + 0.12 * FV, reach - 0.14, reach + 0.04)[..., None]
     sp = 0.85 + 0.15 * math.sin(t * 17)
     milk = cv2.GaussianBlur(f, (0, 0), 6) * 0.55 + np.array([235, 228, 220], np.float32) * 0.45
-    out = f * (1 - 0.8 * m) + milk * 0.8 * m
-    return np.clip(out + (FV[..., None] * np.clip(m * 1.6, 0, 1) * 150 * sp), 0, 255)
+    out = f * (1 - 0.7 * m) + milk * 0.7 * m
+    return np.clip(out + (FV[..., None] * np.clip(m * 1.6, 0, 1) * 85 * sp), 0, 255)
 
 
 def fog(f, cx, cy, a):
@@ -539,6 +551,7 @@ def shot(t):
         cx, cy = lerp2(SP["hook_start"], SP["hook_end"], ease(u))
         zz = 1.0 + 0.22 * ease(u) + (0.14 * ease((t - T_TALLER) / 0.12) if t >= T_TALLER else 0)
         f = cam(IM["giant"], cx, cy, zz)
+        CAM_NOW["hook"] = (cx, cy, zz)
         snow = True
     elif t < T_BUT:  # "Because they don't stay in the yard." every snowman on the street faces one house
         u = (t - T_BECAUSE) / (T_BUT - T_BECAUSE)
@@ -696,7 +709,7 @@ def captions(f, t):
     ctx = cairo.Context(surf)
     if t < 2.4:  # series tag
         a = min(1, t / 0.15) * min(1, (2.4 - t) / 0.2)
-        draw_text(ctx, "IN THIS TOWN #4", W / 2, 300, 70, (1, 0.85, 0.1), alpha=a)
+        draw_text(ctx, "IN THIS TOWN #4", W / 2, 1610, 70, (1, 0.85, 0.1), alpha=a)  # below the captions: the head is up top
     for k, ht in enumerate(HUSS):  # outside the glass: the pops pile up
         a = t - ht
         if 0 <= a < 0.9 and t < T_BY + 0.1:
@@ -718,6 +731,21 @@ def captions(f, t):
                     col = (1, 0.2, 0.2)
                 draw_text(ctx, txt, W / 2, CAP_Y, 92 if len(txt) < 16 else 78, col, scale=0.8 + 0.2 * pop)
                 break
+    if 0.25 <= t < T_BECAUSE and "hook" in CAM_NOW:  # meme red circle on the head, in the first second
+        hx, hy, hr = SP["hook_head"]
+        sx, sy, s_ = to_screen(hx, hy, *CAM_NOW["hook"])
+        a = min(1, (t - 0.25) / 0.12)
+        rad = hr * SW * s_ * 1.45 * (0.8 + 0.2 * a)
+        ctx.save()
+        ctx.set_line_width(22)
+        ctx.set_source_rgba(0, 0, 0, a)
+        ctx.arc(sx, sy, rad, 0, 2 * math.pi * a)
+        ctx.stroke()
+        ctx.set_line_width(13)
+        ctx.set_source_rgba(1, 0.12, 0.12, a)
+        ctx.arc(sx, sy, rad, 0, 2 * math.pi * a)
+        ctx.stroke()
+        ctx.restore()
     if T_FIVE <= t < T_SO + 0.35:  # the prize sticker
         a = t - T_FIVE
         sc = 0.5 + 0.62 * min(1, a / 0.08) - 0.12 * min(1, max(0, a - 0.08) / 0.12)
@@ -759,8 +787,9 @@ if __name__ == "__main__":
         bgra = cv2.cvtColor(f, cv2.COLOR_BGR2BGRA)
         surf = cairo.ImageSurface.create_for_data(memoryview(bgra.reshape(-1)), cairo.FORMAT_ARGB32, W, H, W * 4)
         ctx = cairo.Context(surf)
-        draw_text(ctx, "IN THIS TOWN #4", W / 2, 118, 90, (1, 1, 1))
-        draw_text(ctx, "TALLER THAN THE HOUSE.", W / 2, int(os.environ.get("COVER_Y", "1500")), 96, (1, 0.2, 0.2))
+        cy_ = int(os.environ.get("COVER_Y", "1250"))  # inside the 3:4 grid crop (y 240-1680); the face stays clear up top
+        draw_text(ctx, "TALLER THAN THE HOUSE.", W / 2, cy_, 96, (1, 0.2, 0.2))
+        draw_text(ctx, "IN THIS TOWN #4", W / 2, cy_ + 140, 84, (1, 1, 1))
         surf.flush()
         cv2.imwrite(D + "cover.jpg", cv2.cvtColor(bgra, cv2.COLOR_BGRA2BGR), [cv2.IMWRITE_JPEG_QUALITY, 90])
     else:

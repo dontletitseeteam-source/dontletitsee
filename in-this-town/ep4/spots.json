@@ -1,8 +1,1 @@
-{"hook_start": [0.583, 0.45], "hook_end": [0.64, 0.30],
- "street_start": [0.5, 0.56], "street_end": [0.5, 0.52],
- "ladder_wide": [0.5, 0.5], "ladder_low": [0.64, 0.80], "ladder_kid": [0.52, 0.42], "ladder_head": [0.541, 0.15],
- "ladder_eyes": [0.541, 0.10], "ladder_smile": [0.541, 0.14],
- "bed_face": [0.5, 0.31], "bed_look": [0.70, 0.22],
- "win_start": [0.5, 0.5], "win_face": [0.57, 0.50], "fog": [0.55, 0.62],
- "g2_base": [0.66, 0.72], "g2_base2": [0.63, 0.69], "g2_face": [0.70, 0.105], "g2_wide": [0.58, 0.45],
- "cash_kid": [0.5, 0.45], "cash_head": [0.33, 0.12], "cover": [0.6, 0.45]}
+{"hook_start": [0.583, 0.45], "hook_end": [0.64, 0.3], "street_start": [0.5, 0.56], "street_end": [0.5, 0.52], "ladder_wide": [0.5, 0.5], "ladder_low": [0.62, 0.8], "ladder_kid": [0.55, 0.45], "ladder_head": [0.545, 0.15], "ladder_eyes": [0.545, 0.1], "ladder_smile": [0.545, 0.13], "bed_face": [0.5, 0.31], "bed_look": [0.7, 0.22], "win_start": [0.5, 0.5], "win_face": [0.56, 0.52], "fog": [0.5, 0.66], "g2_base": [0.66, 0.72], "g2_base2": [0.63, 0.69], "g2_face": [0.7, 0.105], "g2_wide": [0.58, 0.45], "cash_kid": [0.5, 0.42], "cash_head": [0.335, 0.13], "cover": [0.6, 0.417], "hook_head": [0.68, 0.118, 0.1]}
