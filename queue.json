@@ -1240,13 +1240,24 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "6T3bnXVT3eQ",
+        "url": "https://youtube.com/shorts/6T3bnXVT3eQ",
+        "updated": "2026-12-12T13:32:21+05:30",
+        "note": "uploaded private; publish at 14:55 IST or later"
       },
       "spare_creator_version": {
         "video_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@65bc975bf263cde43142e406a4417c1f84a9fb5b/outputs/in-this-town-p1.mp4",
         "cover_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@65bc975bf263cde43142e406a4417c1f84a9fb5b/outputs/in-this-town-p1.jpg"
       },
-      "note": "Owner session 2026-12-11 00:15 IST: replaced the creator build with the owner-session AI-illustrated cut (Adam sped up, long huss)."
+      "note": "Owner session 2026-12-11 00:15 IST: replaced the creator build with the owner-session AI-illustrated cut (Adam sped up, long huss).",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "4Q37PJ6u0TU",
+        "url": "https://youtube.com/shorts/4Q37PJ6u0TU",
+        "updated": "2026-12-12T13:32:21+05:30",
+        "note": "uploaded private; publish at 14:55 IST or later"
+      }
     },
     {
       "id": "in-this-town-p2",
