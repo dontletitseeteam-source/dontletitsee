@@ -1,0 +1,62 @@
+{
+ "H_bg": {
+  "seed": 501,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Bright sunny winter morning, snowy front yard, big blue sky. a boy with messy black hair in a bright red hoodie stands small on the left, seen from the side, looking up to the right, holding a fan of dollar bills. House on the far left, wide empty snow on the right"
+ },
+ "H_bg2": {
+  "seed": 512,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Bright sunny winter day, wide shot of a snowy front yard with a small red house. In the lower left a boy with messy black hair in a bright red hoodie seen from behind, looking up, hiding dollar bills behind his back. Blue sky"
+ },
+ "N_no": {
+  "seed": 503,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Close medium shot, a boy with messy black hair in a bright red hoodie, arms crossed, smug raised eyebrow, standing in the open front door of his house, bright snowy winter day, warm light"
+ },
+ "T_cup": {
+  "seed": 502,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Sunny winter day in a snowy yard, medium shot of a boy with messy black hair in a bright red hoodie, proud big grin, lifting a shiny golden trophy cup in one hand and dollar bills in the other, blue sky"
+ },
+ "S_bg": {
+  "seed": 504,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Night, a quiet snowy suburban street, houses with dark windows on both sides, empty snowy front yards, blue moonlight, one glowing street lamp, eerie, cinematic"
+ },
+ "Y_bg": {
+  "seed": 505,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Night, high angle view from an upstairs window looking down on a wide empty snowy front yard with a fence and a street behind it, bright blue moonlight, eerie, cinematic"
+ },
+ "W_ext": {
+  "seed": 506,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Night, wide low angle of a tall two-story house in deep snow, one upstairs window glowing warm yellow, the rest dark, blue moonlight, pine trees, eerie, cinematic"
+ },
+ "W_int": {
+  "seed": 507,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Night, dark bedroom, a boy with messy black hair in a bright red hoodie seen from behind sits up in bed facing one big wide window, blue moonlight, snow falling outside, moody, cinematic"
+ },
+ "P_money": {
+  "seed": 508,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Night, close-up of a neat stack of green dollar bills on a snowy wooden porch step in front of a door, warm porch lamp light, snow falling, cinematic"
+ },
+ "D_trail": {
+  "seed": 509,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Bright sunny morning, a wide deep trench dragged through the snow of a front yard leads up the steps to the wide open front door of a red house, dark inside, nobody there"
+ },
+ "R_stairs": {
+  "seed": 510,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Morning inside a cozy house, view from the bottom of a wooden staircase, clumps of white snow on every step, wet puddles, soft window light, eerie, cinematic"
+ },
+ "B_bed": {
+  "seed": 511,
+  "neg": "snowman, creature, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame",
+  "prompt": "3D animated movie still, stylized cartoon. Morning bedroom, high angle view of a wide double bed. a boy with messy black hair in a bright red hoodie lies on the left side under a blue blanket, head on a pillow, wide open nervous eyes looking up. The right side of the bed is empty"
+ }
+}

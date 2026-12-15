@@ -1,0 +1,50 @@
+{
+ "H_hook": {
+  "seed": 471,
+  "strength": 0.36,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Bright sunny winter day. A gigantic snowman of five stacked snowballs with a red knit hat and red scarf leans over a worried boy in a red hoodie, coal eyes, carrot nose, coal-stone smile, taller than the houses, blue sky"
+ },
+ "H_arm": {
+  "seed": 471,
+  "strength": 0.36,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Bright sunny winter day. A gigantic snowman of five stacked snowballs with a red knit hat and red scarf leans over and reaches its long stick arm to a worried boy in a red hoodie, coal eyes, carrot nose, coal-stone smile, taller than the houses, blue sky"
+ },
+ "S_back": {
+  "seed": 504,
+  "strength": 0.36,
+  "neg": "olaf, face, eyes, smile, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Night, a snowy suburban street, plain snowmen without faces seen from behind stand on both sides of the road, stick arms, blue moonlight, street lamp, eerie"
+ },
+ "S_face": {
+  "seed": 504,
+  "strength": 0.36,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Night, a snowy suburban street, snowmen with coal eyes, carrot noses and wide coal-stone smiles stand on both sides of the road facing the camera, stick arms, blue moonlight, eerie"
+ },
+ "Y_crowd": {
+  "seed": 505,
+  "strength": 0.34,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Night, high angle view of a snowy yard crowded with many snowmen looking up at the camera, coal eyes, carrot noses, wide coal-stone smiles, stick arms, blue moonlight, eerie"
+ },
+ "W_ext": {
+  "seed": 506,
+  "strength": 0.36,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Night, a very tall snowman of six snowballs with a red knit hat and red scarf leans to a house and peeks into the lit upstairs window, coal eyes, coal-stone smile, stick arms, moonlight, eerie"
+ },
+ "I_win": {
+  "seed": 507,
+  "strength": 0.36,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo",
+  "prompt": "3D animated horror movie still. Night, a boy in a red hoodie sits on his bed seen from behind, a huge snowman in a red knit hat fills the window outside, two coal eyes, carrot nose, wide coal-stone smile, blue moonlight, warm lamp, terrifying"
+ },
+ "B_two": {
+  "seed": 511,
+  "strength": 0.34,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo",
+  "prompt": "3D animated horror comedy movie still. Morning bedroom, high angle. A scared boy with messy black hair in a red hoodie lies in bed next to a snowman with a red knit hat and red scarf, coal eyes, carrot nose, coal-stone smile, under one blue blanket"
+ }
+}

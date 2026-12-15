@@ -1,0 +1,12 @@
+{
+ "T_cup": {
+  "seed": 521,
+  "neg": "two people, twins, two heads, snowman, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Waist-up portrait of one boy with messy black hair in a bright red hoodie, proud smug grin, holding a golden trophy cup in front of his chest, snowy yard and houses behind him, sunny winter day, blue sky"
+ },
+ "T_cup2": {
+  "seed": 522,
+  "neg": "two people, twins, two heads, snowman, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo",
+  "prompt": "3D animated movie still, stylized cartoon. Bright kitchen in the morning. One boy with messy black hair in a bright red hoodie sits behind a wooden table with a big golden trophy and a pile of dollar bills on it, proud grin, window with snow behind him"
+ }
+}

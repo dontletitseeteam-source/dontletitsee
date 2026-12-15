@@ -1,26 +1,29 @@
-IN THIS TOWN #5 - "Half" (creator run 2026-12-14 01:00 IST, for 2026-12-17). Part 2 of #4 "Snow Day" (posted 12-16, end card "PART 2?",
-last line "It wants half."). Standalone: the rule in the first words explains everything a stranger needs.
-Narrator: the red-hoodie kid (the series hero). Voice: Kokoro TTS am_michael (local, 0 credits; ElevenLabs is payg = owner rule: no spend),
-sped up like #2-#4. Huss: the PAID #1 Adam huss take, pitched down + echo (0 credits).
-Pictures: the #4 pictures + the unpainted #4 yard plate (this session could not reach Hugging Face, so no new pictures could be made).
+IN THIS TOWN #5 - "Half" (creator run 2026-12-16 01:12 IST, for 2026-12-17). Part 2 of #4 "Snow Day" (posts 12-16, last line "It wants half."),
+but standalone: the rule in the first words explains everything a stranger needs.
+Version 2. The 12-14 run saved a 29 s voice take (git 6911773); the 12-16 review showed why 29 s is too short: none of our 11 reels under 15 s
+average watch ever passed 172 reach. So the story now runs ~42 s with something new every 3-5 s: a three-night escalation, a trail into the
+house, the bed, and a last joke that turns the huss into snoring.
+Narrator: the red-hoodie kid (the series hero). 0 credits (ElevenLabs is payg = owner rule: no spend): free local voice, pictures made on the
+cloud CPU. Huss: the PAID #1 Adam huss take, pitched down (0 credits).
 
 A  In this town, if a snowman asks for half, you give it half.
-   I won five hundred bucks with mine.
+   I won five hundred bucks with mine. Biggest snowman on the street.
    It wanted two fifty.
-   I said no.
-   It's snow.
-   That night, every snowman on my street turned around.
-   Facing my house.
-   Then something tall stood at my window.
-   Breathing.
-   [HUSS x6 at the glass, frost spreads]
-B  So I paid. Two fifty, on the porch.
+   I said no. It's snow.
+   First night, every snowman on my street turned around. Facing my house.
+   Second night, they were in my yard.
+   Third night, something tall stood at my window. Breathing.
+   [HUSS x6 at the glass]
+B  So I paid. Two hundred fifty bucks, on the porch. Plus a tip.
    By morning, the yard was empty.
    The money was still there.
+   The front door was open.
+   And there was snow on the stairs.
    It never wanted the money.
    It wanted half the bed.
    Anyway... I sleep on the left now.
-   [end card: PART 3? / IN THIS TOWN #5]
+   It snores.
+   [HUSS x3, slow and low = the snore; end card PART 3? / IN THIS TOWN #5]
 
-85 words. v8 recipe: rule in the first words / catch (it asks) / reason to break it (he keeps the prize) / the break ("I said no") / the night
-(the street turns, the window) / twist ("It never wanted the money. It wanted half the bed.") / dark-funny last line.
+v8 recipe: rule in the first words / catch (it asks) / reason to break it (he keeps the prize) / the break ("I said no") / three nights /
+twist ("It never wanted the money. It wanted half the bed.") / dark-funny last line ("It snores.").
