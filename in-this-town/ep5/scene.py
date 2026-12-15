@@ -183,7 +183,13 @@ def paint(key, sp, plates, depthd, out):
         x0, y0, x1, y1 = sp.get("kidbox", [0, 0, 1, 1])
         box = np.zeros_like(kid)
         box[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)] = 1
-        kid = cv2.GaussianBlur(kid * box, (0, 0), 0.8)
+        kid = kid * box
+        if "near2" in sp:  # a second, lower threshold inside a box (e.g. the back of the hood)
+            t2, x0, y0, x1, y1 = sp["near2"]
+            b2 = np.zeros_like(kid)
+            b2[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)] = 1
+            kid = np.maximum(kid, np.clip((d - t2) / 0.04 + 0.5, 0, 1) * b2)
+        kid = cv2.GaussianBlur(kid, (0, 0), 0.8)
     if "glass" in sp:  # only seen through the window panes (bluish / bright pixels inside the box)
         x0, y0, x1, y1 = sp["glass"]
         box = np.zeros((h, w), np.float32)

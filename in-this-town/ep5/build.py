@@ -116,6 +116,12 @@ for name, sig in order:
     OFF[name] = t
     t += len(sig) / SR
 voice = np.concatenate([s for _, s in order])
+with wave.open(D + "voice_in.wav", "wb") as w_:  # even, close voice (gentle compression + limiter) before the mix
+    w_.setnchannels(1), w_.setsampwidth(2), w_.setframerate(SR)
+    w_.writeframes((np.clip(voice, -1, 1) * 32000).astype(np.int16).tobytes())
+ff(D + "voice_in.wav", D + "voice_c.wav", "highpass=f=70,acompressor=threshold=-26dB:ratio=3:attack=3:release=90:makeup=2.5,alimiter=limit=0.5:attack=1:release=40:level=disabled")
+vc = rd(D + "voice_c.wav")
+voice = np.pad(vc, (0, max(0, len(voice) - len(vc))))[:len(voice)] * 1.45
 HUSS = [OFF["HZ"] + s for s in hzs]
 SNORE = [OFF["SN"] + s for s in sns]
 W2 = [(s + OFF[k], e + OFF[k], w) for k in "AB" for s, e, w in WORDS[k]]
@@ -330,15 +336,17 @@ vbuf = np.zeros(n, np.float32)
 add(vbuf, voice, 0.0)
 env = np.convolve(np.abs(vbuf), np.ones(int(0.05 * SR)) / int(0.05 * SR), "same")
 env = np.convolve(env, np.ones(int(0.15 * SR)) / int(0.15 * SR), "same")
-mix = mus * 0.55 * (1.0 - 0.5 * np.clip(env / 0.03, 0, 1))
+mix = mus * 0.50 * (1.0 - 0.5 * np.clip(env / 0.045, 0, 1))
 add(mix, voice, 0.0)
 for t_ in HUSS:
     add(mix, k808, t_, 0.25)
 mix /= np.max(np.abs(mix)) * 1.08
-with wave.open(D + "mix.wav", "wb") as w_:
+with wave.open(D + "mix_raw.wav", "wb") as w_:
     w_.setnchannels(1), w_.setsampwidth(2), w_.setframerate(SR)
     w_.writeframes((np.clip(mix, -1, 1) * 32000).astype(np.int16).tobytes())
 
+
+ff(D + "mix_raw.wav", D + "mix.wav", f"volume={os.environ.get('GAIN', '5.4')}dB,alimiter=limit=0.80:attack=2:release=60:level=disabled")  # -14 LUFS, peaks under -1 dB
 
 if __name__ == "__main__":
     import shots

@@ -62,6 +62,22 @@ def hook(t, cx, cy, zz, bend=0.0, arm=0.0, nod=0.0, rot=0.0, dx=0.0, dy=0.0, kid
     return f
 
 
+def trio(t, key, bg, img, cx, cy, zz, bend=0.0, sdx=0.0, sdy=0.0, glass=False):
+    """background / snowman / person in front, with a dolly difference between them"""
+    cx, cy = clampc(cx, cy, zz)
+    if glass:  # behind a window: the picture with the snowman, only inside the glass, may rise into view
+        f = warp(pic(bg), matrix(cx, cy, zz))
+        L = lay(key + "s", img, key + "_snow")
+        o = L.draw(f, cx, cy, zz, 0, sdx, sdy)
+        g = need(key + "g", lambda: cv2.merge([mask(key + "_snow")] * 3))
+        m = warp(g, matrix(cx, cy, zz))
+        f = f * (1 - m) + o * m
+        return lay(key + "k", img, key + "_kid").draw(f, cx, cy, zz)
+    f = warp(bgfill(key, bg, key + "_kid"), matrix(0.5 + (cx - 0.5) * 0.94, 0.5 + (cy - 0.5) * 0.94, 1 + (zz - 1) * 0.94 + 0.02))
+    f = lay(key + "s", img, key + "_snow").draw(f, cx, cy, zz, 0, sdx, sdy, bend=bend)
+    return lay(key + "k", img, key + "_kid").draw(f, 0.5 + (cx - 0.5) * 1.05, 0.5 + (cy - 0.5) * 1.02, 1 + (zz - 1) * 1.04)
+
+
 SNAP = 0.10
 
 
@@ -74,11 +90,11 @@ def shot(t):
         arm = back((t - 0.2) / 0.38)
         if t < T["half"] - 0.05:
             u = t / T["half"]
-            f = hook(t, 0.46, 0.4167, 1.0 + 0.10 * ease(u), lean, arm)
+            f = hook(t, 0.46, 0.42, 0.93 + 0.13 * ease(u), lean, arm)
         elif t < T["you"] - 0.04:  # "half": down to the open hand and his face
             u = ease((t - T["half"] + 0.05) / SNAP)
-            cx, cy = lerp((0.46, 0.4167), S["hand"], u)
-            f = hook(t, cx, cy, 1.10 + 0.45 * u + 0.05 * (t - T["half"]), lean, arm, kid=(4 * math.sin(t * 31), 0))
+            cx, cy = lerp((0.46, 0.42), S["hand"], u)
+            f = hook(t, cx, cy, 1.06 + 0.49 * u + 0.05 * (t - T["half"]), lean, arm, kid=(4 * math.sin(t * 31), 0))
         elif t < T["half2"] - 0.03:  # "you give it": the face
             v = t - T["you"]
             f = hook(t, *S["hface"], 2.15 + 0.12 * v, lean, arm, nod=0.012 * math.sin(v * 7))
@@ -88,18 +104,20 @@ def shot(t):
             f = hook(t, 0.47, 0.4167, 1.16 - 0.10 * ease(v / 0.15) + 0.04 * v, lean + 25, arm, dx=d[0], dy=d[1])
         return snowfall(f, t)
     if t < T["it"]:  # "I won five hundred bucks with mine. Biggest snowman on the street."
-        v, L = t - T["won"], T["it"] - T["won"]
+        v = t - T["won"]
         if t < T["biggest"] - 0.05:
-            f = depthcam(pic("T_cup"), dep("T_cup"), *S["cup"], 1.45 + 0.12 * ease(v / 1.8), px=-26 + 40 * ease(v / 1.9), py=0, d0=0.6)
+            f = trio(t, "T", "T_bg", "T_cup", *S["cup"], 1.34 + 0.10 * ease(v / 1.8), sdx=-20 + 12 * v)
         else:  # pull out fast to the whole thing behind him
-            u = ease((t - T["biggest"] + 0.05) / 0.22)
-            cx, cy = lerp(S["cup"], (0.5, 0.45), u)
-            f = depthcam(pic("T_cup"), dep("T_cup"), cx, cy, 1.57 - 0.55 * u + 0.05 * v / L, px=14 * u + 10 * v, py=-8 * u, d0=0.6)
+            w = t - T["biggest"] + 0.05
+            u = ease(w / 0.22)
+            cx, cy = lerp(S["cup"], S["cupwide"], u)
+            f = trio(t, "T", "T_bg", "T_cup", cx, cy, 1.44 - 0.43 * u + 0.05 * w, bend=-30 + 60 * ease(w / 1.2))
         return snowfall(f, t)
-    if t < T["no"]:  # "It wanted two fifty."
+    if t < T["no"]:  # "It wanted two fifty." at the kitchen window
         v = t - T["it"]
-        f = hook(t, *S["ask"], 1.5 + 0.08 * v, 75, 1.0, nod=0.01 * math.sin(v * 9), dx=0, dy=6 * math.sin(v * 9))
-        return snowfall(f, t)
+        u = ease((t - T["two"] + 0.1) / 0.16)
+        cx, cy = lerp(S["twin"], S["twinface"], u)
+        return trio(t, "TW", "TW_bg", "T_win", cx, cy, 1.15 + 0.06 * v + 0.55 * u, sdy=90 * (1 - back(v / 0.35)), glass=True)
     if t < T["n1"]:  # "I said no. It's snow."
         v = t - T["no"]
         if t < T["its"] - 0.04:
@@ -108,35 +126,38 @@ def shot(t):
             w = t - T["its"]
             f = depthcam(pic("N_no"), dep("N_no"), *S["noface"], 1.75 + 0.09 * w, px=12 + 14 * w, d0=0.6)
         return f
-    if t < T["n2"]:  # NIGHT 1: the street. They turn, one after the other.
+    if t < T["n2"]:  # NIGHT 1: the street. They turn, one after the other; then one face, close.
         v = t - T["n1"]
-        far = 1.0 + 0.16 * ease(v / (T["facing"] - T["n1"])) + (0.16 * ease((t - T["facing"]) / 0.12) if t > T["facing"] else 0)
-        d = shake(t, 5 * max(0, 1 - (t - T["facing"]) / 0.3)) if t > T["facing"] else (0, 0)
-        cx, cy = 0.5, 0.62
-        cx, cy = clampc(cx, cy, far)
-        f = warp(pic("S_back"), matrix(cx, cy, far, 0, *d))
+        if t < T["facing"] - 0.04:
+            cx, cy, zz = 0.5, 0.60, 0.86 + 0.06 * v / (T["facing"] - T["n1"])
+            d = (0, 0)
+        else:
+            w = t - T["facing"] + 0.04
+            cx, cy, zz = *S["st_face"], 2.05 + 0.14 * w
+            d = shake(t, 7 * max(0, 1 - w / 0.3))
+        cx, cy = clampc(cx, cy, zz)
+        f = warp(pic("S_back"), matrix(cx, cy, zz, 0, *d))
         for i, tt in enumerate(C["TURN"]):
             a = t - tt
             if a < 0:
                 continue
             j = S["turn_order"][i]
-            L = need(f"turn{j}", lambda: Layer(pic("S_face"), mask("S_snow") * box(*S["street_boxes"][j])))
-            if a < 0.16:  # squash through the turn
-                q = a / 0.16
-                f = f * 1.0
-                f = L.draw(f, cx, cy, far, 0, d[0] + 10 * math.sin(q * 6.28), d[1], sx=0.55 + 0.45 * back(q), pivot=S["street_piv"][j], alpha=min(1, q * 2.2))
+            L = need(f"turn{j}", lambda: Layer(pic("S_face"), mask("S_snow", 61) * box(*S["street_boxes"][j])))
+            if a < 0.18:  # squash through the turn
+                q = a / 0.18
+                f = L.draw(f, cx, cy, zz, 0, d[0] + 9 * math.sin(q * 6.28), d[1], sx=0.55 + 0.45 * back(q), pivot=S["street_piv"][j], alpha=min(1, q * 2.2))
             else:
-                f = L.draw(f, cx, cy, far, 0, d[0], d[1])
+                f = L.draw(f, cx, cy, zz, 0, d[0], d[1])
         return f
     if t < T["n3"]:  # NIGHT 2: the yard from the window. In the dark they jump closer.
         v = t - T["n2"]
         st = [s for s in C["STEP"] if t >= s]
         k = len(st)
-        zz = 1.0 + 0.04 * v + 0.05 * k
+        zz = 0.88 + 0.04 * v + 0.07 * k
         cx, cy = clampc(0.5, 0.5 + 0.03 * k, zz)
         f = warp(pic("Y_bg"), matrix(cx, cy, zz))
-        g = min(2, max(0, k - 1))
-        if k >= 1:
+        g = min(2, k)
+        if True:  # the first ones already stand at the fence
             f = lay(f"crowd{g}", "Y_crowd", f"Y_snow{g}").draw(f, cx, cy, zz)
         if st and t - st[-1] < 0.09:  # the light goes out for a blink at every jump
             f = f * 0.06
@@ -162,14 +183,18 @@ def shot(t):
             last = max(h for h in HU if t >= h)
             a = t - last
             d = shake(t, 5)
-            f = inside(t, 1.06 + 0.075 * k + 0.05 * max(0, 1 - a / 0.2), k, d, 1 + 0.05 * max(0, 1 - a / 0.25))
-            f = puff(f, *S["fogpt"], 250 + 20 * k, 0.9 * math.exp(-a * 2.4))
-            f = frosted(f, min(1, (k - 1 + min(1, a / 0.2)) / 6), t)
+            f = inside(t, 1.06 + 0.075 * k + 0.05 * max(0, 1 - a / 0.2), k, d, a)
         return f
     if t < T["by"]:  # "So I paid. Two hundred fifty bucks, on the porch. Plus a tip."
         v = t - T["so"]
-        z2 = 0.22 * ease((t - T["plus"] + 0.03) / 0.12) if t > T["plus"] - 0.03 else 0
-        f = depthcam(pic("P_money"), dep("P_money"), *S["money"], 1.05 + 0.05 * v + z2, px=-30 + 22 * v, py=10 - 5 * v, d0=0.6)
+        if t < T["two2"] - 0.05:
+            f = depthcam(pic("P_money"), dep("P_money"), *S["money"], 2.0 - 0.10 * v, px=-20 + 40 * v, d0=0.6)
+        elif t < T["plus"] - 0.03:
+            w = t - T["two2"]
+            f = depthcam(pic("P_money"), dep("P_money"), 0.5, 0.66 - 0.05 * ease(w / 1.9), 1.30 - 0.14 * ease(w / 1.9), px=26 - 26 * w, py=8 - 8 * w, d0=0.6)
+        else:
+            w = t - T["plus"]
+            f = depthcam(pic("P_money"), dep("P_money"), *S["money"], 1.55 + 0.08 * w, px=-18 + 22 * w, d0=0.6)
         return snowfall(f, t, 0.6)
     if t < T["money"]:  # "By morning, the yard was empty."
         v = t - T["by"]
@@ -219,7 +244,7 @@ def shot(t):
 
 def box(x0, y0, x1, y1):
     m = np.zeros((SH, SW), np.float32)
-    m[int(y0 * SH):int(y1 * SH), int(x0 * SW):int(x1 * SW)] = 1
+    m[max(0, int(y0 * SH)):int(y1 * SH), max(0, int(x0 * SW)):int(x1 * SW)] = 1
     return cv2.GaussianBlur(m, (0, 0), 1)
 
 
@@ -231,26 +256,31 @@ def daylight(im):
     return np.clip(g * np.array([1.08, 1.03, 0.98], np.float32) * 255, 0, 255)
 
 
-def inside(t, zz, k, d=(0, 0), puffs=1.0):
-    """his bedroom: window wall / the head behind the glass / him in bed, in front"""
+def inside(t, zz, k, d=(0, 0), since=None):
+    """his bedroom: the window wall / the head behind the glass / breath fog and frost on the glass / him in bed, in front"""
     S = C["SP"]
     cx, cy = clampc(*S["in_c"], zz)
-    f = warp(pic("I_bg"), matrix(cx, cy, zz, 0, *d))
-    f = lay("ihead", "I_win", "I_snow").draw(f, cx, cy, zz, 0, *d)
+    M = matrix(cx, cy, zz, 0, *d)
+    f = warp(bgfill("in", "I_bg", "I_kid"), M)
+    f = lay("ihead", "I_win", "I_snow").draw(f, cx, cy, zz, 0, d[0], d[1])
+    if since is not None:
+        g = warp(need("iglass", lambda: box(-0.1, -0.1, 0.695, 0.80)), M)
+        f = puff(f, *S["fogpt"], 250 + 20 * k, 0.9 * math.exp(-since * 2.4))
+        f = frosted(f, min(1, (k - 1 + min(1, since / 0.2)) / 6), t, g)
     q = 1 + (zz - 1) * 1.25
-    return lay("ikid", "I_win", "I_kid").draw(f, 0.5 + (cx - 0.5) * 1.1, 0.5 + (cy - 0.5) * 1.05, q, 0, d[0] * 0.5, d[1] * 0.5) if mask("I_kid") is not None else f
+    return lay("ikid", "I_win", "I_kid").draw(f, 0.5 + (cx - 0.5) * 1.1, 0.5 + (cy - 0.5) * 1.05, q, 0, d[0] * 0.5, d[1] * 0.5)
 
 
 def bed(t, cx, cy, zz, kidonly=False, d=(0, 0), snore=None):
     S = C["SP"]
     cx, cy = clampc(cx, cy, zz)
-    f = warp(pic("B_bg" if kidonly else "B_bed"), matrix(cx, cy, zz, 0, *d))
+    f = warp(pic("B_bg" if kidonly else "B_two"), matrix(cx, cy, zz, 0, *d))
     if not kidonly:
         br = 0.012 * math.sin(t * 2.4)
         if snore is not None:
             br = 0.05 * math.exp(-snore * 3.2) * math.sin(min(snore, 0.5) * 6.28)
-        f = lay("bsnow", "B_bed", "B_snow").draw(f, cx, cy, zz, 0, *d, sx=1 + br, sy=1 + br, pivot=S["bsnow"])
-    return f
+        f = lay("bsnow", "B_two", "B_snow").draw(f, cx, cy, zz, 0, *d, sx=1 + br, sy=1 + br, pivot=S["bsnow"])
+    return 255 * np.clip(f / 255, 0, 1) ** 0.84  # morning: lifted
 
 
 # ---------------- words on screen ----------------
@@ -279,11 +309,11 @@ def words(ctx, t):
     if t < 2.2:
         text(ctx, "IN THIS TOWN #5", W / 2, 1620, 66, YEL, alpha=min(1, t / 0.15) * min(1, (2.2 - t) / 0.2))
     if T["half"] - 0.05 <= t < T["you"] - 0.04:
-        bubble(ctx, 300, 330, pop(t - T["half"] + 0.05), "HALF?", (150, 560), 130)
+        bubble(ctx, 330, 360, pop(t - T["half"] + 0.05), "HALF?", (215, 70), 130)
     if T["five"] <= t < T["it"]:
-        badge(ctx, 800, 420, pop(t - T["five"], 1.15), "1ST PLACE", "$500")
+        badge(ctx, 880, 250, pop(t - T["five"], 1.0), "1ST PLACE", "$500")
     if T["two"] - 0.05 <= t < T["no"] - 0.02:
-        bubble(ctx, 760, 360, pop(t - T["two"] + 0.05), "$250.", (560, 560), 140)
+        bubble(ctx, 790, 250, pop(t - T["two"] + 0.05), "$250.", (752, 600), 140)
     for k, nm in (("n1", "NIGHT 1"), ("n2", "NIGHT 2"), ("n3", "NIGHT 3")):
         a = t - T[k]
         if 0 <= a < 1.7:
@@ -300,9 +330,9 @@ def words(ctx, t):
         text(ctx, "+ $5 TIP", 800, 690, 84, YEL, scale=pop(t - T["tip"]), rot=-0.08)
     for k, ht in enumerate(C["SNORE"]):
         a = t - ht
-        if 0 <= a < 1.1:
+        if 0 <= a < 1.6:
             x, y = S["snorept"]
-            text(ctx, "huss", x + 60 + 130 * k + 40 * a, y - 60 - 150 * k - 160 * a, 96 + 22 * k, WHT, scale=pop(a), alpha=min(1, (1.1 - a) / 0.3), rot=-0.15)
+            text(ctx, "huss", x + 30 + 105 * k + 30 * a, y - 40 - 175 * k - 110 * a, 100 + 14 * k, WHT, scale=pop(a), alpha=min(1, (1.6 - a) / 0.3), rot=-0.15)
     in_huss = C["HUSS"][0] <= t < T["so"] - 0.05
     if not in_huss and t < C["VO_END"] + 0.1:
         G = need("groups", groups)
@@ -345,6 +375,8 @@ def run(argv, ctx):
         while len(tiles) % 8:
             tiles.append(np.zeros_like(tiles[0]))
         cv2.imwrite(D + "test.jpg", np.vstack([np.hstack(tiles[i:i + 8]) for i in range(0, len(tiles), 8)]))
+    elif mode == "full":  # full-size frames side by side, to look at edges
+        cv2.imwrite(D + "full.jpg", np.hstack([cv2.resize(frame(int(float(x) * FPS_)), (720, 1280), interpolation=cv2.INTER_AREA) for x in argv[3].split(",")]))
     elif mode == "cover":
         t0 = float(argv[3]) if len(argv) > 3 else 1.2
         f = post(hook(t0, 0.46, 0.4167, 1.04, 70, 1.0), 1)

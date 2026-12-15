@@ -10,7 +10,7 @@ SW, SH = 1296, 2304
 BASE = W / (SW * 0.8333)
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 _r = np.random.default_rng(3)
-GRAIN = [cv2.resize(_r.normal(0, 6, (H // 3, W // 3)).astype(np.float32), (W, H)) for _ in range(6)]
+GRAIN = [cv2.resize(_r.normal(0, 4.5, (H // 3, W // 3)).astype(np.float32), (W, H)) for _ in range(6)]
 VIG = np.clip(1.12 - 0.5 * (((xx - W / 2) / (W * 0.7)) ** 2 + ((yy - H / 2) / (H * 0.62)) ** 2), 0.6, 1.0)[..., None]
 FLAKES = [(_r.uniform(0, W), _r.uniform(0, H), _r.uniform(2, 7), _r.uniform(80, 190), _r.uniform(0, 6.28)) for _ in range(110)]
 
@@ -176,7 +176,7 @@ def make_frost():
 FROST = None
 
 
-def frosted(f, amt, t):
+def frosted(f, amt, t, where=None):
     global FROST
     if amt <= 0.001:
         return f
@@ -185,9 +185,11 @@ def frosted(f, amt, t):
     reach = 1.0 - 0.5 * amt
     u = np.clip((FE + 0.10 * (FF - 0.75) + 0.12 * FV - (reach - 0.14)) / 0.18, 0, 1)
     m = (u * u * (3 - 2 * u))[..., None]
+    if where is not None:  # only on the glass
+        m = m * where[..., None]
     milk = cv2.GaussianBlur(f, (0, 0), 6) * 0.55 + np.array([235, 228, 220], np.float32) * 0.45
     out = f * (1 - 0.7 * m) + milk * 0.7 * m
-    return np.clip(out + FV[..., None] * np.clip(m * 1.6, 0, 1) * 85 * (0.85 + 0.15 * math.sin(t * 17)), 0, 255)
+    return np.clip(out + FV[..., None] * np.clip(m * 1.6, 0, 1) * 26 * (0.85 + 0.15 * math.sin(t * 17)), 0, 255)
 
 
 def shake(t, a):
@@ -258,25 +260,25 @@ def bubble(ctx, cx, cy, sc, txt, tail, size=120, fill=(0.05, 0.05, 0.06)):
     bw, bh = ext[4] / 2 + 50, size * 0.78
     ctx.translate(cx, cy)
     ctx.scale(sc, sc)
-    tx, ty = (tail[0] - cx), (tail[1] - cy)
-    for lw, col in ((18, (0, 0, 0)), (0, (1, 1, 1))):
-        ctx.new_path()
-        r = bh * 0.8
-        for a, (ox, oy) in zip((0, 1, 2, 3), ((bw - r, bh - r), (-bw + r, bh - r), (-bw + r, -bh + r), (bw - r, -bh + r))):
-            ctx.arc(ox, oy, r, a * math.pi / 2, (a + 1) * math.pi / 2)
-        ctx.close_path()
-        b = math.atan2(ty, tx)
-        L = math.hypot(tx, ty)
-        ctx.move_to(40 * math.cos(b + math.pi / 2), 40 * math.sin(b + math.pi / 2))
-        ctx.line_to(L * math.cos(b), L * math.sin(b))
-        ctx.line_to(40 * math.cos(b - math.pi / 2), 40 * math.sin(b - math.pi / 2))
-        ctx.close_path()
+    tx, ty = (tail[0] - cx) / max(sc, 0.2), (tail[1] - cy) / max(sc, 0.2)
+    b, L, r = math.atan2(ty, tx), math.hypot(tx, ty), bh * 0.8
+    for lw, col in ((20, (0, 0, 0)), (0, (1, 1, 1))):  # outline of both shapes first, then both fills: no line between bubble and tail
         ctx.set_source_rgb(*col)
-        if lw:
-            ctx.set_line_join(cairo.LINE_JOIN_ROUND)
-            ctx.set_line_width(lw)
-            ctx.stroke_preserve()
-        ctx.fill()
+        ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+        ctx.set_line_width(lw or 1)
+        for part in (0, 1):
+            ctx.new_path()
+            if part == 0:
+                for a, (ox, oy) in zip((0, 1, 2, 3), ((bw - r, bh - r), (-bw + r, bh - r), (-bw + r, -bh + r), (bw - r, -bh + r))):
+                    ctx.arc(ox, oy, r, a * math.pi / 2, (a + 1) * math.pi / 2)
+            else:
+                ctx.move_to(46 * math.cos(b + math.pi / 2), 46 * math.sin(b + math.pi / 2))
+                ctx.line_to(L * math.cos(b), L * math.sin(b))
+                ctx.line_to(46 * math.cos(b - math.pi / 2), 46 * math.sin(b - math.pi / 2))
+            ctx.close_path()
+            if lw:
+                ctx.stroke_preserve()
+            ctx.fill()
     ctx.move_to(-ext[4] / 2 - ext[0], size * 0.36)
     ctx.set_source_rgb(*fill)
     ctx.show_text(txt)
