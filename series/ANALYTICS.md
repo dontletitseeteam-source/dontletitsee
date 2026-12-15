@@ -32,22 +32,51 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
    ONE whole wrong body, big and centred, wrong in OUTLINE (too tall, upside down, backwards), never a detail you count; YouTube title
    = a hook sentence with the place in the first words and "taller than <place object>" when true (the only @lexter2025 winners,
    1,003 / 510), no "Part n". Keep the A/B card but do not judge by it (0 comments). Family-impersonation beat = optional.
-2. **NEW 2026-12-11: IN THIS TOWN is the main show (owner v8).** #1 (12-12, AI pictures + Adam) and #2 (12-14, same pictures re-cut +
-   free Kokoro voice) are the first posts of a numbered series with one recurring hero. Judge them at 24 h / 72 h against the P0 control
-   (median ~1,376 IG views, ~27-33% skip, ~40-48% watched) AND on Instagram follows gained those days (6 followers on 12-11). Every new
-   episode keeps the v8 recipe: rule in the first words, the whole wrong body (the tall copy) visible in frame 1, no setup line, 28-32 s.
-   **12-12:** #3 "Fire Watch" (12-15, Christmas) is the first episode with NEW pictures made locally at 0 credits (RESEARCH v8 item 13):
-   compare its skip / avg watch with #1 (paid pictures) before making local pictures the daily default; days need not stay empty now.
-   **12-13: #1 died at the first 3 s (42.5% skip, 113 reach at 10 h) because its frame 1 is a dark, wide street with no threat in view.
-   Every In This Town episode from #4: frame 1 BRIGHT (daylight or warm light) with the wrong body whole, big and centred, hook line
-   spoken over it in the first second; no dark establishing shot before 6 s. Skip > 40% = no distribution (3 of 3 cases).**
-   (The 12-09 setup-leak fix lives on inside this format: In This Town has no role line and no rule card; S3 Ep 8 still posts 12-13.)
-3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS.** Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
+2. **IN THIS TOWN = the main show (owner v8). NEW GATE 2026-12-16: skip <= 38% AND average watch >= 15 SECONDS.** Over all 35 reels:
+   both met -> 14 of 17 reached ~800-8,000 people; one missed -> 1 of 18 did. #1 (12.4 s) and #3 (9.8 s) both missed the watch half: a 29 s
+   reel needs > 52% watched to get there, and ours hold 33-48%. **So from #5 an episode runs 40-45 s (P1's allowed maximum) with a NEW event
+   every 3-5 s through the middle**, not a longer version of the same picture. Keep from 12-13: frame 1 BRIGHT with the wrong body whole,
+   rule in the first words, no dark shot before 6 s (#3's skip fell to 33% with it). #3 lost its stayers after second 3 (local voice, 7 pictures,
+   slow middle): more pictures, real depth movement, a better free voice. Judge #5 on average watch SECONDS first, then reach.
+3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS.** First read 12-16: S3 Ep 8 "Send this to the cousin whose wedding is next" = 5 shares
+   on 1,060 reach (4.7 per 1,000; S3 Ep 1-5: 0-2 shares), Ep 6 = 1 on 974: keep the line, make it name ONE exact person. Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
    people sent (16 shares). The IG caption's call to action adds one "Send this to the cousin who ..." line naming the relative the
    story fits (keep the A/B line unchanged). Judge on shares per 1,000 reach of S3 Ep 6-8 vs S3 Ep 1-5 (0-3 shares).
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-16 (IST 01:15 review; the 12-14 run only saved #5's first voice take before the Claude usage limit, 12-15 had no run, so two days are read together)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| **in-this-town-p3 (#3 "Fire Watch", local pictures + Kokoro voice)** | Instagram | 10 | **127** | **103** | 0 | 0 | 0 / 0 | **9.8 s (33% of 29.7 s)** | 33.0% |
+| in-this-town-p2 (#2 "The Better Son") | Instagram | — | NOT POSTED (the 12-14 scheduled runs hit the Claude usage limit; the entry is still `queued`) | | | | | | |
+| night-shift-3-p8 (wedding-video finale, NO-VOICE) | Instagram | 58 | 1,268 | 1,060 | 13 | 0 | 3 / **5** | 17.7 s (31%) | 35.8% |
+| **in-this-town-p1 (#1 "Replaced", Adam voice)** | Instagram | 82 | **161** | 117 | 0 | 0 | 1 / 0 | 12.4 s (43%) | 44.4% |
+| night-shift-3-p6 (vidaai, VOICED) | Instagram | 106 | 1,179 | 974 | 13 | 0 | 1 / 1 | 20.1 s (37%) | 36.9% |
+| night-shift-3-p5 (milni, VOICED) | Instagram | 130 | 318 | 272 | 5 | 0 | 0 / 1 | 18.3 s | 33.7% |
+| night-shift-3-p4 (buffet, VOICED) | Instagram | 154 | 2,072 | 1,637 | 18 | 1 | 5 / 0 | 26.7 s (48%) | 27.5% |
+| night-shift-3-p3 / p1 | Instagram | 178 / 226 | 1,266 / 1,311 | 1,039 / 987 | 20 / 8 | 0 | 1/2, 2/0 | 27.8 / 24.1 s | 26.8 / 33.6% |
+| night-shift-2-p4 (baraat) | Instagram | 346 | **11,625** | 8,026 | 141 | 2 | 37 / 16 | 30.8 s | 22.1% |
+| S2 p8 .. ITT #3 | YouTube @dontletitsee (youtube_regin-mont) | — | Data API 403 quotaExceeded (8th time); Analytics 12-05..12-15: <= 5 views on every video | | | | | | |
+| exam hall / family photo / wheel / S3 + ITT uploads | YouTube @lexter2025 (youtube_rachel-brod) | — | Data API quotaExceeded; Analytics: 1,003 / 510 / 58 / 0 each | | | | | 26 s / 25 s | stay 57% / 41% |
+| Instagram followers | | | **4** (5 on 12-13: -1) | | | | | | |
+
+No second-by-second curves: no main-channel video 3-10 days old has more than 5 views.
+
+Lessons (all 35 reels pulled in one call, so this replaces the 12-13 "skip rate is the gate" line):
+- **Reach is all or nothing: 15 reels got 640-8,026 reach, 20 got 90-290.** What separates them: **skip <= 38% AND average watch >= 15 s**. Both
+  met: 14 of 17 passed (the 3 that did not: pharmacy, petrol pump, milni). One missed: 1 of 18 passed (the very first reel). All 11 reels
+  under 15 s average watch stopped at <= 172 reach, whatever their skip rate. (A pattern, not proof: short reels have short watch times.)
+- **In This Town #3 proves skip alone is not the gate:** the bright frame 1 worked (skip 44.4% -> 33.0%), yet reach is 103, because the people who
+  stayed left early: 9.8 s of 29.7 s. Taking out the skippers, stayers watched ~72% of #1 (Adam, paid pictures) but only ~47% of #3 (free
+  Kokoro voice, 7 local pictures, long fire shots). The middle and the voice are the weak part now, not the hook.
+- Keep/kill: P1 is below the control median (last 5 P0: 1,268 / 1,179 / 318 / 2,072 / 1,266 = **1,266**) on both posts. By the v6 rule that is
+  "retire"; v8 (the owner's main show) overrides it, so it is FLAGGED for the owner and gets one clear change: length + a busier middle.
+- Wedding finale: 1,268 views and 5 shares, the most since the baraat: the "send this to ..." line that names one exact person works.
+- Followers 4 (-1). YouTube gives nothing to judge.
+- **Applied to #5 (12-17):** ~43 s instead of 29 s, 12 new pictures instead of 7-8, a three-night escalation so something new happens every 3-5 s,
+  depth (2.5D) camera movement instead of flat zooms, a better free voice if the test passes, and the huss as a joke at the end (it snores).
+
 ## 2026-12-13 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|

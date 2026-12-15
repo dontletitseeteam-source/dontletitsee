@@ -9,7 +9,8 @@ Owner, 2026-12-10 23:51-00:02: "I don't want these Indian stories, I want that R
 with that exact voice... sped up... it's HUUUUS HUUUUS not hus hus... use the creative skills I gave you." The owner session built
 the reference episode: `in-this-town/ep1/` (script.txt, build.py, images, raw takes) -> `outputs/in-this-town-1-replaced.mp4`,
 queued for 12-12. EVERY new episode copies that recipe and must look and sound at least that good:
-1. **Format:** first line "In this town, <impossible rule>." Then the catch, the hero's reason to break it, the moment he breaks
+1. **(Length updated 2026-12-16 by the creator from 35 reels of data: 40-45 s, ~110-120 words, a new event every 3-5 s; see the 12-16 research log.)**
+   **Format:** first line "In this town, <impossible rule>." Then the catch, the hero's reason to break it, the moment he breaks
    it, a twist line, and a dark-funny last line (ep1: "And my mom says he's a way better son."). ~70-80 words, 28-32 s after
    speed-up, Gen-Z deadpan tone, no over-explaining. Global/neutral setting (suburban town, school, mall, game world), NOT India.
    Recurring hero: the kid in the bright red hoodie with messy black hair (same prompt wording every time). End card "PART 2?".
@@ -685,6 +686,29 @@ the one apartment whose lights stay on in a power cut. A/B options: "which rule 
 next?". Stay clear of the @play.malo premises listed in PLAYBOOK section 1.
 
 ## Research log (newest first; PLAYBOOK section 7)
+### 2026-12-16 (creator run; covers the missed Monday 12-14 scan; YouTube Data API quota exceeded on both accounts, so web + our own 35 reels)
+Useful hits:
+- **The huss wave is past its peak.** growthcurve.co (weekly TikTok plays of the original @larpniverse / the copycat HUSS HERO): 11-17 Nov 204.1M / 0;
+  18-24 Nov 8.8M / 103.3M; 25 Nov-1 Dec 1.9M / 82.6M; **2-8 Dec 2.1M / 4.7M** (-94% in a week). The original runs **75 s**, the copies just over a
+  minute. The original creator has already moved on to other stories in the same town (a haunted farmhouse).
+- Format explainer (myquicktrippers.com): one-line town rule -> the narrator breaks or follows it -> payoff line; deadpan voice; videos from under a
+  minute to a few minutes. The "In this town, <rule>" story shape is older than the huss clip (a compilation from 10-29 has 2.5M).
+- **"The elf on the shelf" is this week's seasonal story machine:** virlo.ai (week of 12-15) and naise.ai list 21.2M, 12M, 11.6M, 11.5M ("ten elves in a
+  haunted house"), 9.1M, 6.5M ("Day 3", the elf vanishes: a serial), 3.6M. Peak until 12-24. (The doll and its name belong to a company: only an
+  ORIGINAL shelf doll of our own, never that name, look or logo.)
+- Length: Socialinsider data quoted by cut.pro (brand-page Reels, first half of 2026): median views **4,700 at 1-30 s, 10,374 at 45-60 s**, 4,428 over
+  180 s; best reach rate at 30-60 s. Same page, from Meta's ranking document: Instagram predicts whether a viewer will watch more than 95% of the
+  average viewing time. Mosseri (2025-01-22): watch time, likes and sends matter most; sends a little more for people who don't follow you.
+- Other trend pages (virlo 12-15 list, anijam) show no horror or animated format in this week's top 12; "GTA 6 in real life" is the gaming one.
+Patterns vs our week:
+1. **Our 29 s cut is about half the length of the thing it copies** (75 s), and our own numbers say the same: none of our 11 reels under 15 s average
+   watch passed 172 reach (ANALYTICS 12-16). -> In This Town runs **40-45 s from #5** (the longest the package allows).
+2. The town-rule opener outlives the huss sound: keep "In this town, <impossible rule>", use the huss as one gag, not as the hook.
+3. Serial, seasonal and domestic ("Day 3: it moved again") is what travels before Christmas: a three-night escalation fits it.
+4. Scary things inside the family home beat scary places this month (elf, chimney, porch).
+Turned into: #5's length and night-by-night structure. Next package idea (max one a week): **"NIGHT 1, NIGHT 2, NIGHT 3" with our own shelf doll for 12-18
+to 12-23** ("In this town, the doll on the shelf moves every night. You never move it back."). Next scan: Thursday 12-17 is inside 3 days -> Monday 12-21.
+
 ### 2026-12-10 11:15 IST (creator run, Thursday): scan covered by the owner session's research at 06:00 (v6)
 The owner's 12-10 session already logged this week's hits (In this town / huss trend, Hindi bhoot cartoons, warning and CCTV clips,
 GTA 6, concert season), so no new scan this run (log entries inside 3 days). Applied: P1 x P5 #1 built with the trend's #1 pattern
