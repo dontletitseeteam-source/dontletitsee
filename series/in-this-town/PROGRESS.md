@@ -1,13 +1,41 @@
 # IN THIS TOWN — progress log
 
-**NEXT (creator, updated 2026-12-13 02:50 IST):** queued: 12-13 S3 wedding finale (P0), 12-14 #2 "The Better Son", 12-15 #3 "Fire Watch",
-**12-16 #4 "Snow Day"** (below). The next free date is **12-17**. ElevenLabs is still **payg** (owner rule: no spend); `account_get_usage` first
-every run. **12-13 review: #1 died at second 3 (42.5% skip, 113 reach at 10 h) on a dark, empty frame 1** -> every episode opens BRIGHT on the
-wrong body, whole. Pictures: `localgen.py` (0 credits, ~3 min a picture at 768x1344, ~6 min for an img2img pass at 1088x1920). For a recurring
-monster, paint OUR design on a generated plate and blend it with img2img (ep4 `paint_snowman.py`, `behind_glass.py`, `reface.py`): the model's
-own snowmen came out as a famous film character (rejected) or ignored the negatives. Next = #5 (new rule, same kid) for 12-17, or the IRL STREAM
-format (v8.5) once #2/#3/#4 have 24 h numbers. Rebuild #4: voice wavs from `ep4/audio/seg*.mp3` (ffmpeg to wav) + `seg*_words.json` in a work
-dir, then `python3 in-this-town/ep4/build.py <work_dir> video` (pictures default to `ep4/img`).
+**NEXT (creator, updated 2026-12-16 03:45 IST):** queued: **12-16 #4 "Snow Day"**, **12-17 #5 "Half"** (below). The next free date is **12-18**.
+ElevenLabs is still **payg** (owner rule: no spend); `account_get_usage` first every run. #2 "The Better Son" never went out on Instagram (the 12-14
+scheduled runs hit the Claude usage limit); its entry is still `queued`.
+**How to make #6 (copy ep5, it is the new quality bar):** 40-45 s, ~110 words, a new event every 3-5 s. Steps: prompts -> `localgen.py` plates (5 steps,
+768x1344, ~3 min each) -> `depth.py` -> `scene.py paint` (our monster as a LAYER behind the kid) -> `localgen.py --hires` blend (strength 0.34-0.36,
+1088x1920, 5-9 min each) -> `collect.py` -> voice with `cbx_takes.py` + `vo_pick.py` -> `build.py` (sound) + `shots.py` (pictures). Whole run ~2.5 h.
+**#6 idea (12-18 to 12-23 only, Christmas):** "In this town, the doll on the shelf moves every night. You never move it back." NIGHT 1 / NIGHT 2 / NIGHT 3.
+OUR OWN doll design (never the branded elf, its name, suit or logo). Otherwise the IRL STREAM format (v8.5).
+
+## #5 "Half" (winter; for 2026-12-17; creator run 2026-12-16 01:12-03:45 IST)
+Sources: `in-this-town/ep5/` (script.txt, vo_lines.json, cbx_takes.py, vo_pick.py, audio/ with the takes, localgen.py, prompts*.json, fix_plates.py,
+porch_red.py, bed_scene.py, back_heads.py, depth.py, scene.py + scenes.json, collect.py, engine25.py, build.py, shots.py, spots.json, img/ masks/ depth/,
+qa_sheet.jpg). Output `outputs/in-this-town-p5.mp4` (39.9 s, 17.6 MB, -14.5 LUFS, peak -0.7 dBFS, h264 1080x1920 + AAC) + `.jpg` cover; jsDelivr @ `a5bce66`
+(mp4 200 video/mp4 17,612,782 B, byte-identical; jpg 200 image/jpeg 383,158 B).
+- **Story (standalone; also Part 2 of #4, whose last line is "It wants half."):** "In this town, if a snowman asks for half, you give it half." His
+  snowman won $500 and wants two fifty; "I said no. It's snow." First night every snowman on the street turns to face his house, second night they are in
+  the yard, third night something tall breathes at his window. He pays, plus a tip. By morning the money is still there, the front door is open, there is
+  snow on the stairs: "It never wanted the money. It wanted half the bed. Anyway... I sleep on the left now. It snores." (huss = the snore).
+- **Why 39.9 s (changed on purpose):** the 12-16 review: none of our 11 reels under 15 s average watch passed 172 reach. A 12-14 take of a 29 s version
+  was replaced (kept as `audio/v1_seg*.mp3`).
+- **v8 recipe check:** rule in the first words (PASS); catch / reason / break / nights / twist / dark-funny last line (PASS); same hero (PASS; he looks a
+  little older in two pictures); fast chopped huss, two triplets + a slow pitched-down set as snoring (PASS); AI pictures only, code adds captions, bubbles,
+  badges, frost, snow (PASS); global setting (PASS); voice: free local (payg).
+- **Frame 1:** bright, the whole snowman leaning over the worried kid, the stick hand coming in at 0.25 s. hookcheck V 138-172 (PASS), S 85-108 (avg 94,
+  just under the soft target of 100).
+- **Clarity test:** whisper on the final file returns every line. A stranger gets: the rule, the prize, he refuses, three nights, he pays, it is in the
+  house, it wanted the bed, it snores. PASS.
+- **New in the engine:** (1) real layers: the depth map cuts out the kid, the monster is painted on its own layer, so it leans in, reaches, turns around
+  and breathes while the camera moves past it (the owner's "these are just photos" note); (2) single pictures move in 2.5D from their depth map; (3) the
+  crowd jumps closer in three blackouts; (4) a hidden figure in the dark hallway from 26 s (comment bait, not explained); (5) new voice: **Chatterbox**
+  (MIT licence, its built-in voice). Pitch movement 4.7 semitones vs Adam's 5.4 and Kokoro's 3.0-3.5. Short lines alone come out garbled, so lines are
+  spoken in pairs, 2 takes each, whisper picks. Not listened to by a person yet.
+- QA: contact sheets and full-size frames looked at; fixed: a second little face the model put under the hood, a would-be logo on the hoodie, a two-headed
+  trophy picture (re-made), a hood with holes in its cut-out, frost covering the kid, a green porch in front of a red house, cropped faces, a speech bubble
+  over the eye, the kid smiling after the blend (first face put back).
+- Cost: **0 credits.**
 
 ## #4 "Snow Day" (winter; for 2026-12-16; creator run 2026-12-13 01:15-02:50 IST)
 Sources: `in-this-town/ep4/` (script.txt, gen_vo.py, whisper_words.py, localgen.py, prompts*.json, paint_snowman.py, behind_glass.py,

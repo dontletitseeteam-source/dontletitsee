@@ -72,6 +72,10 @@ queued for 12-12. EVERY new episode copies that recipe and must look and sound a
    blend it with img2img 0.35-0.42 at 1088x1920 (~6 min a picture): it keeps our design in every shot. Text-only snowmen came out as a famous film
    character (twig hair, buck-tooth grin: rejected, never use) or ignored the negatives at CFG 2. `ep4/behind_glass.py` puts a face behind a
    window (frames and people stay in front). Two SDXL processes at once do not fit in RAM: run them one after another.
+   **12-16 (In This Town #5): the ep5 pipeline is the new default.** Depth Anything V2 Small (Apache-2.0, ~5 s a picture) gives a clean cut-out of the kid
+   and 2.5D motion; the monster is painted on its own layer (`scene.py`) and blended at strength 0.34-0.36, so it can move by itself. Voice:
+   **Chatterbox** (`pip install chatterbox-tts` in its own venv with torch 2.6 CPU, ~8 min for 11 lines, MIT licence) is livelier than Kokoro; speak
+   lines in pairs, make 2 takes, let whisper choose. SDXL and Chatterbox together need a second swap file (10 GB): pause one (`kill -STOP`) while the other runs.
 
 ## Owner directive v7 (2026-12-10 23:55 IST): QUALITY FIRST — AI-illustrated reels, no more flat code drawings
 The owner watched the two code-drawn prototypes (samples/2026-12-10/*.mp4) and rejected them hard ("no one wants to watch

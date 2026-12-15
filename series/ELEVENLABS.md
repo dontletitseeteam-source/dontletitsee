@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-16 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg).**
+
 **2026-12-13 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #4 (12-16) made at 0 credits: local pictures + local Kokoro voice + the paid #1 huss take.**
 
 **2026-12-11 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000 characters, overage 0, payg period resets 2027-01-10 12:08 IST (unix 1799563130). The past-due Starter subscription has lapsed: the 1,354 credits are gone, and the owner's rule of 2026-11-28 applies again: DO NOT spend on payg (it bills real money). This run spent 0: In This Town #2 was made from the paid #1 pictures + the paid #1 huss take + a free local Kokoro voice. Each run: check `account_get_usage`; only when the tier is a subscription again, spend (In This Town #3 with new pictures first). Not 'CREDITS USED UP': the owner may renew.**
@@ -109,3 +111,5 @@ BLOCK C Part 1's voice was already paid before this balance and is saved in `blo
 | 2026-12-10 12:05 IST | NIGHT SHIFT S3 · Episode 6 (vidaai; engine part 22) | VOICED rebuild from the already-paid take `RXk3CYJnqFk1akpHvrvZ` + scribe transcript (0) | 0 | 4,161 (account_get_usage: 26,674/30,835 used; reset 2027-01-06 00:49 IST) |
 | 2026-12-11 01:30 IST | IN THIS TOWN #2 "The Better Son" (for 12-14) | 0-credit build: Kokoro `am_michael` voice (local), the #1 Adam huss take and the #1 seedream pictures reused; account_get_usage: payg 0/10,000, overage 0 | 0 | payg (0 used) |
 | 2026-12-12 02:35 IST | IN THIS TOWN #3 "Fire Watch" (for 12-15) | 0-credit build: 7 NEW pictures made locally on the cloud CPU (DreamShaper XL Lightning), Kokoro `am_michael` voice (local), the paid #1 Adam huss take; account_get_usage at 01:13 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
+| 2026-12-13 02:45 IST | IN THIS TOWN #4 "Snow Day" (for 12-16) | 0-credit build: local pictures, Kokoro voice, the paid #1 huss take; payg 0/10,000 | 0 | payg (0 used) |
+| 2026-12-16 03:45 IST | IN THIS TOWN #5 "Half" (for 12-17) | 0-credit build: 15 NEW local pictures (DreamShaper XL Lightning), Chatterbox voice (local, MIT licence), the paid #1 Adam huss take; account_get_usage at 01:15 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
