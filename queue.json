@@ -1289,9 +1289,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "published",
+        "video_id": "XlwlZ6gGblg",
+        "url": "https://youtube.com/shorts/XlwlZ6gGblg",
+        "updated": "2026-12-15T13:33:46+05:30",
+        "note": "Uploaded one day late: scheduled runs on 2026-12-14 failed (Claude usage limit)."
       },
-      "note": "Creator 2026-12-11 01:35 IST: 0-credit build (ElevenLabs is on payg: owner rule, no spend). Pictures = the paid #1 images re-cut with a power-cut edit; voice = local Kokoro am_michael sped up like #1; huss = the paid #1 Adam take."
+      "note": "Creator 2026-12-11 01:35 IST: 0-credit build (ElevenLabs is on payg: owner rule, no spend). Pictures = the paid #1 images re-cut with a power-cut edit; voice = local Kokoro am_michael sped up like #1; huss = the paid #1 Adam take.",
+      "youtube_old": {
+        "status": "published",
+        "video_id": "OfxuVmApxFM",
+        "url": "https://youtube.com/shorts/OfxuVmApxFM",
+        "updated": "2026-12-15T13:33:46+05:30",
+        "note": "Uploaded one day late: scheduled runs on 2026-12-14 failed (Claude usage limit)."
+      }
     },
     {
       "id": "in-this-town-p3",
@@ -1306,9 +1317,18 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "4_63Ucjw1Ho",
+        "url": "https://youtube.com/shorts/4_63Ucjw1Ho",
+        "updated": "2026-12-15T13:33:46+05:30"
       },
-      "note": "Creator 2026-12-12 02:35 IST: 0-credit build (ElevenLabs still payg). NEW pictures made locally on the cloud CPU (DreamShaper XL Lightning, openrail++; in-this-town/ep3/localgen.py), local Kokoro am_michael voice sped up like #1, the paid #1 Adam huss take pitched down."
+      "note": "Creator 2026-12-12 02:35 IST: 0-credit build (ElevenLabs still payg). NEW pictures made locally on the cloud CPU (DreamShaper XL Lightning, openrail++; in-this-town/ep3/localgen.py), local Kokoro am_michael voice sped up like #1, the paid #1 Adam huss take pitched down.",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "dzQpSJFdsJI",
+        "url": "https://youtube.com/shorts/dzQpSJFdsJI",
+        "updated": "2026-12-15T13:33:46+05:30"
+      }
     },
     {
       "id": "in-this-town-p4",
