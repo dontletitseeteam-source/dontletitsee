@@ -1350,6 +1350,23 @@
         "status": "queued"
       },
       "note": "Creator 2026-12-13 02:45 IST: 0-credit build (ElevenLabs still payg). NEW pictures made locally (DreamShaper XL Lightning on the cloud CPU) + our own snowman painted on and blended by img2img; frame 1 is BRIGHT with the whole too-tall snowman (fix for #1's dark 42.5%-skip opening). Local Kokoro am_michael voice sped up; the paid #1 Adam huss take pitched down."
+    },
+    {
+      "id": "in-this-town-p5",
+      "date": "2026-12-17",
+      "video_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@a5bce66017a1bb458b9e1e7fec6f4fbf4576a1ce/outputs/in-this-town-p5.mp4",
+      "cover_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@a5bce66017a1bb458b9e1e7fec6f4fbf4576a1ce/outputs/in-this-town-p5.jpg",
+      "video_url_fallback": "https://raw.githubusercontent.com/dontletitseeteam-source/dontletitsee/a5bce66017a1bb458b9e1e7fec6f4fbf4576a1ce/outputs/in-this-town-p5.mp4",
+      "ig_caption": "In this town, if a snowman asks for half, you give it half. I said no. It's snow. By the third night, it was tall enough for my window. ☃️\n\nIN THIS TOWN #5\nWhich side of the bed are you giving up? LEFT or RIGHT 👇\nSend this to the person who steals your half of the bed.\n\n#horror #scarystories #horrorstory",
+      "yt_title": "In this town, if a snowman asks for half, you pay. Mine is taller than the house. #shorts",
+      "yt_description": "In this town, if a snowman asks for half, you give it half. Mine won five hundred bucks, and it wanted two fifty. I said no. First night, every snowman on my street turned around. Second night, they were in my yard. Third night...\n\nIN THIS TOWN #5: one town, one impossible rule. Want Part 3?\n\n#horror #scarystories #horrorstory #shorts",
+      "instagram": {
+        "status": "queued"
+      },
+      "youtube": {
+        "status": "queued"
+      },
+      "note": "Creator 2026-12-16 03:40 IST: 0-credit build (ElevenLabs still payg). 39.9 s on purpose (12-16 review: no reel under 15 s average watch ever got reach). 12 new local pictures with our own painted snowman, layered 2.5D motion, free Chatterbox voice checked with whisper. Standalone, and Part 2 of #4 Snow Day (12-16)."
     }
   ],
   "spares": [
