@@ -190,6 +190,9 @@ def paint(key, sp, plates, depthd, out):
         box[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)] = 1
         a = im.astype(np.float32)
         gl = ((a[..., 0] - a[..., 2]) > sp.get("glass_t", 18)) | (a.min(2) > 150)
+        if sp.get("glass_mode") == "day":  # pale snow and sky, not the orange wood
+            hs = cv2.cvtColor(im, cv2.COLOR_BGR2HSV)
+            gl = (hs[..., 2] > 60) & ~((hs[..., 0] > 4) & (hs[..., 0] < 28) & (hs[..., 1] > sp.get("glass_t", 60)))
         gl = cv2.morphologyEx(gl.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8)).astype(np.float32)
         al = al * cv2.GaussianBlur(box * gl, (0, 0), 1.2)[..., None]
     al = al * (1 - kid[..., None])

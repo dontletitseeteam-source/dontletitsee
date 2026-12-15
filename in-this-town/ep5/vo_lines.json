@@ -1,0 +1,134 @@
+{
+ "A1": {
+  "lines": [
+   [
+    "In this town, if a snowman asks for half, you give it half.",
+    0.35
+   ]
+  ]
+ },
+ "A2": {
+  "lines": [
+   [
+    "I won five hundred bucks with mine.",
+    0.14
+   ],
+   [
+    "Biggest snowman on the street.",
+    0.35
+   ]
+  ]
+ },
+ "A3": {
+  "lines": [
+   [
+    "It wanted two fifty.",
+    0.36
+   ],
+   [
+    "I said no.",
+    0.26
+   ],
+   [
+    "It's snow.",
+    0.6
+   ]
+  ]
+ },
+ "A4": {
+  "lines": [
+   [
+    "First night, every snowman on my street turned around.",
+    0.28
+   ],
+   [
+    "Facing my house.",
+    0.55
+   ]
+  ]
+ },
+ "A5": {
+  "lines": [
+   [
+    "Second night, they were in my yard.",
+    0.7
+   ]
+  ]
+ },
+ "A6": {
+  "lines": [
+   [
+    "Third night, something tall stood at my window.",
+    0.42
+   ],
+   [
+    "Breathing.",
+    0.0
+   ]
+  ]
+ },
+ "B1": {
+  "lines": [
+   [
+    "So I paid.",
+    0.22
+   ],
+   [
+    "Two hundred fifty bucks, on the porch.",
+    0.2
+   ],
+   [
+    "Plus a tip.",
+    0.55
+   ]
+  ]
+ },
+ "B2": {
+  "lines": [
+   [
+    "By morning, the yard was empty.",
+    0.32
+   ],
+   [
+    "The money was still there.",
+    0.38
+   ]
+  ]
+ },
+ "B3": {
+  "lines": [
+   [
+    "The front door was open.",
+    0.38
+   ],
+   [
+    "And there was snow on the stairs.",
+    0.65
+   ]
+  ]
+ },
+ "B4": {
+  "lines": [
+   [
+    "It never wanted the money.",
+    0.42
+   ],
+   [
+    "It wanted half the bed.",
+    0.85
+   ]
+  ]
+ },
+ "B5": {
+  "lines": [
+   [
+    "Anyway... I sleep on the left now.",
+    0.5
+   ],
+   [
+    "It snores.",
+    0.0
+   ]
+  ]
+ }
+}

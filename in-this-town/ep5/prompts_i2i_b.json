@@ -1,0 +1,14 @@
+{
+ "T_cup": {
+  "seed": 521,
+  "strength": 0.33,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Sunny winter day. A proud boy with messy black hair in a bright red hoodie holds a golden trophy, behind him a very tall snowman of five snowballs with a red knit hat and red scarf, coal eyes, coal-stone smile, snowy houses, blue sky"
+ },
+ "T_win": {
+  "seed": 522,
+  "strength": 0.34,
+  "neg": "olaf, twig hair, eyebrows, teeth, top hat, photo, blurry, lowres, deformed, text, letters, watermark, logo, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Bright kitchen. A proud boy with messy black hair in a bright red hoodie sits at a table with dollar bills and a golden trophy, behind him a snowman in a red knit hat with coal eyes and a coal-stone smile stares in through the window"
+ }
+}
