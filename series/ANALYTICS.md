@@ -74,7 +74,7 @@ Lessons (all 35 reels pulled in one call, so this replaces the 12-13 "skip rate 
   "retire"; v8 (the owner's main show) overrides it, so it is FLAGGED for the owner and gets one clear change: length + a busier middle.
 - Wedding finale: 1,268 views and 5 shares, the most since the baraat: the "send this to ..." line that names one exact person works.
 - Followers 4 (-1). YouTube gives nothing to judge.
-- **Applied to #5 (12-17):** 39.9 s instead of 29 s, 13 pictures on screen instead of 7-8, a three-night escalation so something new happens every 3-5 s,
+- **Applied to #5 (12-17):** 39.9 s instead of 29 s, 12 pictures on screen instead of 7-8, a three-night escalation so something new happens every 3-5 s,
   depth (2.5D) camera movement instead of flat zooms, a livelier free voice (Chatterbox; not yet heard by a person), and the huss as a joke at the end (it snores).
 
 ## 2026-12-13 (IST 01:15 review)
