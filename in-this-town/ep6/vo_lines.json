@@ -1,0 +1,150 @@
+{
+ "A1": {
+  "lines": [
+   [
+    "In this town, the doll on the shelf moves every night.",
+    0.22
+   ],
+   [
+    "You never move it back.",
+    0.45
+   ]
+  ]
+ },
+ "A2": {
+  "lines": [
+   [
+    "Ours came with the house.",
+    0.42
+   ],
+   [
+    "First night, it was on the stairs.",
+    0.32
+   ]
+  ]
+ },
+ "A3": {
+  "lines": [
+   [
+    "I put it back.",
+    0.2
+   ],
+   [
+    "It's a toy.",
+    0.42
+   ]
+  ]
+ },
+ "A4": {
+  "lines": [
+   [
+    "Second night, it was in the hall.",
+    0.42
+   ],
+   [
+    "And it was taller.",
+    0.36
+   ]
+  ]
+ },
+ "A5": {
+  "lines": [
+   [
+    "I put it back.",
+    0.4
+   ],
+   [
+    "Third night, it was at the basement door.",
+    0.3
+   ]
+  ]
+ },
+ "A6": {
+  "lines": [
+   [
+    "Arms out.",
+    0.18
+   ],
+   [
+    "Like a goalie.",
+    0.42
+   ],
+   [
+    "It was shaking.",
+    0.62
+   ]
+  ]
+ },
+ "A7": {
+  "lines": [
+   [
+    "So I taped it to the shelf.",
+    0.75
+   ],
+   [
+    "Three a.m., I heard the basement door open.",
+    0.0
+   ]
+  ]
+ },
+ "B1": {
+  "lines": [
+   [
+    "It was never coming for me.",
+    0.5
+   ],
+   [
+    "It was holding the door shut.",
+    0.38
+   ],
+   [
+    "Every single night.",
+    0.7
+   ]
+  ]
+ },
+ "B2": {
+  "lines": [
+   [
+    "I ripped off the tape.",
+    0.28
+   ],
+   [
+    "I said sorry.",
+    0.24
+   ],
+   [
+    "To a doll.",
+    0.48
+   ]
+  ]
+ },
+ "B3": {
+  "lines": [
+   [
+    "It pointed at the door.",
+    0.45
+   ],
+   [
+    "My turn.",
+    0.6
+   ]
+  ]
+ },
+ "B4": {
+  "lines": [
+   [
+    "Anyway... I hold the door now.",
+    0.2
+   ],
+   [
+    "Every night.",
+    0.48
+   ],
+   [
+    "Mom keeps moving me back.",
+    0.0
+   ]
+  ]
+ }
+}

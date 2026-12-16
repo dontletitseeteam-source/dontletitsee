@@ -1,0 +1,52 @@
+{
+ "H_bg": {
+  "seed": 611,
+  "neg": "doll, toy, elf, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Bright sunny morning, cozy living room, big white brick fireplace with a long empty wooden mantel shelf, green Christmas garland and red stockings. In the lower left a boy with messy black hair in a bright red hoodie stands, worried face, looking up"
+ },
+ "SH_bg": {
+  "seed": 612,
+  "neg": "doll, toy, elf, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Close front view of an empty wooden mantel shelf on a white brick wall, green Christmas garland with warm string lights along the edge, a candle on the far left, warm cozy evening light, empty space in the middle"
+ },
+ "ST_bg": {
+  "seed": 613,
+  "neg": "doll, toy, elf, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night inside a house, view from the bottom of an empty wooden staircase, Christmas garland and warm string lights on the railing, blue moonlight from a window, eerie, cinematic"
+ },
+ "HL_bg": {
+  "seed": 614,
+  "neg": "doll, toy, elf, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night, long empty hallway inside a house, wooden floor with a carpet runner, closed doors on both sides, one closed white door at the far end, blue moonlight, a warm wall lamp, eerie, cinematic"
+ },
+ "BD_bg": {
+  "seed": 615,
+  "neg": "doll, toy, elf, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night, front view of one closed old wooden door in the middle of a wallpapered wall, brass door knob, white door frame, wooden floor, dim warm lamp light, eerie, cinematic"
+ },
+ "K_toy": {
+  "seed": 616,
+  "neg": "doll, toy, elf, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night, close medium shot of a boy with messy black hair in a bright red hoodie, smug half smile, one raised eyebrow, shrugging, dark living room with a glowing Christmas tree behind him, warm light"
+ },
+ "K_tape": {
+  "seed": 617,
+  "neg": "doll, toy, elf, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night, medium shot of a boy with messy black hair in a bright red hoodie, proud smirk, holding up one big round roll of grey tape in his hand, living room with a glowing Christmas tree behind him, warm light"
+ },
+ "K_scared": {
+  "seed": 618,
+  "neg": "doll, toy, elf, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night, close-up portrait of a boy with messy black hair in a bright red hoodie, terrified, wide open eyes, mouth slightly open, dark hallway behind him, blue moonlight, cinematic horror"
+ },
+ "K_door": {
+  "seed": 619,
+  "neg": "doll, toy, elf, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night, full body front view of a scared boy with messy black hair in a bright red hoodie standing with his back pressed against a closed wooden door, both arms stretched out wide to the sides, dim lamp light, eerie"
+ },
+ "B_mom": {
+  "seed": 620,
+  "neg": "doll, toy, elf, photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night bedroom, a boy with messy black hair lies in bed in the foreground under a blue blanket, wide open scared eyes. Behind him an open bedroom door with bright warm hallway light and the dark silhouette of his mother standing in the doorway"
+ }
+}
