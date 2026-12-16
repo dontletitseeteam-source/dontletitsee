@@ -91,7 +91,7 @@ class Tree:
             kx, ky = J["knee" + s]
             up, lo = q.copy(), q.copy()
             hh = q.shape[0]
-            ramp = np.clip((np.arange(hh) - ky) / 14.0, -1, 1)
+            ramp = (np.arange(hh) - ky) / 14.0
             up *= np.clip(0.5 - ramp, 0, 1)[:, None, None]
             lo *= np.clip(ramp + 1.5, 0, 1)[:, None, None]
             self.legs[s] = (self._crop(up), self._crop(lo))

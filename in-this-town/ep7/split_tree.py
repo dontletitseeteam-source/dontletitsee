@@ -23,5 +23,9 @@ for s in "LR":
         col = np.clip((own - pc.mean(0)) * np.clip(pb.std(0) / (pc.std(0) + 1e-3), 0.5, 1.5) + pb.mean(0), 0, 255)
     out = im * (1 - hid) + col * hid
     al = cv2.erode(q[..., 3], np.ones((3, 3), np.uint8))
+    yy = np.mgrid[0:im.shape[0], 0:im.shape[1]][0]
+    bark = np.clip((cv2.GaussianBlur(out, (0, 0), 1.0)[..., 2] - cv2.GaussianBlur(out, (0, 0), 1.0)[..., 0] + 2) / 10, 0, 1)  # the blend made the knees slimmer: drop the backdrop beside them
+    ok = cv2.morphologyEx((bark > 0.5).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)).astype(np.float32)
+    al = np.where(yy < 1600, al * np.clip(cv2.GaussianBlur(ok, (0, 0), 1.0) * 1.2 - 0.1, 0, 1), al)
     cv2.imwrite(HERE + f"/masks/tree_leg{s}.png", np.dstack([out, al]).clip(0, 255).astype(np.uint8))
 print("from", src)

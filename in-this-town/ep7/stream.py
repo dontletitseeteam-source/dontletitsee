@@ -70,7 +70,9 @@ def forty_one(f, M, gx, gy, ht, t, grade=(1, 1, 1), bounce=0.0, shadow=0.45, glo
     x, y, z = at(M, gx, gy)
     s = ht * SH * z / TH
     if shadow:
-        f = ground_shadow(f, x, y - 4 * s, 250 * s, 26 * s, shadow)
+        f = ground_shadow(f, x, y + 2 * s, 300 * s, 46 * s, shadow)
+        for sd in (-1, 1):
+            f = ground_shadow(f, x + sd * 125 * s, y - 2 * s, 120 * s, 20 * s, min(0.85, shadow * 1.5))
     if glow:
         f = light(f, x, y - 0.6 * ht * SH * z, 620 * s, (40, 110, 190), glow)
     return tree().draw(f, x, y - (1868 - 1180) * s - bounce * s, s, t, grade=np.array(grade, np.float32), **k)
@@ -175,7 +177,7 @@ def shot(t):
         v = t - T["ha"]
         ph = max(0.0, (t - T["ha"] - 0.30) * 5.0)
         wd, bo = waddle(ph)
-        return selfie(t, 1.04, 330, 1520, 0.92, dict(gx=0.60 + 0.062 * ph, gy=0.725, ht=0.62, bounce=bo, eyes=1.0, look=(-0.3 + 0.5 * min(1, v), 0.1), **wd), name="C_laugh" if "C_laugh" in SP else "C_talk", ang=0.04 * math.sin(t * 9))
+        return selfie(t, 1.04, 330, 1520, 0.92, dict(gx=0.60 + 0.062 * ph, gy=0.725, ht=0.62, bounce=bo, eyes=1.0, look=(-0.3 + 0.5 * min(1, v), 0.1), **wd), ang=0.04 * math.sin(t * 9))
     if t < E["flip"] + 0.16:
         return gap(t)
     if t < T["okay"] - 0.22:
@@ -299,7 +301,7 @@ def chase(t):
         sc = 1.50 + 0.10 * k + 0.15 * v
         f = light(f, 700, 700, 620, (40, 120, 200), 0.35)
         f = tree().draw(f, 650 + d[0], 560 + (1180 - 560) * sc + d[1], sc, t, lean=-0.10 + 0.02 * math.sin(t * 9), eyes=1.0, mouth=op * ease((t - HU[0] + 0.10) / 0.12), look=(-0.12, 0.12), grade=np.array((1.15, 1.12, 1.12), np.float32), twinkle=0.6, legs=False)
-        n, mw = ("C_talk", 0.0) if t < HU[0] + 0.30 else ("C_scared", 1.0)
+        n, mw = ("C_talk", 0.0) if t < HU[0] + 0.30 else ("C_nerv", 1.0)
         f = milo(f, n, 300 + d[0], 1560 + d[1], 0.92 if n == "C_talk" else 0.98, t, 0.0, LOT, talk=False, mouth=0.10 if n == "C_talk" else 0.8, lid=0.0, wide=0.0 if n == "C_talk" else 0.6)
         x = (t - t0) / 0.14
         return squeeze(f, ease(x)) if x < 1 else f
@@ -312,7 +314,7 @@ def chase(t):
     q = (v / L) ** 1.6
     f = zoomblur(dusk(warp(pic("T_row"), M)), 0.06 + 0.05 * q, 0.56, 0.5)
     f = forty_one(f, M, 0.665, 0.70 + 0.10 * q, 0.44 + 0.15 * q, t, bounce=bo * 1.6, eyes=1.0, mouth=0.85 + 0.15 * math.sin(t * 20), look=(-0.1, 0.1), lean=0.10 * math.sin(ph * math.pi), twinkle=0.8, glow=0.4, grade=TG, **P)
-    f = milo(f, "C_scared", 330 - jx * 1.4, 1580 + jy, 1.0, t, 0.06 * math.sin(ph * math.pi * 0.5), LOT, talk=False, mouth=0.75 + 0.3 * math.sin(t * 13), lid=0.0, wide=0.6)
+    f = milo(f, "C_nerv", 330 - jx * 1.4, 1580 + jy, 1.0, t, 0.06 * math.sin(ph * math.pi * 0.5), LOT, talk=False, mouth=0.75 + 0.3 * math.sin(t * 13), lid=0.0, wide=0.6)
     f = snowfall(f, t * 5, 0.8, 30)
     g = (t - (T["okay"] - 0.42)) / 0.2
     return torn(f, g, t) if g > 0 else f
@@ -366,15 +368,15 @@ def home(t):
                 f = tree_eyes(f, x, y - (1868 - 1180) * s, s, R["lean"] + sway, t, dark, k)
         if t < T["d3"] + 0.25:
             n, kw = "C_talk", {}
-            if t < T["guys"] - 0.1 and "C_nerv" in S:
+            if t < T["home"] - 0.1:
                 n = "C_nerv"
         else:
-            n, kw = "C_scared", dict(wide=0.5)
+            n, kw = "C_nerv", dict(wide=0.5)
         gr = (0.80 * (1 - 0.55 * dark) + 0.10 * dark, 0.90 * (1 - 0.62 * dark), 1.04 * (1 - 0.70 * dark))
         gr = tuple(max(0.16, g_) for g_ in gr)
         x = 300 + 30 * math.sin(t * 0.8)
         f = milo(f, n, x, 1540, 0.96, t, 0.0, gr, **kw)
-        if n == "C_scared" and k:
+        if n == "C_nerv" and k:
             pass
     else:  # what the chat saw
         z0 = ease((t - T["d3"] - 0.55) / 0.10)
@@ -403,6 +405,8 @@ def tree_eyes(f, x, y, s, lean, t, a, k):
 
 def roomlit(f, t):
     g = np.clip(f / 255, 0, 1) ** C["SP"]["roomg"]
+    lum = g.mean(2, keepdims=True)
+    g = np.clip((lum + (g - lum) * 1.45) * np.array([0.90, 0.99, 1.10], np.float32), 0, 1)
     return 255 * g * (0.985 + 0.015 * math.sin(t * 11))
 
 
@@ -449,14 +453,13 @@ def board(kind):
     c.translate((x0 + x1) / 2, (y0 + y1) / 2), c.rotate(S.get("rot", 0)), c.translate(-(x0 + x1) / 2, -(y0 + y1) / 2)
     w, h = x1 - x0, y1 - y0
     WHT_ = (0.97, 0.95, 0.90)
-    nh = h * 0.46
-    paintword(c, "40", x0 + w * 0.27, y0 + h * 0.06, w * 0.46, nh, h * 0.085, WHT_, 1)
-    paintword(c, "TREES", x0 + w * 0.20, y0 + h * 0.60, w * 0.60, h * 0.15, h * 0.034, WHT_, 2)
-    paintword(c, "DON'T COUNT THEM", x0 + w * 0.10, y0 + h * 0.84, w * 0.80, h * 0.085, h * 0.019, (0.95, 0.25, 0.18), 3, 0.35)
+    paintword(c, "40", x0 + w * 0.06, y0 + h * 0.10, w * 0.25, h * 0.50, h * 0.095, WHT_, 1)
+    paintword(c, "TREES", x0 + w * 0.43, y0 + h * 0.14, w * 0.50, h * 0.44, h * 0.080, WHT_, 2)
+    paintword(c, "DON'T COUNT THEM", x0 + w * 0.08, y0 + h * 0.74, w * 0.84, h * 0.15, h * 0.034, (1.0, 0.36, 0.26), 3, 0.35)
     if kind == "42":
         c.set_line_cap(cairo.LINE_CAP_ROUND)
-        c.move_to(x0 + w * 0.50, y0 + h * 0.50), c.line_to(x0 + w * 0.76, y0 + h * 0.08), c.set_source_rgb(0.93, 0.12, 0.10), c.set_line_width(h * 0.05), c.stroke()
-        paintword(c, "2", x0 + w * 0.80, y0 + h * 0.03, w * 0.17, nh * 0.80, h * 0.075, (0.93, 0.12, 0.10), 6)
+        c.move_to(x0 + w * 0.175, y0 + h * 0.66), c.line_to(x0 + w * 0.33, y0 + h * 0.02), c.set_source_rgb(0.95, 0.10, 0.08), c.set_line_width(h * 0.075), c.stroke()
+        paintword(c, "2", x0 + w * 0.315, y0 + h * 0.16, w * 0.095, h * 0.46, h * 0.090, (0.95, 0.10, 0.08), 6)
     sf.flush()
     al = a[..., 3:].astype(np.float32) / 255
     wood = im / (cv2.GaussianBlur(im, (0, 0), 9) + 1)  # keep the grain of the board
@@ -481,8 +484,9 @@ def dawn(t):
         v = t - C["DAWN"]
         f = sign(t, 1.30 + 0.14 * v, "42")
         lum = f.mean(2, keepdims=True)  # the same board in the morning sun
-        g = np.clip((lum * 0.25 + f * 0.75) / 255, 0, 1) ** 0.52
-        return 255 * np.clip(g * np.array([0.90, 1.02, 1.12], np.float32), 0, 1)
+        g = np.clip((lum + (f - lum) * 1.25) / 255, 0, 1) ** 0.52
+        sky = np.clip((lum - 60) / 90, 0, 1)
+        return 255 * np.clip(g * (np.array([0.80, 1.02, 1.22], np.float32) * (1 - sky) + np.array([0.98, 1.10, 1.22], np.float32) * sky) + 0.03, 0, 1)
     Q = S["morn"]
     v = t - T["d4"] + 0.42
     hat = C["hatw"]
@@ -532,7 +536,7 @@ def little(f, M, gx, gy, ht, t, sv):
 # ---------------- words on screen ----------------
 HOT = {"dark", "back", "chat", "trees", "forty", "tree", "thirty-eight", "thirty-nine", "one", "legs", "go", "camera", "home", "locked", "guys", "typing"}
 REDK = {"extra", "n41", "where", "flip", "typing", "chat"}
-POPS = [(-270, -420, 150), (280, 120, 120), (-260, -480, 165), (290, 60, 140), (-250, -440, 150), (270, 160, 185)]
+POPS = [(-270, -420, 150), (270, 400, 120), (-260, -480, 165), (250, 430, 140), (-250, -440, 150), (230, 420, 180)]
 
 
 def viewers(t):
@@ -566,12 +570,12 @@ def words(ctx, t):
     dead = C["DAWN"] - 0.16 <= t < C["DAWN"]
     ui.live(ctx, t, viewers(t), not dead)
     if not dead:
-        ui.chat(ctx, t, need("msgs", messages))
+        ui.chat(ctx, t, [m for m in need("msgs", messages) if t < C["DAWN"] or m[0] >= C["DAWN"]])  # a new connection starts with an empty chat
     if t < 2.4:
         text(ctx, "IN THIS TOWN #7", W / 2, 128, 62, YEL, alpha=min(1, t / 0.12 + 0.3) * min(1, (2.4 - t) / 0.2))
     for k, wh, am, sp in (("d1", "gravyboat", 3, False), ("d2", "nana_jo", 5, False), ("d3", "mossy_sock", 2, False), ("d4", "forty_one", 41, True)):
         w0 = [(s, w) for s, e, w, q in C["W2"] if q == k]
-        t1 = E[k] + (0.42 if k != "d4" else 9)
+        t1 = E[k] + (0.42 if k != "d4" else 0.80)
         if k == "d1":
             t1 = E[k] + 0.40
         ui.banner(ctx, t, T[k] - 0.34, t1, wh, am, None, w0, spooky=sp)
@@ -593,14 +597,14 @@ def words(ctx, t):
     for k, ht in enumerate(C["SNORE"]):
         a = t - ht
         if 0 <= a < 1.0 and t < C["DAWN"] - 0.16:
-            text(ctx, "HUSS", (300, 800, 420)[k], (520, 800, 1060)[k], (115, 135, 165)[k], RED, scale=0.5 + 0.62 * min(1, a / 0.08) - 0.12 * min(1, max(0, a - 0.08) / 0.12), alpha=min(1, (1.0 - a) / 0.3), rot=(-0.12, 0.10, 0.0)[k])
+            text(ctx, "HUSS", (300, 800, 770)[k], (520, 800, 1150)[k], (115, 135, 165)[k], RED, scale=0.5 + 0.62 * min(1, a / 0.08) - 0.12 * min(1, max(0, a - 0.08) / 0.12), alpha=min(1, (1.0 - a) / 0.3), rot=(-0.12, 0.10, 0.0)[k])
     if not (T["HUSS"] <= t < T["okay"] - 0.05):
         ui.caption(ctx, t, [w for w in C["W2"] if w[3][0] != "d" or not w[3][1:].isdigit()], HOT, REDK)
     if dead:
         text(ctx, "CONNECTION LOST", W / 2, 900, 100, WHT)
-    if t >= E["d4"] + 0.75:
-        a = min(1, (t - E["d4"] - 0.75) / 0.2)
-        text(ctx, "PART 2?", W / 2, 1330, 150, YEL, scale=0.7 + 0.3 * a, alpha=a)
+    if t >= E["d4"] + 1.05:
+        a = min(1, (t - E["d4"] - 1.05) / 0.2)
+        text(ctx, "PART 2?", W / 2, 430, 170, YEL, scale=0.7 + 0.3 * a, alpha=a)
 
 
 def frame(i):
@@ -632,8 +636,9 @@ def run(argv, ctx):
         cover.make(D, C)
     else:
         p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS_), "-i", "-",
-                              "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", D + "video_noaudio.mp4"], stdin=subprocess.PIPE)
-        for i in range(int(C["TOTAL"] * FPS_)):
+                              "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", D + f"video_{argv[3] if len(argv) > 3 else 'all'}.mp4"], stdin=subprocess.PIPE)
+        n, (k, m) = int(C["TOTAL"] * FPS_), [int(x) for x in (argv[3] if len(argv) > 3 else "0of1").split("of")]
+        for i in range(n * k // m, n * (k + 1) // m):  # "0of2" and "1of2" run side by side
             p.stdin.write(frame(i).tobytes())
         p.stdin.close()
         p.wait()
