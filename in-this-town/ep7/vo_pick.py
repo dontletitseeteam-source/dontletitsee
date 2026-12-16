@@ -3,20 +3,12 @@ Usage: python3 vo_pick.py <takes_dir> <out_dir> [force: C3=12,C5=11]"""
 import difflib, glob, json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
 from faster_whisper import WhisperModel
+from vo_pick_norm import toks
 CH = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "vo_lines.json")))
 src, out = sys.argv[1:3]
 force = dict(x.split("=") for x in sys.argv[3].split(",")) if len(sys.argv) > 3 else {}
 W = WhisperModel("small.en", device="cpu", compute_type="int8")
-N = {"38": "thirty-eight", "39": "thirty-nine", "40": "forty", "41": "forty one", "42": "forty-two", "1": "one"}
 AF = "asetrate={sr}*1.03,aresample=44100,atempo={tempo},highpass=f=90,acompressor=threshold=-22dB:ratio=3.5:attack=4:release=80:makeup=2,highshelf=f=4500:g=3,alimiter=limit=0.9"
-
-
-def toks(s):
-    o = []
-    for w in s.lower().replace("...", " ").split():
-        w = w.strip(".,?!'\"-…")
-        o += N.get(w, w).replace("-", " ").split()
-    return [w for w in o if w]
 
 
 def hear(a, sr):
