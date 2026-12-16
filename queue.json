@@ -1347,9 +1347,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "lCt4Rl1AVJ8",
+        "url": "https://youtube.com/shorts/lCt4Rl1AVJ8",
+        "updated": "2026-12-16T13:33:00+05:30",
+        "note": "uploaded private at 13:33 IST; publish at/after 14:55 IST"
       },
-      "note": "Creator 2026-12-13 02:45 IST: 0-credit build (ElevenLabs still payg). NEW pictures made locally (DreamShaper XL Lightning on the cloud CPU) + our own snowman painted on and blended by img2img; frame 1 is BRIGHT with the whole too-tall snowman (fix for #1's dark 42.5%-skip opening). Local Kokoro am_michael voice sped up; the paid #1 Adam huss take pitched down."
+      "note": "Creator 2026-12-13 02:45 IST: 0-credit build (ElevenLabs still payg). NEW pictures made locally (DreamShaper XL Lightning on the cloud CPU) + our own snowman painted on and blended by img2img; frame 1 is BRIGHT with the whole too-tall snowman (fix for #1's dark 42.5%-skip opening). Local Kokoro am_michael voice sped up; the paid #1 Adam huss take pitched down.",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "Q3U4ER1P_Pk",
+        "url": "https://youtube.com/shorts/Q3U4ER1P_Pk",
+        "updated": "2026-12-16T13:33:00+05:30",
+        "note": "uploaded private at 13:33 IST; publish at/after 14:55 IST"
+      }
     },
     {
       "id": "in-this-town-p5",
