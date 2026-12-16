@@ -33,15 +33,15 @@ def sleeve(im, a):
     yy, xx = np.mgrid[0:h, 0:wd].astype(np.float32)
     f, al = im.astype(np.float32), a.astype(np.float32)
     for side in (0, 1):
-        col = a[:, 3 if side == 0 else wd - 4] > 100
-        ys = np.where(col)[0]
+        col = a[:, 52 if side == 0 else wd - 53] > 100  # where the rounding starts: on the shoulder line itself
+        ys = np.where(col & (np.arange(h) > 0.6 * h))[0]
         if len(ys) < 50:
             continue
         y0 = ys.min()
         d = xx if side == 0 else wd - 1 - xx
         v = np.clip((yy - y0) / 150.0, 0, 1)
         lim = 46 * (1 - np.sqrt(np.clip(1 - (1 - v) ** 2, 0, 1))) + 5 + 7 * np.sin((yy - y0) / 60.0) * np.clip((yy - y0 - 100) / 150, 0, 1)
-        lim = np.where(yy < y0 - 40, -10, lim)
+        lim = np.where(yy < y0 - 2, 52, lim)
         al *= np.clip((d - lim) / 2.5 + 0.5, 0, 1)
         sh = 1 - 0.55 * np.exp(-np.clip(d - lim, 0, None) / 26.0) * (yy > y0 - 20)
         f *= sh[..., None]

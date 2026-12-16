@@ -382,6 +382,9 @@ recstop(T["wait"] - 0.10, 0.8)
 tune(T["wait"], T["flip"] - 0.2, 0.16, s16 * 1.5, 0.972, 2.6, False)
 hit(T["where"], 0.6)
 alert(T["d2"] - 0.34)
+for j in range(4):  # boots behind the phone, its shadow grows with every one
+    add(mus, stomp(0.75 + 0.15 * j, 60 + j), T["d2"] + 0.35 + (END["flip"] - T["d2"] - 0.35) * j / 4)
+    add(mus, jingle, T["d2"] + 0.42 + (END["flip"] - T["d2"] - 0.35) * j / 4, 0.25)
 add(mus, whoosh(0.5, 0.7, 30), END["flip"] + 0.02)
 # 4) it runs: stomps on every huss
 hit(T["HUSS"] - 0.04, 1.1)

@@ -274,11 +274,26 @@ def gap(t):
     M = cam(c[0] + j, c[1], c[2], t, 1.5)
     f = warp(pic("T_row"), M)
     f = prints(M, f, 1.0 + (t - T["where"]) * 2.4 if t > T["where"] else 1.0)
-    f = snowfall(dusk(f), t, 0.5, 12)
+    f = dusk(f)
+    w = (t - T["d2"] - 0.35) / (E["flip"] - T["d2"] - 0.35)
+    if w > 0:  # something tall stands behind the phone: its shadow grows over the prints
+        q = step_(w * 4.0)
+        tr = tree()
+        a = need("shade", lambda: np.dstack([np.zeros(tr.lit.shape[:2] + (3,), np.float32), cv2.GaussianBlur(tr.lit[..., 3], (0, 0), 5)]))
+        h, wd = a.shape[:2]
+        top = 1980 - 1010 * q
+        f = paste(f, a, affine(1.55, 1.05, 0.03 * math.sin(t * 2), wd / 2, 0, 600 + 14 * math.sin(t * 2.3), top), 0.50)
+    f = snowfall(f, t, 0.5, 12)
     x = (t - E["flip"] - 0.02) / 0.14
     if x > 0:  # the flip
         f = squeeze(f, 1 - ease(x))
     return f
+
+
+def step_(u):
+    """0..1 in four lurches (one per boot step), u in steps"""
+    i = math.floor(min(u, 3.999))
+    return min(1.0, (i + ease((u - i) / 0.45)) / 4)
 
 
 def squeeze(f, s):
@@ -347,7 +362,8 @@ def home(t):
     k = sum(1 for s in SN if t >= s)
     if t < T["d3"] + 0.55 or t >= T["chat"] - 0.06:
         if t < T["chat"] - 0.06:
-            M = cam(*R["c"], 1.03, t, 1.0, 2.0)
+            p1, p2 = ease((t - T["guys"] + 0.04) / 0.12), ease((t - T["typing"] - 0.48) / 0.12)  # a new frame every second: the chat pulls us to the corner
+            M = cam(R["c"][0] + 0.02 * p1 + 0.03 * p2, R["c"][1] + 0.01 * p2, 1.03 + 0.13 * p1 + 0.16 * p2, t, 1.0, 2.0)
         else:
             M = cam(*R["c"], 1.10 + 0.07 * k, t, 0.7, 2.0)
         f = roomlit(warp(pic("H_room"), M), t)
@@ -375,7 +391,8 @@ def home(t):
         gr = (0.80 * (1 - 0.55 * dark) + 0.10 * dark, 0.90 * (1 - 0.62 * dark), 1.04 * (1 - 0.70 * dark))
         gr = tuple(max(0.16, g_) for g_ in gr)
         x = 300 + 30 * math.sin(t * 0.8)
-        f = milo(f, n, x, 1540, 0.96, t, 0.0, gr, **kw)
+        zp = 0.0 if t >= T["d3"] + 0.25 else 0.11 * ease((t - T["guys"] + 0.04) / 0.12) + 0.10 * ease((t - T["typing"] - 0.48) / 0.12)
+        f = milo(f, n, x - 320 * zp, 1540 + 180 * zp, 0.96 + zp, t, 0.0, gr, **kw)
         if n == "C_nerv" and k:
             pass
     else:  # what the chat saw
