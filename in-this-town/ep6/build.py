@@ -158,6 +158,7 @@ T = dict(doll=at("the doll"), moves=at("moves"), you=at("you never"), moveit=at(
          sorry=at("i said"), sorryw=at("sorry"), todoll=at("to a doll"), point=at("it pointed"), pdoor=at("pointed at the door", 3), my=at("my turn"),
          any=at("anyway"), ihold=at("i hold"), every=at("every night mom"), mom=at("mom"), moving=at("moving me"), mback=at("moving me back", 2))
 
+T["single"] = max(T["single"], T["shut"] + 0.72)
 # ---------------- music + effects (all original / synthesized) ----------------
 n = int(TOTAL * SR)
 mus = np.zeros(n, np.float32)
@@ -346,7 +347,7 @@ def ticks(t0, t1, g=0.16):
 beat(0.0, T["n1"] - 0.05, 1.0)
 for j, t_ in enumerate((0.22, 0.34, T["moves"] - 0.02, T["moves"] + 0.12, T["moves"] + 0.26)):
     add(mus, knock(0.55, 520 + 60 * (j % 3), j), t_)
-add(mus, whoosh(0.3, 0.45, 6), T["you"] - 0.15)
+add(mus, whoosh(0.22, 0.25, 6), T["you"] - 0.24)
 add(mus, knock(0.9, 170, 9), T["house"] - 0.02)
 # 2) three nights
 t_n = T["n1"]
@@ -426,7 +427,7 @@ vbuf = np.zeros(n, np.float32)
 add(vbuf, voice, 0.0)
 env = np.convolve(np.abs(vbuf), np.ones(int(0.05 * SR)) / int(0.05 * SR), "same")
 env = np.convolve(env, np.ones(int(0.15 * SR)) / int(0.15 * SR), "same")
-mix = mus * 0.50 * (1.0 - 0.5 * np.clip(env / 0.045, 0, 1))
+mix = mus * 0.50 * (1.0 - 0.62 * np.clip(env / 0.040, 0, 1))
 add(mix, voice, 0.0)
 for t_ in HUSS:
     add(mix, k808, t_, 0.25)
@@ -436,9 +437,11 @@ with wave.open(D + "mix_raw.wav", "wb") as w_:
     w_.writeframes((np.clip(mix, -1, 1) * 32000).astype(np.int16).tobytes())
 
 
-ff(D + "mix_raw.wav", D + "mix.wav", f"volume={os.environ.get('GAIN', '5.4')}dB,alimiter=limit=0.80:attack=2:release=60:level=disabled")  # -14 LUFS, peaks under -1 dB
+ff(D + "mix_raw.wav", D + "mix.wav", f"volume={os.environ.get('GAIN', '5.8')}dB,alimiter=limit=0.80:attack=2:release=60:level=disabled")  # -14 LUFS, peaks under -1 dB
 
-if __name__ == "__main__":
+if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[2] == "audio":
+    print({k: round(v, 2) for k, v in T.items()}, "TOTAL", round(TOTAL, 2), "HUSS", [round(x, 2) for x in HUSS], "LAST", [round(x, 2) for x in SNORE])
+elif __name__ == "__main__":
     import shots
     shots.run(sys.argv, dict(T=T, HUSS=HUSS, LAST=SNORE, SLAM=SLAM, POUND=POUND, W2=W2, VO_END=VO_END, TOTAL=TOTAL, D=D,
                              IMGDIR=IMGDIR, MASKDIR=MASKDIR, DEPDIR=DEPDIR))

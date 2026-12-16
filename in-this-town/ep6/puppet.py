@@ -29,22 +29,25 @@ class Puppet:
             hid = cv2.GaussianBlur(cv2.dilate(cover, np.ones((5, 5), np.uint8)), (0, 0), 1.5)[..., None]
             src = im * (1 - hid) + col[n] * hid
             if n == "head" and not s.get("back"):
-                src = self._clean(src, s)
+                src = self._clean(src, s, al[n])
             self.layers[n] = Layer(src, al[n])
             cover = np.maximum(cover, al[n])
-        m = np.clip(cv2.GaussianBlur(cv2.dilate(cover, np.ones((15, 15), np.uint8)), (0, 0), 4), 0, 1)[..., None]
-        near = np.clip(cv2.GaussianBlur(cv2.dilate(cover, np.ones((61, 61), np.uint8)), (0, 0), 16), 0, 1)[..., None]
-        ring = (near[..., 0] > 0.5) & (m[..., 0] < 0.02)  # match the plate's colour to the blended picture around the doll
+        near = np.clip(cv2.GaussianBlur(cv2.dilate(cover, np.ones((31, 31), np.uint8)), (0, 0), 12) * 1.6, 0, 1)
+        sx, sy, sb, sa = s.get("shadow", [0.02, 0.012, 0.02, 0.45])
+        shm = cv2.GaussianBlur(np.roll(cover, (int(sy * SH), int(sx * SW)), (0, 1)), (0, 0), sb * SW)
+        near = np.maximum(near, np.clip(shm * 8, 0, 1))[..., None]  # the doll and its painted shadow: both come off the wall
+        ring = (near[..., 0] > 0.02) & (near[..., 0] < 0.25)        # match the plate's colour to the blended picture around them
         gain = (im[ring].mean(0) + 1) / (bg[ring].mean(0) + 1) if ring.any() else 1.0
-        self.base = im * (1 - m) + np.clip(bg * gain, 0, 255) * m
+        self.base = im * (1 - near) + np.clip(bg * np.clip(gain, 0.85, 1.18), 0, 255) * near
+        self.shadow = Layer(np.zeros((SH, SW, 3), np.float32), np.clip(shm * sa, 0, 1))
         f = os.path.join(maskd, key + "_front.png")
         self.front = None
         if os.path.exists(f) and cv2.imread(f, 0).max() > 30:
-            self.front = Layer(im, loadm(maskd, key + "_front"))
+            self.front = Layer(self.base, loadm(maskd, key + "_front"))
         self.J = {"head": (s["head"][0], s["head"][1] + s["head"][2] * SW / SH), "armL": s.get("armL", [[0, 0]])[0], "armR": s.get("armR", [[0, 0]])[0],
                   "legL": s.get("legL", [[0, 0]])[0], "legR": s.get("legR", [[0, 0]])[0]}
 
-    def _clean(self, src, s):
+    def _clean(self, src, s, al):
         """take the blended eyes, cheeks and mouth off the wood; they are drawn live instead"""
         x, y, r = s["head"][0] * SW, s["head"][1] * SH, s["head"][2] * SW
         m = np.zeros((SH, SW), np.uint8)
@@ -57,7 +60,8 @@ class Puppet:
         roi = src[y0:y1, x0:x1].clip(0, 255).astype(np.uint8)
         k = 4
         sm = cv2.resize(roi, None, fx=1 / k, fy=1 / k, interpolation=cv2.INTER_AREA)
-        f = cv2.inpaint(sm, (cv2.resize(m[y0:y1, x0:x1], sm.shape[1::-1]) > 20).astype(np.uint8), 9, cv2.INPAINT_TELEA)
+        out_ = cv2.resize((cv2.erode(al, np.ones((9, 9), np.uint8))[y0:y1, x0:x1] < 0.95).astype(np.uint8) * 255, sm.shape[1::-1]) > 0  # never take wall colour
+        f = cv2.inpaint(sm, ((cv2.resize(m[y0:y1, x0:x1], sm.shape[1::-1]) > 20) | out_).astype(np.uint8), 9, cv2.INPAINT_TELEA)
         f = cv2.GaussianBlur(cv2.resize(f, roi.shape[1::-1], interpolation=cv2.INTER_CUBIC).astype(np.float32), (0, 0), 3)
         a = cv2.GaussianBlur(m[y0:y1, x0:x1].astype(np.float32) / 255, (0, 0), 4)[..., None]
         src = src.copy()
@@ -71,6 +75,8 @@ class Puppet:
         f = warp(self.base if base is None else base, matrix(cx, cy, zz, rot, dx, dy))
         c2, y2, z2 = 0.5 + (cx - 0.5) * par, 0.5 + (cy - 0.5) * par, 1 + (zz - 1) * par
         pose = pose or {}
+        if base is None:
+            f = self.shadow.draw(f, c2, y2, z2, rot, dx + off[0], dy + off[1], alpha=alpha)
         for n in self.parts:
             if n in skip:
                 continue

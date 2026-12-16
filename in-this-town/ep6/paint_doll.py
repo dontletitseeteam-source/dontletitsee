@@ -120,13 +120,15 @@ def trunk(ctx, x, y0, y1, w0, w1, tilt=0.0):
     ctx.restore()
 
 
-def kerchief(ctx, x, y, r):
+def kerchief(ctx, x, y, r, knot=True):
     ctx.save()
     ctx.translate(x, y)
     ctx.scale(1, 0.42)
     ctx.arc(0, 0, r * 0.78, 0, 2 * math.pi)
     ctx.restore()
     shade(ctx, x, y, r * 0.8, MUST), ctx.fill()
+    if not knot:
+        return
     for s in (-1, 1):
         ctx.move_to(x, y + r * 0.12)
         ctx.line_to(x + s * r * 0.42, y + r * 0.78)
@@ -268,7 +270,7 @@ def doll(h, w, s):
         if s.get("back"):  # seen from behind: the hair cap covers the ball down to the neck
             c.arc(hx, hy, hr * 1.01, 0, 2 * math.pi), shade(c, hx, hy, hr * 1.05, HAIR), c.fill()
 
-    fns = {"body": bod, "kerchief": lambda c: kerchief(c, nx, ny + hr * 0.04, hr * 0.80), "head": hd}
+    fns = {"body": bod, "kerchief": lambda c: kerchief(c, nx, ny + hr * 0.04, hr * 0.80, not s.get("back")), "head": hd}
     for n in s.get("order", ["armL", "armR", "legL", "legR", "body", "kerchief", "head"]):
         if n in fns:
             part(n, fns[n])
@@ -279,7 +281,75 @@ def doll(h, w, s):
     return out
 
 
+def claw(ctx, x, y, ang, w, L, rim, dark):
+    """long thin fingers of the thing"""
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND), ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    for col, f in ((rim, 1.0), (dark, 0.72)):
+        for i, a in enumerate((-0.34, -0.10, 0.14, 0.40)):
+            q = L * (1.0, 1.12, 1.05, 0.82)[i]
+            kx, ky = x + 0.5 * q * math.cos(ang + a * 1.3), y + 0.5 * q * math.sin(ang + a * 1.3)
+            ctx.move_to(x, y), ctx.line_to(kx, ky)
+            ctx.line_to(kx + 0.55 * q * math.cos(ang + a * 0.4), ky + 0.55 * q * math.sin(ang + a * 0.4))
+            ctx.set_source_rgb(*col), ctx.set_line_width(w * f * 0.55), ctx.stroke()
+        ctx.arc(x, y, w * 0.6 * f, 0, 2 * math.pi), ctx.set_source_rgb(*col), ctx.fill()
+
+
+def thing(ctx, w, h, s):
+    """what lives in the basement: too tall, smooth, black; its eyes are drawn live by the engine"""
+    rim, dark = tuple(s.get("rim", (0.20, 0.17, 0.16))), tuple(s.get("dark", (0.025, 0.022, 0.028)))
+    P = lambda p: (p[0] * w, p[1] * h)
+    lw = s["limb"] * w
+    for col, gr in ((rim, 1.0), (dark, 0.0)):
+        g = gr * 0.006 * w
+        ctx.set_source_rgb(*col)
+        pts = [P(p) for p in s["spine"]]  # neck .. hips .. floor
+        path(ctx, pts), ctx.set_line_cap(cairo.LINE_CAP_ROUND), ctx.set_line_join(cairo.LINE_JOIN_ROUND), ctx.set_line_width(s["trunk"] * w + g), ctx.stroke()
+        for a in s.get("arms", []):
+            path(ctx, [P(p) for p in a["pts"]]), ctx.set_line_width(lw + g), ctx.stroke()
+        x, y, r = s["head"][0] * w, s["head"][1] * h, s["head"][2] * w
+        ctx.save(), ctx.translate(x, y), ctx.rotate(s.get("tilt", 0)), ctx.scale(1, 1.28), ctx.arc(0, 0, r + g, 0, 2 * math.pi), ctx.restore(), ctx.fill()
+    for a in s.get("arms", []):
+        claw(ctx, *P(a["pts"][-1]), a["ang"], lw * 0.85, a["L"] * w, rim, dark)
+
+
+def paint_thing(key, sp, plates, out):
+    im = cv2.imread(f"{plates}/{sp['plate']}.png").astype(np.float32)
+    h, w = im.shape[:2]
+    X, Y = np.meshgrid(np.arange(w) / w, np.arange(h) / h)
+    clip = np.ones((h, w), np.float32)
+    if sp.get("door"):  # the open doorway: black, a little less black near the floor
+        x0, y0, x1, y1 = sp["door"]
+        bx = cv2.GaussianBlur(((X > x0) & (X < x1) & (Y > y0) & (Y < y1)).astype(np.float32), (0, 0), 1.2)[..., None]
+        deep = np.array([16, 13, 12], np.float32) * (0.5 + 1.1 * np.clip((Y - y0) / (y1 - y0), 0, 1) ** 3)[..., None]
+        im = im * (1 - bx) + deep * bx
+        clip = bx[..., 0]
+    if sp.get("frontmask"):
+        clip = clip * (1 - cv2.imread(f"{plates}/{sp['frontmask']}.png", 0).astype(np.float32) / 255)
+    for s in sp["things"]:
+        a = np.zeros((h, w, 4), np.uint8)
+        sf = cairo.ImageSurface.create_for_data(memoryview(a.reshape(-1)), cairo.FORMAT_ARGB32, w, h, w * 4)
+        thing(cairo.Context(sf), w, h, s)
+        sf.flush()
+        m = a[..., 3].astype(np.float32) / 255
+        c = clip if not s.get("over") else np.maximum(clip, ((X > s["over"][0]) & (X < s["over"][2]) & (Y > s["over"][1]) & (Y < s["over"][3])).astype(np.float32))
+        m = m * c
+        ds = cv2.distanceTransform((m > 0.5).astype(np.uint8), cv2.DIST_L2, 5)  # soft volume: wet-black skin, its edges catch the lamp light
+        n_ = np.clip(ds / (0.030 * w), 0, 1)
+        lum = (9 + s.get("edge", 62) * (1 - n_) ** 2.4)[..., None] * np.array(s.get("tint", [0.62, 0.80, 1.0]), np.float32)
+        lum = lum + (cv2.GaussianBlur(np.random.default_rng(5).normal(0, 1, (h, w)).astype(np.float32), (0, 0), 2.0) * 9 * (1 - n_) ** 1.5)[..., None]
+        if s.get("fade"):  # its lower body melts into the dark
+            y0, y1 = s["fade"]
+            m = m * (1 - np.clip((Y - y0) / (y1 - y0), 0, 1) * (X < s.get("fadex", 1.0)))
+        m = cv2.GaussianBlur(m, (0, 0), 0.9)[..., None]
+        sh = cv2.GaussianBlur(np.roll(m[..., 0], 8, 0), (0, 0), 8)[..., None] * 0.4
+        im = im * (1 - sh * (1 - m)) * (1 - m) + np.clip(lum, 0, 255) * m
+    cv2.imwrite(f"{out}/{key}.png", im.clip(0, 255).astype(np.uint8))
+    print("painted", key)
+
+
 def paint(key, sp, plates, depthd, out):
+    if sp.get("things"):
+        return paint_thing(key, sp, plates, out)
     src = sp.get("plate", key)
     im = cv2.imread(f"{plates}/{src}.png")
     if sp.get("crop"):  # x0, y0, x1, y1 of the plate, blown up (closer framing)
@@ -298,6 +368,8 @@ def paint(key, sp, plates, depthd, out):
         bx = np.zeros_like(d)
         bx[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)] = 1
         front = cv2.GaussianBlur(np.clip((d - sp["near"]) / 0.04 + 0.5, 0, 1) * bx, (0, 0), 0.8)
+    if sp.get("frontmask"):
+        front = cv2.imread(f"{plates}/{sp['frontmask']}.png", 0).astype(np.float32) / 255
     g, dr = np.array(sp.get("grade", [1, 1, 1]), np.float32), sp.get("drain", 0)
     tot = np.zeros((h, w), np.float32)
     for s in sp["dolls"]:
@@ -319,7 +391,7 @@ def paint(key, sp, plates, depthd, out):
             tot = np.maximum(tot, m)
             cv2.imwrite(f"{out}/{key}_{nm}.png", np.dstack([col, m * 255]).clip(0, 255).astype(np.uint8))  # painted colour + alpha
     nz = cv2.resize(np.random.default_rng(3).normal(0, 1, (h // 3, w // 3)).astype(np.float32), (w, h), interpolation=cv2.INTER_CUBIC)
-    res = res + (nz * 5 * tot)[..., None]
+    res = res + (nz * 3 * tot)[..., None]
     cv2.imwrite(f"{out}/{key}.png", np.clip(res, 0, 255).astype(np.uint8))
     cv2.imwrite(f"{out}/{key}_doll.png", (tot * 255).astype(np.uint8))
     cv2.imwrite(f"{out}/{key}_front.png", (front * 255).astype(np.uint8))

@@ -1,0 +1,62 @@
+{
+ "H": {
+  "seed": 611,
+  "strength": 0.4,
+  "prompt": "3D animated movie still, stylized cartoon. Bright cozy Christmas living room. A giant wooden peg doll with a round wooden head, painted black eyes, thin smile, teal and cream striped arms and very long legs sits on the mantel and puts its hand on the shoulder of a worried boy in a red hoodie",
+  "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys"
+ },
+ "SH1": {
+  "seed": 612,
+  "strength": 0.38,
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a small wooden peg doll with a round wooden head, painted black eyes, thin smile, teal and cream striped sleeves and legs, mustard neckerchief, sitting on a wooden mantel shelf between candles, garland with warm lights",
+  "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys"
+ },
+ "SH2": {
+  "seed": 612,
+  "strength": 0.38,
+  "prompt": "3D animated movie still, stylized cartoon. A tall wooden peg doll with a round wooden head, painted black eyes, thin smile, very long teal and cream striped arms and legs hanging down, mustard neckerchief, sits on a wooden mantel shelf between candles, garland with warm lights",
+  "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys"
+ },
+ "SH3": {
+  "seed": 612,
+  "strength": 0.38,
+  "prompt": "3D animated movie still, stylized cartoon. A wooden peg doll with a round wooden head, painted black eyes, striped teal and cream arms and legs, taped to a white brick wall above a mantel shelf with wide strips of grey duct tape, candles, garland with warm lights",
+  "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys"
+ },
+ "SH4": {
+  "seed": 612,
+  "strength": 0.38,
+  "prompt": "3D animated movie still, stylized cartoon. A tall wooden peg doll with a round wooden head, painted black eyes, striped teal and cream arms and legs, sits on a mantel shelf and points to the side with a long wooden finger, candles, garland with warm lights",
+  "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys"
+ },
+ "ST": {
+  "seed": 613,
+  "strength": 0.38,
+  "prompt": "3D animated movie still, stylized cartoon. Night, a small wooden peg doll with a round wooden head, painted black eyes, thin smile, teal and cream striped arms and legs sits on a wooden staircase inside a house, garland with warm lights on the railing, moonlight, eerie",
+  "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys"
+ },
+ "HL": {
+  "seed": 614,
+  "strength": 0.38,
+  "prompt": "3D animated movie still, stylized cartoon. Night, a tall wooden doll with a round dark brown head seen from behind, teal and cream striped long arms and legs, stands in the middle of a long hallway, moonlight, warm wall lamp, eerie",
+  "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys"
+ },
+ "BD": {
+  "seed": 615,
+  "strength": 0.38,
+  "prompt": "3D animated horror movie still. Night, a very tall wooden peg doll with a round wooden head, painted black eyes, long teal and cream striped arms spread wide, stands in front of an old wooden door, dim warm lamp light, eerie",
+  "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys"
+ },
+ "BDO": {
+  "seed": 615,
+  "strength": 0.38,
+  "prompt": "3D animated horror movie still. Night, an open door frame, behind it a pitch black basement, a very tall thin black shadow creature with a smooth black head and two small glowing white eyes bends down under the door frame, long black fingers, terrifying",
+  "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys"
+ },
+ "KD": {
+  "seed": 619,
+  "strength": 0.34,
+  "prompt": "3D animated movie still, stylized cartoon. Night, a scared boy with messy black hair in a bright red hoodie presses his back against a closed wooden door, arms stretched out wide, long black fingers come around the door edge, a wooden striped doll sits on the floor, eerie",
+  "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys"
+ }
+}
