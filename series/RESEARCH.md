@@ -30,6 +30,8 @@ queued for 12-12. EVERY new episode copies that recipe and must look and sound a
 5. **Second format the owner asked for: IRL STREAM horror.** An ORIGINAL loud streamer character (never Kai, Speed or any real
    streamer, no look-alikes) live-streaming somewhere he shouldn't be; live chat overlay notices the thing before he does
    ("BRO BEHIND YOU", donation alerts); same AI-image + Adam/other-voice pipeline. Build after IN THIS TOWN #2.
+   **DONE 2026-12-17: package P9, first episode = In This Town #7 "Forty-One Has Legs" (12-19), `in-this-town/ep7/`.** Our own streamer Milo (yellow pom-pom hat, yellow jacket) keeps the town-rule opener; the chat sees the
+   thing before he does and a robot voice reads the donations (its lines ARE the twists). Judge it against #5/#6 (same length, narrated): average watch seconds first, then reach. If it wins, every second In This Town becomes a stream.
 6. **Paused by the owner:** NIGHT SHIFT (Indian settings), BHOOT KAHANI, the Hindi cut of In This Town, Uncanny Tiers with the
    chowkidar. Already-queued posts still go out (12-13 wedding-video finale).
 7. **Audio the owner named ("Numbers" by Temporex, trending sounds):** never in our files. Only if the owner posts a reel by
@@ -79,6 +81,10 @@ queued for 12-12. EVERY new episode copies that recipe and must look and sound a
    **12-16 second run (In This Town #6): the ep6 pipeline is the new default.** The creature is painted part by part with round shading at 1088x1920, blended at 0.38-0.40, then taken apart again
    (`puppet.py`), so it walks, points, grows and makes faces: the closest we get to the owner's "I need a VIDEO" at 0 credits. The blend gives film-like wood and cloth, but it may change a face or drop a small
    detail: compare every blend with the painting and put faces back (`keep.json`, or `"own": 1` for a whole doll). One 18 GB swap file covers everything.
+   **12-17 (In This Town #7): the ep7 pipeline, layers instead of blends.** Character portraits on a plain backdrop are cut out (Depth Anything + GrabCut) and one still TALKS: the jaw moves with the voice level, lids close, eyes widen (`people.py`). The creature is ONE
+   blended picture taken apart (`tree.py`), pasted over clean plates and graded: 7 pictures + 1 blend instead of 14 + 14, sharper, and it can do anything the story needs. Prompt lesson: "young man", "selfie" = a photoreal, real-looking
+   person (thrown away); "a cartoon teenage boy with big round eyes ... plain dark blue background" = the film-cartoon look. Negative prompts do not remove a Christmas tree from a room when the prompt says the word "Christmas" anywhere.
+   A new voice at 0 credits: Chatterbox takes a reference; give it a SYNTHETIC one (Kokoro `am_puck`), never a recording of a real person.
 
 ## Owner directive v7 (2026-12-10 23:55 IST): QUALITY FIRST — AI-illustrated reels, no more flat code drawings
 The owner watched the two code-drawn prototypes (samples/2026-12-10/*.mp4) and rejected them hard ("no one wants to watch
@@ -693,6 +699,10 @@ the one apartment whose lights stay on in a power cut. A/B options: "which rule 
 next?". Stay clear of the @play.malo premises listed in PLAYBOOK section 1.
 
 ## Research log (newest first; PLAYBOOK section 7)
+### 2026-12-17 (creator run, Thursday): no new scan (the 12-16 entry is inside 3 days); one finding from our own numbers
+@lexter2025's three winners (exam hall 1,003, wedding video 989, family photo 510) were put side by side with a 0-view reel and In This Town #4: all three open on ONE too-tall figure, whole, centred and symmetric, **among many normal
+ones** (pupils, relatives), bright and warm. #4 (skip 23.0%, best of the show) has the same figure without the crowd. Used in #7: the wrong tree stands in a row of normal trees. Next scan: Monday 12-21.
+
 ### 2026-12-16 (creator run; covers the missed Monday 12-14 scan; YouTube Data API quota exceeded on both accounts, so web + our own 35 reels)
 Useful hits:
 - **The huss wave is past its peak.** growthcurve.co (weekly TikTok plays of the original @larpniverse / the copycat HUSS HERO): 11-17 Nov 204.1M / 0;

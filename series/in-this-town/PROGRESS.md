@@ -1,15 +1,33 @@
 # IN THIS TOWN — progress log
 
-**NEXT (creator, updated 2026-12-16 13:40 IST):** queued: **12-16 #4 "Snow Day"**, **12-17 #5 "Half"**, **12-18 #6 "Don't Move It Back"** (below). The next free date
-is **12-19**. ElevenLabs is still **payg** (owner rule: no spend); `account_get_usage` first every run. #2 "The Better Son" never went out on Instagram (the 12-14
-scheduled runs hit the Claude usage limit); its entry is still `queued`.
-**How to make #7 (copy ep6, it is the new quality bar):** 40-45 s, ~115-120 words, a new event every 3-5 s. Steps: prompts -> `localgen.py` plates (5 steps, CFG 1.5,
-768x1344, ~2.5 min each) -> `fix_plates.py` (repairs) -> `paint_doll.py` + scenes.json (the creature painted PART BY PART at 1088x1920, `volume()` gives it round 3D shading)
--> `localgen.py --hires` blend (strength 0.34-0.40, CFG 1.7, ~5 min each) -> `collect.py` (keep.json puts a face back that the blend changed) -> voice with
-`cbx_takes.py` + `vo_pick.py` -> `build.py` (sound; `audio` mode = sound only) + `shots.py` (pictures) with `puppet.py`. Whole run ~2 h 25 min, most of it blending.
-**Work order that saves time:** voice first (it fixes every shot time), then test every shot with the PAINTED pictures while the blends run.
-**#7 ideas (seasonal until 12-25):** "In this town, the last present under the tree is never for you. You don't read the tag." / for 12-30 to 01-01: "In this town, nobody counts down
-out loud on New Year's Eve. Something counts back." Otherwise the IRL STREAM format (v8.5) or #6's Part 2 (who shuts the door now that Mom moved him back?).
+**NEXT (creator, updated 2026-12-17 IST):** queued: **12-17 #5 "Half"**, **12-18 #6 "Don't Move It Back"**, **12-19 #7 "Forty-One Has Legs"** (below). The next free date is **12-20**.
+ElevenLabs is still **payg** (owner rule: no spend); `account_get_usage` first every run. #2 "The Better Son" never went out on Instagram (the 12-14 runs hit the Claude usage limit); its entry is still `queued`.
+**Two pipelines now, pick by story:** (A) `ep6/` = narrator + puppet creature, 14 blended pictures, ~2 h 25 min. (B) **`ep7/` = LIVE STREAM (package P9): one talking character on a phone screen + chat + donation robot + one creature
+switched and walked live; only 7 generated pictures and ONE blend, ~1 h 15 min.** B is faster because the people and the creature are separate layers: nothing has to be blended into every scene.
+**How to make the next P9 (copy ep7):** character portraits on a plain backdrop (`prompts.json`; say "cartoon teenage boy with big round eyes": "young man" or "selfie" gives a photoreal real-looking person, never use that) ->
+`depth.py` + `prep_people.py` (cut-out, same jacket colour, sleeves) -> mouth / eye points in `spots.json` -> `people.py` makes him talk from the voice; creature: `paint_tree.py` -> one `localgen.py --hires` blend -> `split_tree.py`;
+voice: `vo_kok.py` (robot + synthetic reference voice) -> `cbx_takes.py` -> `vo_pick.py` -> `vo_words.py`; `build.py <work> audio|test|full|cover|video`. The whole shot list can be tested with placeholder plates while the pictures render.
+**Ideas for 12-20 to 12-25:** #8 = Part 2 of #7 (forty-two's side: "In this town, if a tree is wearing a hat, you say hello. I'm the one under the hat."); or "In this town, the last present under the tree is never for you. You don't read the
+tag."; for 12-30 to 01-01: "In this town, nobody counts down out loud on New Year's Eve. Something counts back." Pick by the 12-19 to 12-21 numbers of #5, #6, #7.
+
+## #7 "Forty-One Has Legs" (package P9 IRL STREAM, first one; seasonal; for 2026-12-19; creator run 2026-12-17 01:12 IST)
+Sources: `in-this-town/ep7/` (script.txt, prompts*.json, prep_people.py, people.py, paint_tree.py, split_tree.py, tree.py, fix_plates.py, ui.py, stream.py, cover.py, build.py, spots.json, audio/, img/, masks/, qa_sheet.jpg).
+@@OUT@@
+- **Why this format:** the owner asked for IRL STREAM horror on 12-11 (v8.5) and it had never been made; #4 fixed the hook (skip 23.0%) but the middle still loses people, and a live chat gives something new every 0.5-1.5 s.
+- **Story (standalone):** Milo, a loud streamer of our own (yellow pom-pom hat, yellow jacket, freckles), goes live from a Christmas tree lot. "In this town, you never count the trees after dark. Because if you count one extra, it counts you
+  back." The sign says 40 TREES / DON'T COUNT THEM. "I just need one. I don't even own a tree." 38, 39, 40 ... "Forty... one?" The donation robot: "Bro. Forty-one has legs." It tiptoes off behind him while he laughs. "Wait. Where'd it go?"
+  Boot prints come towards us. Robot: "Do not flip the camera." He flips it: the tree is behind him, a mouth full of light bulbs (huss x6, it runs). Home, door locked. "Why is everybody typing tree?" Robot: "You said you don't own a tree."
+  The bulbs go out one by one, two stay on. CONNECTION LOST. Morning: the sign says 42. Robot (donation from `forty_one`, $41): "Forty-two has a hat." It is Milo's hat.
+- **v8 recipe check:** rule in the first words / catch / reason / break / escalation / twist / dark-funny last line that answers the rule (PASS); fast chopped huss, two triplets + a slow set in the dark (PASS); AI pictures, code only moves them and draws the
+  stream screen, bulbs, eyes and captions (PASS); global setting (PASS); hero: NOT the red-hoodie kid, a new character on purpose (v8.5 asks for an original streamer); no real streamer, platform or brand (PASS); voice: free local (payg).
+- **Frame 1:** bright dusk, the whole too-tall tree in red rubber boots standing in a row of normal trees (the picture all three @lexter2025 winners share), Milo big in front. @@HOOK@@
+- **Clarity test:** whisper on the final mix returns every line. A stranger gets: the rule, what happens if you break it, 40 on the sign, 41 counted, legs, it is gone, it is behind him, it followed him home, he was counted. PASS.
+- **New in the engine:** (1) **he talks**: the jaw moves with the voice, he blinks, his eyes widen, he holds the phone (people.py); (2) the tree's 71 bulbs are switched in 26 groups, its legs have hips and knees (waddle, tap, run), eyes and a mouth of bulbs drawn
+  live (tree.py); (3) the stream screen: LIVE pill, viewer count that ends on 42,000, chat, donation banner that types with the robot's voice (ui.py, our own design); (4) painted sign that gets changed overnight; (5) boot prints that lead to the viewer.
+- **Voices:** Milo = Chatterbox led by a SYNTHETIC reference (Kokoro am_puck), so a new character without copying anybody; robot = Kokoro bm_lewis through a small-speaker filter. Music: our trap beat with "O Tannenbaum" (public domain) as a music box.
+- QA: contact sheets and full-size frames looked at; fixed: a photoreal first character (thrown away), the model's own letters on the sign, a knee that looked like a copyright sign, cut-off sleeves and pom-pom, captions over his mouth, HUSS over the tree's face,
+  the hat floating above the little tree, the chat hiding the yellow boots. The voice has not been heard by a person.
+- Cost: **0 credits.**
 
 ## #6 "Don't Move It Back" (shelf doll; for 2026-12-18; creator run 2026-12-16 11:12-13:40 IST)
 Sources: `in-this-town/ep6/` (script.txt, vo_lines.json, audio/, prompts*.json, fix_plates.py, kid_door.py, paint_doll.py + scenes.json, puppet.py, engine25.py, collect.py,
