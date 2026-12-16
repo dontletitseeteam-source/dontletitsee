@@ -50,6 +50,13 @@ def night(f, k=1.0, t=0.0):
     return 255 * np.clip(g * (1 - k) + (c * (1 - hot) + g * hot) * k, 0, 1)
 
 
+def sunny(f):
+    """the opening: bright, warm, colourful (hookcheck: V >= 130, S >= 100)"""
+    g = np.clip(f / 255, 0, 1) ** 0.72
+    lum = g.mean(2, keepdims=True)
+    return 255 * np.clip((lum + (g - lum) * 1.42) * np.array([0.95, 1.01, 1.05], np.float32), 0, 1)
+
+
 def step(t, hz=12):
     """stop-motion time: the doll moves in jerks"""
     return math.floor(t * hz) / hz
@@ -89,6 +96,10 @@ def put_back(t, key, t0, tb):
 
 
 def shot(t):
+    return sunny(shot_(t)) if t < C["T"]["ours"] else shot_(t)
+
+
+def shot_(t):
     T, HU, LA, S = C["T"], C["HUSS"], C["LAST"], C["SP"]
     if t < T["ours"]:  # ------------------------------------------------ the rule
         H_ = P("H")
@@ -191,7 +202,7 @@ def shot(t):
         return night(f, 0.9, t)
     if t < T["todoll"] - 0.04:  # "I said sorry."
         v = t - T["sorry"]
-        return still("K_scared", S["sorry"], 1.0 + 0.08 * v, px=14 - 22 * v)
+        return still("K_sorry", S["sorry"], 1.08 + 0.08 * v, px=14 - 22 * v)
     if t < T["point"] - 0.04:  # "To a doll." a long look, one slow blink
         v = t - T["todoll"]
         b = math.sin(min(1, max(0, (v - 0.42) / 0.30)) * math.pi)
@@ -201,7 +212,7 @@ def shot(t):
         u = back((step(t, 20) - T["point"] - 0.02) / 0.30)
         p_ = ease((t - T["pdoor"]) / 0.35)
         cx, cy = lerp(S["SH4"]["c"], S["SH4"]["h"], p_)
-        return night(P("SH4").draw(cx, cy, S["SH4"]["z"] + 0.45 * p_, 0, pose={"armR": S["SH4"]["down"] * (1 - u)}, face=dict(look=(0.30 * u, 0.0), mouth="flat", lid=blink(t, 1.1))), 0.75, t)
+        return night(P("SH4").draw(cx, cy, S["SH4"]["z"] + 0.45 * p_, 0, pose={"armR": S["SH4"]["down"] * (1 - u)}, sh=min(1.0, max(0.0, u)), face=dict(look=(0.30 * u, 0.0), mouth="flat", lid=blink(t, 1.1))), 0.75, t)
     if t < T["any"] - 0.06:  # "My turn."
         v = t - T["my"]
         return still("K_scared", S["turn"], 2.0 + 0.14 * v, px=10 - 16 * v, d=thump(t, T["my"], 10))
@@ -267,24 +278,45 @@ def holding(t):
         c, zz = lerp(S["BD"]["c"], S["BD"]["f"], ease(v / 0.12)), 1.0 + 0.8 * ease(v / 0.12)
     else:
         v = t - T["single"]
-        c, zz = S["BD"]["c"], 1.18 - 0.18 * ease(v / 1.0)
+        c, zz = (S["BD"]["c"][0], 0.43), 1.14 - 0.14 * ease(v / 1.0)
         h = max(h, 0.35 * abs(math.sin(v * 9)))
     d = shake(t, 4 + 16 * h)
     cx, cy = clampc(*c, zz)
-    base = None
-    if h > 0.02:  # the door gives way a little: a dark gap on the knob side, then it is pushed shut again
-        key = P("BD")
-        M = matrix(0.5, 0.5, 1.0)
-        base = key.base.copy()
-        x0, y0, x1, y1 = [int(q * m) for q, m in zip(S["BDO"]["door"], (SW, SH, SW, SH))]
-        g = int(26 * h)
-        if g > 1:
-            leaf = cv2.resize(base[y0:y1, x0:x1], (x1 - x0 - g, y1 - y0), interpolation=cv2.INTER_AREA)
-            base[y0:y1, x1 - g:x1] = 4
-            base[y0:y1, x0:x1 - g] = leaf
-    f = P("BD").draw(cx, cy, zz, 0, *d, base=base, off=(8 * h * math.sin(t * 60), 10 * h),
-                     pose={"armL": 0.03 * h, "armR": -0.03 * h, "head": 0.10 * h}, face=dict(look=(0.12 * math.sin(t * 5), 0.02), mouth="frown" if h > 0.15 else "flat", wide=1.1, eye=1.0 + 0.2 * h, lid=0.6 * h))
-    return f
+    g = min(1.0, (sum(1 for s in sl) + h) / 3.2) if t < T["rip"] else 0
+
+    def under(f, M):  # the fingers come round the door, further with every hit
+        L = need("claws", lambda: claws())
+        o = cv2.warpAffine(L[0], M, (W, H), flags=cv2.INTER_LINEAR)
+        o2 = cv2.warpAffine(L[1], M @ np.vstack([np.float32([[1, 0, (1 - g) * 190], [0, 1, 0]]), [0, 0, 1]]), (W, H), flags=cv2.INTER_LINEAR)
+        o3 = cv2.warpAffine(L[2], M @ np.vstack([np.float32([[1, 0, 0], [0, 1, -(1 - g) * 190]]), [0, 0, 1]]), (W, H), flags=cv2.INTER_LINEAR)
+        cl = o[..., None] if o.ndim == 2 else o[..., :1]
+        for q in (o2, o3):
+            a_ = q[..., 3:] / 255 * cl
+            f = f * (1 - a_) + q[..., :3] * cl
+        return f
+
+    return P("BD").draw(cx, cy, zz, 0, *d, under=under, off=(8 * h * math.sin(t * 60), 10 * h),
+                        pose={"armL": 0.03 * h, "armR": -0.03 * h, "head": 0.10 * h}, face=dict(look=(0.12 * math.sin(t * 5), 0.02), mouth="flat", wide=1.1 + 0.5 * h, eye=1.1, lid=0.92 * min(1, h * 1.6)))
+
+
+def claws():
+    """(door box mask, side fingers, top fingers): premultiplied, picture size"""
+    q = cv2.resize(cv2.imread(os.path.join(C["MASKDIR"], "claws.png"), -1), (SW, SH), interpolation=cv2.INTER_CUBIC).astype(np.float32)
+    al = np.clip(q[..., 3:] / 255, 0, 1)
+    full = np.dstack([q[..., :3] * al, al * 255])
+    side, top = full.copy(), full.copy()
+    side[:int(0.213 * SH), :int(0.64 * SW)] = 0
+    side[:, :int(0.62 * SW)] = 0
+    top[:, int(0.55 * SW):] = 0
+    x0, y0, x1, y1 = C["SP"]["BDO"]["door"]
+    b = box(x0, y0, x1, y1)
+    return b[..., None], side, top
+
+
+def box(x0, y0, x1, y1):
+    m = np.zeros((SH, SW), np.float32)
+    m[max(0, int(y0 * SH)):int(y1 * SH), max(0, int(x0 * SW)):int(x1 * SW)] = 1
+    return cv2.GaussianBlur(m, (0, 0), 1)
 
 
 def my_turn(t):
@@ -299,29 +331,37 @@ def my_turn(t):
         c, zz = lerp(S["KD"]["f"], S["KD"]["c"], u), 1.85 - 0.85 * u + 0.04 * (t - T["ihold"])
     else:  # "Every night.": the doll has the night off
         u = ease((t - T["every"]) / 0.16)
-        c, zz = lerp(S["KD"]["c"], S["KD"]["d"], u), 1.05 + 0.75 * u + 0.05 * (t - T["every"])
+        c, zz = lerp(S["KD"]["c"], S["KD"]["d"], u), 1.05 + 0.50 * u + 0.05 * (t - T["every"])
     d = shake(t, 1.2 + 11 * h)
     return P("KD").draw(*c, zz, 0, *d, pose={"head": 0.05 * math.sin(t * 1.8)}, face=dict(look=(0.0, 0.12), lid=1.0, mouth="smile", wide=0.9), par=1.0, off=(0, -8 * h))
 
 
 def mom(t):
-    T, LA, S = C["T"], C["LAST"], C["SP"]
-    v = t - T["mom"]
-    u = ease((t - T["moving"]) / 0.8)
-    cx, cy = lerp(S["MOM"]["kid"], S["MOM"]["door"], u)
-    zz = 1.55 - 0.15 * u + 0.05 * v
+    T, LA, S = C["T"], C["LAST"], C["SP"]["MOM"]
     k = sum(1 for h in LA if t >= h)
-    if k:
-        w = t - LA[0]
-        cx, cy = lerp((cx, cy), S["MOM"]["eyes_c"], ease(w / 0.2))
-        zz = 1.45 + 0.55 * ease(w / 0.2) + 0.10 * k + 0.03 * w
+    if t < T["moving"] - 0.05:  # tucked in again
+        v = t - T["mom"]
+        return still("K_bed", S["kid"], 1.12 + 0.12 * v, px=-14 + 20 * v)
+    if t < LA[0] - 0.10:  # she walks off, job done
+        v = t - T["moving"]
+        cx, cy = lerp(S["c0"], S["c1"], ease(v / 1.0))
+        cx, cy = clampc(cx, cy, 1.0)
+        return lift(depthcam(pic("M_bg"), dep("M_bg"), cx, cy, 1.02 + 0.06 * v, px=8 - 10 * v, d0=0.3))
+    if t < LA[0]:  # the hall light drops out for a blink
+        return lift(warp(pic("M_bg"), matrix(*S["c1"], 1.08))) * (0.05 if t > LA[0] - 0.07 else 0.45)
+    w = t - LA[0]
+    u = ease(w / 0.22)
+    cx, cy = lerp(S["c1"], S["eyes_c"], u)
+    zz = 1.10 + 0.42 * u + 0.09 * k + 0.05 * w
     cx, cy = clampc(cx, cy, zz)
-    d = thump(t, LA[k - 1], 7, 0.3) if k else (0, 0)
+    d = thump(t, LA[k - 1], 8, 0.3)
     M = matrix(cx, cy, zz, 0, *d)
-    f = warp(pic("MOM"), M)
-    if k:
-        f = eyes(f, M, S["MOM"]["eyes"], S["MOM"]["r"], ease((t - LA[0] + 0.02) / 0.10), t)
-    return f
+    f = lift(warp(pic("M"), M))
+    return eyes(f, M, S["eyes"], S["r"], ease((w - 0.06) / 0.10) * (1 - blink(w, 0.0, 9) * (w > 0.3)), t)
+
+
+def lift(f):
+    return 255 * np.clip(f / 255, 0, 1) ** 0.80
 
 
 # ---------------- words on screen ----------------
@@ -356,6 +396,9 @@ def words(ctx, t):
     for k, e_, n in (("back1", "toy", 1), ("back2", "n3", 2)):
         if T[k] <= t < T[e_] - 0.04:
             badge(ctx, 860, 330, pop(t - T[k], 1.1), "PUT BACK", f"x{n}")
+    if T["single"] - 0.05 <= t < T["rip"] - 0.04:  # how long it has been doing this
+        u = min(1.0, (t - T["single"] + 0.05) / 1.1)
+        text(ctx, f"NIGHT {int(4 + 4012 * u ** 2.2):,}", W / 2, 1470, 120, WHT if u < 1 else RED, scale=1.0 + 0.12 * max(0, 1 - abs(t - T["single"] - 1.07) / 0.1))
     a = t - (T["three"] - 0.40)
     if 0 <= a and t < T["open"] - 0.12:
         text(ctx, "3:00 AM", W / 2, 300, 140, RED, scale=0.8 + 0.2 * min(1, a / 0.07), alpha=1.0 if (a % 1.0) < 0.75 else 0.35)
@@ -370,7 +413,7 @@ def words(ctx, t):
     for k, ht in enumerate(C["LAST"]):
         a = t - ht
         if 0 <= a < 1.6:
-            text(ctx, "HUSS", (300, 790, 540)[k], (330, 420, 210)[k], (110, 130, 170)[k], RED, scale=pop(a), alpha=min(1, (1.6 - a) / 0.3), rot=(-0.12, 0.10, 0.0)[k])
+            text(ctx, "HUSS", (235, 850, 290)[k], (640, 800, 1010)[k], (115, 135, 165)[k], RED, scale=pop(a), alpha=min(1, (1.6 - a) / 0.3), rot=(-0.12, 0.10, 0.0)[k])
     in_huss = C["HUSS"][0] <= t < T["never"] - 0.05
     if not in_huss and t < C["VO_END"] + 0.1:
         G = need("groups", groups)
@@ -382,10 +425,10 @@ def words(ctx, t):
                 red = T["n3"] <= t < T["tape"] or T["three"] - 0.1 <= t < T["rip"] or T["my"] - 0.1 <= t < T["any"] - 0.1 or t >= T["mom"] - 0.1
                 text(ctx, txt, W / 2, capy, 96 if len(txt) < 16 else 80, (RED if red else YEL) if hot else WHT, scale=0.8 + 0.2 * min(1, (t - g[0][0] + 0.03) / 0.08))
                 break
-    if t >= C["VO_END"] + 0.45:
-        a = min(1, (t - C["VO_END"] - 0.45) / 0.2)
-        text(ctx, "PART 2?", W / 2, capy + 20, 150, YEL, scale=0.7 + 0.3 * a, alpha=a)
-        text(ctx, "IN THIS TOWN #6", W / 2, capy + 165, 64, WHT, alpha=a)
+    if t >= C["LAST"][1] + 0.25:
+        a = min(1, (t - C["LAST"][1] - 0.25) / 0.2)
+        text(ctx, "PART 2?", W / 2, 1510, 150, YEL, scale=0.7 + 0.3 * a, alpha=a)
+        text(ctx, "IN THIS TOWN #6", W / 2, 1645, 64, WHT, alpha=a)
 
 
 def frame(i):
@@ -413,7 +456,7 @@ def run(argv, ctx):
     elif mode == "full":
         cv2.imwrite(D + "full.jpg", np.hstack([cv2.resize(frame(int(float(x) * FPS_)), (720, 1280), interpolation=cv2.INTER_AREA) for x in argv[3].split(",")]))
     elif mode == "cover":
-        f = post(P("H").draw(0.53, 0.45, 0.95, pose={}, face=dict(look=(-0.26, 0.12), wide=1.3)), 1)
+        f = post(sunny(P("H").draw(0.53, 0.45, 0.95, pose={}, face=dict(look=(-0.26, 0.12), wide=1.3))), 1)
 
         def cw(c):
             text(c, "DON'T MOVE IT.", W / 2, 1290, 124, RED)

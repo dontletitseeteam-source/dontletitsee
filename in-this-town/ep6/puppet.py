@@ -68,15 +68,17 @@ class Puppet:
         src[y0:y1, x0:x1] = roi * (1 - a) + (f + np.random.default_rng(1).normal(0, 2.0, f.shape)) * a
         return src
 
-    def draw(self, cx, cy, zz, rot=0.0, dx=0.0, dy=0.0, pose=None, face=None, dark=1.0, skip=(), base=None, par=1.03, off=(0, 0), move=None, size=None, alpha=1.0):
+    def draw(self, cx, cy, zz, rot=0.0, dx=0.0, dy=0.0, pose=None, face=None, dark=1.0, skip=(), base=None, par=1.03, off=(0, 0), move=None, size=None, alpha=1.0, sh=1.0, under=None):
         """pose = {part: spin in radians}; face = keyword arguments of features(); par = how much nearer than the wall the doll is;
         move = {part: (dx, dy)} in picture pixels (SW x SH); size = {part: (sx, sy, pivot)}"""
         cx, cy = clampc(cx, cy, zz)
         f = warp(self.base if base is None else base, matrix(cx, cy, zz, rot, dx, dy))
         c2, y2, z2 = 0.5 + (cx - 0.5) * par, 0.5 + (cy - 0.5) * par, 1 + (zz - 1) * par
         pose = pose or {}
-        if base is None:
-            f = self.shadow.draw(f, c2, y2, z2, rot, dx + off[0], dy + off[1], alpha=alpha)
+        if under is not None:  # something between the wall and the doll
+            f = under(f, matrix(cx, cy, zz, rot, dx, dy))
+        if sh > 0:
+            f = self.shadow.draw(f, c2, y2, z2, rot, dx + off[0], dy + off[1], alpha=alpha * sh)
         for n in self.parts:
             if n in skip:
                 continue

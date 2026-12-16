@@ -29,8 +29,12 @@ for k, sp in SC.items():
             n = os.path.basename(f)
             if not n.endswith(("_bg.png", "_doll.png")):
                 shutil.copy(f, dst + "masks/" + n)
+if os.path.exists(w + "plates/M_mom.png"):
+    cv2.imwrite(dst + "img/M_bg.jpg", cv2.imread(w + "draft/M_bg.png"), Q)
+    cv2.imwrite(dst + "depth/M_bg.png", cv2.imread(w + "depth/M_bg.png", 0))
 cv2.imwrite(dst + "img/BD_bg.jpg", cv2.imread(w + "plates/BD_bg.png"), Q)
-for k in ("K_toy", "K_tape", "K_scared"):
+shutil.copy(w + "plates/claws.png", dst + "masks/claws.png")
+for k in ("K_toy", "K_tape", "K_scared", "K_sorry", "K_bed"):
     p = next((q for q in (w + f"plates/{k}.png", w + f"draft/{k}.png") if os.path.exists(q)), None)
     if p:
         cv2.imwrite(dst + f"img/{k}.jpg", cv2.imread(p), Q)

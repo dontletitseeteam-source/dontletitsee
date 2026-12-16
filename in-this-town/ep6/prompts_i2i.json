@@ -58,5 +58,11 @@
   "strength": 0.34,
   "prompt": "3D animated movie still, stylized cartoon. Night, a scared boy with messy black hair in a bright red hoodie presses his back against a closed wooden door, arms stretched out wide, long black fingers come around the door edge, a wooden striped doll sits on the floor, eerie",
   "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys"
+ },
+ "M": {
+  "seed": 642,
+  "strength": 0.34,
+  "neg": "elf, santa hat, pointed hat, photo, blurry, lowres, deformed, extra limbs, text, letters, watermark, logo, two boys, glow, halo",
+  "prompt": "3D animated horror movie still. Night, a mother in a bathrobe seen from behind stands in a hallway doorway, a very tall thin pitch black shadow creature with a smooth black head towers over her, long black fingers on her shoulders, dim warm light, terrifying"
  }
 }

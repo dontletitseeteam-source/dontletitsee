@@ -111,3 +111,23 @@ if os.path.exists(dr + "K_tape.png"):  # a Christmas tree printed on the hoodie:
     cv2.imwrite(out + "K_tape.png", f.clip(0, 255).astype(np.uint8))
 if os.path.exists(dr + "K_toy.png"):
     cv2.imwrite(out + "K_toy.png", plain(cv2.imread(dr + "K_toy.png"), (0.665, 0.665, 0.775, 0.755)))
+
+
+if os.path.exists(dr + "K_bed.png"):
+    cv2.imwrite(out + "K_bed.png", plain(cv2.imread(dr + "K_bed.png"), (0.70, 0.735, 0.79, 0.800)))
+if os.path.exists(dp + "M_bg.png"):  # Mom's outline, so the thing can stand behind her
+    im = cv2.imread(dr + "M_bg.png")
+    h, w = im.shape[:2]
+    d = cv2.imread(dp + "M_bg.png", 0).astype(np.float32) / 255
+    X, Y = np.meshgrid(np.arange(w) / w, np.arange(h) / h)
+    gc = np.full((h, w), cv2.GC_BGD, np.uint8)
+    bx = (X > 0.385) & (X < 0.69) & (Y > 0.345) & (Y < 0.865)
+    gc[bx] = cv2.GC_PR_BGD
+    core = ((X > 0.49) & (X < 0.585) & (Y > 0.37) & (Y < 0.78)) | ((X > 0.46) & (X < 0.62) & (Y > 0.45) & (Y < 0.78))
+    gc[bx & (d > 0.5 * d[int(0.6 * h), int(0.54 * w)] + 0.5 * d[int(0.6 * h), int(0.70 * w)])] = cv2.GC_PR_FGD
+    gc[core] = cv2.GC_FGD
+    cv2.grabCut(im, gc, None, np.zeros((1, 65)), np.zeros((1, 65)), 5, cv2.GC_INIT_WITH_MASK)
+    m = ((gc == 1) | (gc == 3)).astype(np.uint8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)))
+    m = (lab == 1 + np.argmax(st[1:, 4])).astype(np.float32)
+    cv2.imwrite(out + "M_mom.png", (cv2.GaussianBlur(m, (0, 0), 1.0) * 255).astype(np.uint8))

@@ -312,6 +312,33 @@ def thing(ctx, w, h, s):
         claw(ctx, *P(a["pts"][-1]), a["ang"], lw * 0.85, a["L"] * w, rim, dark)
 
 
+def flesh(m, edge=62, tint=(0.62, 0.80, 1.0), vol=0.030):
+    """soft volume for the black things: wet-black skin, its edges catch the lamp light"""
+    h, w = m.shape
+    ds = cv2.distanceTransform((m > 0.5).astype(np.uint8), cv2.DIST_L2, 5)
+    n_ = np.clip(ds / (vol * w), 0, 1)
+    lum = (9 + edge * (1 - n_) ** 2.4)[..., None] * np.array(tint, np.float32)
+    return lum + (cv2.GaussianBlur(np.random.default_rng(5).normal(0, 1, (h, w)).astype(np.float32), (0, 0), 2.0) * 9 * (1 - n_) ** 1.5)[..., None]
+
+
+def grip(ctx, w, h, fingers, wd):
+    """fingers curled round a door edge: each = (x0, y0, x1, y1) from the edge to the tip, normalized"""
+    ctx.set_source_rgb(0, 0, 0)
+    for x0, y0, x1, y1 in fingers:
+        dx, dy = (x1 - x0) * w, (y1 - y0) * h
+        L = math.hypot(dx, dy)
+        nx, ny = (dy / L, -dx / L) if dx < -abs(dy) else (-dy / L, dx / L)
+        if dx < -abs(dy):
+            nx, ny = 0.0, -1.0
+        cx, cy = x0 * w + dx * 0.5 + nx * L * 0.20, y0 * h + dy * 0.5 + ny * L * 0.20
+        for i in range(60):  # tapering, bent finger, a little thicker at the two joints, pointed nail
+            u = i / 59
+            X = (1 - u) ** 2 * x0 * w + 2 * u * (1 - u) * cx + u * u * x1 * w
+            Y = (1 - u) ** 2 * y0 * h + 2 * u * (1 - u) * cy + u * u * y1 * h
+            r = wd * w * 0.5 * (1.05 - 0.55 * u ** 1.6 + 0.16 * math.exp(-((u - 0.34) / 0.07) ** 2) + 0.12 * math.exp(-((u - 0.68) / 0.06) ** 2)) * (1 - max(0, (u - 0.88) / 0.12) * 0.75)
+            ctx.arc(X, Y, r, 0, 2 * math.pi), ctx.fill()
+
+
 def paint_thing(key, sp, plates, out):
     im = cv2.imread(f"{plates}/{sp['plate']}.png").astype(np.float32)
     h, w = im.shape[:2]
@@ -333,16 +360,22 @@ def paint_thing(key, sp, plates, out):
         m = a[..., 3].astype(np.float32) / 255
         c = clip if not s.get("over") else np.maximum(clip, ((X > s["over"][0]) & (X < s["over"][2]) & (Y > s["over"][1]) & (Y < s["over"][3])).astype(np.float32))
         m = m * c
-        ds = cv2.distanceTransform((m > 0.5).astype(np.uint8), cv2.DIST_L2, 5)  # soft volume: wet-black skin, its edges catch the lamp light
-        n_ = np.clip(ds / (0.030 * w), 0, 1)
-        lum = (9 + s.get("edge", 62) * (1 - n_) ** 2.4)[..., None] * np.array(s.get("tint", [0.62, 0.80, 1.0]), np.float32)
-        lum = lum + (cv2.GaussianBlur(np.random.default_rng(5).normal(0, 1, (h, w)).astype(np.float32), (0, 0), 2.0) * 9 * (1 - n_) ** 1.5)[..., None]
+        lum = flesh(m, s.get("edge", 62), s.get("tint", [0.62, 0.80, 1.0]))
         if s.get("fade"):  # its lower body melts into the dark
             y0, y1 = s["fade"]
             m = m * (1 - np.clip((Y - y0) / (y1 - y0), 0, 1) * (X < s.get("fadex", 1.0)))
         m = cv2.GaussianBlur(m, (0, 0), 0.9)[..., None]
         sh = cv2.GaussianBlur(np.roll(m[..., 0], 8, 0), (0, 0), 8)[..., None] * 0.4
         im = im * (1 - sh * (1 - m)) * (1 - m) + np.clip(lum, 0, 255) * m
+    if sp.get("grips"):  # its fingers on somebody in front of it
+        a = np.zeros((h, w, 4), np.uint8)
+        sf = cairo.ImageSurface.create_for_data(memoryview(a.reshape(-1)), cairo.FORMAT_ARGB32, w, h, w * 4)
+        for g in sp["grips"]:
+            grip(cairo.Context(sf), w, h, g, sp.get("gripw", 0.02))
+        sf.flush()
+        m = cv2.GaussianBlur(a[..., 3].astype(np.float32) / 255, (0, 0), 0.8)[..., None]
+        sh = cv2.GaussianBlur(np.roll(m[..., 0], 5, 0), (0, 0), 4)[..., None] * 0.5
+        im = im * (1 - sh * (1 - m)) * (1 - m) + np.clip(flesh(m[..., 0], 46, (0.6, 0.78, 1.0), 0.010), 0, 255) * m
     cv2.imwrite(f"{out}/{key}.png", im.clip(0, 255).astype(np.uint8))
     print("painted", key)
 

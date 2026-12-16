@@ -1,0 +1,17 @@
+{
+ "K_sorry": {
+  "seed": 643,
+  "neg": "doll, toy, elf, santa hat, photo, photorealistic, blurry, lowres, deformed, extra limbs, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night, medium close shot of one boy with messy black hair in a plain bright red hoodie, both hands pressed together in front of his chest, apologizing, awkward embarrassed face, raised eyebrows, dark cozy living room with candle light behind him"
+ },
+ "K_bed": {
+  "seed": 641,
+  "neg": "doll, toy, elf, santa hat, photo, photorealistic, blurry, lowres, deformed, extra limbs, bad hands, text, letters, watermark, logo, frame, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night bedroom, close view of a boy with messy black hair in a bright red hoodie lying in bed tucked in under a thick blue blanket up to his chest, head on a pillow, wide open scared eyes, warm light from the side"
+ },
+ "M_bg": {
+  "seed": 642,
+  "neg": "boy, child, doll, toy, photo, photorealistic, blurry, lowres, deformed, extra limbs, bad hands, text, letters, watermark, logo, frame, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Night, view from a dark bedroom to a tall wide open doorway with bright warm hallway light, one mother with long hair in a bathrobe stands small in the doorway smiling, backlit, long shadow on the floor, eerie, cinematic"
+ }
+}
