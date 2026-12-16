@@ -1,0 +1,31 @@
+IN THIS TOWN #7 - "Forty-One Has Legs" (creator run 2026-12-17 01:12 IST, for 2026-12-19). Package P9 IRL STREAM (owner v8.5), first try. Standalone, seasonal
+(Christmas trees, peak until 12-25).
+New character: Milo, a loud streamer of our own (yellow pom-pom beanie, purple puffer jacket, freckles). He points at no real streamer: no real name, look, catchphrase or
+platform design. The thing: tree forty-one, a Christmas tree too tall for its row, on two long bark legs in work boots.
+Voices (0 credits, ElevenLabs is payg = owner rule: no spend): Milo = Chatterbox (local, MIT) led by a synthetic Kokoro voice; the donation robot = Kokoro bm_lewis.
+Huss: the PAID #1 Adam huss take, pitched down (the tree, running).
+
+MILO  In this town, you never count the trees after dark.
+      Because if you count one extra, it counts you back.
+      So, chat! We're counting the trees!
+      Sign says forty.
+      I just need one. I don't even own a tree.
+      Thirty-eight. Thirty-nine. Forty.
+      Forty... one?
+ROBOT Bro. Forty-one has legs.
+MILO  Ha! Legs. Good one, chat.
+      Wait. Where'd it go?
+ROBOT Do not flip the camera.
+MILO  I'm flipping the camera.
+      [HUSS x6: forty-one runs at the camera]
+      Okay. Okay. We're home. Door's locked.
+      Chat, why is everybody typing tree?
+ROBOT You said you don't own a tree.
+MILO  Chat?
+      [its lights go out one by one; two stay on; HUSS x3; connection lost]
+      [morning: the sign says 42]
+ROBOT Forty-two has a hat.
+      [end card PART 2? / IN THIS TOWN #7]
+
+v8 recipe: rule in the first words / catch ("it counts you back") / reason to break it (the stream) / the break (forty-one) / escalation: legs, gone, flip, home /
+twist ("You said you don't own a tree.") / dark-funny last line that answers the rule ("Forty-two has a hat.").

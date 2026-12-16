@@ -1,0 +1,47 @@
+{
+ "C_talk": {
+  "seed": 721,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, stubble, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, santa, elf",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a cartoon teenage boy with big round eyes, freckles and curly brown hair, bright yellow knit hat with a pom-pom, bright yellow puffer jacket, very excited, open mouth smile, looking at the camera, chest-up portrait, head in the center, plain dark blue background"
+ },
+ "T_row": {
+  "seed": 713,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, person, man, boy, people, face, snowman, santa, elf",
+  "prompt": "3D animated movie still, stylized cartoon. Outdoor Christmas tree farm at dusk, a straight row of small pine trees covered in glowing colorful lights standing in fresh snow, front view, wooden fence, bulb strings overhead, bright blue sky, empty snow in front"
+ },
+ "T_tall": {
+  "seed": 714,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, person, man, boy, people, face, snowman, santa, elf, house, presents, many trees",
+  "prompt": "3D animated movie still, stylized cartoon. One single tall narrow Christmas tree, full body, centered, front view, dense green branches, covered in glowing warm string lights and red baubles, golden star on top, isolated on a plain flat dark blue background"
+ },
+ "C_scared": {
+  "seed": 722,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, stubble, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, santa, elf",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a cartoon teenage boy with big round eyes, freckles and curly brown hair, bright yellow knit hat with a pom-pom, bright yellow puffer jacket, terrified, wide open eyes, open mouth, looking at the camera, cold light, chest-up portrait, head in the center, plain dark blue background"
+ },
+ "H_room": {
+  "seed": 716,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, person, man, boy, people, face, snowman, santa, elf, christmas tree",
+  "prompt": "3D animated movie still, stylized cartoon. Night, cozy living room of a small house, view from the front, empty corner between a window and a sofa, wooden floor, warm lamp light, snow outside the window, no Christmas decorations"
+ },
+ "S_sign": {
+  "seed": 715,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, person, man, boy, people, face, snowman, santa, elf",
+  "prompt": "3D animated movie still, stylized cartoon. Close view of one big blank empty wooden board sign nailed on two posts in the snow, at the gate of a Christmas tree farm at dusk, pine trees with glowing colorful lights behind, snow on top of the sign"
+ },
+ "C_laugh": {
+  "seed": 723,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, stubble, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, santa, elf",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a cartoon teenage boy with big round eyes, freckles and curly brown hair, bright yellow knit hat with a pom-pom, bright yellow puffer jacket, laughing with closed mouth smirk, one raised eyebrow, looking at the camera, chest-up portrait, head in the center, plain dark blue background"
+ },
+ "C_nerv": {
+  "seed": 724,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, stubble, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, santa, elf",
+  "prompt": "3D animated movie still, stylized cartoon. Night, close-up of a cartoon teenage boy with big round eyes, freckles and curly brown hair, bright yellow knit hat with a pom-pom, bright yellow puffer jacket, nervous, worried, sweating, out of breath, open mouth, looking at the camera, warm lamp light, chest-up portrait, head in the center, plain dark blue background"
+ },
+ "M_morn": {
+  "seed": 718,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, person, man, boy, people, face, snowman, santa, elf",
+  "prompt": "3D animated movie still, stylized cartoon. Bright sunny winter morning, snowy Christmas tree farm, golden sunlight, a straight row of small pine trees with colorful lights, front view, wooden fence, clear blue sky, empty clean snow in the foreground"
+ }
+}

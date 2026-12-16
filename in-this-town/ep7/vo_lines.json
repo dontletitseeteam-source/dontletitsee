@@ -1,0 +1,12 @@
+{
+ "C1": {"ex": 0.6, "lines": ["In this town, you never count the trees after dark.", "Because if you count one extra, it counts you back."]},
+ "C2": {"ex": 0.75, "lines": ["So, chat!", "We're counting the trees!", "The sign says forty."]},
+ "C3": {"ex": 0.6, "lines": ["I just need one.", "I don't even own a tree."]},
+ "C4": {"ex": 0.6, "lines": ["Thirty-eight.", "Thirty-nine.", "Forty.", "Forty... one?"]},
+ "C5": {"ex": 0.75, "lines": ["Ha! Legs.", "Good one, chat."]},
+ "C6": {"ex": 0.5, "lines": ["Wait.", "Where'd it go?"]},
+ "C7": {"ex": 0.7, "lines": ["Yeah, right.", "I'm flipping the camera."]},
+ "C8": {"ex": 0.65, "lines": ["Okay. Okay.", "We're home.", "The door is locked."]},
+ "C9": {"ex": 0.5, "lines": ["Guys.", "Why is everybody typing tree?"]},
+ "C10": {"ex": 0.35, "lines": ["Chat?", "Chat, what is it?"]}
+}

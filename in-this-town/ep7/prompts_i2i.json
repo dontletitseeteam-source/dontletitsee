@@ -1,0 +1,8 @@
+{
+ "T41": {
+  "seed": 731,
+  "strength": 0.36,
+  "neg": "photo, blurry, lowres, deformed, text, letters, watermark, logo, frame, person, man, face, house, presents, many trees",
+  "prompt": "3D animated movie still, stylized cartoon. One very tall Christmas tree with red and gold baubles and a golden star stands on two long thin wooden legs made of brown tree bark, wearing shiny red rubber boots, standing in the snow, plain dusk blue background"
+ }
+}
