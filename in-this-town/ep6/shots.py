@@ -54,7 +54,7 @@ def sunny(f):
     """the opening: bright, warm, colourful (hookcheck: V >= 130, S >= 100)"""
     g = np.clip(f / 255, 0, 1) ** 0.72
     lum = g.mean(2, keepdims=True)
-    return 255 * np.clip((lum + (g - lum) * 1.42) * np.array([0.95, 1.01, 1.05], np.float32), 0, 1)
+    return 255 * np.clip((lum + (g - lum) * (1.42 - 0.40 * np.clip((lum - 0.62) / 0.25, 0, 1))) * np.array([0.95, 1.01, 1.05], np.float32), 0, 1)
 
 
 def step(t, hz=12):
@@ -96,7 +96,14 @@ def put_back(t, key, t0, tb):
 
 
 def shot(t):
-    return sunny(shot_(t)) if t < C["T"]["ours"] else shot_(t)
+    T = C["T"]
+    f = shot_(t)
+    if t < T["ours"]:
+        return sunny(f)
+    if T["n1"] <= t < T["put1"] - 0.04 or T["n2"] <= t < T["put2"] - 0.04 or T["n3"] <= t < T["tape"] - 0.10 or T["open"] - 0.12 <= t < T["never"] - 0.04 \
+            or T["hold"] - 0.06 <= t < T["rip"] - 0.04 or T["any"] - 0.06 <= t < T["mom"] - 0.08:
+        return 255 * np.clip(f / 255, 0, 1) ** 0.84  # night, but readable on a phone
+    return f
 
 
 def shot_(t):
@@ -109,7 +116,7 @@ def shot_(t):
         d = thump(t, 0.42, 8)
         if t < T["doll"] - 0.04:
             look = (-0.28, 0.12) if t > 0.15 else (0.30, 0.0)
-            return H_.draw(0.52, 0.45, 0.92 + 0.05 * t, 0, *d, pose=pose, face=dict(look=look, wide=1.05))
+            return H_.draw(0.52, 0.45, 0.92 + 0.05 * t, 0, *d, pose=pose, sh=0.3 + 0.7 * min(1, max(0, arm)), face=dict(look=look, wide=1.05))
         if t < T["moves"] - 0.04:
             v = t - T["doll"]
             u = ease(v / 0.16)
@@ -202,7 +209,7 @@ def shot_(t):
         return night(f, 0.9, t)
     if t < T["todoll"] - 0.04:  # "I said sorry."
         v = t - T["sorry"]
-        return still("K_sorry", S["sorry"], 1.08 + 0.08 * v, px=14 - 22 * v)
+        return lift(still("K_sorry", S["sorry"], 1.30 + 0.08 * v, px=14 - 22 * v))
     if t < T["point"] - 0.04:  # "To a doll." a long look, one slow blink
         v = t - T["todoll"]
         b = math.sin(min(1, max(0, (v - 0.42) / 0.30)) * math.pi)
@@ -260,9 +267,24 @@ def opening(t):
     cx, cy = clampc(*lerp(S["BDO"]["c"], S["BDO"]["f"], ease(k / 5)), zz)
     d = thump(t, last, 10, 0.3) if last else (0, 0)
     M = matrix(cx, cy, zz, 0, *d)
-    f = warp(pic("BDO"), M)
+    f = warp(pic("BDO") if t >= HU[0] - 0.02 else need("bdo_clean", nohand), M)  # its hand only comes out with the first huss
     f = eyes(f, M, S["BDO"]["eyes"], S["BDO"]["r"], (ease((t - HU[0]) / 0.1) if t >= HU[0] else 0) * (1 - blink(t - HU[0], 1.2, 2.0)), t)
     return door_leaf(f, pic("BD_bg"), S["BDO"]["door"], ang, M)
+
+
+def nohand():
+    """the doorway before anything reaches out of it"""
+    im = pic("BDO").copy()
+    x0, y0, x1, y1 = int(0.7435 * SW), int(0.428 * SH), int(0.846 * SW), int(0.512 * SH)
+    n = y1 - y0
+    p = im[y0 - n:y0, x0:x1][::-1]  # the frame and the wall just above, mirrored
+    a = np.zeros((SH, SW), np.float32)
+    a[y0 + 6:y1 - 14, x0 + 2:x1 - 10] = 1
+    a = cv2.GaussianBlur(a, (0, 0), 4)
+    a[:, :x0] = 0
+    a = a[y0:y1, x0:x1, None]
+    im[y0:y1, x0:x1] = im[y0:y1, x0:x1] * (1 - a) + p * a
+    return im
 
 
 def holding(t):
@@ -422,7 +444,8 @@ def words(ctx, t):
             if g[0][0] - 0.03 <= t < min(nxt, g[-1][1] + 0.6):
                 txt = " ".join(w for _, _, w in g).upper().replace("...", "…")
                 hot = any(w.lower() in HOT for _, _, w in g)
-                red = T["n3"] <= t < T["tape"] or T["three"] - 0.1 <= t < T["rip"] or T["my"] - 0.1 <= t < T["any"] - 0.1 or t >= T["mom"] - 0.1
+                s0 = g[0][0] + 0.02
+                red = T["n3"] <= s0 < T["tape"] or T["three"] - 0.1 <= s0 < T["rip"] or T["my"] - 0.1 <= s0 < T["any"] - 0.1 or s0 >= T["mom"] - 0.1
                 text(ctx, txt, W / 2, capy, 96 if len(txt) < 16 else 80, (RED if red else YEL) if hot else WHT, scale=0.8 + 0.2 * min(1, (t - g[0][0] + 0.03) / 0.08))
                 break
     if t >= C["LAST"][1] + 0.25:

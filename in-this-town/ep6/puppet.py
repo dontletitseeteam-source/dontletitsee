@@ -24,12 +24,21 @@ class Puppet:
             al[n], col[n] = np.clip(q[..., 3] / 255, 0, 1), q[..., :3]
             self.parts.append(n)
         cover = np.zeros((SH, SW), np.float32)
+        own = {n: c.copy() for n, c in col.items()}
         self.layers = {}
         for n in reversed(self.parts):  # visible pixels from the blended picture, hidden ones from the painting
             hid = cv2.GaussianBlur(cv2.dilate(cover, np.ones((5, 5), np.uint8)), (0, 0), 1.5)[..., None]
+            vis = (al[n] > 0.95) & (hid[..., 0] < 0.02)
+            if vis.any() and not n.startswith("tape"):  # hidden parts come from the painting: give them the blended picture's colours
+                pb, pc = im[vis], col[n][vis]
+                col[n] = np.clip((col[n] - pc.mean(0)) * np.clip(pb.std(0) / (pc.std(0) + 1e-3), 0.5, 1.5) + pb.mean(0), 0, 255)
             src = im * (1 - hid) + col[n] * hid
+            if s.get("own"):  # the blend changed this doll's face: use the painting
+                src = own[n]
+            if n.startswith("tape"):  # the blend turned the tape into smooth pipes: keep the painted strip
+                src = own[n]
             if n == "head" and not s.get("back"):
-                src = self._clean(src, s, al[n])
+                src = self._clean(src, s, al[n], hid[..., 0])
             self.layers[n] = Layer(src, al[n])
             cover = np.maximum(cover, al[n])
         near = np.clip(cv2.GaussianBlur(cv2.dilate(cover, np.ones((31, 31), np.uint8)), (0, 0), 12) * 1.6, 0, 1)
@@ -47,22 +56,32 @@ class Puppet:
         self.J = {"head": (s["head"][0], s["head"][1] + s["head"][2] * SW / SH), "armL": s.get("armL", [[0, 0]])[0], "armR": s.get("armR", [[0, 0]])[0],
                   "legL": s.get("legL", [[0, 0]])[0], "legR": s.get("legR", [[0, 0]])[0]}
 
-    def _clean(self, src, s, al):
+    def _clean(self, src, s, al, hid):
         """take the blended eyes, cheeks and mouth off the wood; they are drawn live instead"""
         x, y, r = s["head"][0] * SW, s["head"][1] * SH, s["head"][2] * SW
         m = np.zeros((SH, SW), np.uint8)
         fx, fy = s.get("face", {}).get("look", (0, 0))
         c, sn = math.cos(s.get("tilt", 0)), math.sin(s.get("tilt", 0))
-        for dx, dy, rx, ry in ((-0.34, 0.02, 0.20, 0.24), (0.34, 0.02, 0.20, 0.24), (0, 0.44, 0.48, 0.24), (-0.50, 0.26, 0.17, 0.17), (0.50, 0.26, 0.17, 0.17), (0, 0.22, 0.12, 0.12)):
+        for dx, dy, rx, ry in ((-0.34, -0.05, 0.22, 0.34), (0.34, -0.05, 0.22, 0.34), (0, 0.44, 0.48, 0.24), (-0.50, 0.26, 0.17, 0.17), (0.50, 0.26, 0.17, 0.17), (0, 0.22, 0.12, 0.12)):
             u, v = (dx + fx) * r, (dy + fy) * r
             cv2.ellipse(m, (int(x + c * u - sn * v), int(y + sn * u + c * v)), (int(rx * r), int(ry * r)), math.degrees(s.get("tilt", 0)), 0, 360, 255, -1)
+        m[hid > 0.02] = 255  # under a shoulder
         y0, y1, x0, x1 = max(0, int(y - 1.2 * r)), min(SH, int(y + 1.2 * r)), max(0, int(x - 1.2 * r)), min(SW, int(x + 1.2 * r))
         roi = src[y0:y1, x0:x1].clip(0, 255).astype(np.uint8)
-        k = 4
-        sm = cv2.resize(roi, None, fx=1 / k, fy=1 / k, interpolation=cv2.INTER_AREA)
-        out_ = cv2.resize((cv2.erode(al, np.ones((9, 9), np.uint8))[y0:y1, x0:x1] < 0.95).astype(np.uint8) * 255, sm.shape[1::-1]) > 0  # never take wall colour
-        f = cv2.inpaint(sm, ((cv2.resize(m[y0:y1, x0:x1], sm.shape[1::-1]) > 20) | out_).astype(np.uint8), 9, cv2.INPAINT_TELEA)
-        f = cv2.GaussianBlur(cv2.resize(f, roi.shape[1::-1], interpolation=cv2.INTER_CUBIC).astype(np.float32), (0, 0), 3)
+        yy_, xx_ = np.mgrid[y0:y1, x0:x1].astype(np.float32)
+        u, v = (xx_ - x) / r, (yy_ - y) / r
+        ins = (al[y0:y1, x0:x1] > 0.97) & (u * u + (v / 1.08) ** 2 < 0.90)
+        lum = cv2.GaussianBlur(roi, (0, 0), 2).mean(2)
+        th, _ = cv2.threshold(lum[ins].astype(np.uint8).reshape(-1, 1), 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+        hair = cv2.dilate(((lum < th) & (v < 0.25)).astype(np.uint8), np.ones((13, 13), np.uint8)) > 0
+        ok = ins & ~hair & (m[y0:y1, x0:x1] == 0)
+        B = np.stack([np.ones_like(u), u, v, u * u, u * v, v * v, u ** 3, v ** 3, u * u * v, u * v * v], -1)  # smooth shading of a wooden ball
+        co, *_ = np.linalg.lstsq(B[ok][::7], roi[ok][::7].astype(np.float32), rcond=None)
+        f = B @ co
+        bad = (np.abs(roi - f).max(2) > 42) & ~hair & (v > 0.25)  # scarf or sleeve colour that bled into the wood
+        m[y0:y1, x0:x1][cv2.dilate(bad.astype(np.uint8), np.ones((7, 7), np.uint8)) > 0] = 255
+        gr = cv2.GaussianBlur(np.random.default_rng(1).normal(0, 1, f.shape[:2]).astype(np.float32), (0, 0), sigmaX=1.2, sigmaY=22)  # vertical wood grain
+        f = np.clip(f + (gr / (gr.std() + 1e-6) * 2.6)[..., None], 0, 255)
         a = cv2.GaussianBlur(m[y0:y1, x0:x1].astype(np.float32) / 255, (0, 0), 4)[..., None]
         src = src.copy()
         src[y0:y1, x0:x1] = roi * (1 - a) + (f + np.random.default_rng(1).normal(0, 2.0, f.shape)) * a
@@ -79,8 +98,12 @@ class Puppet:
             f = under(f, matrix(cx, cy, zz, rot, dx, dy))
         if sh > 0:
             f = self.shadow.draw(f, c2, y2, z2, rot, dx + off[0], dy + off[1], alpha=alpha * sh)
-        for n in self.parts:
+        over = self.spec.get("infront", [])
+        for n in [p for p in self.parts if p not in over] + (["#front"] if self.front else []) + [p for p in self.parts if p in over]:
             if n in skip:
+                continue
+            if n == "#front":
+                f = self.front.draw(f, 0.5 + (cx - 0.5) * 1.06, 0.5 + (cy - 0.5) * 1.04, 1 + (zz - 1) * 1.05, rot, dx, dy)
                 continue
             L = self.layers[n]
             if n == "head" and not self.spec.get("back"):
@@ -91,8 +114,6 @@ class Puppet:
             f = L.draw(f, c2, y2, z2, rot, dx + off[0] + mx * k, dy + off[1] + my * k, spin=pose.get(n, 0.0), sx=sx, sy=sy, pivot=pv, alpha=alpha)
         if dark != 1.0:
             f = f * dark
-        if self.front:
-            f = self.front.draw(f, 0.5 + (cx - 0.5) * 1.06, 0.5 + (cy - 0.5) * 1.04, 1 + (zz - 1) * 1.05, rot, dx, dy)
         return f
 
     def _faced(self, face):

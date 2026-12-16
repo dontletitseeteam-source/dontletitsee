@@ -131,3 +131,26 @@ if os.path.exists(dp + "M_bg.png"):  # Mom's outline, so the thing can stand beh
     n, lab, st, _ = cv2.connectedComponentsWithStats(cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)))
     m = (lab == 1 + np.argmax(st[1:, 4])).astype(np.float32)
     cv2.imwrite(out + "M_mom.png", (cv2.GaussianBlur(m, (0, 0), 1.0) * 255).astype(np.uint8))
+
+
+if os.path.exists(dr + "K_sorry.png"):  # the model printed a second face on the hoodie: fill it with cloth, row by row
+    im = cv2.imread(dr + "K_sorry.png")
+    h, w = im.shape[:2]
+    Y, X = np.mgrid[0:h, 0:w]
+    X, Y = X / w, Y / h
+    m = np.zeros((h, w), np.uint8)
+    cv2.ellipse(m, (int(.508 * w), int(.588 * h)), (int(.235 * w), int(.128 * h)), 0, 0, 360, 1, -1)
+    cv2.rectangle(m, (int(.48 * w), int(.65 * h)), (int(.62 * w), int(.775 * h)), 1, -1)
+    m[(Y < .462)] = 0
+    med = cv2.GaussianBlur(cv2.medianBlur(im, 15), (0, 0), 4).astype(np.float32)
+    f = im.astype(np.float32)
+    for y in range(h):
+        xs = np.where(m[y])[0]
+        if len(xs):
+            l, r = med[y, max(0, xs[0] - 20):xs[0] - 6].mean(0), med[y, xs[-1] + 6:xs[-1] + 20].mean(0)
+            u = np.linspace(0, 1, xs[-1] - xs[0] + 1)[:, None]
+            c = l * (1 - u) + r * u
+            f[y, xs] = c[xs - xs[0]] * (1.0 + 0.05 * np.sin(np.pi * u[xs - xs[0]]))
+    a = cv2.GaussianBlur(m.astype(np.float32), (0, 0), 5)[..., None]
+    f = im * (1 - a) + cv2.GaussianBlur(f, (0, 0), 7) * a + np.random.default_rng(6).normal(0, 2.0, (h, w))[..., None] * a
+    cv2.imwrite(out + "K_sorry.png", f.clip(0, 255).astype(np.uint8))

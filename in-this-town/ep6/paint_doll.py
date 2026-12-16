@@ -11,6 +11,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WOOD, HAIR, TEAL, CREAM, MUST, SHOE = (0.93, 0.74, 0.50), (0.20, 0.11, 0.07), (0.07, 0.50, 0.50), (0.97, 0.90, 0.74), (0.96, 0.66, 0.10), (0.42, 0.20, 0.10)
+UP = (1088, 1920)  # painted at the size of the final blend
 k_ = lambda c, f: tuple(min(1.0, max(0.0, v * f)) for v in c)
 
 
@@ -203,29 +204,41 @@ def headball(ctx, x, y, r, face=None):
 
 
 def tape(ctx, x0, y0, x1, y1, w):
-    """a strip of grey duct tape"""
+    """a strip of duct tape: flat, shiny grey, woven threads, wrinkles, torn ends"""
     a, L = math.atan2(y1 - y0, x1 - x0), math.hypot(x1 - x0, y1 - y0)
+    r = np.random.default_rng(int(x0 + y0))
     ctx.save()
     ctx.translate(x0, y0)
     ctx.rotate(a)
     ctx.move_to(0, -w / 2)
-    ctx.line_to(L, -w / 2)
-    for i in range(7):
-        ctx.line_to(L + (w * 0.07 if i % 2 else 0), -w / 2 + w * (i + 1) / 7)
-    ctx.line_to(0, w / 2)
-    for i in range(7):
-        ctx.line_to(-(w * 0.07 if i % 2 else 0), w / 2 - w * (i + 1) / 7)
+    for i in range(1, 9):
+        ctx.line_to(L * i / 8, -w / 2 + r.uniform(-0.02, 0.02) * w)
+    n = 12
+    for i in range(1, n):
+        ctx.line_to(L + r.uniform(-0.10, 0.12) * w, -w / 2 + w * i / n)
+    for i in range(8, -1, -1):
+        ctx.line_to(L * i / 8, w / 2 + r.uniform(-0.02, 0.02) * w)
+    for i in range(1, n):
+        ctx.line_to(r.uniform(-0.12, 0.10) * w, w / 2 - w * i / n)
     ctx.close_path()
-    g = cairo.LinearGradient(0, -w / 2, 0, w / 2)
-    for s, v in ((0, 0.50), (0.2, 0.78), (0.55, 0.66), (1, 0.42)):
+    p = ctx.copy_path()
+    g = cairo.LinearGradient(0, 0, L, 0)  # light slides along the strip where it bends over the arms and the body
+    for s, v in ((0, 0.60), (0.14, 0.66), (0.24, 0.82), (0.33, 0.60), (0.47, 0.74), (0.60, 0.80), (0.70, 0.58), (0.80, 0.76), (0.90, 0.64), (1, 0.55)):
         g.add_color_stop_rgb(s, v, v * 1.01, v * 1.04)
     ctx.set_source(g), ctx.fill()
-    r = np.random.default_rng(int(x0 + y0))
-    for _ in range(9):
-        u = r.uniform(0.05, 0.95) * L
-        ctx.move_to(u, -w / 2), ctx.line_to(u + r.uniform(-.2, .2) * w, w / 2)
-        ctx.set_source_rgba(1, 1, 1, 0.16) if r.random() < 0.5 else ctx.set_source_rgba(0, 0, 0, 0.14)
-        ctx.set_line_width(w * 0.035), ctx.stroke()
+    ctx.append_path(p), ctx.clip()
+    for i in range(int(L / (w * 0.055))):  # weave
+        u = (i + 0.5) * w * 0.055
+        ctx.move_to(u, -w / 2), ctx.line_to(u, w / 2), ctx.set_source_rgba(0, 0, 0, 0.07), ctx.set_line_width(w * 0.012), ctx.stroke()
+    for i in range(14):
+        v = -w / 2 + w * (i + 0.5) / 14
+        ctx.move_to(0, v), ctx.line_to(L, v), ctx.set_source_rgba(0, 0, 0, 0.06), ctx.set_line_width(w * 0.012), ctx.stroke()
+    for _ in range(16):  # wrinkles: a dark line with a bright one beside it
+        u, sl, v0, v1 = r.uniform(0.04, 0.96) * L, r.uniform(-0.55, 0.55) * w, r.uniform(-0.5, 0.0) * w, r.uniform(0.05, 0.5) * w
+        for off, col in ((0, (0.16, 0.17, 0.19, 0.42)), (w * 0.028, (1, 1, 1, 0.50))):
+            ctx.move_to(u + off, v0)
+            ctx.curve_to(u + off + sl * 0.3, v0 * 0.4, u + off + sl * 0.9, v1 * 0.4, u + off + sl, v1)
+            ctx.set_source_rgba(*col), ctx.set_line_width(w * 0.022), ctx.stroke()
     ctx.restore()
 
 
@@ -340,7 +353,7 @@ def grip(ctx, w, h, fingers, wd):
 
 
 def paint_thing(key, sp, plates, out):
-    im = cv2.imread(f"{plates}/{sp['plate']}.png").astype(np.float32)
+    im = cv2.resize(cv2.imread(f"{plates}/{sp['plate']}.png"), UP, interpolation=cv2.INTER_LANCZOS4).astype(np.float32)
     h, w = im.shape[:2]
     X, Y = np.meshgrid(np.arange(w) / w, np.arange(h) / h)
     clip = np.ones((h, w), np.float32)
@@ -351,7 +364,7 @@ def paint_thing(key, sp, plates, out):
         im = im * (1 - bx) + deep * bx
         clip = bx[..., 0]
     if sp.get("frontmask"):
-        clip = clip * (1 - cv2.imread(f"{plates}/{sp['frontmask']}.png", 0).astype(np.float32) / 255)
+        clip = clip * (1 - cv2.resize(cv2.imread(f"{plates}/{sp['frontmask']}.png", 0), UP, interpolation=cv2.INTER_CUBIC).astype(np.float32) / 255)
     for s in sp["things"]:
         a = np.zeros((h, w, 4), np.uint8)
         sf = cairo.ImageSurface.create_for_data(memoryview(a.reshape(-1)), cairo.FORMAT_ARGB32, w, h, w * 4)
@@ -380,6 +393,24 @@ def paint_thing(key, sp, plates, out):
     print("painted", key)
 
 
+def volume(m, w, lit=(-0.45, -0.62), amt=1.0, flat=0.35):
+    """round, solid-looking parts: a height field from the distance to the edge, lit from the upper left (arms become tubes, the body a barrel)"""
+    b = (m > 0.5).astype(np.uint8)
+    ds = cv2.distanceTransform(b, cv2.DIST_L2, 5)
+    k = int(0.045 * w) | 1
+    half = cv2.GaussianBlur(cv2.dilate(ds, np.ones((k, k), np.uint8)), (0, 0), 0.010 * w) + 1e-3
+    n = np.clip(ds / half, 0, 1)
+    z = cv2.GaussianBlur(np.sqrt(np.clip(1 - (1 - n) ** 2, 0, 1)) * half, (0, 0), 1.6)
+    gx, gy = cv2.Sobel(z, cv2.CV_32F, 1, 0, ksize=3, scale=1 / 8), cv2.Sobel(z, cv2.CV_32F, 0, 1, ksize=3, scale=1 / 8)
+    nz = 1 / np.sqrt(gx * gx + gy * gy + 1)
+    lz = math.sqrt(max(0.05, 1 - lit[0] ** 2 - lit[1] ** 2))
+    dif = np.clip((-gx * lit[0] * -1 - gy * lit[1] * -1) * -1 * nz + nz * lz, 0, 1)
+    dif = dif / max(1e-3, float(np.median(dif[b > 0])) if b.any() else 1)
+    sh = np.clip(flat + (1 - flat) * dif, 0.30, 1.32)
+    spec = np.clip(dif - 1.25, 0, 1) * 70
+    return (1 + (sh - 1) * amt)[..., None], (spec * amt)[..., None]
+
+
 def paint(key, sp, plates, depthd, out):
     if sp.get("things"):
         return paint_thing(key, sp, plates, out)
@@ -389,6 +420,7 @@ def paint(key, sp, plates, depthd, out):
         h0, w0 = im.shape[:2]
         x0, y0, x1, y1 = sp["crop"]
         im = cv2.resize(im[int(y0 * h0):int(y1 * h0), int(x0 * w0):int(x1 * w0)], (w0, h0), interpolation=cv2.INTER_LANCZOS4)
+    im = cv2.resize(im, UP, interpolation=cv2.INTER_LANCZOS4)
     if sp.get("gamma"):
         im = (255 * (im.astype(np.float32) / 255) ** sp["gamma"]).clip(0, 255).astype(np.uint8)
     cv2.imwrite(f"{out}/{key}_bg.png", im)
@@ -402,7 +434,7 @@ def paint(key, sp, plates, depthd, out):
         bx[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)] = 1
         front = cv2.GaussianBlur(np.clip((d - sp["near"]) / 0.04 + 0.5, 0, 1) * bx, (0, 0), 0.8)
     if sp.get("frontmask"):
-        front = cv2.imread(f"{plates}/{sp['frontmask']}.png", 0).astype(np.float32) / 255
+        front = cv2.resize(cv2.imread(f"{plates}/{sp['frontmask']}.png", 0), UP, interpolation=cv2.INTER_CUBIC).astype(np.float32) / 255
     g, dr = np.array(sp.get("grade", [1, 1, 1]), np.float32), sp.get("drain", 0)
     tot = np.zeros((h, w), np.float32)
     for s in sp["dolls"]:
@@ -418,7 +450,8 @@ def paint(key, sp, plates, depthd, out):
             col = a[..., :3].astype(np.float32) / np.maximum(m, 1e-3)[..., None]
             if dr:
                 col = col * (1 - dr) + col.mean(2, keepdims=True) * dr
-            col = np.clip(col * g, 0, 255)
+            vs, vp = volume(m, w, tuple(sp.get("lit", (-0.45, -0.62))), 0.45 if nm == "head" else 0.0 if nm.startswith("tape") else 1.0)
+            col = np.clip((col * vs + vp) * g, 0, 255)
             m = m * (1 - (front if nm not in s.get("infront", []) else 0))
             res = res * (1 - m[..., None]) + col * m[..., None]
             tot = np.maximum(tot, m)
