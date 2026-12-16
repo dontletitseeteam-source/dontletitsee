@@ -76,6 +76,8 @@ Lessons (all 35 reels pulled in one call, so this replaces the 12-13 "skip rate 
 - Followers 4 (-1). YouTube gives nothing to judge.
 - **Applied to #5 (12-17):** 39.9 s instead of 29 s, 12 pictures on screen instead of 7-8, a three-night escalation so something new happens every 3-5 s,
   depth (2.5D) camera movement instead of flat zooms, a livelier free voice (Chatterbox; not yet heard by a person), and the huss as a joke at the end (it snores).
+- **Applied to #6 (12-18):** 40.6 s, a new event every 1-3 s, bright frame 1 with the whole wrong body (hookcheck V 146-159, S 110-116), this week's biggest seasonal topic (a shelf doll, our own design), and real character
+  animation in the middle, where #3 lost its stayers. The caption's send line names one exact person ("the friend who would move the doll").
 
 ## 2026-12-13 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |

@@ -1,13 +1,34 @@
 # IN THIS TOWN — progress log
 
-**NEXT (creator, updated 2026-12-16 03:45 IST):** queued: **12-16 #4 "Snow Day"**, **12-17 #5 "Half"** (below). The next free date is **12-18**.
-ElevenLabs is still **payg** (owner rule: no spend); `account_get_usage` first every run. #2 "The Better Son" never went out on Instagram (the 12-14
+**NEXT (creator, updated 2026-12-16 13:40 IST):** queued: **12-16 #4 "Snow Day"**, **12-17 #5 "Half"**, **12-18 #6 "Don't Move It Back"** (below). The next free date
+is **12-19**. ElevenLabs is still **payg** (owner rule: no spend); `account_get_usage` first every run. #2 "The Better Son" never went out on Instagram (the 12-14
 scheduled runs hit the Claude usage limit); its entry is still `queued`.
-**How to make #6 (copy ep5, it is the new quality bar):** 40-45 s, ~110 words, a new event every 3-5 s. Steps: prompts -> `localgen.py` plates (5 steps,
-768x1344, ~3 min each) -> `depth.py` -> `scene.py paint` (our monster as a LAYER behind the kid) -> `localgen.py --hires` blend (strength 0.34-0.36,
-1088x1920, 5-9 min each) -> `collect.py` -> voice with `cbx_takes.py` + `vo_pick.py` -> `build.py` (sound) + `shots.py` (pictures). Whole run ~2.5 h.
-**#6 idea (12-18 to 12-23 only, Christmas):** "In this town, the doll on the shelf moves every night. You never move it back." NIGHT 1 / NIGHT 2 / NIGHT 3.
-OUR OWN doll design (never the branded elf, its name, suit or logo). Otherwise the IRL STREAM format (v8.5).
+**How to make #7 (copy ep6, it is the new quality bar):** 40-45 s, ~115-120 words, a new event every 3-5 s. Steps: prompts -> `localgen.py` plates (5 steps, CFG 1.5,
+768x1344, ~2.5 min each) -> `fix_plates.py` (repairs) -> `paint_doll.py` + scenes.json (the creature painted PART BY PART at 1088x1920, `volume()` gives it round 3D shading)
+-> `localgen.py --hires` blend (strength 0.34-0.40, CFG 1.7, ~5 min each) -> `collect.py` (keep.json puts a face back that the blend changed) -> voice with
+`cbx_takes.py` + `vo_pick.py` -> `build.py` (sound; `audio` mode = sound only) + `shots.py` (pictures) with `puppet.py`. Whole run ~2 h 25 min, most of it blending.
+**Work order that saves time:** voice first (it fixes every shot time), then test every shot with the PAINTED pictures while the blends run.
+**#7 ideas (seasonal until 12-25):** "In this town, the last present under the tree is never for you. You don't read the tag." / for 12-30 to 01-01: "In this town, nobody counts down
+out loud on New Year's Eve. Something counts back." Otherwise the IRL STREAM format (v8.5) or #6's Part 2 (who shuts the door now that Mom moved him back?).
+
+## #6 "Don't Move It Back" (shelf doll; for 2026-12-18; creator run 2026-12-16 11:12-13:40 IST)
+Sources: `in-this-town/ep6/` (script.txt, vo_lines.json, audio/, prompts*.json, fix_plates.py, kid_door.py, paint_doll.py + scenes.json, puppet.py, engine25.py, collect.py,
+keep.json, spots.json, build.py, shots.py, img/ masks/ depth/, qa_sheet.jpg). Output `outputs/in-this-town-p6.mp4` (40.6 s, 17.7 MB, -14.2 LUFS, peak -0.7 dBFS, h264 1080x1920
++ AAC) + `.jpg` cover; jsDelivr @ `43351ac` (mp4 200 video/mp4 17,724,566 B, jpg 200 image/jpeg 419,780 B, both byte-identical).
+- **Story (standalone, seasonal):** "In this town, the doll on the shelf moves every night. You never move it back." It came with the house. Night 1 the stairs, night 2 the hall "and it was
+  taller", night 3 at the basement door, "arms out, like a goalie. It was shaking." He tapes it to the shelf. 3 AM: the basement door opens (huss x6, two eyes in the dark). "It was never
+  coming for me. It was holding the door shut. Every single night." He rips off the tape and says sorry, to a doll. It points at the door: "My turn." Last line = the rule again:
+  "I hold the door now. Every night. Mom keeps moving me back." Last picture: Mom walks off, the thing stands in front of her with its fingers on her shoulders.
+- **v8 recipe check:** rule in the first words / catch / reason ("It's a toy") / break (the tape) / three nights / twist / dark-funny last line that loops (all PASS); same hero (PASS); fast chopped
+  huss, two triplets + a slow set at the end (PASS); AI pictures, the painted doll blended in, code only moves it and adds captions, badges, face (PASS); global setting (PASS); voice: free local (payg).
+- **Frame 1:** bright living room, the whole doll on the mantel with legs down to the floor; at 0.2 s its arm swings onto his shoulder. hookcheck V 146-159 (PASS), S 110-116 (PASS, target 100; #5 had 94).
+- **Clarity test:** whisper on the final file returns every line ("ours" is heard as its homophone "hours"). A stranger gets: rule, three nights, the tape, what comes out, what the doll was doing, his turn, Mom undoes it. PASS.
+- **OUR OWN doll:** wooden ball head with a painted hair cap, teal striped romper, mustard scarf, limbs too long. Never the branded elf: no name, red suit, pointed hat or logo, also not in the title or caption.
+- **New in the engine:** (1) `puppet.py`: the doll is a puppet, so head, arms and legs turn on their joints, the legs grow in the hall, and its face is drawn live (it looks, blinks, squeezes its eyes shut when
+  the door is hit); (2) the generated basement door really swings open; (3) night light by candle; (4) tape strips that slap on and fly off; (5) a "NIGHT 4,016" counter over "every single night".
+- QA: contact sheets and full-size frames looked at; fixed: a ghost hand and a left-behind shadow when the doll moves, blotchy wood where its face was cleaned off, tape that the blend turned into pipes, a green hood, printed
+  trees and a second face on the hoodie, outdoor stairs, the thing's hand on the wall before the door opened, the kid's worried look lost in the blend, the sitting doll's broken face. The voice has not been heard by a person.
+- Cost: **0 credits.**
 
 ## #5 "Half" (winter; for 2026-12-17; creator run 2026-12-16 01:12-03:45 IST)
 Sources: `in-this-town/ep5/` (script.txt, vo_lines.json, cbx_takes.py, vo_pick.py, audio/ with the takes, localgen.py, prompts*.json, fix_plates.py,

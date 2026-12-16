@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-16 11:16 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg).**
+
 **2026-12-16 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg).**
 
 **2026-12-13 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #4 (12-16) made at 0 credits: local pictures + local Kokoro voice + the paid #1 huss take.**
@@ -113,3 +115,4 @@ BLOCK C Part 1's voice was already paid before this balance and is saved in `blo
 | 2026-12-12 02:35 IST | IN THIS TOWN #3 "Fire Watch" (for 12-15) | 0-credit build: 7 NEW pictures made locally on the cloud CPU (DreamShaper XL Lightning), Kokoro `am_michael` voice (local), the paid #1 Adam huss take; account_get_usage at 01:13 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
 | 2026-12-13 02:45 IST | IN THIS TOWN #4 "Snow Day" (for 12-16) | 0-credit build: local pictures, Kokoro voice, the paid #1 huss take; payg 0/10,000 | 0 | payg (0 used) |
 | 2026-12-16 03:45 IST | IN THIS TOWN #5 "Half" (for 12-17) | 0-credit build: 14 NEW local pictures (DreamShaper XL Lightning), Chatterbox voice (local, MIT licence), the paid #1 Adam huss take; account_get_usage at 01:15 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
+| 2026-12-16 13:40 IST | IN THIS TOWN #6 "Don't Move It Back" (for 12-18) | 0-credit build: 14 NEW local pictures (DreamShaper XL Lightning), Chatterbox voice (local, MIT licence), the paid #1 Adam huss take; account_get_usage at 11:16 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |

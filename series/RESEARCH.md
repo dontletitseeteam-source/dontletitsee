@@ -76,6 +76,9 @@ queued for 12-12. EVERY new episode copies that recipe and must look and sound a
    and 2.5D motion; the monster is painted on its own layer (`scene.py`) and blended at strength 0.34-0.36, so it can move by itself. Voice:
    **Chatterbox** (`pip install chatterbox-tts` in its own venv with torch 2.6 CPU, ~8 min for 11 lines, MIT licence) is livelier than Kokoro; speak
    lines in pairs, make 2 takes, let whisper choose. SDXL and Chatterbox together need a second swap file (10 GB): pause one (`kill -STOP`) while the other runs.
+   **12-16 second run (In This Town #6): the ep6 pipeline is the new default.** The creature is painted part by part with round shading at 1088x1920, blended at 0.38-0.40, then taken apart again
+   (`puppet.py`), so it walks, points, grows and makes faces: the closest we get to the owner's "I need a VIDEO" at 0 credits. The blend gives film-like wood and cloth, but it may change a face or drop a small
+   detail: compare every blend with the painting and put faces back (`keep.json`, or `"own": 1` for a whole doll). One 18 GB swap file covers everything.
 
 ## Owner directive v7 (2026-12-10 23:55 IST): QUALITY FIRST — AI-illustrated reels, no more flat code drawings
 The owner watched the two code-drawn prototypes (samples/2026-12-10/*.mp4) and rejected them hard ("no one wants to watch
@@ -710,7 +713,7 @@ Patterns vs our week:
 2. The town-rule opener outlives the huss sound: keep "In this town, <impossible rule>", use the huss as one gag, not as the hook.
 3. Serial, seasonal and domestic ("Day 3: it moved again") is what travels before Christmas: a three-night escalation fits it.
 4. Scary things inside the family home beat scary places this month (elf, chimney, porch).
-Turned into: #5's length and night-by-night structure. Next package idea (max one a week): **"NIGHT 1, NIGHT 2, NIGHT 3" with our own shelf doll for 12-18
+Turned into: #5's length and night-by-night structure. **Done 12-16: our own shelf doll = In This Town #6 (12-18).** Package idea was: **"NIGHT 1, NIGHT 2, NIGHT 3" with our own shelf doll for 12-18
 to 12-23** ("In this town, the doll on the shelf moves every night. You never move it back."). Next scan: Thursday 12-17 is inside 3 days -> Monday 12-21.
 
 ### 2026-12-10 11:15 IST (creator run, Thursday): scan covered by the owner session's research at 06:00 (v6)
