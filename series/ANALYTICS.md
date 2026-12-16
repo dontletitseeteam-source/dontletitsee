@@ -29,7 +29,7 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 ## Next improvements (max 3, read before writing every script; restructured 2026-12-09, nothing dropped)
 1. **STANDARDS (keep in every episode):** a bright, warm, recognizable frame 1 that passes hookcheck (V >= 130, S >= 100) and no dark
    beat before 6 s (S2 Ep 3 drained at 2.9 s -> 55.9% skip); the wedding world (baraat 11,424 plays, the top 2 reels are wedding);
-   ONE whole wrong body, big and centred, wrong in OUTLINE (too tall, upside down, backwards), never a detail you count; YouTube title
+   ONE whole wrong body, big and centred, wrong in OUTLINE (too tall, upside down, backwards), never a detail you count, **best standing in a row of NORMAL ones (12-17: all three @lexter2025 winners have that picture: 1,003 / 989 / 510)**; YouTube title
    = a hook sentence with the place in the first words and "taller than <place object>" when true (the only @lexter2025 winners,
    1,003 / 510), no "Part n". Keep the A/B card but do not judge by it (0 comments). Family-impersonation beat = optional.
 2. **IN THIS TOWN = the main show (owner v8). NEW GATE 2026-12-16: skip <= 38% AND average watch >= 15 SECONDS.** Over all 35 reels:
@@ -37,7 +37,7 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
    reel needs > 52% watched to get there, and ours hold 33-48%. **So from #5 an episode runs 40-45 s (P1's allowed maximum) with a NEW event
    every 3-5 s through the middle**, not a longer version of the same picture. Keep from 12-13: frame 1 BRIGHT with the wrong body whole,
    rule in the first words, no dark shot before 6 s (#3's skip fell to 33% with it). #3 lost its stayers after second 3 (local voice, 7 pictures,
-   slow middle): more pictures, real depth movement, a better free voice. Judge #5 on average watch SECONDS first, then reach.
+   slow middle): more pictures, real depth movement, a better free voice. Judge #5 on average watch SECONDS first, then reach. 12-17: frame 1 is solved (#4 skip 23.0%, third best ever); the middle is the job now (stayers watch ~56%).
 3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS.** First read 12-16: S3 Ep 8 "Send this to the cousin whose wedding is next" = 5 shares
    on 1,060 reach (4.7 per 1,000; S3 Ep 1-5: 0-2 shares), Ep 6 = 1 on 974: keep the line, make it name ONE exact person. Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
    people sent (16 shares). The IG caption's call to action adds one "Send this to the cousin who ..." line naming the relative the
@@ -45,6 +45,34 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-17 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| **in-this-town-p4 (#4 "Snow Day", bright frame 1, Kokoro voice)** | Instagram | 10 | **227** | **187** | 4 | **1 ("Part 2 plsss")** | 0 / 0 | 12.7 s (45% of 28.4 s) | **23.0%** |
+| in-this-town-p3 (#3 "Fire Watch") | Instagram | 34 | 127 | 103 | 0 | 0 | 0 / 0 | 9.8 s (33%) | 33.0% |
+| night-shift-3-p8 (wedding video, NO-VOICE) | Instagram | 82 | 1,268 | 1,060 | 13 | 0 | 3 / 5 | 17.7 s (31%) | 35.8% |
+| in-this-town-p1 (#1 "Replaced", Adam) | Instagram | 106 | 161 | 117 | 0 | 0 | 1 / 0 | 12.4 s (43%) | 44.4% |
+| night-shift-3-p6 / p5 / p4 / p3 | Instagram | 130-202 | 1,179 / 318 / 2,077 / 1,266 | 974 / 272 / 1,637 / 1,039 | 13 / 5 / 18 / 20 | 0 / 0 / 1 / 0 | 1/1, 0/1, 5/0, 1/2 | 20.1 / 18.3 / 26.7 / 27.8 s | 36.9 / 33.7 / 27.5 / 26.8% |
+| night-shift-2-p4 (baraat) | Instagram | 370 | 11,629 | 8,032 | 140 | 2 | 37 / 16 | 30.8 s | 22.1% |
+| all uploads since 12-05 | YouTube @dontletitsee (youtube_regin-mont) | — | Data API 403 quotaExceeded (9th time); Analytics 12-05..12-16: <= 5 views on every video | | | | | | |
+| **night-shift-3-p8 wedding video** / S2 p8 family photo / ITT #1 / every other upload since 12-05 | YouTube @lexter2025 (youtube_rachel-brod) | — | Data API quotaExceeded; Analytics: **989** / 510 / 1 / 0-1 | | | | | 32 s (55%) / 25 s (42%) | stay 53% / 41% |
+| Instagram followers | | | **4** (4 on 12-16: 0 gained) | | | | | | |
+
+No second-by-second curves: no main-channel video 3-10 days old has more than 5 views.
+
+Lessons:
+- **The frame-1 fix works, three episodes in a row: skip 44.4% (#1, dark) -> 33.0% (#3, bright but soft) -> 23.0% (#4, bright daylight + the whole wrong body).** 23.0% is the third-best
+  skip rate of all 36 reels (best: 21.4% wedding bride, 22.1% baraat). #4 also got In This Town's first likes (4) and its first comment, a stranger asking for Part 2: #5 today IS that Part 2.
+- **The middle is the gap now.** Taking out the skippers, stayers watched ~56% of #4 (#3: ~47%, #1 with the paid Adam voice: ~72%). 12.7 s is still under the 15 s half of the gate, and a 28 s reel can
+  hardly reach it: #5 and #6 (40 s, an event every 1-3 s) test exactly that. #4 is only 10 h old; 187 reach may still grow.
+- **@lexter2025 has a third winner: the wedding video, 989 views, 32 s average (55%).** Its three winners (exam hall 1,003, wedding video 989, family photo 510) share ONE picture: a bright, warm,
+  symmetric frame 1 with one too-tall figure, whole and centred, **standing among many normal ones** (benches of pupils, rows of relatives). The crowd gives the scale. The voiced vidaai (bride at the side,
+  behind a car) got 0. #4's snowman has the same shape but no row of normal ones in frame 1.
+- Keep/kill (72 h, control median of the last 5 P0 = 1,266): #1 161 and #3 127 (34 h) are far below. By the v6 rule P1 is out; the owner's v8 keeps it as the main show. What changes instead: the FORMAT.
+  The owner's second format (v8.5, IRL STREAM) has never been tried; the next free date (12-19) gets it.
+- **Applied to 12-19 (In This Town #7, package P9 IRL STREAM):** frame 1 = one wrong tree standing in a row of normal ones, bright dusk, whole body; a live chat and a robot donation voice so something new happens
+  every 1-2 s through the middle; a new loud character who talks (moving mouth), a new voice; the seasonal topic moves from dolls to Christmas trees.
+
 ## 2026-12-16 (IST 01:15 review; the 12-14 run only saved #5's first voice take before the Claude usage limit, 12-15 had no run, so two days are read together)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
