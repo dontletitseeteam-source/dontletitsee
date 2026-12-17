@@ -1377,9 +1377,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "KaDVJIeLyww",
+        "url": "https://youtube.com/shorts/KaDVJIeLyww",
+        "updated": "2026-12-17T08:02:20.781251Z",
+        "note": "uploaded private at 13:3x IST; publish at/after 14:55 IST"
       },
-      "note": "Creator 2026-12-16 03:40 IST: 0-credit build (ElevenLabs still payg). 39.9 s on purpose (12-16 review: no reel under 15 s average watch ever got reach). new local pictures with our own painted snowman, layered 2.5D motion, free Chatterbox voice checked with whisper. Standalone, and Part 2 of #4 Snow Day (12-16)."
+      "note": "Creator 2026-12-16 03:40 IST: 0-credit build (ElevenLabs still payg). 39.9 s on purpose (12-16 review: no reel under 15 s average watch ever got reach). new local pictures with our own painted snowman, layered 2.5D motion, free Chatterbox voice checked with whisper. Standalone, and Part 2 of #4 Snow Day (12-16).",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "ZX_FfERkiL4",
+        "url": "https://youtube.com/shorts/ZX_FfERkiL4",
+        "updated": "2026-12-17T08:02:20.781251Z",
+        "note": "uploaded private at 13:3x IST; publish at/after 14:55 IST"
+      }
     },
     {
       "id": "in-this-town-p6",
@@ -1421,7 +1432,7 @@
       "video_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@3f2115a3eb1d681d06413a9f730e04d21d3e0e19/outputs/in-this-town-p8.mp4",
       "cover_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@3f2115a3eb1d681d06413a9f730e04d21d3e0e19/outputs/in-this-town-p8.jpg",
       "video_url_fallback": "https://raw.githubusercontent.com/dontletitseeteam-source/dontletitsee/3f2115a3eb1d681d06413a9f730e04d21d3e0e19/outputs/in-this-town-p8.mp4",
-      "ig_caption": "In this town, if a tree is wearing a hat, you say hello. Because it used to be somebody. This one goes live. \ud83c\udf84\n\nIN THIS TOWN #8 (LIVE)\nIt asks if you said hello. Did you? YES or NO \ud83d\udc47\nSend this to the friend who never says hello back.\n\n#horror #scarystories #horrorstory",
+      "ig_caption": "In this town, if a tree is wearing a hat, you say hello. Because it used to be somebody. This one goes live. 🎄\n\nIN THIS TOWN #8 (LIVE)\nIt asks if you said hello. Did you? YES or NO 👇\nSend this to the friend who never says hello back.\n\n#horror #scarystories #horrorstory",
       "yt_title": "In this town, if a Christmas tree wears a hat, say hello. It used to be somebody. #shorts",
       "yt_description": "In this town, if a tree is wearing a hat, you say hello. Because it used to be somebody. Last night Milo counted the trees and counted one extra. This morning there is a small new tree in his yellow hat, and it is live.\n\nIN THIS TOWN #8: one town, one impossible rule. Want Part 3?\n\n#horror #scarystories #horrorstory #shorts",
       "instagram": {
