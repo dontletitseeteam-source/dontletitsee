@@ -1,0 +1,6 @@
+{
+ "W_two": {"seed": 951, "strength": 0.36, "cfg": 1.5, "neg": "face, eyes, hair, skin, statue, marble, stone, armor, bandage, text, letters, logo, watermark, frame, blurry, lowres",
+  "prompt": "3D animated movie still, stylized cartoon. Two tall human shaped Christmas gifts standing side by side, completely wrapped in white gift wrapping paper, crisp crumpled paper folds, white satin ribbon and sticky tape, big satin ribbon bow on top, plain dark grey background, soft studio light"},
+ "W_head": {"seed": 952, "strength": 0.36, "cfg": 1.5, "neg": "eyes, hair, skin, statue, marble, stone, armor, bandage, plastic, text, letters, logo, watermark, frame, blurry, lowres",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a human shaped Christmas gift, head and shoulders completely wrapped in white gift wrapping paper, crisp crumpled paper folds, white satin ribbon around the neck, sticky tape, big satin ribbon bow on top, plain dark grey background, soft studio light"}
+}
