@@ -1,0 +1,62 @@
+{
+ "LR_day": {
+  "seed": 901,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, people, person, child, man, woman",
+  "prompt": "3D animated movie still, stylized cartoon. Bright sunny Christmas morning, cozy family living room, big decorated Christmas tree on the left side, small colorful wrapped gift boxes on the wooden floor, big window with snow outside, wide empty floor in the middle, warm colors"
+ },
+ "K_up": {
+  "seed": 902,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Waist up shot of a cartoon teenage boy with big round eyes and messy black hair in a plain bright red hoodie, worried face, looking up to the right, plain light grey background, soft studio light"
+ },
+ "DT": {
+  "seed": 903,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, people, person, child, man, woman",
+  "prompt": "3D animated movie still, stylized cartoon. Evening, front view of one long wooden dining table in a cozy dining room, plates with food on the table, warm hanging lamp above, plain teal wall behind the table, empty room, symmetrical, cinematic"
+ },
+ "F_pan": {
+  "seed": 904,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border",
+  "prompt": "3D animated movie still, stylized cartoon. Morning, a family sits side by side behind a kitchen table with big stacks of pancakes: dad with brown beard, mom with long brown hair, a boy with messy black hair in a red hoodie, a little girl with pigtails, all nervous faces looking at the camera"
+ },
+ "D_socks": {
+  "seed": 905,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one happy dad with a short brown beard in a green sweater, holding up a pair of striped wool socks, big smile, warm colors"
+ },
+ "M_candle": {
+  "seed": 906,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one happy mom with long brown hair in a cream sweater, holding a burning candle in a glass jar in both hands, warm colors"
+ },
+ "G_ham": {
+  "seed": 907,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one very happy little girl with two brown pigtails in a pink sweater, holding a cute fluffy orange hamster in both hands, warm colors"
+ },
+ "K_deo": {
+  "seed": 908,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two boys, smile",
+  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of a cartoon teenage boy with big round eyes and messy black hair in a plain bright red hoodie, bored disappointed face, holding a small white plastic bottle in his hand, warm colors"
+ },
+ "LR_night": {
+  "seed": 901,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, people, person, child, man, woman, sun, daylight",
+  "prompt": "3D animated movie still, stylized cartoon. Night, dark cozy family living room, big decorated Christmas tree with glowing colorful lights on the left side, small gift boxes on the wooden floor, big window with blue moonlight, wide empty floor in the middle, eerie"
+ },
+ "K_night": {
+  "seed": 909,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night, close medium shot of a cartoon teenage boy with big round eyes and messy black hair in a plain bright red hoodie, curious face, biting his lip, one hand reaching forward, dark living room, colorful Christmas tree lights glow on his face"
+ },
+ "K_scared": {
+  "seed": 910,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two boys",
+  "prompt": "3D animated movie still, stylized cartoon. Night, close-up portrait of a cartoon teenage boy with big round eyes and messy black hair in a plain bright red hoodie, terrified, very wide open eyes, mouth open, dark living room with blurred colorful Christmas lights behind him, blue moonlight, cinematic horror"
+ },
+ "M_tape": {
+  "seed": 911,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Night living room, medium shot of one tired mom with long messy brown hair in a cream sweater, proud nervous smile, holding a big roll of red wrapping paper under her arm and scissors, warm lamp light"
+ }
+}

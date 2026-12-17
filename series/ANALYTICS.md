@@ -37,7 +37,7 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
    reel needs > 52% watched to get there, and ours hold 33-48%. **So from #5 an episode runs 40-45 s (P1's allowed maximum) with a NEW event
    every 3-5 s through the middle**, not a longer version of the same picture. Keep from 12-13: frame 1 BRIGHT with the wrong body whole,
    rule in the first words, no dark shot before 6 s (#3's skip fell to 33% with it). #3 lost its stayers after second 3 (local voice, 7 pictures,
-   slow middle): more pictures, real depth movement, a better free voice. Judge #5 on average watch SECONDS first, then reach. 12-17: frame 1 is solved (#4 skip 23.0%, third best ever); the middle is the job now (stayers watch ~56%).
+   slow middle): more pictures, real depth movement, a better free voice. Judge #5 on average watch SECONDS first, then reach. 12-17: frame 1 is solved (#4 skip 23.0%, third best ever); the middle is the job now (stayers watch ~56%). **12-18: 40 s instead of 28 s only bought +2 s of watching (#5: 13.2 s, but the best reach yet, 391 at 10 h). Next lever = ONE open question from second 5 to the last second, not a list of nights; and a last picture to argue about.**
 3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS.** First read 12-16: S3 Ep 8 "Send this to the cousin whose wedding is next" = 5 shares
    on 1,060 reach (4.7 per 1,000; S3 Ep 1-5: 0-2 shares), Ep 6 = 1 on 974: keep the line, make it name ONE exact person. Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
    people sent (16 shares). The IG caption's call to action adds one "Send this to the cousin who ..." line naming the relative the
@@ -45,6 +45,33 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-18 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| **in-this-town-p5 (#5 "Half", 39.9 s, layers + Chatterbox voice)** | Instagram | 10 | **469** | **391** | 4 | 0 | 0 / 0 | **13.2 s (33%)** | 30.4% |
+| in-this-town-p4 (#4 "Snow Day", 28.4 s) | Instagram | 34 | 254 | 209 | 6 | 1 | 0 / 0 | 12.7 s (45%) | 23.4% |
+| in-this-town-p3 (#3 "Fire Watch") | Instagram | 58 | 127 | 103 | 0 | 0 | 0 / 0 | 9.8 s (33%) | 33.0% |
+| night-shift-3-p8 (wedding video, NO-VOICE) | Instagram | 106 | 1,268 | 1,060 | 13 | 0 | 3 / 5 | 17.7 s (31%) | 35.8% |
+| in-this-town-p1 (#1 "Replaced", Adam) | Instagram | 130 | 161 | 117 | 0 | 0 | 1 / 0 | 12.4 s (43%) | 44.4% |
+| night-shift-3-p6 / p5 / p4 / p3 / p1 | Instagram | 154-274 | 1,179 / 318 / 2,078 / 1,266 / 1,311 | 974 / 272 / 1,637 / 1,039 / 987 | 13 / 5 / 18 / 20 / 8 | 0 / 0 / 1 / 0 / 0 | 1/1, 0/1, 5/0, 1/2, 2/0 | 20.1 / 18.3 / 26.7 / 27.8 / 24.1 s | 36.9 / 33.7 / 27.5 / 26.8 / 33.6% |
+| all uploads since 12-08 | YouTube @dontletitsee (youtube_regin-mont) | — | Data API 403 quotaExceeded (10th time); Analytics 12-08..12-17: <= 6 views on every video | | | | | | |
+| **wedding video** / exam hall / family photo / wheel / every In This Town upload | YouTube @lexter2025 (youtube_rachel-brod) | — | Analytics: **1,083** (3 subscribers gained) / 1,003 / 510 / 58 / <= 2 | | 13 / 5 / 2 / 0 | | | 32 s (55%) / 26 s / 25 s | stay 54% / 57% / 41% |
+| Instagram followers | | | **4** (4 on 12-17: 0 gained) | | | | | | |
+
+Second-by-second (wedding video, @lexter2025, 1,083 views, 57.8 s): 97% still there at 6 s, 76% at 12 s, 64% at 18 s, 50% at 30 s, 39% at 41 s, 29% at the end. The biggest loss is 6-20 s (the set-up), then it
+hardly loses anybody: whoever is still there at 25 s wants the answer.
+
+Lessons:
+- **#5 is the best In This Town so far: 469 views / 391 reach at 10 h (#4 had 227 / 187 at that age, #3 127 / 103, #1 157 / 113).** It is also the first reel under 15 s average watch that passed 172 reach, so the 15 s line is a
+  slope, not a wall. Three posts in a row grew: 127 -> 254 -> 469.
+- **Longer gives a few more seconds, not a bigger share.** Without the skippers, stayers watched about 18 s of #5 (46%) against about 16 s of #4 (56%). +11 s of film bought +2 s of watching. "Night 1, 2, 3" is a list: you can leave after any night.
+  What the wedding video has instead is ONE question that is open until the last second.
+- Skip went back up, 23.4% -> 30.4%: #5's frame 1 hides half the snowman behind the kid and cuts its arm in later; #4 showed the whole thing alone against the sky.
+- Likes come (4, 6), still no follows, no saves, no shares on any In This Town. Nobody sends them: nothing in them to argue about yet.
+- Keep/kill (72 h, control median of the last 5 P0 = 1,266): #1 161, #3 127 far below; #4 254 at 34 h, #5 469 at 10 h still running. P1 stays (owner v8), trend up. No P9 number before 12-20.
+- **Applied to 12-21 (In This Town #9 "The Last Present"):** one puzzle instead of a list: "There's four of us. There were five presents." in second 5, answered by "There's four of us. Last night, I counted five." in the last second; the whole
+  wrong body alone in the middle of frame 1 among normal small presents; a last picture you have to look at twice (two identical wrapped dads, "WHICH ONE IS DAD? LEFT / RIGHT") so there is something to comment and to send.
+
 ## 2026-12-17 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|

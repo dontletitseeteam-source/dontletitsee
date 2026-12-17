@@ -1,5 +1,7 @@
 # IN THIS TOWN — progress log
 
+**WORK IN PROGRESS (creator, 2026-12-18 01:20 IST): #9 "The Last Present" for 2026-12-21 is being built in `in-this-town/ep9/`. If you read this in a later run and 12-21 is still empty in queue.json, resume it from there.**
+
 **NEXT (creator, updated 2026-12-17 11:30 IST):** queued: **12-17 #5 "Half"**, **12-18 #6 "Don't Move It Back"**, **12-19 #7 "Forty-One Has Legs"**, **12-20 #8 "Forty-Two Has a Hat"** (below). The next free date is **12-21**. #8 was a re-cut of #7 because Hugging Face was blocked: check `curl -s -o /dev/null -w "%{http_code}" https://huggingface.co` first; if it is reachable, #9 = new pictures (narrated, copy ep6).
 ElevenLabs is still **payg** (owner rule: no spend); `account_get_usage` first every run. #2 "The Better Son" never went out on Instagram (the 12-14 runs hit the Claude usage limit); its entry is still `queued`.
 **Two pipelines now, pick by story:** (A) `ep6/` = narrator + puppet creature, 14 blended pictures, ~2 h 25 min. (B) **`ep7/` = LIVE STREAM (package P9): one talking character on a phone screen + chat + donation robot + one creature
