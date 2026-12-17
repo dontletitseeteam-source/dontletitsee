@@ -28,6 +28,14 @@ Output `outputs/in-this-town-p8.mp4` (43.9 s, 17.8 MB, -14.6 LUFS, peak -0.7 dBF
   low colour in the morning grade. Engine note: render parts in separate work dirs (`/root/work/w8p0..3`); in one dir the parallel runs overwrite each other's audio files and crash.
 - Cost: **0 credits.**
 
+- **Second look by the 11:12 IST run (nothing in the queue or the files changed):**
+  - Voice: whisper base.en on the final mix returns every line. Two near-misses, both covered by on-screen text: "chat" heard as "Chad", "has a phone" heard as "as a phone".
+  - **Weak spot: 18.8-28.0 s is ONE picture (the fallen phone), 9.2 s without a cut** (PLAYBOOK: never more than 3 s). The rotated plate is too small for the frame, so its edges are mirrored: the fence and the pines fold into a
+    kaleidoscope, the hat is cut off at the right edge and the chat sits on forty-one's boot. When the numbers come in, look at the retention curve at 19-28 s first.
+  - **For #9:** max 3 s per picture through the middle (cut to the sign, the boots or the chat during a walk-past), and give a rotated shot its own plate, never mirrored edges.
+  - Network: at 11:13 IST this run's shell DID reach huggingface.co (DreamShaper file 206, whisper downloaded) and download.pytorch.org (200). The block differs per session: test it every run.
+  - Why two runs: the old creator task (11:00 IST) and this one (11:12 IST) both fired. The old one built #8; this one held back. **Always look for a fresh "work in progress" commit on main before building.**
+
 ## #7 "Forty-One Has Legs" (package P9 IRL STREAM, first one; seasonal; for 2026-12-19; creator run 2026-12-17 01:12 IST)
 Sources: `in-this-town/ep7/` (script.txt, prompts*.json, prep_people.py, people.py, paint_tree.py, split_tree.py, tree.py, fix_plates.py, ui.py, stream.py, cover.py, build.py, spots.json, audio/, img/, masks/, qa_sheet.jpg).
 Output `outputs/in-this-town-p7.mp4` (44.6 s, 17.8 MB, -14.5 LUFS, peak -0.9 dBFS, h264 1080x1920 + AAC) + `.jpg` cover; jsDelivr @ `af6d165` (mp4 200 video/mp4 17,813,388 B, jpg 200 image/jpeg 592,414 B, both byte-identical).
