@@ -10,6 +10,10 @@ voice: `vo_kok.py` (robot + synthetic reference voice) -> `cbx_takes.py` -> `vo_
 **Ideas for 12-20 to 12-25:** #8 = Part 2 of #7 (forty-two's side: "In this town, if a tree is wearing a hat, you say hello. I'm the one under the hat."); or "In this town, the last present under the tree is never for you. You don't read the
 tag."; for 12-30 to 01-01: "In this town, nobody counts down out loud on New Year's Eve. Something counts back." Pick by the 12-19 to 12-21 numbers of #5, #6, #7.
 
+## #8 "Forty-Two Has a Hat" (WORK IN PROGRESS; P9 IRL STREAM #2; for 2026-12-20; creator run 2026-12-17 11:00 IST)
+- This run's shell can't reach Hugging Face (403 from the proxy: no DreamShaper, Chatterbox or whisper), so #8 re-cuts the #7 pictures and the #7 tree puppet (as #2 re-cut #1). Kokoro still downloads from GitHub.
+- Script + voice saved: `in-this-town/ep8/` (script.txt, vo_lines.json, vo8.py, audio/L_*.mp3 + lines.json, 30.1 s of speech, 0 credits). Next: build.py + show.py (shots), QA, render, queue.
+
 ## #7 "Forty-One Has Legs" (package P9 IRL STREAM, first one; seasonal; for 2026-12-19; creator run 2026-12-17 01:12 IST)
 Sources: `in-this-town/ep7/` (script.txt, prompts*.json, prep_people.py, people.py, paint_tree.py, split_tree.py, tree.py, fix_plates.py, ui.py, stream.py, cover.py, build.py, spots.json, audio/, img/, masks/, qa_sheet.jpg).
 Output `outputs/in-this-town-p7.mp4` (44.6 s, 17.8 MB, -14.5 LUFS, peak -0.9 dBFS, h264 1080x1920 + AAC) + `.jpg` cover; jsDelivr @ `af6d165` (mp4 200 video/mp4 17,813,388 B, jpg 200 image/jpeg 592,414 B, both byte-identical).

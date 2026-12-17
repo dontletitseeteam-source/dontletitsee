@@ -1,0 +1,32 @@
+IN THIS TOWN #8 - "Forty-Two Has a Hat" (creator run 2026-12-17 11:00 IST, for 2026-12-20). Package P9 IRL STREAM, second try. Standalone; also Part 2 of #7
+(told by tree forty-two = Milo, the morning after). Seasonal (Christmas trees, peak until 12-25).
+Why a re-cut of #7's pictures: this run's shell could not reach Hugging Face (no picture model, no whisper), so #8 is built from the #7 pictures and the #7 tree
+puppet (like #2 was built from #1), with new shots, new chat, a talking tree and a new ending. 0 credits (ElevenLabs is payg = owner rule: no spend).
+Voices (local Kokoro, Apache-2.0): forty-two (Milo, now a small tree in his yellow hat and boots) = am_puck (the voice Milo's #7 voice was led by);
+the donation robot = bm_lewis (same as #7). Huss: the PAID #1 Adam huss take, pitched down (forty-one).
+
+42    In this town, if a tree is wearing a hat, you say hello.
+      Because it used to be somebody.
+      What's up, chat! It's me. Milo.
+ROBOT Bro. You're a tree.
+42    Yeah. Last night I counted the trees.
+      I counted one extra.
+      And it counted me back.
+      Good news, I can still stream.
+      Bad news, no hands.
+      Okay, somebody's coming. Act normal.
+      Trees don't blink.
+      [boot prints come to the phone, stop, walk away]
+      They didn't say hello.
+      So they took forty-one home.
+ROBOT Bro. Forty-one hates living rooms.
+      [a living room; forty-one's lights go out; two eyes stay on]
+42    Wait. Somebody picked up my phone.
+      Hi. Did you say hello?
+      [the camera flips by itself: forty-one is right behind you. HUSS x6]
+ROBOT Forty-three has a phone.
+      [needles grow in from the edges of the screen; end card PART 3? / IN THIS TOWN #8]
+
+v8 recipe: rule in the first words / catch ("it used to be somebody") / the reason we watch (a tree goes live) / the break (they didn't say hello) /
+escalation: no hands, someone coming, forty-one taken home, the living room / twist: YOU picked up the phone / dark-funny last line that answers the rule
+("Forty-three has a phone.").
