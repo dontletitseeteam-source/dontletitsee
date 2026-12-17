@@ -36,7 +36,7 @@ ORDER = [("rule", "C1_0", 0.20), ("reason", "C1_1", 0.42), ("four", "C2_0", 0.22
          ("peel", "C6_0", 0.20), ("one", "C6_1", 0.30), ("RIP", None, 1.15), ("tag", "C7_0", 0.14), ("gram", "C7_1", 0.40), ("G", "G1_0", 0.42),
          ("HUSS", None, 0.14), ("paper", "C8_0", 0.22), ("mom", "C8_1", 0.36), ("walk", "C9_0", 0.18), ("see", "C9_1", 0.04), ("H3", None, 0.30),
          ("us", "C10_0", 0.40), ("count", "C10_1", 0.0)]
-TAIL = 2.7
+TAIL = 3.0
 
 
 def chop(a, idx, gap):
@@ -393,10 +393,11 @@ hit(T["reason"], 0.7)
 SUCK0 = [word("reason", 1), word("reason", 5)]
 for j, t_ in enumerate(SUCK0):
     breathe(t_, 0.40, 0.8, j)
-FOUR = [T["four"] + 0.06 + 0.17 * j for j in range(4)]
+FOUR = [T["four"] - 0.11 + 0.19 * j for j in range(4)]
 for j, t_ in enumerate(FOUR):
     pop(t_, (523, 587, 659, 784)[j], 0.55)
-FIVE = [T["five"] + 0.02 + 0.15 * j for j in range(4)] + [word("five", 2) + 0.02]
+w5p = word("five", 2) + 0.02
+FIVE = [T["five"] - 0.05 + (w5p - T["five"] + 0.05) * j / 4.4 for j in range(4)] + [w5p]
 for j, t_ in enumerate(FIVE):
     pop(t_, (523, 587, 659, 784, 370)[j], 0.5)
 hit(FIVE[4], 0.9)
@@ -498,8 +499,12 @@ drone(w5, TOTAL - 0.1, 46, 0.13)
 tune(END["count"] + 0.25, TOTAL - 0.15, 0.22, s16 * 2.2, 0.985, 3.0, False)
 for j, t_ in enumerate(BT):
     breathe(t_, 0.42, 1.0, 140 + j)
+ENDCUT = [END["count"] + 0.58, END["count"] + 1.12, END["count"] + 1.62]
+for j, t_ in enumerate(ENDCUT):
+    add(mus, whoosh(0.16, 0.35, 60 + j), t_ - 0.10)
+    add(mus, k808, t_, 0.6)
 for j in range(4):
-    add(mus, knock(0.5, 420 - 20 * j, 80 + j), END["count"] + 1.55 + 0.07 * j)  # fingers on the table
+    add(mus, knock(0.6, 420 - 20 * j, 80 + j), ENDCUT[2] + 0.12 + 0.07 * j)  # fingers on the table
 
 vbuf = np.zeros(n, np.float32)
 add(vbuf, voice, 0.0)
@@ -514,7 +519,7 @@ mix /= np.max(np.abs(mix)) * 1.08
 with wave.open(D + "mix_raw.wav", "wb") as w_:
     w_.setnchannels(1), w_.setsampwidth(2), w_.setframerate(SR)
     w_.writeframes((np.clip(mix, -1, 1) * 32000).astype(np.int16).tobytes())
-ff(D + "mix_raw.wav", D + "mix.wav", f"volume={os.environ.get('GAIN', '5.8')}dB,alimiter=limit=0.80:attack=2:release=60:level=disabled")
+ff(D + "mix_raw.wav", D + "mix.wav", f"volume={os.environ.get('GAIN', '7.4')}dB,alimiter=limit=0.80:attack=2:release=60:level=disabled")
 
 if __name__ == "__main__":
     mode = sys.argv[2] if len(sys.argv) > 2 else "audio"
@@ -522,4 +527,4 @@ if __name__ == "__main__":
     if mode != "audio":
         import show
         show.run(sys.argv, dict(T=T, END=END, HUSS=HUSS, B1=B1, B3=B3, BT=BT, W2=W2, TOTAL=TOTAL, D=D, mouth=mouth, HERE=HERE, TILT=TILT, SUCK0=SUCK0, FOUR=FOUR, FIVE=FIVE, OPEN=OPEN,
-                                CLOSE=CLOSE, EYE=EYE, RT=RT, WRAP=WRAP, TAPE=TAPE, STEPS=STEPS, US=US, DARK=DARK, C5=C5, word=word, SR=SR))
+                                CLOSE=CLOSE, EYE=EYE, RT=RT, WRAP=WRAP, TAPE=TAPE, STEPS=STEPS, US=US, DARK=DARK, C5=C5, ENDCUT=ENDCUT, word=word, SR=SR))

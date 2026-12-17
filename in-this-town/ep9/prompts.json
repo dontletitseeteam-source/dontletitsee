@@ -25,9 +25,9 @@
   "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, chest-up portrait of a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, bored disappointed face, half closed eyes, holding one small white plastic bottle in his hand, warm colors"
  },
  "D_socks": {
-  "seed": 905,
-  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one dad with long brown hair and a big brown beard in a green hoodie, holding up a pair of striped wool socks in front of his chest, small confused smile, warm colors"
+  "seed": 975,
+  "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, print on clothes, frame, border, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, chest-up shot of a cartoon dad with big round eyes, big nose, long brown hair and a big brown beard, plain green hoodie, holding up one striped wool sock, confused smile, warm colors"
  },
  "F_pan": {
   "seed": 904,
@@ -35,29 +35,24 @@
   "prompt": "3D animated movie still, stylized cartoon. Morning, a family sits side by side behind a kitchen table with big stacks of pancakes: dad with brown beard, mom with long brown hair, a boy with messy black hair in a red hoodie, a little girl with pigtails, all nervous faces looking at the camera"
  },
  "M_candle": {
-  "seed": 906,
-  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one young mom with long brown hair in a red hoodie, holding a burning candle in a glass jar in both hands, happy smile, warm colors"
+  "seed": 976,
+  "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, print on clothes, frame, border, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, chest-up shot of a cartoon mom with big round eyes and long brown hair, plain red hoodie, holding a burning candle in a glass jar in both hands, happy smile, warm colors"
  },
  "G_ham": {
-  "seed": 907,
-  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one little girl with long dark brown hair, purple headband and lime green vest, very happy, holding one cute fluffy orange hamster in both hands, warm colors"
+  "seed": 977,
+  "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, print on clothes, frame, border, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, chest-up shot of a cartoon little girl with big round eyes, long dark brown hair, purple headband, plain lime green vest, very happy, holding one cute fluffy orange hamster in both hands, warm colors"
  },
  "K_night": {
   "seed": 933,
   "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, text, letters, logo, watermark, frame, two heads, two people",
   "prompt": "3D animated movie still, stylized cartoon. Night, chest-up portrait of a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, curious, one hand reaching forward, dark living room behind him, colorful Christmas tree lights"
  },
- "K_scared": {
-  "seed": 934,
-  "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, watermark, frame, two heads, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Night, close-up of a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, terrified, very wide open eyes, open mouth, looking at the camera, chest-up portrait, head in the center, dark room with blurred Christmas lights behind him"
- },
  "M_tape": {
-  "seed": 911,
-  "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Night living room, medium shot of one young mom with long brown hair in a red hoodie, messy hair, proud nervous smile, holding scissors and a big roll of red wrapping paper, warm lamp light"
+  "seed": 978,
+  "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, print on clothes, frame, border, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy living room at night, chest-up shot of a cartoon mom with big round eyes and long messy brown hair, plain red hoodie, proud nervous smile, holding scissors and a big roll of red gift paper, warm lamp light"
  },
  "LR_day": {
   "seed": 901,

@@ -220,19 +220,19 @@ def s_four(t):
 
 def s_five(t):
     T, P, F = C["T"], C["SP"], C["FIVE"]
-    u = ease((t - F[4] + 0.12) / 0.16)
-    f, M = room(t, 0.5, 0.70 - 0.16 * u, 1.16 - 0.24 * u + 0.02 * (t - T["five"]), 2.0)
-    hops = [0.03 * max(0, math.sin(min(1, max(0, (t - F[i]) / 0.22)) * math.pi)) for i in range(4)]
+    f, M = room(t, 0.5, 0.56 - 0.02 * ease((t - F[4]) / 0.3), 0.90 + 0.02 * (t - T["five"]) + 0.07 * back((t - F[4]) / 0.16) * (t >= F[4]), 2.0)
+    hops = [0.035 * max(0, math.sin(min(1, max(0, (t - F[i]) / 0.22)) * math.pi)) for i in range(4)]
     f = allbox(f, M, hops, (0, 1))
     t2 = st(t)
     hop = 0.035 * max(0, math.sin(min(1, max(0, (t2 - F[4]) / 0.25)) * math.pi))
-    f, _ = stand(f, M, thing(), *P["thing"], hop=hop, nod=0.018 * ease((t2 - F[4] - 0.15) / 0.2), suck=pulse(t2, [F[4] + 0.45]))
+    f, (x, y, h) = stand(f, M, thing(), *P["thing"], hop=hop, nod=0.018 * ease((t2 - F[4] - 0.15) / 0.2), suck=pulse(t2, [F[4] + 0.45]))
     f = allbox(f, M, hops, (2, 3))
+    C["_m5"] = [(at(M, P["boxpos"][i][0], 0)[0], at(M, 0, P["boxpos"][i][1])[1] - 0.50 * P["boxpos"][i][2] * SW * at(M, 0, 0)[2]) for i in range(4)] + [(min(955, x + 0.235 * h), y - 0.88 * h)]
     return day(f)
 
 
 def s_open(t):
-    i = max(j for j in range(4) if t >= C["OPEN"][j] - 0.10)
+    i = max([0] + [j for j in range(4) if t >= C["OPEN"][j] - 0.10])
     n, t0 = FACES[i], C["OPEN"][i] - 0.10
     cx, cy, z = C["SP"]["full"][n]
     v = t - t0
@@ -275,19 +275,19 @@ def s_breath(t):
     s = 1.05 + 0.08 * v + punch(t, T["breath"], 0.2)
     for j, b in enumerate(S):
         if t >= b - 0.03:
-            s = (1.45, 1.95, 2.7)[j] + 0.25 * (t - b)
+            s = (1.45, 1.9, 2.35)[j] + 0.25 * (t - b)
     f = warp(soft("LR2"), cam(0.55, 0.40, 1.6, t, 1.0, 1.0))
     f = day(f)
     k = ease(v / 0.8)
     f = f * (1 - 0.30 * k) * np.array([1 + 0.12 * k, 1, 1 - 0.14 * k], np.float32)
     g = [a + (b - a) * k for a, b in zip(DAY, (0.96, 0.86, 0.84))]
-    return head().put(f, 540, 800, s, 0.015 * math.sin(t2 * 2), g, y=0.085 + 0.012 * ease((s - 1.2) / 1.0), suck=pulse(t2, [C["word"]("breath", 3)] + S, 0.14, 0.10, 0.20), nod=0.003 * math.sin(t2 * 23) * k)
+    return head().put(f, 540, 800, s, 0.015 * math.sin(t2 * 2), g, y=0.085 + 0.012 * ease((s - 1.2) / 1.0), suck=max(pulse(t2, [C["word"]("breath", 3)] + S[:2], 0.14, 0.10, 0.20), pulse(t2, S[2:], 0.16, 0.38, 0.14)), nod=0.003 * math.sin(t2 * 23) * k)
 
 
 def s_pan(t):
     """breakfast: it stands behind them, closer in every cut"""
     P, K = C["SP"]["pan"], C["CLOSE"]
-    i = max(j for j in range(4) if t >= K[j] - 0.02)
+    i = max([0] + [j for j in range(4) if t >= K[j] - 0.02])
     x, y, ht, ang, nod = P["it"][i]
     t2 = st(t)
     cx, cy, z = P["c"][i]
@@ -433,32 +433,37 @@ INK = (0.12, 0.10, 0.34)
 
 
 def s_tag(t):
+    """four cuts: the tag comes up / closer: from Grandma / the other side / the eye behind it, searching"""
     T, w = C["T"], C["word"]
     t2 = st(t)
-    f, _ = nroom(t, 0.55, 0.42, 1.5, 6.0, b=14)
+    c2, c3, c4 = T["gram"] - 0.04, T["G"] - 0.10, w("G", 4) - 0.03
+    ph = 0 if t < c2 else 1 if t < c3 else 2 if t < c4 else 3
+    t0 = (T["tag"], c2, c3, c4)[ph]
+    v = t - t0
     u = ease((t - T["tag"]) / 0.5)
-    g = ease((t - T["G"] + 0.10) / 0.2)
+    f, _ = nroom(t, 0.55, 0.42, 1.5, 6.0, b=14)
     H_ = head()
     H_.tear = dict(open_=1.0, **eyeat(t2))
-    f = H_.put(f, 540 - 30 * g, 640 - 90 * u + 60 * g, 1.05 + 0.10 * u + 0.14 * g + 0.03 * (t - T["tag"]), 0.01 * math.sin(t2 * 2), NITE, nod=0.003 * math.sin(t2 * 3), suck=0.7 * pulse(t2, [T["gram"] + 0.5, T["G"] + 1.0]))
+    hs, hx, hy = ((1.05 + 0.10 * u, 540, 640 - 90 * u), (1.30, 560, 470), (1.12, 520, 610), (2.05, 540 - EYEPOS[0] * 4300 * 2.05, 600 - (EYEPOS[1] - 0.085) * 4300 * 2.05))[ph]
+    hs += 0.05 * v
+    f = H_.put(f, hx, hy, hs, 0.01 * math.sin(t2 * 2), NITE, nod=0.003 * math.sin(t2 * 3), suck=0.7 * pulse(t2, [T["gram"] + 0.5, T["G"] + 1.0]))
     H_.tear = None
     f = nite(f)
-    if t < T["HUSS"] - 0.40:  # the face behind goes soft while we read, then it is sharp again
-        k = u * (1 - ease((t - C["END"]["G"] + 0.12) / 0.2))
-        if k > 0.02:
-            q = cv2.resize(cv2.GaussianBlur(cv2.resize(f, (W // 4, H // 4), interpolation=cv2.INTER_AREA), (0, 0), 0.3 + 2.4 * k), (W, H))
-            f = f * (1 - k) + q * k
-    an = -0.05 + 0.05 * math.sin(t * 2.4)
-    ty = 1180 + 220 * (1 - u)
-    s = 0.62 + 0.46 * u
-    f = string(f, 470, 820 - 60 * u, 540 - 380 * s, ty)
-    if t < T["G"] - 0.10:
-        lines = [("from:", 92, -70, INK, None), ("Grandma", 190, 110, (0.70, 0.08, 0.10), None)]
-        sx = 1 - 2 * ease((t - T["G"] + 0.2) / 0.2) * 0.5
+    k = (u, 1.0, 1.0, 0.0)[ph]  # the face behind is soft while we read, sharp in the last cut
+    if k > 0.02:
+        q = cv2.resize(cv2.GaussianBlur(cv2.resize(f, (W // 4, H // 4), interpolation=cv2.INTER_AREA), (0, 0), 0.3 + 2.4 * k), (W, H))
+        f = f * (1 - k) + q * k
+    an = (-0.05, 0.04, -0.04, 0.03)[ph] + 0.04 * math.sin(t * 2.4)
+    ty = (1180 + 220 * (1 - u), 1010, 1120, 1480)[ph]
+    s = ((0.62 + 0.46 * u), 1.30, 1.16, 0.98)[ph] + 0.05 * v + punch(t, t0, 0.10) * (ph > 0)
+    if ph < 3:
+        f = string(f, 470, (820 - 60 * u, 560, 720)[ph], 540 - 380 * s, ty)
+    if ph < 2:
+        lines, sx = [("from:", 92, -70, INK, None), ("Grandma", 190, 110, (0.70, 0.08, 0.10), None)], 1 - ease((t - c3 + 0.10) / 0.10)
     else:
         lines = [("It can't see you", 112, -92, INK, w("G", 0)), ("through the paper.", 112, 34, (0.70, 0.08, 0.10), w("G", 4)), ("love, Grandma", 80, 158, INK, w("G", 7))]
-        sx = ease((t - T["G"] + 0.10) / 0.12)
-    return tag(f, 540, ty, s, an, sx, lines, t)
+        sx = ease((t - c3) / 0.10) if ph == 2 else 1.0
+    return tag(f, 540 + 8 * math.sin(t * 1.9), ty, s, an, sx, lines, t)
 
 
 # ---------------- it gets out ----------------
@@ -488,10 +493,12 @@ def s_huss(t):
         H_.tear = None
         return nite(f)
     if t < Z[4] - 0.03:
-        n = C["SP"]["full"]["K_scared"]
         sx, sy = shake(t, 8)
-        M = cam(n[0], n[1], n[2] + 0.45 * (t - Z[2]) + punch(t, Z[2] - 0.03, 0.25), t, 1.0, 8.0, sx, sy)
-        return sat(warp(pic("K_scared"), M), 1.15, 0.80)
+        v = t - Z[2]
+        f, _ = nroom(t, 0.55, 0.42, 1.5 + 0.2 * v, 8.0, b=14)
+        k = 1.36 + 0.55 * v + punch(t, Z[2] - 0.03, 0.25)
+        f = kid(f, 540 + sx, 850 + 400 * k + sy, k, t, 0.02 * math.sin(t * 29), (0.84, 0.86, 0.92), talk=False, mouth=0.98 + 0.10 * math.sin(t * 40), lid=0.0, wide=1.0)
+        return nite(f)
     v = t - Z[4]
     sx, sy = shake(t, 16)
     f, _ = nroom(t, 0.55, 0.45, 1.2 + 0.5 * v, 6.0, b=8)
@@ -564,7 +571,7 @@ def s_mom(t):
 SEAT = [("dad", False), ("mom", True), ("kid", False), ("sis", True), ("dad", True)]
 
 
-def table(t, cx, cy, zz, sits, it=None, seed=0.0, dark=0.0, sucks=None, a=1.0):
+def table(t, cx, cy, zz, sits, it=None, seed=0.0, dark=0.0, sucks=None, a=1.0, nods=None):
     """plate -> the thing (it walks between the wall and the chairs) -> the wrapped family -> the table again. sits = [(seat, gx, ht)]"""
     P = C["SP"]["table"]
     M = cam(cx, cy, zz, t, a, seed)
@@ -582,7 +589,7 @@ def table(t, cx, cy, zz, sits, it=None, seed=0.0, dark=0.0, sucks=None, a=1.0):
         X, Y, z = at(M, gx, P["floor"])
         s = sucks.get(i, 0.0) if sucks else 0.0
         f = shadow(f, X + 14 * z, Y - 0.62 * ht * SH * z, 0.15 * ht * SH * z, 0.30 * ht * SH * z, 0.28, (20, 24, 30))
-        f = fam(n).draw(f, X, Y, ht * SH * z, 0.006 * math.sin(t2 * 2 + i), grade=LAMP, flip=fl, suck=s, nod=0.002 * math.sin(t2 * 1.7 + i * 2), sx=1.04)
+        f = fam(n).draw(f, X, Y, ht * SH * z, 0.006 * math.sin(t2 * 2 + i), grade=LAMP, flip=fl, suck=s, nod=0.002 * math.sin(t2 * 1.7 + i * 2) + (nods or {}).get(i, 0.0), sx=1.04)
     m = need("tabm", lambda: loadm(MSK, "DT"))
     al = warp(m, M)[..., None]
     f = f * (1 - al) + warp(pic("DT"), M) * al
@@ -644,9 +651,17 @@ def s_count(t):
     dark = 1.0 if t < b else (0.75 if (t - b) % 0.09 < 0.045 and t < b + 0.2 else 0.0)
     v = t - T["count"]
     w5 = C["word"]("count", 4)
-    z = 0.885 + 0.02 * v + punch(t, w5, 0.05) + 0.035 * ease((t - E["count"] - 0.4) / 2.0)
-    f, M = table(t, 0.5, 0.52, z, P["five"], None, 13.0, dark, sucks={P["guilty"]: 0.9 * pulse(st(t), C["BT"])})
-    return hook_fingers(f, M, t, E["count"] + 1.55)
+    z = 0.885 + 0.02 * v + punch(t, w5, 0.05)
+    cx, cy, (L0, R0, W0) = 0.5, 0.52, C["ENDCUT"]
+    if L0 <= t < R0:  # a look at the left one (it breathes), a look at the right one, and back
+        z, cx, cy = 1.95 + 0.25 * (t - L0) + punch(t, L0, 0.25), 0.16, 0.545
+    elif R0 <= t < W0:
+        z, cx, cy = 1.95 + 0.25 * (t - R0) + punch(t, R0, 0.25), 0.84, 0.545
+    elif t >= W0:
+        z = 0.91 + 0.03 * (t - W0) + punch(t, W0, 0.05)
+    f, M = table(t, cx, cy, z, P["five"], None, 13.0, dark, sucks={P["guilty"]: 0.9 * pulse(st(t), C["BT"])},
+                 nods={P["guilty"]: 0.030 * back((st(t) - C["ENDCUT"][2] - 0.35) / 0.2)} if st(t) > C["ENDCUT"][2] + 0.35 else None)
+    return hook_fingers(f, M, t, C["ENDCUT"][2] + 0.10)
 
 
 def shot(t):
@@ -698,11 +713,12 @@ def caption(c, t):
     if cur:
         G.append(cur)
     for gi, g in enumerate(G):
-        nxt = G[gi + 1][0][0] - 0.03 if gi + 1 < len(G) else 1e9
-        if g[0][0] - 0.03 <= t < min(nxt, g[-1][1] + 0.45):
+        of = lambda q: 0.10 if q[0][3] in ("socks", "candle", "ham", "deo") else 0.06 if q[0][0] - T[q[0][3]] < 0.12 else 0.03  # with the cut
+        nxt = G[gi + 1][0][0] - of(G[gi + 1]) if gi + 1 < len(G) else 1e9
+        if g[0][0] - of(g) <= t < min(nxt, g[-1][1] + 0.45):
             txt = " ".join(w for _, _, w, _ in g).upper()
             h = any(w.lower().strip(".,?!…") in HOT for _, _, w, _ in g)
-            text(c, txt, W / 2, C["SP"]["capy"].get(g[0][3], 1390), 104 if len(txt) < 15 else 86, (RED if g[0][3] in REDK else YEL) if h else WHT, scale=0.8 + 0.2 * min(1, (t - g[0][0] + 0.03) / 0.08))
+            text(c, txt, W / 2, C["SP"]["capy"].get(g[0][3], 1390), 104 if len(txt) < 15 else 86, (RED if g[0][3] in REDK else YEL) if h else WHT, scale=0.8 + 0.2 * min(1, (t - g[0][0] + of(g)) / 0.08))
             break
 
 
@@ -713,21 +729,20 @@ def line(c, x0, x1, y, col, a=1.0):
 
 def words(c, t):
     T, E, w = C["T"], C["END"], C["word"]
-    if t < 2.3:
-        text(c, "IN THIS TOWN #9", W / 2, 150, 62, YEL, alpha=min(1, t / 0.12 + 0.3) * min(1, (2.3 - t) / 0.2))
+    te = T["reason"] - 0.07
+    if t < te:
+        text(c, "IN THIS TOWN #9", W / 2, 150, 62, YEL, alpha=min(1, t / 0.12 + 0.3) * min(1, (te - t) / 0.15))
     if T["four"] - 0.06 <= t < T["five"] - 0.06:
         for i in range(4):
-            popt(c, str(i + 1), (i % 2) * W / 2 + 95, (i // 2) * H / 2 + (120 if i < 2 else 110), 150, WHT, t, C["FOUR"][i])
-    if T["five"] - 0.06 <= t < C["OPEN"][0] - 0.10 and "M5" in C["SP"]:
+            popt(c, str(i + 1), (i % 2) * W / 2 + 95, (i // 2) * H / 2 + (120 if i < 2 else 165), 150, WHT, t, C["FOUR"][i])
+    if T["five"] - 0.06 <= t < C["OPEN"][0] - 0.10 and "_m5" in C:
         for i in range(4):
-            x, y = C["SP"]["M5"][i]
-            if t < C["FIVE"][4] - 0.06:
-                popt(c, str(i + 1), x, y, 140, WHT, t, C["FIVE"][i])
-        popt(c, "5", *C["SP"]["M5"][4], 260, RED, t, C["FIVE"][4])
+            popt(c, str(i + 1), *C["_m5"][i], 130, WHT, t, C["FIVE"][i])
+        popt(c, "5", *C["_m5"][4], 260, RED, t, C["FIVE"][4])
     for i in range(4):
         t1 = C["OPEN"][i + 1] - 0.10 if i < 3 else T["last"] - 0.06
         if C["OPEN"][i] + 0.10 <= t < t1:
-            popt(c, LEFTN[i], W / 2, 300, 170, RED if i == 3 else WHT, t, C["OPEN"][i] + 0.10, -0.04)
+            popt(c, LEFTN[i], W / 2, 205, 165, RED if i == 3 else WHT, t, C["OPEN"][i] + 0.10, -0.04)
     if T["last"] - 0.06 <= t < T["breath"] - 0.06 and "_last" in C:
         x, y, u = C["_last"]
         dy = C["SP"]["dadline"]
@@ -739,8 +754,8 @@ def words(c, t):
             t3 = t0 + 0.42
             if t >= t3:
                 k = ease((t - t3) / 0.15)
-                line(c, W - 60 - 560 * k, W - 60, max(210, y), RED)
-                popt(c, "NOT DAD", W - 270, max(210, y) - 70, 92, RED, t, t3 + 0.05)
+                line(c, W - 50 - 350 * k, W - 50, max(210, y), RED)
+                popt(c, "NOT DAD", W - 225, max(210, y) - 66, 84, RED, t, t3 + 0.05)
     for ks, t1 in (("B1", T["leave"] - 0.06), ("B3", T["us"] - 0.06), ("BT", 1e9)):
         for k, ht in enumerate(C[ks]):
             a = t - ht
@@ -759,17 +774,22 @@ def words(c, t):
         if t < C["DARK"][0]:
             for i in range(4):
                 popt(c, str(i + 1), *P4[i], 130, WHT, t, C["US"][i])
-        elif t < E["count"] + 0.36:
+        elif t < E["count"] + 0.30:
             for i in range(5):
                 if t >= C["DARK"][1]:
                     popt(c, str(i + 1), *P5[i], 130 if i < 4 else 190, RED if i == 4 else WHT, t, C["C5"][i])
         else:
-            a = t - E["count"] - 0.36
-            popt(c, "WHICH ONE IS DAD?", W / 2, 400, 110, YEL, t, E["count"] + 0.36)
-            popt(c, "LEFT", 150, P5[0][1] - 20, 100, WHT, t, E["count"] + 0.62, -0.06)
-            popt(c, "RIGHT", W - 165, P5[4][1] - 20, 100, WHT, t, E["count"] + 0.80, 0.06)
-            text(c, "IN THIS TOWN #9", W / 2, 1640, 60, WHT, alpha=min(1, a / 0.3))
-    if not (T["HUSS"] <= t < T["paper"] - 0.05) and t < E["count"] + 0.36:
+            L0, R0, W0 = C["ENDCUT"]
+            popt(c, "WHICH ONE IS DAD?", W / 2, 320, 110, YEL, t, E["count"] + 0.30)
+            if L0 <= t < R0:
+                popt(c, "LEFT?", W / 2, 1400, 210, WHT, t, L0, -0.04)
+            elif R0 <= t < W0:
+                popt(c, "RIGHT?", W / 2, 1400, 210, WHT, t, R0, 0.04)
+            elif t >= W0:
+                popt(c, "LEFT", 150, P5[0][1] - 20, 100, WHT, t, W0, -0.06)
+                popt(c, "RIGHT", W - 165, P5[4][1] - 20, 100, WHT, t, W0 + 0.08, 0.06)
+                text(c, "IN THIS TOWN #9", W / 2, 1560, 64, WHT, alpha=min(1, (t - W0) / 0.2))
+    if not (T["HUSS"] <= t < T["paper"] - 0.05) and t < E["count"] + 0.30:
         caption(c, t)
 
 
