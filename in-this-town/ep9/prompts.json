@@ -34,11 +34,6 @@
   "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border",
   "prompt": "3D animated movie still, stylized cartoon. Morning, a family sits side by side behind a kitchen table with big stacks of pancakes: dad with brown beard, mom with long brown hair, a boy with messy black hair in a red hoodie, a little girl with pigtails, all nervous faces looking at the camera"
  },
- "LR2n": {
-  "seed": 921,
-  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, border, people, person, gift, present, box, gift boxes, sun, daylight",
-  "prompt": "3D animated movie still, stylized cartoon. Night, dark cozy family living room, one tall decorated Christmas tree with glowing colorful lights on the left side, big window with blue moonlight and snow outside, completely empty clean wooden floor, eerie"
- },
  "M_candle": {
   "seed": 906,
   "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",

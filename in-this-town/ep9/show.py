@@ -7,14 +7,14 @@ import numpy as np
 from engine25 import *
 from people import Face
 from tree import affine, paste, prem
-from wrap import Wrapped, Thing, Head, limb, hand, EYEPOS
+from wrap import Wrapped, Thing, Head, limb, hand, hole, EYEPOS
 
 C, A = {}, {}
 HERE = os.path.dirname(os.path.abspath(__file__))
 IMG = os.environ.get("IMGDIR", os.path.join(HERE, "img"))
 MSK = os.environ.get("MASKDIR", os.path.join(HERE, "masks"))
 FPS_ = 30
-DAY, NITE, LAMP = (1.02, 1.02, 1.04), (0.92, 0.66, 0.50), (0.80, 0.93, 1.06)  # BGR light on the paper
+DAY, NITE, LAMP = (1.02, 1.02, 1.04), (0.70, 0.60, 0.56), (0.80, 0.93, 1.06)  # BGR light on the paper
 
 
 def need(k, fn):
@@ -125,14 +125,8 @@ def kid(f, X, Y, s, t, ang=0.0, grade=(1, 1, 1), talk=True, **k):
 
 
 def boxes():
-    """the four normal presents, cut from their picture"""
-    def mk():
-        im, m = imread(IMG, "GB"), cv2.imread(os.path.join(MSK, "GB.png"), 0)
-        out = []
-        for x0, y0, x1, y1 in C["SP"]["GB"]:
-            out.append((prem(np.dstack([im[y0:y1, x0:x1], m[y0:y1, x0:x1]])), x1 - x0, y1 - y0))
-        return out
-    return need("boxes", mk)
+    """the four normal presents (cut_boxes.py)"""
+    return need("boxes", lambda: [(prem(q), q.shape[1], q.shape[0]) for q in (cv2.imread(os.path.join(MSK, f"box{i}.png"), -1) for i in range(4))])
 
 
 def box(f, M, i, gx, gy, w, hop=0.0, squash=1.0, grade=DAY):
@@ -314,7 +308,9 @@ def nroom(t, cx, cy, zz, seed=0.0, a=1.0, b=0):
 
 
 def nite(f):
-    return sat(f, *C["SP"]["nite"])
+    """moon from the left, the tree's warm lights from the right, the rest falls away"""
+    g = need("nl", lambda: np.dstack([0.62 + 0.62 * np.exp(-((xx - 180) / 420) ** 2 - ((yy - 640) / 620) ** 2) + c_ * np.exp(-((xx - 960) / 330) ** 2 - ((yy - 760) / 520) ** 2) for c_ in (0.02, 0.28, 0.70)]).astype(np.float32))
+    return sat(f * g, *C["SP"]["nite"])
 
 
 def tapestrip(f, x, y, s, an, peel):
@@ -466,16 +462,16 @@ def s_tag(t):
 
 
 # ---------------- it gets out ----------------
-def burst(c, t, t0):
+def burst(f, t, t0):
     """two dark arms out of the paper, at us"""
-    u = back((t - t0) / 0.22)
-    j = 14 * math.sin(t * 50)
+    u = back((t - t0) / 0.20)
+    j = 12 * math.sin(t * 50)
+    f = draw(f, lambda c: [hole(c, 540 + sd * 270, 1180, 135 * min(1, u + 0.3), eye=False, ry=1.15) for sd in (-1, 1)])
     for sd in (-1, 1):
-        sx, sy = 540 + sd * 250, 1120
-        ex_, ey_ = 540 + sd * (250 + 270 * u), 1120 - 60 * u
-        hx, hy = 540 + sd * (300 - 40 * u) + j, 1120 + 210 * u
-        limb(c, [(sx, sy), (ex_, ey_), (hx, hy)], 120, 74)
-        hand(c, hx, hy, math.pi / 2 - sd * 0.30, 560 * u + 60, spread=0.30, curl=0.22 * sd, side=sd)
+        hx, hy = 540 + sd * (250 + 90 * u) + j, 1180 + 400 * u
+        f = limb(f, [(540 + sd * 270, 1180), (540 + sd * (270 + 170 * u), 1200 + 190 * u), (hx, hy)], 62, 80)
+        f = hand(f, hx, hy, -math.pi / 2 - sd * 0.10 + 0.05 * math.sin(t * 23 + sd), 620 * u + 80, spread=0.26, curl=0.20, side=sd, grow=1.35)
+    return f
 
 
 def s_huss(t):
@@ -500,10 +496,10 @@ def s_huss(t):
     sx, sy = shake(t, 16)
     f, _ = nroom(t, 0.55, 0.45, 1.2 + 0.5 * v, 6.0, b=8)
     H_.tear = dict(open_=1.25, **eyeat(t))
-    f = H_.put(f, 540 + sx, 560 + sy + 60 * v, 0.92 + 1.0 * v, 0.05 * math.sin(t * 31), NITE, suck=1.0 if int(t * 12) % 2 else 0.3)
+    f = H_.put(f, 540 + sx, 560 + sy, 1.22 + 0.8 * v, 0.05 * math.sin(t * 31), NITE, suck=1.0 if int(t * 12) % 2 else 0.3)
     H_.tear = None
     f = nite(f)
-    f = draw(f, lambda c: burst(c, t, Z[4] - 0.02))
+    f = burst(f, t, Z[4] - 0.02)
     r = np.random.default_rng(77)  # blue paper everywhere
     for k in range(34):
         a, sp, rr = r.uniform(0, 6.28), r.uniform(300, 1500), r.uniform(16, 60)
@@ -533,17 +529,18 @@ def s_paper(t):
     t2 = st(t)
     inpaper = w("paper", 5)
     if t < inpaper - 0.02:  # his head sticks out, they wrap him from below
-        f = warp(soft("LR2", 10), cam(0.52, 0.45, 1.25, t, 1.0, 9.0))
-        v = t - T["paper"]
-        S_ = 1.15 + 0.03 * v
-        h = 3150 * S_
-        X, Y = 540, 880 + 0.84 * h
-        f = fam("kid").draw(f, X, Y, h, 0.012 * math.sin(t * 3), grade=DAY)
-        f = day(f)
-        nx, ny = C["SP"]["wrapneck"]
-        return kid(f, X + nx, Y - h * 0.84 + ny, C["SP"]["wrapkid"] * S_, t, wide=0.4)
+        f = day(warp(soft("LR2", 10), cam(0.52, 0.45, 1.25 + 0.05 * (t - T["paper"]), t, 1.0, 9.0)))
+        v = t - T["paper"] + 0.06
+        k = 1.0 + 0.04 * v
+        y0 = 1190 + 1000 * (1 - ease(v / 0.42))  # the paper comes up to his chin
+        f = kid(f, 540, 1262, 1.04 * k, t, wide=0.4)
+        fig = fam("kid")
+        o = fig.pose(lean=0.004 * math.sin(t2 * 6))
+        o = o * np.clip((fig.v - 0.150 + 0.004 * np.sin(fig.xx / 9.0)) * fig.S / 2.5, 0, 1)[..., None]
+        sc = 3000 * k / fig.S
+        return paste(f, o, affine(sc, sc, 0.010 * math.sin(t2 * 4), fig.cx, fig.top + 0.16 * fig.S, 540, y0), 1.0, np.array(DAY, np.float32) * 1.05)
     f, M = room(t, 0.5, 0.60, 0.93 + 0.05 * (t - inpaper) + punch(t, inpaper - 0.02, 0.12), 9.0)
-    f = lineup(f, M, t2, [inpaper - 0.02 + 0.10 * i for i in range(4)])
+    f = lineup(f, M, t2, [inpaper - 0.12 + 0.12 * i for i in range(4)])
     return day(f)
 
 
@@ -637,7 +634,7 @@ def hook_fingers(f, M, t, t0):
         if st(t) < t0 + 0.07 * i:
             continue
         x = X + (i - 1.5) * 34 * z
-        f = draw(f, lambda c, x=x, u=u, i=i: limb(c, [(x, Y - 26 * z * u), (x + 3, Y + 22 * z * u), (x + (i - 1.5) * 5, Y + (74 - 7 * abs(i - 1.2)) * z * u)], 25 * z, 12 * z))
+        f = limb(f, [(x, Y - 26 * z * u), (x + 3, Y + 22 * z * u), (x + (i - 1.5) * 5, Y + (78 - 7 * abs(i - 1.2)) * z * u)], 27 * z, 15 * z)
     return f
 
 

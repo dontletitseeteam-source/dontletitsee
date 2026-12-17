@@ -125,36 +125,46 @@ class Wrapped:
 
 # ---------------- the torn one ----------------
 _R = np.random.default_rng(12)
-_JAG = _R.uniform(0.72, 1.16, 26)
+_N = 46
+_JAG = 0.90 + 0.16 * np.interp(np.arange(_N) / _N * 11, np.arange(12), np.append(_R.uniform(-1, 1, 11), 0)) + _R.uniform(-0.10, 0.10, _N) * (np.arange(_N) % 2)
+_JAG2 = _JAG + 0.05 + np.abs(0.17 * np.interp(np.arange(_N) / _N * 9, np.arange(10), np.append(_R.uniform(-0.3, 1, 9), 0.2))) + _R.uniform(0, 0.05, _N)
 _VEIN = [(_R.uniform(0, 2 * math.pi), _R.uniform(0.45, 0.75), _R.uniform(-0.5, 0.5)) for _ in range(13)]
 
 
-def hole(c, x, y, r, open_=1.0, lid=0.0, look=(0.0, 0.0), pupil=1.0):
+def ragged(c, x, y, r, jag, open_=1.0, ry=0.92):
+    n = len(jag)
+    for i in range(n):
+        an = 2 * math.pi * i / n + 0.25
+        p = (x + math.cos(an) * r * jag[i] * 1.12 * (0.35 + 0.65 * open_), y + math.sin(an) * r * jag[i] * ry * open_)
+        (c.line_to if i else c.move_to)(*p)
+    c.close_path()
+
+
+def hole(c, x, y, r, open_=1.0, lid=0.0, look=(0.0, 0.0), pupil=1.0, eye=True, ry=0.92):
     """a ragged hole in the paper with an eye behind it (cairo context c, centre x, y, size r)"""
     if open_ <= 0.01:
         return
-    n = len(_JAG)
-    pts = [(x + math.cos(2 * math.pi * i / n + 0.25) * r * _JAG[i] * 1.12 * (0.35 + 0.65 * open_), y + math.sin(2 * math.pi * i / n + 0.25) * r * _JAG[i] * 0.95 * open_) for i in range(n)]
-
-    def path():
-        c.move_to(*pts[0])
-        for p in pts[1:]:
-            c.line_to(*p)
-        c.close_path()
     c.save()
-    c.set_line_join(cairo.LINE_JOIN_ROUND)
-    path()
-    c.set_source_rgba(0, 0, 0, 0.35), c.set_line_width(r * 0.34), c.stroke()
-    path()
-    c.set_source_rgb(0.97, 0.96, 0.94), c.set_line_width(r * 0.20), c.stroke_preserve()  # the white core of torn paper
-    c.set_source_rgb(0.025, 0.018, 0.022), c.fill()
-    path()
+    c.set_line_join(cairo.LINE_JOIN_MITER)
+    for k in range(4):  # soft shadow of the lifted edge
+        ragged(c, x + 0.03 * r, y + 0.07 * r, r, _JAG2, open_, ry)
+        c.set_source_rgba(0, 0, 0, 0.13), c.set_line_width(r * (0.30 - 0.07 * k)), c.stroke()
+    ragged(c, x, y, r, _JAG2, open_, ry)
+    g = cairo.LinearGradient(x, y - r, x, y + r)
+    g.add_color_stop_rgb(0, 0.80, 0.79, 0.80), g.add_color_stop_rgb(1, 0.99, 0.98, 0.96)
+    c.set_source(g), c.fill()
+    ragged(c, x, y, r, _JAG, open_, ry)
+    c.set_source_rgb(0.022, 0.016, 0.020), c.fill()
+    if not eye:
+        c.restore()
+        return
+    ragged(c, x, y, r, _JAG, open_, ry)
     c.clip()
     c.save()
     c.translate(x, y), c.scale(r, r)
     h = max(0.03, 1 - lid)
     g = cairo.RadialGradient(0, 0.1, 0.2, 0, 0, 1.15)
-    g.add_color_stop_rgba(0, 0.26, 0.20, 0.22, 1), g.add_color_stop_rgba(1, 0.03, 0.02, 0.03, 1)
+    g.add_color_stop_rgba(0, 0.30, 0.22, 0.24, 1), g.add_color_stop_rgba(0.72, 0.15, 0.10, 0.12, 1), g.add_color_stop_rgba(1, 0.02, 0.015, 0.02, 1)
     c.set_source(g), c.paint()
     c.save()
     c.move_to(-0.80, 0.02)  # almond of the lids
@@ -180,6 +190,9 @@ def hole(c, x, y, r, open_=1.0, lid=0.0, look=(0.0, 0.0), pupil=1.0):
     c.set_source_rgba(0, 0, 0, 0.45), c.move_to(-1, -0.9), c.curve_to(-0.4, -0.50 * h, 0.4, -0.52 * h, 1, -0.9), c.close_path(), c.fill()  # shadow of the paper
     c.restore()
     c.restore()
+    g = cairo.LinearGradient(x, y - r, x, y + 0.3 * r)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0.85), g.add_color_stop_rgba(0.45, 0, 0, 0, 0.28), g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    c.set_source(g), c.paint()
     c.restore()
 
 
@@ -240,42 +253,51 @@ class Head(Torn, Wrapped):
         return paste(f, self.pose(**k), affine(-s if flip else s, s, ang, self.cx, self.top + y * self.S, X, Y), 1.0, None if grade is None else np.array(grade, np.float32))
 
 
-def limb(c, pts, w0, w1, dark=(0.045, 0.036, 0.050), rim=(0.30, 0.27, 0.36)):
-    """a long dark arm (tapered), pts = joints"""
+def limb(f, pts, w0, w1, base=(20, 15, 18), lit=(92, 74, 78), alpha=1.0):
+    """a long dark arm or finger on the float frame f: tapered, rounded, lit from above. pts = joints"""
     n = len(pts) - 1
-    for pas in (0, 1):
-        for i, ((xa, ya), (xb, yb)) in enumerate(zip(pts, pts[1:])):
-            a, b = w0 + (w1 - w0) * i / n, w0 + (w1 - w0) * (i + 1) / n
-            an = math.atan2(yb - ya, xb - xa)
-            nx, ny = -math.sin(an), math.cos(an)
-            if pas == 0:
-                c.set_source_rgb(*dark)
-                c.move_to(xa + nx * a / 2, ya + ny * a / 2), c.line_to(xb + nx * b / 2, yb + ny * b / 2), c.line_to(xb - nx * b / 2, yb - ny * b / 2), c.line_to(xa - nx * a / 2, ya - ny * a / 2), c.close_path(), c.fill()
-                c.arc(xb, yb, b / 2, 0, 2 * math.pi), c.fill()
-                if i == 0:
-                    c.arc(xa, ya, a / 2, 0, 2 * math.pi), c.fill()
-            else:
-                sg = -1 if ny > 0 else 1  # light from above
-                c.set_source_rgba(*rim, 0.75), c.set_line_width(max(1.5, b * 0.10)), c.set_line_cap(cairo.LINE_CAP_ROUND)
-                c.move_to(xa + sg * nx * a * 0.36, ya + sg * ny * a * 0.36), c.line_to(xb + sg * nx * b * 0.36, yb + sg * ny * b * 0.36), c.stroke()
+    P = np.array(pts, np.float32)
+    ws = [w0 + (w1 - w0) * i / n for i in range(n + 1)]
+    m_ = max(ws) / 2 + 4
+    x0, y0 = np.maximum(0, np.floor(P.min(0) - m_)).astype(int)
+    x1, y1 = np.minimum((f.shape[1], f.shape[0]), np.ceil(P.max(0) + m_)).astype(int)
+    if x1 - x0 < 2 or y1 - y0 < 2:
+        return f
+    hh = np.zeros((y1 - y0, x1 - x0), np.float32)  # height of the rounded limb
+    gy, gx = np.mgrid[y0:y1, x0:x1].astype(np.float32)
+    for (a, b), wa, wb in zip(zip(P, P[1:]), ws, ws[1:]):
+        d = b - a
+        L2 = float(d @ d) + 1e-6
+        t = np.clip(((gx - a[0]) * d[0] + (gy - a[1]) * d[1]) / L2, 0, 1)
+        r = (wa + (wb - wa) * t) / 2
+        e2 = (gx - a[0] - t * d[0]) ** 2 + (gy - a[1] - t * d[1]) ** 2
+        hh = np.maximum(hh, np.sqrt(np.clip(r * r - e2, 0, None)))
+    al = np.clip(hh / 3.0, 0, 1)[..., None] * alpha
+    nx, ny = cv2.Sobel(hh, cv2.CV_32F, 1, 0, ksize=3) / 8, cv2.Sobel(hh, cv2.CV_32F, 0, 1, ksize=3) / 8
+    nz = 1 / np.sqrt(nx * nx + ny * ny + 1)
+    dif = np.clip((nx * 0.45 + ny * 0.62 + 0.45) * nz, 0, 1) ** 2.2
+    rim = np.clip(1 - nz, 0, 1) ** 2 * np.clip(0.4 - nx * nz, 0, 1) * 0.5
+    col = np.array(base, np.float32) + np.array(lit, np.float32) * (dif + rim)[..., None]
+    f[y0:y1, x0:x1] = f[y0:y1, x0:x1] * (1 - al) + col * al
+    return f
 
 
-def hand(c, x, y, an, L, spread=0.22, curl=0.35, w=None, side=1):
-    """long fingers from the wrist (x, y), pointing along an"""
-    w = w or L * 0.15
-    limb(c, [(x, y), (x + math.cos(an) * L * 0.28, y + math.sin(an) * L * 0.28)], w * 2.0, w * 2.4)
-    px, py = x + math.cos(an) * L * 0.28, y + math.sin(an) * L * 0.28
-    for i in range(4):
+def hand(f, x, y, an, L, spread=0.22, curl=0.25, w=None, side=1, grow=1.0):
+    """long fingers from the wrist (x, y), pointing along an; grow > 1 = the tips are closer to us"""
+    w = w or L * 0.088
+    px, py = x + math.cos(an) * L * 0.30, y + math.sin(an) * L * 0.30
+    a = an - side * 1.05
+    p1 = (x + math.cos(a) * L * 0.26, y + math.sin(a) * L * 0.26)
+    p2 = (p1[0] + math.cos(a + side * 0.45) * L * 0.26, p1[1] + math.sin(a + side * 0.45) * L * 0.26)
+    f = limb(f, [(x, y), p1, p2], w * 1.2, w * 0.42 * grow)
+    for i in (0, 3, 1, 2):
         a = an + (i - 1.5) * spread
-        l = L * (0.42, 0.50, 0.48, 0.38)[i]
-        bx, by = px + math.cos(an + math.pi / 2) * (i - 1.5) * w * 0.62, py + math.sin(an + math.pi / 2) * (i - 1.5) * w * 0.62
-        p1 = (bx + math.cos(a) * l * 0.5, by + math.sin(a) * l * 0.5)
-        a2 = a + curl * side
-        p2 = (p1[0] + math.cos(a2) * l * 0.42, p1[1] + math.sin(a2) * l * 0.42)
+        l = L * (0.80, 0.98, 0.94, 0.70)[i]
+        bx, by = px + math.cos(an + math.pi / 2) * (i - 1.5) * w * 0.86, py + math.sin(an + math.pi / 2) * (i - 1.5) * w * 0.86
+        q1 = (bx + math.cos(a) * l * 0.46, by + math.sin(a) * l * 0.46)
+        a2 = a + curl * side * (0.6 if i in (1, 2) else 1.0)
+        q2 = (q1[0] + math.cos(a2) * l * 0.36, q1[1] + math.sin(a2) * l * 0.36)
         a3 = a2 + curl * side
-        p3 = (p2[0] + math.cos(a3) * l * 0.34, p2[1] + math.sin(a3) * l * 0.34)
-        limb(c, [(bx, by), p1, p2, p3], w * 0.92, w * 0.34)
-    a = an - side * 1.0
-    p1 = (x + math.cos(a) * L * 0.22, y + math.sin(a) * L * 0.22)
-    p2 = (p1[0] + math.cos(a + side * 0.5) * L * 0.24, p1[1] + math.sin(a + side * 0.5) * L * 0.24)
-    limb(c, [(x, y), p1, p2], w * 1.0, w * 0.4)
+        q3 = (q2[0] + math.cos(a3) * l * 0.30, q2[1] + math.sin(a3) * l * 0.30)
+        f = limb(f, [(x + (bx - x) * 0.3, y + (by - y) * 0.3), (bx, by), q1, q2, q3], w * 1.05, w * 0.34 * grow)
+    return limb(f, [(x - math.cos(an) * L * 0.05, y - math.sin(an) * L * 0.05), ((x + px) / 2, (y + py) / 2), (x + (px - x) * 0.92, y + (py - y) * 0.92)], w * 1.7, w * 3.3)
