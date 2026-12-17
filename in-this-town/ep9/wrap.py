@@ -78,7 +78,9 @@ class Wrapped:
         self.cx, self.top, self.S = j["cx"] - x0, j["top"], j["S"]
         col = tint(img[:, x0:x1], rb, look, self.cx, self.top, self.S)
         self.q = prem(np.dstack([col, np.clip(cv2.erode(al, np.ones((3, 3))) * 255, 0, 255)]))
-        self.h, self.w = al.shape
+        P = 330 if look == "thing" else 70  # room to lean over
+        self.q, self.cx = np.pad(self.q, ((0, 0), (P, P), (0, 0))), self.cx + P
+        self.h, self.w = self.q.shape[:2]
         self.yy, self.xx = np.mgrid[0:self.h, 0:self.w].astype(np.float32)
         self.v = (self.yy - self.top) / self.S
 

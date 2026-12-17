@@ -614,7 +614,7 @@ def s_see(t):
     gx, ht = S[2][1], S[2][2]
     look = dict(look=(0.9 * math.sin(t2 * 5), 0.55), lid=blinkt(t2, 0.9), pupil=1.5)
     kk = pulse(t2, C["B3"])
-    f, M = table(t, gx - 0.03, P["see"][1], P["see"][2] + 0.05 * (t - T["see"]), S, (gx - 0.15, P["ht"] * 1.0, 0.0, dict(eye=look, lean=0.10 * u + 0.015 * kk, nod=0.05 * u, suck=kk)), 12.0, sucks={2: 0.0})
+    f, M = table(t, gx - 0.03, P["see"][1], P["see"][2] + 0.05 * (t - T["see"]), S, (gx - 0.235, P["ht"] * (1.0 - 0.02 * u), 0.20 * u + 0.012 * kk, dict(eye=look, lean=0.09 * u, nod=0.045 * u, suck=kk)), 12.0, sucks={2: 0.0})
     return f
 
 
@@ -628,13 +628,13 @@ def s_us(t):
 def hook_fingers(f, M, t, t0):
     """dark fingers curl over the edge of the table"""
     P = C["SP"]["table"]
-    X, Y, z = at(M, P["five"][P["guilty"]][1] + 0.03, P["edge"])
+    X, Y, z = at(M, P["five"][P["guilty"]][1] + 0.005, P["edge"])
     for i in range(4):
         u = back((st(t) - t0 - 0.07 * i) / 0.14)
         if st(t) < t0 + 0.07 * i:
             continue
         x = X + (i - 1.5) * 34 * z
-        f = limb(f, [(x, Y - 26 * z * u), (x + 3, Y + 22 * z * u), (x + (i - 1.5) * 5, Y + (78 - 7 * abs(i - 1.2)) * z * u)], 27 * z, 15 * z)
+        f = limb(f, [(x, Y + 4 * z), (x + (i - 1.5) * 3, Y + (12 + 22 * u) * z), (x + (i - 1.5) * 9, Y + (14 + (74 - 8 * abs(i - 1.2)) * u) * z)], 27 * z, 14 * z)
     return f
 
 
@@ -747,7 +747,8 @@ def words(c, t):
             if 0 <= a < 0.7 and t < t1:
                 if ks == "BT":
                     continue
-                text(c, "HUSS", (300, 800, 760)[k], (430, 560, 1120)[k], (120, 140, 175)[k], RED, scale=0.5 + 0.62 * min(1, a / 0.07) - 0.12 * min(1, max(0, a - 0.07) / 0.12), alpha=min(1, (0.7 - a) / 0.25), rot=(-0.12, 0.10, -0.04)[k])
+                px, py = ((300, 430), (800, 560), (760, 1120))[k] if ks == "B1" else ((250, 560), (300, 760), (790, 250))[k]
+                text(c, "HUSS", px, py, (120, 140, 175)[k], RED, scale=0.5 + 0.62 * min(1, a / 0.07) - 0.12 * min(1, max(0, a - 0.07) / 0.12), alpha=min(1, (0.7 - a) / 0.25), rot=(-0.12, 0.10, -0.04)[k])
     for k, ht in enumerate(C["HUSS"]):
         a = t - ht
         if 0 <= a < 0.6 and t < T["paper"] - 0.08:
@@ -764,9 +765,9 @@ def words(c, t):
                     popt(c, str(i + 1), *P5[i], 130 if i < 4 else 190, RED if i == 4 else WHT, t, C["C5"][i])
         else:
             a = t - E["count"] - 0.36
-            popt(c, "WHICH ONE IS DAD?", W / 2, 330, 110, YEL, t, E["count"] + 0.36)
-            popt(c, "LEFT", P5[0][0] + 10, P5[0][1], 92, WHT, t, E["count"] + 0.62, -0.06)
-            popt(c, "RIGHT", P5[4][0] - 10, P5[4][1], 92, WHT, t, E["count"] + 0.80, 0.06)
+            popt(c, "WHICH ONE IS DAD?", W / 2, 400, 110, YEL, t, E["count"] + 0.36)
+            popt(c, "LEFT", 150, P5[0][1] - 20, 100, WHT, t, E["count"] + 0.62, -0.06)
+            popt(c, "RIGHT", W - 165, P5[4][1] - 20, 100, WHT, t, E["count"] + 0.80, 0.06)
             text(c, "IN THIS TOWN #9", W / 2, 1640, 60, WHT, alpha=min(1, a / 0.3))
     if not (T["HUSS"] <= t < T["paper"] - 0.05) and t < E["count"] + 0.36:
         caption(c, t)
@@ -791,6 +792,14 @@ def run(argv, ctx):
         while len(tiles) % 8:
             tiles.append(np.zeros_like(tiles[0]))
         cv2.imwrite(D + "test.jpg", np.vstack([np.hstack(tiles[i:i + 8]) for i in range(0, len(tiles), 8)]))
+    elif mode == "prof":
+        import time
+        for x in argv[3].split(","):
+            frame(int(float(x) * FPS_))
+            a = time.time()
+            for k in range(1, 4):
+                frame(int(float(x) * FPS_) + k)
+            print(x, round((time.time() - a) / 3, 2), "s per frame")
     elif mode == "full":
         cv2.imwrite(D + "full.jpg", np.hstack([cv2.resize(frame(int(float(x) * FPS_)), (720, 1280), interpolation=cv2.INTER_AREA) for x in argv[3].split(",")]))
     elif mode == "cover":

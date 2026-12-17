@@ -27,7 +27,7 @@
  "D_socks": {
   "seed": 905,
   "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one happy dad with a short brown beard in a green sweater, holding up a pair of striped wool socks, big smile, warm colors"
+  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one dad with long brown hair and a big brown beard in a green hoodie, holding up a pair of striped wool socks in front of his chest, small confused smile, warm colors"
  },
  "F_pan": {
   "seed": 904,
@@ -37,12 +37,12 @@
  "M_candle": {
   "seed": 906,
   "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one happy mom with long brown hair in a cream sweater, holding a burning candle in a glass jar in both hands, warm colors"
+  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one young mom with long brown hair in a red hoodie, holding a burning candle in a glass jar in both hands, happy smile, warm colors"
  },
  "G_ham": {
   "seed": 907,
   "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one very happy little girl with two brown pigtails in a pink sweater, holding a cute fluffy orange hamster in both hands, warm colors"
+  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas morning living room, medium shot of one little girl with long dark brown hair, purple headband and lime green vest, very happy, holding one cute fluffy orange hamster in both hands, warm colors"
  },
  "K_night": {
   "seed": 933,
@@ -57,11 +57,16 @@
  "M_tape": {
   "seed": 911,
   "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Night living room, medium shot of one tired mom with long messy brown hair in a cream sweater, proud nervous smile, holding a big roll of red wrapping paper under her arm and scissors, warm lamp light"
+  "prompt": "3D animated movie still, stylized cartoon. Night living room, medium shot of one young mom with long brown hair in a red hoodie, messy hair, proud nervous smile, holding scissors and a big roll of red wrapping paper, warm lamp light"
  },
  "LR_day": {
   "seed": 901,
   "neg": "photo, photorealistic, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border, people, person, child, man, woman",
   "prompt": "3D animated movie still, stylized cartoon. Bright sunny Christmas morning, cozy family living room, big decorated Christmas tree on the left side, small colorful wrapped gift boxes on the wooden floor, big window with snow outside, wide empty floor in the middle, warm colors"
+ },
+ "DT2": {
+  "seed": 961,
+  "neg": "chairs, people, person, child, man, woman, photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, border, corner",
+  "prompt": "3D animated movie still, stylized cartoon. Straight front view of a very wide dinner table with a white tablecloth hanging down to the floor, the table fills the whole width of the bottom of the picture, dinner plates with food and candles in a row on the table, plain teal wall behind, warm hanging lamp above, empty dining room"
  }
 }
