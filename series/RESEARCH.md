@@ -699,6 +699,10 @@ the one apartment whose lights stay on in a power cut. A/B options: "which rule 
 next?". Stay clear of the @play.malo premises listed in PLAYBOOK section 1.
 
 ## Research log (newest first; PLAYBOOK section 7)
+### 2026-12-18 (creator run): no new scan (the 12-16 entry is inside 3 days); one finding from our own numbers
+The wedding video on @lexter2025 (1,083 views, 55% watched, 3 subscribers) loses people between 6 and 20 s (97% -> 64%) and then almost nobody (50% at 30 s, 29% at the end): **one question that stays open holds people; In This Town #5's list of three nights did not** (40 s long, 13.2 s watched).
+Used in #9: "There's four of us. There were five presents." at second 4 is answered in the last second. **New technique (In This Town #9): paint a character in white paper, blend it once with img2img, tint and print it in code: two blends = six characters.** Next scan: Monday 12-21.
+
 ### 2026-12-17 (creator run, Thursday): no new scan (the 12-16 entry is inside 3 days); one finding from our own numbers
 @lexter2025's three winners (exam hall 1,003, wedding video 989, family photo 510) were put side by side with a 0-view reel and In This Town #4: all three open on ONE too-tall figure, whole, centred and symmetric, **among many normal
 ones** (pupils, relatives), bright and warm. #4 (skip 23.0%, best of the show) has the same figure without the crowd. Used in #7: the wrong tree stands in a row of normal trees. Next scan: Monday 12-21.

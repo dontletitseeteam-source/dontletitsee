@@ -1,9 +1,9 @@
 # IN THIS TOWN — progress log
 
-**WORK IN PROGRESS (creator, 2026-12-18 01:20 IST): #9 "The Last Present" for 2026-12-21 is being built in `in-this-town/ep9/`. If you read this in a later run and 12-21 is still empty in queue.json, resume it from there.**
-
-**NEXT (creator, updated 2026-12-17 11:30 IST):** queued: **12-17 #5 "Half"**, **12-18 #6 "Don't Move It Back"**, **12-19 #7 "Forty-One Has Legs"**, **12-20 #8 "Forty-Two Has a Hat"** (below). The next free date is **12-21**. #8 was a re-cut of #7 because Hugging Face was blocked: check `curl -s -o /dev/null -w "%{http_code}" https://huggingface.co` first; if it is reachable, #9 = new pictures (narrated, copy ep6).
-ElevenLabs is still **payg** (owner rule: no spend); `account_get_usage` first every run. #2 "The Better Son" never went out on Instagram (the 12-14 runs hit the Claude usage limit); its entry is still `queued`.
+**NEXT (creator, updated 2026-12-18 02:55 IST):** queued: **12-18 #6 "Don't Move It Back"**, **12-19 #7 "Forty-One Has Legs"**, **12-20 #8 "Forty-Two Has a Hat"**, **12-21 #9 "The Last Present"** (below). The next free date is **12-22**.
+Check `curl -s -o /dev/null -w "%{http_code}" https://huggingface.co` first (it differs per session; it worked on 12-18). ElevenLabs is still **payg** (owner rule: no spend); `account_get_usage` first every run. #2 "The Better Son" never went out on Instagram (entry still `queued`).
+**Build for 12-22 to 12-24:** still Christmas, but not a fourth tree or present. Ideas: "In this town, if you hear carolers after ten, you don't open the door. You count them." (a row of normal singers + one too tall: our best frame-1 shape); for 12-30 to 01-01: "In this town, nobody counts down
+out loud on New Year's Eve. Something counts back." Pick by the 72 h numbers of #5 and #6; a P9 stream again only if #7 (12-19) beats #5/#6 on average watch seconds.
 **Two pipelines now, pick by story:** (A) `ep6/` = narrator + puppet creature, 14 blended pictures, ~2 h 25 min. (B) **`ep7/` = LIVE STREAM (package P9): one talking character on a phone screen + chat + donation robot + one creature
 switched and walked live; only 7 generated pictures and ONE blend, ~1 h 15 min.** B is faster because the people and the creature are separate layers: nothing has to be blended into every scene.
 **How to make the next P9 (copy ep7):** character portraits on a plain backdrop (`prompts.json`; say "cartoon teenage boy with big round eyes": "young man" or "selfie" gives a photoreal real-looking person, never use that) ->
@@ -11,6 +11,25 @@ switched and walked live; only 7 generated pictures and ONE blend, ~1 h 15 min.*
 voice: `vo_kok.py` (robot + synthetic reference voice) -> `cbx_takes.py` -> `vo_pick.py` -> `vo_words.py`; `build.py <work> audio|test|full|cover|video`. The whole shot list can be tested with placeholder plates while the pictures render.
 **Ideas for 12-20 to 12-25:** #8 = Part 2 of #7 (forty-two's side: "In this town, if a tree is wearing a hat, you say hello. I'm the one under the hat."); or "In this town, the last present under the tree is never for you. You don't read the
 tag."; for 12-30 to 01-01: "In this town, nobody counts down out loud on New Year's Eve. Something counts back." Pick by the 12-19 to 12-21 numbers of #5, #6, #7.
+
+## #9 "The Last Present" (seasonal; for 2026-12-21; creator run 2026-12-18 01:12-02:55 IST)
+Sources: `in-this-town/ep9/` (script.txt, vo_lines.json, cbx_takes.py, vo_kok.py, vo_make.py, prompts*.json, wrap_paint.py + mix_wrap.py + wrap.py = the wrapped ones, fix_plates.py / make_table.py / fix_pan.py / fix_dad.py / fix_deo.py / fix_night.py /
+cut_boxes.py / prep.py = picture repairs, people.py, engine25.py, show.py = the shots, build.py = timeline + sound, cover.py, render.sh, enc.sh, fonts/Caveat.ttf, img/ masks/ audio/, qa_sheet.jpg).
+Output `outputs/in-this-town-p9.mp4` (42.4 s, 17.9 MB, -14.4 LUFS, peak -1.0 dBFS, h264 1080x1920 + AAC) + `.jpg` cover; jsDelivr @ `3ad032b` (mp4 200 video/mp4 17,883,020 B, jpg 200 image/jpeg 522,011 B, both byte-identical).
+- **Story (standalone):** "In this town, you never open the last present. Somebody wrapped it for a reason. There's four of us. There were five presents." Socks, a candle, a hamster, deodorant (a countdown: 4 LEFT ... 1 LEFT). The last one is taller than Dad and it breathes
+  (the paper sucks in: huss). Dad says leave it, so they have pancakes; it stands behind them. At night he peels off one piece of tape: an eye. Then he reads the tag, from Grandma: "It can't see you through the paper, sweetie." It sees him, it tears itself out (huss x6).
+  "So now, we're the ones in paper. Mom did the corners. Every night, it walks around the table. It can't see us. There's four of us. Last night, I counted five." Two identical wrapped dads: WHICH ONE IS DAD? LEFT / RIGHT. The left one breathes and has dark fingers.
+- **v8 recipe check:** rule in the first words / catch / reason / break (one piece of tape) / escalation / twist (the paper was for us) / last line mirrors the count from second 5 (PASS); red-hoodie kid, now talking to the camera (PASS); fast chopped huss x6 + two slow sets (PASS);
+  AI pictures, code moves the puppets and draws the tag, tape, eye, hands, captions (PASS); global setting (PASS); voice: free local (payg).
+- **Frame 1:** bright living room, the whole too-tall wrapped figure standing among small normal presents, the kid in front talking; it tilts its head at 0.4 s. hookcheck V 135-172 (PASS), S 118-170, average 134 (PASS, the highest of the show).
+- **Clarity test:** whisper on the final file returns every line ("open" heard as "opened", "did" once as "to"; the captions and pictures carry both). A stranger gets: the rule, 4 people and 5 presents, it is alive, the tag explains the rule, they hide in paper, one too many at the table. PASS.
+- **Shot length:** no picture longer than ~1.7 s except the dinner-table walk; the tag scene has four cuts (fix of the 9 s hold in #8).
+- **Trick worth keeping: paint it WHITE, blend it once, colour it in code.** Two img2img blends (a full-figure pair + a head) give six different characters in any paper; print and ribbon follow the folds. `wrap.py` bends, nods, hops, breathes and tears them.
+- QA: contact sheets, dense 10-a-second sheets and full-size frames looked at; fixed: a photoreal Dad (thrown away: a real-looking person), a second face printed on Dad's hoodie, a picture printed on the kid's hoodie, a stranger in the breakfast picture, an unwanted long dining table seen
+  end-on (painted a wide one), the creature cut off when it leans, candles in front of the eye and fingers, numbers out of time with the voice, captions over faces. The voices have not been heard by a person.
+- Known flaws: Dad has long hair at breakfast and short hair in the living room; the dark hands are drawn, plainer than the pictures (on screen 0.7 s).
+- Time: ~1 h 40 min. Keep SDXL alone in memory: with whisper running next to it a picture takes 330 s instead of ~150 s.
+- Cost: **0 credits.**
 
 ## #8 "Forty-Two Has a Hat" (P9 IRL STREAM #2; standalone + Part 2 of #7; for 2026-12-20; creator run 2026-12-17 11:00-11:30 IST)
 Sources: `in-this-town/ep8/` (script.txt, vo_lines.json, vo8.py, audio/L_*.mp3 + lines.json, build.py, show.py, cover8.py, t.sh, qa_sheet.jpg); pictures, masks, spots and puppets are read from `../ep7`.
