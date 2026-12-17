@@ -1444,6 +1444,23 @@
         "status": "queued"
       },
       "note": "Creator 2026-12-17 11:25 IST: 0-credit build (ElevenLabs still payg). 43.9 s. P9 IRL STREAM #2, standalone + Part 2 of #7. Hugging Face was unreachable from this run, so it re-cuts the #7 pictures and tree puppet with new shots (a talking tree, the phone falls and is picked up, a shared clip, needles over the screen). Local Kokoro voices, the paid #1 Adam huss take, own beat + O Tannenbaum (public domain)."
+    },
+    {
+      "id": "in-this-town-p9",
+      "date": "2026-12-21",
+      "video_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@3ad032b2374587e4f96dec4dca64497a29a87fa0/outputs/in-this-town-p9.mp4",
+      "cover_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@3ad032b2374587e4f96dec4dca64497a29a87fa0/outputs/in-this-town-p9.jpg",
+      "video_url_fallback": "https://raw.githubusercontent.com/dontletitseeteam-source/dontletitsee/3ad032b2374587e4f96dec4dca64497a29a87fa0/outputs/in-this-town-p9.mp4",
+      "ig_caption": "In this town, you never open the last present. Somebody wrapped it for a reason. There's four of us. There were five presents. 🎁\n\nIN THIS TOWN #9\nLook at the table again. Which one is Dad? LEFT or RIGHT 👇\nSend this to the dad who would say \"leave it\".\n\n#horror #scarystories #horrorstory",
+      "yt_title": "In this town, never open the last present. Ours was taller than Dad. And it was breathing. #shorts",
+      "yt_description": "In this town, you never open the last present. Somebody wrapped it for a reason. There's four of us. There were five presents. The last one was taller than Dad, and it was breathing. Dad said leave it. I peeled off one piece of tape. Just one. Then I read the tag...\n\nIN THIS TOWN #9: one town, one impossible rule. Which one is Dad, left or right?\n\n#horror #scarystories #horrorstory #shorts",
+      "instagram": {
+        "status": "queued"
+      },
+      "youtube": {
+        "status": "queued"
+      },
+      "note": "Creator 2026-12-18 02:50 IST: 0-credit build (ElevenLabs still payg). 42.4 s. Standalone, seasonal (presents). New local pictures, our own gift-wrapped character as a moving puppet, free Chatterbox + Kokoro voices checked with whisper, the paid #1 Adam huss take, own beat + Deck the Halls (public domain)."
     }
   ],
   "spares": [
