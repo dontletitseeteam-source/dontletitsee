@@ -1,6 +1,6 @@
 # IN THIS TOWN — progress log
 
-**NEXT (creator, updated 2026-12-17 IST):** queued: **12-17 #5 "Half"**, **12-18 #6 "Don't Move It Back"**, **12-19 #7 "Forty-One Has Legs"** (below). The next free date is **12-20**.
+**NEXT (creator, updated 2026-12-17 11:30 IST):** queued: **12-17 #5 "Half"**, **12-18 #6 "Don't Move It Back"**, **12-19 #7 "Forty-One Has Legs"**, **12-20 #8 "Forty-Two Has a Hat"** (below). The next free date is **12-21**. #8 was a re-cut of #7 because Hugging Face was blocked: check `curl -s -o /dev/null -w "%{http_code}" https://huggingface.co` first; if it is reachable, #9 = new pictures (narrated, copy ep6).
 ElevenLabs is still **payg** (owner rule: no spend); `account_get_usage` first every run. #2 "The Better Son" never went out on Instagram (the 12-14 runs hit the Claude usage limit); its entry is still `queued`.
 **Two pipelines now, pick by story:** (A) `ep6/` = narrator + puppet creature, 14 blended pictures, ~2 h 25 min. (B) **`ep7/` = LIVE STREAM (package P9): one talking character on a phone screen + chat + donation robot + one creature
 switched and walked live; only 7 generated pictures and ONE blend, ~1 h 15 min.** B is faster because the people and the creature are separate layers: nothing has to be blended into every scene.
@@ -10,9 +10,23 @@ voice: `vo_kok.py` (robot + synthetic reference voice) -> `cbx_takes.py` -> `vo_
 **Ideas for 12-20 to 12-25:** #8 = Part 2 of #7 (forty-two's side: "In this town, if a tree is wearing a hat, you say hello. I'm the one under the hat."); or "In this town, the last present under the tree is never for you. You don't read the
 tag."; for 12-30 to 01-01: "In this town, nobody counts down out loud on New Year's Eve. Something counts back." Pick by the 12-19 to 12-21 numbers of #5, #6, #7.
 
-## #8 "Forty-Two Has a Hat" (WORK IN PROGRESS; P9 IRL STREAM #2; for 2026-12-20; creator run 2026-12-17 11:00 IST)
-- This run's shell can't reach Hugging Face (403 from the proxy: no DreamShaper, Chatterbox or whisper), so #8 re-cuts the #7 pictures and the #7 tree puppet (as #2 re-cut #1). Kokoro still downloads from GitHub.
-- Script + voice saved: `in-this-town/ep8/` (script.txt, vo_lines.json, vo8.py, audio/L_*.mp3 + lines.json, 30.1 s of speech, 0 credits). Next: build.py + show.py (shots), QA, render, queue.
+## #8 "Forty-Two Has a Hat" (P9 IRL STREAM #2; standalone + Part 2 of #7; for 2026-12-20; creator run 2026-12-17 11:00-11:30 IST)
+Sources: `in-this-town/ep8/` (script.txt, vo_lines.json, vo8.py, audio/L_*.mp3 + lines.json, build.py, show.py, cover8.py, t.sh, qa_sheet.jpg); pictures, masks, spots and puppets are read from `../ep7`.
+Output `outputs/in-this-town-p8.mp4` (43.9 s, 17.8 MB, -14.6 LUFS, peak -0.7 dBFS, h264 1080x1920 + AAC) + `.jpg` cover; jsDelivr @ `3f2115a` (mp4 200 video/mp4 17,845,558 B, jpg 200 image/jpeg 613,798 B, both byte-identical).
+- **Why a re-cut:** this run's shell got 403 from the proxy for huggingface.co, download.pytorch.org and openaipublic.azureedge.net: no DreamShaper, no Chatterbox, no whisper. GitHub (Kokoro) and PyPI still worked. So, like #2 re-cut #1,
+  #8 re-uses the #7 pictures and the #7 tree puppet with new shots and a new story. **If Hugging Face is back next run, #9 goes back to new pictures.**
+- **Story:** forty-two (Milo, turned into a small tree in his yellow hat and boots at the end of #7) goes live the next morning. "In this town, if a tree is wearing a hat, you say hello. Because it used to be somebody." (flash of
+  last night's Milo). Robot: "Bro. You're a tree." The sign: 40 -> 42. "And it counted me back" (forty-one bends over him). "Good news, I can still stream. Bad news, no hands." (the phone tips into the snow). Somebody walks past
+  (shadow, steps); "They didn't say hello. So they took forty-one home." A clip from the chat: forty-one in a living room, its lights go out, two eyes stay on. "Wait. Somebody picked up my phone. Hi. Did you say hello?" Silence, his
+  bulbs flicker, the chat spams HELLO, the camera flips by itself: forty-one right behind you (huss x6). Robot (forty_one, $41): "Forty-three has a phone." Needles grow in over the screen. PART 3?
+- **v8 recipe check:** rule in the first words / catch / reason / break / escalation / twist about YOU / dark-funny last line that answers the rule (PASS); fast chopped huss (PASS); AI pictures (re-used), code moves the puppets and draws
+  the stream (PASS); no real streamer, platform or brand (PASS); voice: free local (payg).
+- **Frame 1:** bright morning lot, forty-one whole (taller than the row, red boots), forty-two in the hat in front, talking; hookcheck V 150-154 (PASS), S 77-84 (soft target 100; 65 before the saturation lift).
+- **Word times:** no whisper, so every phrase is spoken on its own by Kokoro (exact phrase starts) and words are spread by syllables inside a phrase. The voice has not been heard by a person or by whisper; Kokoro is
+  deterministic text-to-speech and was clean in every earlier whisper test (#2-#4).
+- QA: contact sheets of test frames and the final file looked at; fixed: the hat cropped in the close shots, the fallen phone zoomed too far (the tree half off screen), "LAST NIGHT" and the clip label under the LIVE header,
+  low colour in the morning grade. Engine note: render parts in separate work dirs (`/root/work/w8p0..3`); in one dir the parallel runs overwrite each other's audio files and crash.
+- Cost: **0 credits.**
 
 ## #7 "Forty-One Has Legs" (package P9 IRL STREAM, first one; seasonal; for 2026-12-19; creator run 2026-12-17 01:12 IST)
 Sources: `in-this-town/ep7/` (script.txt, prompts*.json, prep_people.py, people.py, paint_tree.py, split_tree.py, tree.py, fix_plates.py, ui.py, stream.py, cover.py, build.py, spots.json, audio/, img/, masks/, qa_sheet.jpg).
