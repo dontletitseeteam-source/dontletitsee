@@ -1,0 +1,22 @@
+{
+ "M_sing": {
+  "seed": 1011,
+  "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra fingers, bad hands, text, letters, watermark, logo, print on clothes, frame, border, two people, child",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy hallway at night, chest-up shot of a cartoon mom with big round eyes and long brown hair, plain red hoodie, singing loudly with eyes closed and a big round open mouth, one hand on her chest, warm lamp light"
+ },
+ "D_howl": {
+  "seed": 1012,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, extra legs, text, letters, watermark, logo, frame, border, people, person, tongue",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy hallway at night, a fluffy cartoon golden puppy sitting by a red front door, muzzle pointing straight up at the ceiling, eyes shut, howling with a small round open mouth, warm lamp light"
+ },
+ "K_arms": {
+  "seed": 1016,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, text, letters, logo, watermark, frame, two heads, two people, two faces, face on clothes, print on clothes, hood up",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy living room at night, chest-up portrait of a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, hood down, arms crossed, flat unimpressed face, half closed eyes, warm lamp light"
+ },
+ "H_door": {
+  "seed": 1005,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, border, people, person, dog, animal, pet, cat",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy hallway at night, a closed red front door in the middle, a decorated Christmas tree on the left, a wall lamp on the right, wooden floor, doormat, warm lamp light, empty, nobody"
+ }
+}

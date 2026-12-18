@@ -1,0 +1,6 @@
+{
+ "M_sing": {"seed": 1021, "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra fingers, bad hands, text, letters, watermark, logo, print on clothes, frame, border, two people, child, hood, hoodie, two faces, extra face, two heads",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy hallway at night, close-up of a cartoon mom with big round eyes and long brown hair, green knitted sweater, singing loudly with eyes closed and a big round open mouth, hand on her chest, warm lamp light"},
+ "M_sing2": {"seed": 1022, "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra fingers, bad hands, text, letters, watermark, logo, print on clothes, frame, border, two people, child, hood, hoodie, two faces, extra face, two heads",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy hallway at night, close-up of a cartoon mom with big round eyes and long brown hair, green knitted sweater, singing loudly with eyes closed and a big round open mouth, hand on her chest, warm lamp light"}
+}

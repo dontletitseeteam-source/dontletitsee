@@ -129,11 +129,11 @@ class Tall:
         return prem(q) if False else np.dstack([q[..., :3] * q[..., 3:] / 255, q[..., 3:]])
 
     def draw(self, f, X, Y, h, grade=None, sway=0.0, neck=1.0, bend=(0.0, 0.0), hang=0.0, head_ang=0.0, head_k=1.0, alpha=1.0,
-             mouth=0.0, eyes=0.0, look=(0.0, 0.0), pupil=1.0, body=True, out=None):
+             mouth=0.0, eyes=0.0, look=(0.0, 0.0), pupil=1.0, body=True, out=None, thin=0.80, follow=0.5):
         """feet on screen (X, Y), h = height on screen at neck=1. bend = extra screen offset of the head (dx, dy); hang tilts the head (radians)."""
         s = h / (self.Hb + self.Ln + self.Hh)
         g = None if grade is None else np.array(grade, np.float32)
-        Mb = affine(s, s, sway, self.bfeet[0], self.bfeet[1], X, Y)
+        Mb = affine(s * thin, s, sway, self.bfeet[0], self.bfeet[1], X, Y)
         nx, ny = Mb @ np.float32([self.bneck[0], self.bneck[1], 1])
         if body:
             f = paste(f, self.body, Mb, alpha, g)
@@ -149,11 +149,11 @@ class Tall:
             p = (1 - u) ** 2 * p0 + 2 * u * (1 - u) * p1 + u * u * p2
             d = 2 * (1 - u) * (p1 - p0) + 2 * u * (p2 - p1)
             ang = math.atan2(d[0], -d[1]) if np.linalg.norm(d) > 1e-3 else sway
-            f = paste(f, self.ring, affine(s * 0.98, s * 0.98, ang, self.rc[0], self.rc[1], p[0], p[1]), alpha, g)
+            f = paste(f, self.ring, affine(s * 0.98 * max(thin, 0.86), s * 0.98, ang, self.rc[0], self.rc[1], p[0], p[1]), alpha, g)
         d = 2 * (p2 - p1)
         tang = math.atan2(d[0], -d[1]) if np.linalg.norm(d) > 1e-3 else sway
         hq = self.face(mouth, eyes, look, pupil)
-        Mh = affine(s * head_k, s * head_k, tang * 0.5 + head_ang + hang, self.hneck[0], self.hneck[1], p2[0], p2[1] + 8 * s)
+        Mh = affine(s * head_k, s * head_k, tang * follow + head_ang + hang, self.hneck[0], self.hneck[1], p2[0], p2[1] + 8 * s)
         f = paste(f, hq, Mh, alpha, g)
         if out is not None:
             out["head"] = tuple(Mh @ np.float32([self.hc[0], self.hc[1], 1]))
