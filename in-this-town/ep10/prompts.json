@@ -1,0 +1,20 @@
+{
+ "P_street": {"seed": 1001, "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, border, people, person, man, woman, child, snowman, car",
+  "prompt": "3D animated movie still, stylized cartoon. Night, view from a cozy front porch out to a snowy front yard and street, wooden porch roof and posts at the top, warm yellow porch light, snowy steps, houses across the street covered in colorful Christmas lights, falling snow, warm bright colors"},
+ "CAR_A": {"seed": 1002, "neg": "photo, photorealistic, realistic skin, real person, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border",
+  "prompt": "3D animated movie still, stylized cartoon. Three cartoon Christmas carolers standing side by side, full body, winter coats, knitted scarves and hats, holding song books, singing with round open mouths, plain dark blue background, soft warm light"},
+ "CAR_B": {"seed": 1003, "neg": "photo, photorealistic, realistic skin, real person, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, frame, border",
+  "prompt": "3D animated movie still, stylized cartoon. Two cartoon Christmas carolers standing side by side, full body, an old man in a long coat and a girl in a red cape, holding song books, singing with round open mouths, plain dark blue background, soft warm light"},
+ "F_sing": {"seed": 1004, "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, print on clothes, frame, border",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy hallway at night, a cartoon mom with long brown hair and a cartoon dad with a brown beard stand side by side by a closed red front door, singing loudly with big open mouths, hands on their chests, warm lamp light"},
+ "D_dog": {"seed": 1005, "neg": "photo, photorealistic, blurry, lowres, deformed, extra legs, text, letters, watermark, logo, frame, border, people, person",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy hallway at night, a fluffy cartoon golden dog sitting next to a closed red front door, head tilted up, eyes closed, howling with a round open mouth, warm lamp light, Christmas garland"},
+ "K_arms": {"seed": 1006, "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, text, letters, logo, watermark, frame, two heads, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy hallway at night, chest-up portrait of a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, arms crossed, flat unimpressed face, half closed eyes, warm lamp light"},
+ "DOOR": {"seed": 1007, "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, border, people, person, man, woman, child, snowman",
+  "prompt": "3D animated movie still, stylized cartoon. View from inside a dark cozy hallway through a wide open front door at night, snowy front porch outside lit by a warm porch light, snow falling, Christmas lights, empty porch, symmetrical"},
+ "C_cry": {"seed": 1008, "neg": "photo, photorealistic, realistic skin, real person, blurry, lowres, deformed, extra fingers, bad hands, text, letters, watermark, logo, frame, border",
+  "prompt": "3D animated movie still, stylized cartoon. Snowy night, chest-up shot of three cartoon Christmas carolers in knitted hats and scarves holding song books, singing with open mouths and crying, big tears on their cheeks, sad eyes, warm porch light"},
+ "K_scarf": {"seed": 1009, "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, text, letters, logo, watermark, frame, two heads, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Snowy night, chest-up portrait of a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, long striped scarf, holding a song book, sad, singing with an open mouth, warm porch light"}
+}

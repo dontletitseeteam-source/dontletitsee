@@ -1,0 +1,4 @@
+{
+ "TALL": {"seed": 1101, "strength": 0.38, "cfg": 1.5, "neg": "photo, photorealistic, real person, mouth, teeth, open eyes, text, letters, logo, watermark, frame, blurry, lowres, deformed",
+  "prompt": "3D animated movie still, stylized cartoon. A porcelain Christmas caroler figure: pale round face with rosy cheeks and closed eyes, red knitted hat with white fur and pom-pom, red and cream striped knitted scarf, long bottle green wool coat with cream fur collar, gold buttons, black gloves, red song book, plain dark blue background, soft studio light"}
+}
