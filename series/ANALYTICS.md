@@ -37,14 +37,41 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
    reel needs > 52% watched to get there, and ours hold 33-48%. **So from #5 an episode runs 40-45 s (P1's allowed maximum) with a NEW event
    every 3-5 s through the middle**, not a longer version of the same picture. Keep from 12-13: frame 1 BRIGHT with the wrong body whole,
    rule in the first words, no dark shot before 6 s (#3's skip fell to 33% with it). #3 lost its stayers after second 3 (local voice, 7 pictures,
-   slow middle): more pictures, real depth movement, a better free voice. Judge #5 on average watch SECONDS first, then reach. 12-17: frame 1 is solved (#4 skip 23.0%, third best ever); the middle is the job now (stayers watch ~56%). **12-18: 40 s instead of 28 s only bought +2 s of watching (#5: 13.2 s, but the best reach yet, 391 at 10 h). Next lever = ONE open question from second 5 to the last second, not a list of nights; and a last picture to argue about.**
-3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS.** First read 12-16: S3 Ep 8 "Send this to the cousin whose wedding is next" = 5 shares
+   slow middle): more pictures, real depth movement, a better free voice. Judge #5 on average watch SECONDS first, then reach. 12-17: frame 1 is solved (#4 skip 23.0%, third best ever); the middle is the job now (stayers watch ~56%). **12-18: 40 s instead of 28 s only bought +2 s of watching (#5: 13.2 s, but the best reach yet, 391 at 10 h). Next lever = ONE open question from second 5 to the last second, not a list of nights; and a last picture to argue about.** **12-19: #6 is the first over 15 s (16.1 s, stayers 57%: the puppet works) but has the lowest reach of the last three at 10 h (131): watch time is needed, not enough.**
+3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS. 12-19: all six In This Town posts have 0 shares: from #10 the story itself carries a trait people tag a friend for ("the one who never sings") and the send line names it.** First read 12-16: S3 Ep 8 "Send this to the cousin whose wedding is next" = 5 shares
    on 1,060 reach (4.7 per 1,000; S3 Ep 1-5: 0-2 shares), Ep 6 = 1 on 974: keep the line, make it name ONE exact person. Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
    people sent (16 shares). The IG caption's call to action adds one "Send this to the cousin who ..." line naming the relative the
    story fits (keep the A/B line unchanged). Judge on shares per 1,000 reach of S3 Ep 6-8 vs S3 Ep 1-5 (0-3 shares).
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-19 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| **in-this-town-p6 (#6 "Don't Move It Back", 40.6 s, doll puppet + Chatterbox voice)** | Instagram | 10 | 167 | 131 | 3 | 0 | 0 / 0 | **16.1 s (40%)**: first In This Town over 15 s | 32.8% |
+| in-this-town-p5 (#5 "Half", 39.9 s) | Instagram | 34 | 475 | 398 | 4 | 0 | 0 / 0 | 13.2 s (33%) | 30.6% |
+| in-this-town-p4 (#4 "Snow Day", 28.4 s) | Instagram | 58 | 255 | 210 | 6 | 1 | 0 / 0 | 12.7 s (45%) | 23.3% |
+| in-this-town-p3 (#3 "Fire Watch") | Instagram | 82 | 127 | 103 | 0 | 0 | 0 / 0 | 9.8 s (33%) | 33.0% |
+| night-shift-3-p8 (wedding video, NO-VOICE) | Instagram | 130 | 1,268 | 1,060 | 13 | 0 | 3 / 5 | 17.7 s (31%) | 35.8% |
+| in-this-town-p1 (#1 "Replaced", Adam) | Instagram | 154 | 161 | 117 | 0 | 0 | 1 / 0 | 12.4 s (43%) | 44.4% |
+| every upload since 12-08 | YouTube @dontletitsee (youtube_regin-mont) | — | Analytics 12-08..12-18: <= 6 views on every video (Data API not called: quota) | | | | | | |
+| **wedding video** / every other upload since 12-08 | YouTube @lexter2025 (youtube_rachel-brod) | — | Analytics 12-08..12-18: **1,082** (3 subscribers) / <= 1 | | | | | 32 s (55%) | stay 54% |
+| Instagram followers | | | **4** (4 on 12-18: 0 gained) | | | | | | |
+
+No second-by-second curves: no main-channel video 3-10 days old has more than 6 views.
+
+Lessons:
+- **#6 fixed the middle: 16.1 s average watch, the first In This Town over the 15 s line.** Taking out the skippers, stayers watched ~23 s (57%) against ~18 s (46%) of #5 at the same length: the moving puppet and a new
+  event every 1-3 s hold people. Keep the puppet creature and the 1-3 s event rhythm.
+- **But watch time did not buy reach: #6 has 131 reach at 10 h, #5 had 391 and #4 187 at that age.** One post, so no rule yet; the difference in frame 1 is indoor doll on a mantel (#6) vs a big outdoor figure in
+  daylight (#4, #5).
+- **Pattern over all six In This Town posts: 0 shares, 0-1 saves, 0-1 comments; every wedding reel got 1-5 shares and ~1,000 reach.** Reach stops at ~400 because nobody sends them. The send line in the caption
+  ("the friend who would move the doll") names a situation nobody is in. Next: build the story around a trait every friend group has (the one who never sings), and name THAT friend in the send line.
+- Keep/kill (72 h, control median of the last 5 P0 = 1,266): #4 255 at 58 h, #5 475 at 34 h: below the control; P1 stays (owner v8). P9 (#7) posts today: first number 12-20.
+- **Applied to 12-22 (In This Town #10 "Sing Back"):** a row of normal carolers with ONE too tall in the middle, bright porch light (the @lexter2025 winner picture); the hero breaks the rule because he never sings
+  (a trait people tag friends for), and the caption says "Send this to the friend who never sings"; one question from second 5 ("every year there's one more of them") answered in the last second; the creature is a
+  puppet again (#6's watch time).
+
 ## 2026-12-18 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
