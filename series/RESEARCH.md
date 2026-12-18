@@ -699,6 +699,9 @@ the one apartment whose lights stay on in a power cut. A/B options: "which rule 
 next?". Stay clear of the @play.malo premises listed in PLAYBOOK section 1.
 
 ## Research log (newest first; PLAYBOOK section 7)
+### 2026-12-19 (creator run, Saturday): no new scan (the 12-16 entry is inside 3 days); one finding from our own numbers
+In This Town #6 is the first to pass 15 s average watch (16.1 s; stayers ~57%, the moving puppet holds them) but has the lowest reach of the last three at 10 h (131 vs 391 / 187), and **all six In This Town posts have 0 shares** while every wedding reel got 1-5. Watch time gets a reel through the first test; sends take it past ~400. Used in #10: the reason the hero breaks the rule is a trait every friend group has ("I don't sing. Not even happy birthday."), and the caption names that friend. **New technique (In This Town #10): a puppet whose neck is a scarf of rings laid along a curve (any length, bends, grows per breath); a choir synthesized in code from formant-filtered voices.** Picture lesson: tall 768x1344 portraits of one adult keep coming out with a second face stacked under the first (3 of 3 for Mom); a 1024x1024 square portrait, cropped to 9:16, did not. Next scan: Monday 12-21.
+
 ### 2026-12-18 (creator run): no new scan (the 12-16 entry is inside 3 days); one finding from our own numbers
 The wedding video on @lexter2025 (1,083 views, 55% watched, 3 subscribers) loses people between 6 and 20 s (97% -> 64%) and then almost nobody (50% at 30 s, 29% at the end): **one question that stays open holds people; In This Town #5's list of three nights did not** (40 s long, 13.2 s watched).
 Used in #9: "There's four of us. There were five presents." at second 4 is answered in the last second. **New technique (In This Town #9): paint a character in white paper, blend it once with img2img, tint and print it in code: two blends = six characters.** Next scan: Monday 12-21.

@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-19 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #10 voice = local Chatterbox, choir synthesized in code, 0 credits.**
+
 **2026-12-18 11:15 IST (second creator run): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR. Queue full to 12-21 (today+3); nothing generated, 0 spent.**
 
 **2026-12-18 01:13 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #9 voices = local Chatterbox + Kokoro, 0 credits.**
@@ -127,3 +129,4 @@ BLOCK C Part 1's voice was already paid before this balance and is saved in `blo
 | 2026-12-16 03:45 IST | IN THIS TOWN #5 "Half" (for 12-17) | 0-credit build: 14 NEW local pictures (DreamShaper XL Lightning), Chatterbox voice (local, MIT licence), the paid #1 Adam huss take; account_get_usage at 01:15 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
 | 2026-12-16 13:40 IST | IN THIS TOWN #6 "Don't Move It Back" (for 12-18) | 0-credit build: 14 NEW local pictures (DreamShaper XL Lightning), Chatterbox voice (local, MIT licence), the paid #1 Adam huss take; account_get_usage at 11:16 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
 | 2026-12-17 02:25 IST | IN THIS TOWN #7 "Forty-One Has Legs" (for 12-19) | 0-credit build: 7 NEW local pictures (DreamShaper XL Lightning), Chatterbox voice led by a synthetic Kokoro reference + Kokoro robot voice (all local), the paid #1 Adam huss take; account_get_usage at 01:13 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
+| 2026-12-19 02:25 IST | IN THIS TOWN #10 "Sing Back" (for 12-22) | 0-credit build: 11 NEW local pictures (DreamShaper XL Lightning) + one painted puppet blend, Chatterbox voice (local, MIT licence), choir/howl synthesized in code, the paid #1 Adam huss take; account_get_usage at 01:15 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
