@@ -1437,9 +1437,18 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "VlPMiQm4fNw",
+        "url": "https://youtube.com/shorts/VlPMiQm4fNw",
+        "updated": "2026-12-19T13:32:23+05:30"
       },
-      "note": "Creator 2026-12-17 02:30 IST: 0-credit build (ElevenLabs still payg). 44.6 s. First IRL STREAM episode (package P9, owner v8.5): an original streamer (no real person, platform or brand) who talks, our own chat and donation banner, our own walking Christmas tree. Local pictures, Chatterbox + Kokoro voices (local), the paid #1 Adam huss take, own beat + O Tannenbaum (public domain)."
+      "note": "Creator 2026-12-17 02:30 IST: 0-credit build (ElevenLabs still payg). 44.6 s. First IRL STREAM episode (package P9, owner v8.5): an original streamer (no real person, platform or brand) who talks, our own chat and donation banner, our own walking Christmas tree. Local pictures, Chatterbox + Kokoro voices (local), the paid #1 Adam huss take, own beat + O Tannenbaum (public domain).",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "A4pOviwRGsI",
+        "url": "https://youtube.com/shorts/A4pOviwRGsI",
+        "updated": "2026-12-19T13:32:23+05:30"
+      }
     },
     {
       "id": "in-this-town-p8",
