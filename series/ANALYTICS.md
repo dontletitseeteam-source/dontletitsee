@@ -37,7 +37,7 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
    reel needs > 52% watched to get there, and ours hold 33-48%. **So from #5 an episode runs 40-45 s (P1's allowed maximum) with a NEW event
    every 3-5 s through the middle**, not a longer version of the same picture. Keep from 12-13: frame 1 BRIGHT with the wrong body whole,
    rule in the first words, no dark shot before 6 s (#3's skip fell to 33% with it). #3 lost its stayers after second 3 (local voice, 7 pictures,
-   slow middle): more pictures, real depth movement, a better free voice. Judge #5 on average watch SECONDS first, then reach. 12-17: frame 1 is solved (#4 skip 23.0%, third best ever); the middle is the job now (stayers watch ~56%). **12-18: 40 s instead of 28 s only bought +2 s of watching (#5: 13.2 s, but the best reach yet, 391 at 10 h). Next lever = ONE open question from second 5 to the last second, not a list of nights; and a last picture to argue about.** **12-19: #6 is the first over 15 s (16.1 s, stayers 57%: the puppet works) but has the lowest reach of the last three at 10 h (131): watch time is needed, not enough.**
+   slow middle): more pictures, real depth movement, a better free voice. Judge #5 on average watch SECONDS first, then reach. 12-17: frame 1 is solved (#4 skip 23.0%, third best ever); the middle is the job now (stayers watch ~56%). **12-18: 40 s instead of 28 s only bought +2 s of watching (#5: 13.2 s, but the best reach yet, 391 at 10 h). Next lever = ONE open question from second 5 to the last second, not a list of nights; and a last picture to argue about.** **12-19: #6 is the first over 15 s (16.1 s, stayers 57%: the puppet works) but has the lowest reach of the last three at 10 h (131): watch time is needed, not enough.** **12-20: the stream (#7, P9) is the first In This Town past the ~400 reach wall: 1,162 reach at 10 h, 18.4 s watched, 2 shares. Make more streams (talking face + chat + robot twist lines every 0.5-1.5 s); judge #8 (re-cut) and #11 (new pictures) against it.**
 3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS. 12-19: all six In This Town posts have 0 shares: from #10 the story itself carries a trait people tag a friend for ("the one who never sings") and the send line names it.** First read 12-16: S3 Ep 8 "Send this to the cousin whose wedding is next" = 5 shares
    on 1,060 reach (4.7 per 1,000; S3 Ep 1-5: 0-2 shares), Ep 6 = 1 on 974: keep the line, make it name ONE exact person. Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
    people sent (16 shares). The IG caption's call to action adds one "Send this to the cousin who ..." line naming the relative the
@@ -45,6 +45,26 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-20 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| **in-this-town-p7 (#7 "Forty-One Has Legs", 44.6 s, P9 IRL STREAM #1: talking streamer, chat, donation robot)** | Instagram | 10 | **1,498** | **1,162** | 7 | 0 | 1 / **2** | **18.4 s (41%)**: best In This Town | 29.9% |
+| in-this-town-p6 (#6 "Don't Move It Back", 40.6 s) | Instagram | 34 | 174 | 138 | 3 | 0 | 0 / 0 | 15.8 s (39%) | 34.3% |
+| in-this-town-p5 (#5 "Half", 39.9 s) | Instagram | 58 | 477 | 400 | 4 | 0 | 0 / 0 | 13.2 s (33%) | 30.5% |
+| in-this-town-p4 (#4 "Snow Day", 28.4 s) | Instagram | 82 | 255 | 210 | 6 | 1 | 0 / 0 | 12.7 s (45%) | 23.3% |
+| every upload since 12-08 | YouTube @dontletitsee (youtube_regin-mont) | — | Analytics 12-08..12-19: <= 6 views on every video (Data API not called: quota) | | | | | | |
+| **wedding video** / every other upload since 12-08 | YouTube @lexter2025 (youtube_rachel-brod) | — | Analytics 12-08..12-19: **1,082** (3 subscribers) / <= 2 | | | | | 32 s (55%) | stay 54% |
+| Instagram followers | | | **5** (4 on 12-19: **+1**, the first follow since 12-12) | | | | | | |
+
+No second-by-second curves: no main-channel video 3-10 days old has more than 6 views.
+
+Lessons:
+- **The stream format broke the ceiling: #7 has 1,162 reach at 10 h, 3x #5 (391) and 9x #6 (131) at the same age, and more than any wedding reel had at 10 h.** It is also the best In This Town on average watch (18.4 s vs 16.1 s for #6 and 13.2 s for #5, same length), and the first with shares (2) and a save. Both gates passed (skip 29.9% <= 38%, watch >= 15 s).
+- What #7 had that #5/#6 did not: a character who TALKS to us with a moving face, a chat and a robot voice that add something every 0.5-1.5 s, the robot's lines as the twists, a flip-camera reveal, and the @lexter2025 winner picture in frame 1 (one too-tall body whole in a row of normal ones, bright dusk). One post, so it is not a rule yet; #8 (today, the same pictures re-cut) tells whether it is the format or the pictures.
+- Narrated In This Town has settled below the control: #4 255, #5 477, #6 174 views (72 h control median 1,266). Shares stay 0 on every narrated one; the stream got 2 with a plain send line ("the friend who would go live instead of running").
+- Keep/kill: P9 #7 is already above the control at 10 h (1,498 vs 1,266); at 72 h it needs 2,532 (2x) for 2 more slots a week. P1 narrated: below the control on 3 posts in a row; it stays only because the owner made In This Town the main show (v8), so the lever is the format inside it: **more stream episodes.**
+- **Applied to 12-23 (In This Town #11, P9 IRL STREAM #3):** a stream again (the #7 rule "every second In This Town is a stream" now leans further: two streams in the next four posts), with NEW pictures (Hugging Face works this run), a NEW streamer and a NEW voice (owner v6: keep changing voices), the chat noticing the thing in frame 1, robot lines as twists, a twist about the viewer.
+
 ## 2026-12-19 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
