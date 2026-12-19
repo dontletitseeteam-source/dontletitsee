@@ -432,7 +432,7 @@ add(mus, crackle(EV["fire"] + 0.8, 0.9, 1), 0.0)
 for j, t_ in enumerate((0.55, T["nobody"] + 0.35, T["plate"] + 0.2)):  # boots knock on the bricks
     add(mus, knock(0.6, 120, j), t_)
 add(mus, whoosh(0.25, 0.35, 6), T["plate"] - 0.16)
-hit(T["else"] + 0.05, 0.7)
+hit(word("else", 3), 0.7)
 # 2) the robot; the camera swings to the fireplace; the legs yank up
 recstop(T["d1"] - 0.28, 0.6)
 alert(T["d1"] - 0.34)

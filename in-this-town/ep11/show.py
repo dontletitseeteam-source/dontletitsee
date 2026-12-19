@@ -252,7 +252,7 @@ def pip(f, n, X, Y, s, t, ang=0.0, grade=(1, 1, 1), bob=1.0, talk=True, **k):
     return who(n).draw(f, X + bob * 6 * math.sin(t * 1.9), Y + b, s, ang + bob * (0.018 * math.sin(t * 1.6) + 0.02 * m * math.sin(t * 5)), np.array(grade, np.float32), **k)
 
 
-def selfie(t, zz, px, py, ps, legs=None, bgb=0.0, name="P_pip", cxy=None, fire=1.0, grade=(1.0, 1.0, 1.0), pipk=None, **k):
+def selfie(t, zz, px, py, ps, legs=None, bgb=0.0, name="P_pip", cxy=None, fire=1.0, grade=(1.22, 1.20, 1.16), pipk=None, **k):
     """Pip in front of the room; legs = dict for legs_in_chimney()"""
     S = C["SP"]
     c = cxy or S["selfc"]
@@ -324,7 +324,7 @@ def shot(t):
         f = nightg(f, M, t, 1.0)
         down = ease((t - EV["legs"]) / (EV["floor"] - EV["legs"]))
         if t > EV["legs"]:
-            f = legs_in_chimney(f, M, t, down=-1.2 + 2.2 * down, kick=0.15, grade=NG)
+            f = legs_in_chimney(f, M, t, down=-1.2 + 2.2 * down, kick=0.15, grade=(1.15, 1.2, 1.4))
         f = soot_fall(f, M, t, EV["soot"], 1.2, 1.0, puff=0.8 * max(0, 1 - abs(t - EV["floor"] - 0.2) / 0.4))
         x, y, z = at(M, *S["firec"])
         if fire > 0:  # what is left of the fire glows a little through the dark
@@ -487,7 +487,7 @@ def words(ctx, t):
     if not dead:
         ui.chat(ctx, t, [m for m in need("msgs", messages) if (t < C["DAWN"] or m[0] >= C["DAWN"]) and m[1] != "pip"])
     if t < 2.4:
-        text(ctx, "IN THIS TOWN #11", W / 2, 128, 62, YEL, alpha=min(1, t / 0.12 + 0.3) * min(1, (2.4 - t) / 0.2))
+        text(ctx, "IN THIS TOWN #11", W / 2, 128, 62, YEL, alpha=min(1, (2.4 - t) / 0.2))
     for k, wh, am, sp in (("d1", "mittens44", 5, False), ("d2", "cocoa_bean", 2, False), ("d3", "grandpa_ray", 10, False), ("d4", "the_chimney", 1, True)):
         w0 = [(s, w) for s, e, w, q in C["W2"] if q == k]
         t1 = E[k] + (0.42 if k != "d4" else 1.4)
@@ -498,7 +498,7 @@ def words(ctx, t):
     for k, ht in enumerate(C["SNORE"]):
         a = t - ht
         if 0 <= a < 0.8 and t < T["d2"] - 0.05:
-            text(ctx, "HUSS", (330, 760, 560)[k], (760, 700, 600)[k], (110, 130, 150)[k], RED, scale=0.5 + 0.62 * min(1, a / 0.08) - 0.12 * min(1, max(0, a - 0.08) / 0.12),
+            text(ctx, "HUSS", (290, 800, 540)[k], (980, 780, 560)[k], (110, 130, 150)[k], RED, scale=0.5 + 0.62 * min(1, a / 0.08) - 0.12 * min(1, max(0, a - 0.08) / 0.12),
                  alpha=min(1, (0.8 - a) / 0.3), rot=(-0.12, 0.10, 0.0)[k])
     for k, ht in enumerate(C["HUSS"]):
         a = t - ht
