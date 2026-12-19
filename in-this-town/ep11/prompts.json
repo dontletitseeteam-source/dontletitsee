@@ -1,0 +1,17 @@
+{
+ "P_talk": {"seed": 1101, "w": 1024, "h": 1024,
+  "neg": "photo, photorealistic, realistic skin, adult, woman, makeup, lipstick, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, two faces, santa, elf, glasses",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a cartoon teenage girl with big round eyes, freckles, short black bob haircut with bangs, bright green knit hat with a white pom-pom, plain red knitted sweater, very excited, open mouth smile, looking at the camera, chest-up portrait, head in the center, plain dark blue background"},
+ "P_smirk": {"seed": 1102, "w": 1024, "h": 1024,
+  "neg": "photo, photorealistic, realistic skin, adult, woman, makeup, lipstick, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, two faces, santa, elf, glasses",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a cartoon teenage girl with big round eyes, freckles, short black bob haircut with bangs, bright green knit hat with a white pom-pom, plain red knitted sweater, smug closed mouth smirk, one raised eyebrow, looking at the camera, chest-up portrait, head in the center, plain dark blue background"},
+ "P_scared": {"seed": 1103, "w": 1024, "h": 1024,
+  "neg": "photo, photorealistic, realistic skin, adult, woman, makeup, lipstick, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, two faces, santa, elf, glasses",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a cartoon teenage girl with big round eyes, freckles, short black bob haircut with bangs, bright green knit hat with a white pom-pom, plain red knitted sweater, terrified, wide open eyes, open mouth, looking at the camera, chest-up portrait, head in the center, plain dark blue background"},
+ "R_room": {"seed": 1104, "w": 768, "h": 1344,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, person, man, woman, boy, girl, people, face, santa, elf, snowman, television",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy living room on Christmas Eve, front view of a big red brick fireplace in the middle with a warm crackling fire, red stockings hanging in a row on the wooden mantel, decorated Christmas tree with warm lights on the left, small wooden stool in front of the fireplace with a plate of cookies and a glass of milk, warm lamp light, wooden floor, ceiling visible"},
+ "R_plate": {"seed": 1105, "w": 768, "h": 1344,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, person, hand, people, face, santa, elf",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a plate of chocolate chip cookies and a glass of milk on a small wooden stool in front of a brick fireplace, warm firelight, Christmas Eve, cozy, red stocking in the background"}
+}

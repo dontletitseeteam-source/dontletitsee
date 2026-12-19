@@ -1,0 +1,4 @@
+{
+ "SWEEP": {"seed": 1111, "strength": 0.38, "cfg": 1.5, "neg": "photo, photorealistic, real person, mouth, teeth, smile, lips, text, letters, logo, watermark, frame, blurry, lowres, deformed, cute",
+  "prompt": "3D animated movie still, stylized cartoon. Parts of a creepy tall puppet: pale cracked porcelain mask face with dark empty eye holes, black stovepipe top hat, long black sooty coat with brass buttons, long thin legs, black buckled boots, long thin grey fingers, plain dark blue background, soft studio light"}
+}

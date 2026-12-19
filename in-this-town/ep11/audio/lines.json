@@ -1,0 +1,595 @@
+{
+ "C1_0": {
+  "text": "In this town, on Christmas Eve, you leave cookies by the fire.",
+  "who": "pip",
+  "seed": "1",
+  "dur": 3.32,
+  "words": [
+   [
+    0.0,
+    0.14,
+    "In"
+   ],
+   [
+    0.14,
+    0.3,
+    "this"
+   ],
+   [
+    0.3,
+    0.62,
+    "town,"
+   ],
+   [
+    0.8,
+    0.94,
+    "on"
+   ],
+   [
+    0.94,
+    1.2,
+    "Christmas"
+   ],
+   [
+    1.2,
+    1.58,
+    "Eve,"
+   ],
+   [
+    1.9,
+    1.98,
+    "you"
+   ],
+   [
+    1.98,
+    2.18,
+    "leave"
+   ],
+   [
+    2.18,
+    2.48,
+    "cookies"
+   ],
+   [
+    2.48,
+    2.74,
+    "by"
+   ],
+   [
+    2.74,
+    2.88,
+    "the"
+   ],
+   [
+    2.88,
+    3.2,
+    "fire."
+   ]
+  ]
+ },
+ "C1_1": {
+  "text": "And nobody watches it eat them.",
+  "who": "pip",
+  "seed": "1",
+  "dur": 1.639,
+  "words": [
+   [
+    0.0,
+    0.14,
+    "And"
+   ],
+   [
+    0.14,
+    0.52,
+    "nobody"
+   ],
+   [
+    0.52,
+    0.9,
+    "watches"
+   ],
+   [
+    0.9,
+    1.08,
+    "it"
+   ],
+   [
+    1.08,
+    1.26,
+    "eat"
+   ],
+   [
+    1.26,
+    1.52,
+    "them."
+   ]
+  ]
+ },
+ "C2_0": {
+  "text": "If the plate's still full in the morning,",
+  "who": "pip",
+  "seed": "3",
+  "dur": 1.689,
+  "words": [
+   [
+    0.0,
+    0.12,
+    "If"
+   ],
+   [
+    0.12,
+    0.24,
+    "the"
+   ],
+   [
+    0.24,
+    0.62,
+    "plate's"
+   ],
+   [
+    0.62,
+    0.76,
+    "still"
+   ],
+   [
+    0.76,
+    1.02,
+    "full"
+   ],
+   [
+    1.02,
+    1.18,
+    "in"
+   ],
+   [
+    1.18,
+    1.26,
+    "the"
+   ],
+   [
+    1.26,
+    1.5,
+    "morning,"
+   ]
+  ]
+ },
+ "C2_1": {
+  "text": "it ate something else.",
+  "who": "pip",
+  "seed": "3",
+  "dur": 1.178,
+  "words": [
+   [
+    0.0,
+    0.14,
+    "it"
+   ],
+   [
+    0.14,
+    0.32,
+    "ate"
+   ],
+   [
+    0.32,
+    0.62,
+    "something"
+   ],
+   [
+    0.62,
+    0.92,
+    "else."
+   ]
+  ]
+ },
+ "C3_0": {
+  "text": "Those are stockings.",
+  "who": "pip",
+  "seed": "1",
+  "dur": 1.151,
+  "words": [
+   [
+    0.0,
+    0.18,
+    "Those"
+   ],
+   [
+    0.18,
+    0.38,
+    "are"
+   ],
+   [
+    0.38,
+    0.98,
+    "stockings."
+   ]
+  ]
+ },
+ "C3_1": {
+  "text": "Relax.",
+  "who": "pip",
+  "seed": "1",
+  "dur": 0.752,
+  "words": [
+   [
+    0.0,
+    0.44,
+    "Relax."
+   ]
+  ]
+ },
+ "C4_0": {
+  "text": "So, I'm not watching. I'm going to bed.",
+  "who": "pip",
+  "seed": "1",
+  "dur": 2.761,
+  "words": [
+   [
+    0.0,
+    0.3,
+    "So,"
+   ],
+   [
+    0.56,
+    0.82,
+    "I'm"
+   ],
+   [
+    0.82,
+    0.96,
+    "not"
+   ],
+   [
+    0.96,
+    1.32,
+    "watching."
+   ],
+   [
+    1.72,
+    2.04,
+    "I'm"
+   ],
+   [
+    2.04,
+    2.24,
+    "going"
+   ],
+   [
+    2.24,
+    2.38,
+    "to"
+   ],
+   [
+    2.38,
+    2.56,
+    "bed."
+   ]
+  ]
+ },
+ "C4_1": {
+  "text": "You're watching.",
+  "who": "pip",
+  "seed": "1",
+  "dur": 0.858,
+  "words": [
+   [
+    0.0,
+    0.32,
+    "You're"
+   ],
+   [
+    0.32,
+    0.68,
+    "watching."
+   ]
+  ]
+ },
+ "C5_0": {
+  "text": "Goodnight, chat.",
+  "who": "pip",
+  "seed": "1",
+  "dur": 0.769,
+  "words": [
+   [
+    0.0,
+    0.497,
+    "Goodnight,"
+   ],
+   [
+    0.34,
+    0.6,
+    "chat."
+   ]
+  ]
+ },
+ "C5_1": {
+  "text": "Don't eat my cookies.",
+  "who": "pip",
+  "seed": "1",
+  "dur": 1.126,
+  "words": [
+   [
+    0.0,
+    0.3,
+    "Don't"
+   ],
+   [
+    0.3,
+    0.4,
+    "eat"
+   ],
+   [
+    0.4,
+    0.56,
+    "my"
+   ],
+   [
+    0.56,
+    0.86,
+    "cookies."
+   ]
+  ]
+ },
+ "C6_0": {
+  "text": "Morning, chat!",
+  "who": "pip",
+  "seed": "1",
+  "dur": 0.756,
+  "words": [
+   [
+    0.0,
+    0.26,
+    "Morning,"
+   ],
+   [
+    0.26,
+    0.58,
+    "chat!"
+   ]
+  ]
+ },
+ "C6_1": {
+  "text": "Did it come?",
+  "who": "pip",
+  "seed": "1",
+  "dur": 0.648,
+  "words": [
+   [
+    0.0,
+    0.14,
+    "Did"
+   ],
+   [
+    0.14,
+    0.26,
+    "it"
+   ],
+   [
+    0.26,
+    0.46,
+    "come?"
+   ]
+  ]
+ },
+ "C7_0": {
+  "text": "Aw, the plate's still full.",
+  "who": "pip",
+  "seed": "1",
+  "dur": 1.723,
+  "words": [
+   [
+    0.0,
+    0.3,
+    "Aw,"
+   ],
+   [
+    0.62,
+    0.74,
+    "the"
+   ],
+   [
+    0.74,
+    1.04,
+    "plate's"
+   ],
+   [
+    1.04,
+    1.24,
+    "still"
+   ],
+   [
+    1.24,
+    1.56,
+    "full."
+   ]
+  ]
+ },
+ "C8_0": {
+  "text": "Wait.",
+  "who": "pip",
+  "seed": "1",
+  "dur": 0.45,
+  "words": [
+   [
+    0.0,
+    0.24,
+    "Wait."
+   ]
+  ]
+ },
+ "C8_1": {
+  "text": "Why is there only one of you?",
+  "who": "pip",
+  "seed": "1",
+  "dur": 1.726,
+  "words": [
+   [
+    0.0,
+    0.26,
+    "Why"
+   ],
+   [
+    0.26,
+    0.56,
+    "is"
+   ],
+   [
+    0.56,
+    0.72,
+    "there"
+   ],
+   [
+    0.72,
+    1.02,
+    "only"
+   ],
+   [
+    1.02,
+    1.28,
+    "one"
+   ],
+   [
+    1.28,
+    1.42,
+    "of"
+   ],
+   [
+    1.42,
+    1.6,
+    "you?"
+   ]
+  ]
+ },
+ "D1": {
+  "text": "Pip. There are legs in your chimney.",
+  "who": "robot",
+  "dur": 2.226,
+  "words": [
+   [
+    0.0,
+    0.2,
+    "Pip."
+   ],
+   [
+    0.48,
+    0.56,
+    "There"
+   ],
+   [
+    0.56,
+    0.74,
+    "are"
+   ],
+   [
+    0.74,
+    1.08,
+    "legs"
+   ],
+   [
+    1.08,
+    1.52,
+    "in"
+   ],
+   [
+    1.52,
+    1.7,
+    "your"
+   ],
+   [
+    1.7,
+    2.14,
+    "chimney."
+   ]
+  ]
+ },
+ "D2": {
+  "text": "It's not eating the cookies.",
+  "who": "robot",
+  "dur": 1.668,
+  "words": [
+   [
+    0.0,
+    0.22,
+    "It's"
+   ],
+   [
+    0.22,
+    0.48,
+    "not"
+   ],
+   [
+    0.48,
+    0.9,
+    "eating"
+   ],
+   [
+    0.9,
+    1.14,
+    "the"
+   ],
+   [
+    1.14,
+    1.44,
+    "cookies."
+   ]
+  ]
+ },
+ "D3": {
+  "text": "Why is the viewer count going down?",
+  "who": "robot",
+  "dur": 2.137,
+  "words": [
+   [
+    0.0,
+    0.2,
+    "Why"
+   ],
+   [
+    0.2,
+    0.4,
+    "is"
+   ],
+   [
+    0.4,
+    0.54,
+    "the"
+   ],
+   [
+    0.54,
+    0.76,
+    "viewer"
+   ],
+   [
+    0.76,
+    1.18,
+    "count"
+   ],
+   [
+    1.18,
+    1.66,
+    "going"
+   ],
+   [
+    1.66,
+    2.02,
+    "down?"
+   ]
+  ]
+ },
+ "D4": {
+  "text": "Still hungry.",
+  "who": "robot",
+  "dur": 1.031,
+  "words": [
+   [
+    0.0,
+    0.38,
+    "Still"
+   ],
+   [
+    0.38,
+    0.8,
+    "hungry."
+   ]
+  ]
+ }
+}

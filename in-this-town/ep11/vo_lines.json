@@ -1,0 +1,10 @@
+{
+ "C1": {"ex": 0.6, "lines": ["In this town, on Christmas Eve, you leave cookies by the fire.", "And nobody watches it eat them."]},
+ "C2": {"ex": 0.55, "lines": ["If the plate's still full in the morning,", "it ate something else."]},
+ "C3": {"ex": 0.7, "lines": ["Those are stockings.", "Relax."]},
+ "C4": {"ex": 0.7, "lines": ["So, I'm not watching. I'm going to bed.", "You're watching."]},
+ "C5": {"ex": 0.6, "lines": ["Goodnight, chat.", "Don't eat my cookies."]},
+ "C6": {"ex": 0.75, "lines": ["Morning, chat!", "Did it come?"]},
+ "C7": {"ex": 0.6, "lines": ["Aw, the plate's still full."]},
+ "C8": {"ex": 0.45, "lines": ["Wait.", "Why is there only one of you?"]}
+}

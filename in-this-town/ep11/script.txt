@@ -1,0 +1,35 @@
+IN THIS TOWN #11 - "Still Hungry" (creator run 2026-12-20 01:12 IST, for 2026-12-23). Package P9 IRL STREAM #3 (after #7, the stream, reached 1,162 people at 10 h,
+3x any narrated episode). Standalone, seasonal (Christmas Eve, cookies by the fire).
+New character: Pip, a streamer of our own (bright green knit hat with a white pom-pom, red knitted sweater, black bob with bangs, freckles). She points at no real
+streamer: no real name, look, catchphrase or platform design. The thing: THE SWEEP, our own too-tall soot-black figure in a long coat and a crooked stovepipe hat,
+long thin legs in buckled boots, long grey fingers, two ember eyes in a white face; no mouth painted (the code draws it).
+Voices (0 credits, ElevenLabs is payg = owner rule: no spend): Pip = Chatterbox (local, MIT) led by a SYNTHETIC Kokoro voice (a new girl's voice, owner v6:
+change the voices); the donation robot = Kokoro bm_lewis (the same robot as #7/#8: the stream's recurring voice). Huss: the PAID #1 Adam huss take, pitched down.
+
+[frame 1: bright warm living room, fire burning; behind Pip, two long legs in buckled boots hang down the chimney into the fireplace, among the stockings]
+PIP   In this town, on Christmas Eve, you leave cookies by the fire.
+      And nobody watches it eat them.
+      If the plate's still full in the morning,
+      it ate something else.
+ROBOT Pip. There are legs in your chimney.
+      [she looks back: the legs have pulled up out of sight]
+PIP   Those are stockings. Relax.
+      So, I'm not watching. I'm going to bed.
+      You're watching.
+      Goodnight, chat. Don't eat my cookies.
+      [12:00 AM. lights off, tree lights only; soot falls; the fire goes out by itself; the legs come down, boots on the floor; it ducks out and unfolds,
+       taller than the fireplace, hat bent against the ceiling; HUSS x3 slow: it sniffs the plate]
+ROBOT It's not eating the cookies.
+      [it turns its head to the phone. Eyes open. The viewer count starts to fall; names leave the chat]
+ROBOT Why is the viewer count going down?
+      [it walks to the phone; its face fills the screen; the mouth opens wider than the face; HUSS x6 fast; signal breaks]
+      [morning, bright]
+PIP   Morning, chat! Did it come?
+      Aw, the plate's still full.
+      Wait. Why is there only one of you?
+ROBOT (donation from the_chimney, $1) Still hungry.
+      [behind her, the two legs drop back down into the fireplace. End card PART 2? / IN THIS TOWN #11]
+
+v8 recipe: rule in the first words / catch ("if the plate's still full, it ate something else") / reason to break it (the stream: "I'm not watching. You are.") /
+the break (42,000 people watch) / escalation: legs, it comes down, it won't eat, the count falls, it comes to the phone / twist (it ate the viewers) /
+dark-funny last line + twist about YOU (one viewer left = you; "Still hungry."). One open question from second 5 (will the plate be full?) answered in the last 5 s.

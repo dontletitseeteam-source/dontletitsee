@@ -1,0 +1,8 @@
+{
+ "P_a": {"seed": 1121, "w": 768, "h": 1344,
+  "neg": "photo, photorealistic, realistic skin, adult, woman, makeup, lipstick, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, two faces, santa, elf, glasses, cropped head",
+  "prompt": "3D animated movie still, stylized cartoon. Cartoon teenage girl with big round brown eyes, freckles, short black bob with bangs, green knit beanie with a red pom-pom, green knitted sweater, happy, talking, looking at the camera, chest-up portrait, small head, whole beanie visible, empty space above, plain dark blue background"},
+ "P_b": {"seed": 1122, "w": 768, "h": 1344,
+  "neg": "photo, photorealistic, realistic skin, adult, woman, makeup, lipstick, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, two faces, santa, elf, glasses, cropped head",
+  "prompt": "3D animated movie still, stylized cartoon. Cartoon teenage girl with big round brown eyes, freckles, short black bob with bangs, green knit beanie with a red pom-pom, green knitted sweater, happy, talking, looking at the camera, chest-up portrait, small head, whole beanie visible, empty space above, plain dark blue background"}
+}
