@@ -1,12 +1,67 @@
 {
- "C1": {"ex": 0.6, "lines": ["In this town, on Christmas Eve, you never unplug the inflatables.", "They're not for us. They're so it has somewhere to stand."]},
- "C2": {"ex": 0.75, "lines": ["Prank stream.", "I'm unplugging the whole street."]},
- "C3": {"ex": 0.65, "lines": ["It's a story, chat.", "Three, two, one."]},
- "C4": {"ex": 0.6, "lines": ["Snowman. Reindeer. Penguin. Gingerbread."]},
- "C5": {"ex": 0.5, "lines": ["And one that doesn't go down."]},
- "C6": {"ex": 0.9, "lines": ["Plug them back in.", "Plug them back in!"]},
- "C7": {"ex": 0.55, "lines": ["Okay. I'm home. Door's locked.", "No inflatables here. My mom hates them."]},
- "C8": {"ex": 0.5, "lines": ["Chat? Why is everybody typing, next to the tree?"]},
- "C9": {"ex": 0.35, "lines": ["It found somewhere to stand."]},
- "C10": {"ex": 0.45, "lines": ["Merry Christmas, chat.", "Mom loves the new decoration."]}
+ "C1": {
+  "ex": 0.6,
+  "lines": [
+   "In this town, on Christmas Eve, you never unplug the inflatables.",
+   "They're not for us. They're so it has somewhere to stand."
+  ]
+ },
+ "C2": {
+  "ex": 0.75,
+  "lines": [
+   "Prank stream. I'm unplugging the whole street."
+  ]
+ },
+ "C3": {
+  "ex": 0.65,
+  "lines": [
+   "It's a story, chat.",
+   "Three, two, one."
+  ]
+ },
+ "C4": {
+  "ex": 0.6,
+  "lines": [
+   "Snowman. Reindeer. Penguin. Gingerbread."
+  ]
+ },
+ "C5": {
+  "ex": 0.5,
+  "lines": [
+   "And one that doesn't go down."
+  ]
+ },
+ "C6": {
+  "ex": 0.9,
+  "lines": [
+   "Plug them back in.",
+   "Plug them back in!"
+  ]
+ },
+ "C7": {
+  "ex": 0.55,
+  "lines": [
+   "Okay. I'm home. Door's locked.",
+   "No inflatables here. My mom hates them."
+  ]
+ },
+ "C8": {
+  "ex": 0.5,
+  "lines": [
+   "Chat? Why is everybody typing, next to the tree?"
+  ]
+ },
+ "C9": {
+  "ex": 0.35,
+  "lines": [
+   "It found somewhere to stand."
+  ]
+ },
+ "C10": {
+  "ex": 0.45,
+  "lines": [
+   "Merry Christmas, chat.",
+   "Mom loves the new decoration."
+  ]
+ }
 }

@@ -31,7 +31,7 @@ def ff(src, dst, af=None):
 
 # ---------------- the timeline: (id, file, gap after) ----------------
 BREATH_LEN = float(os.environ.get("BREATH_LEN", "1.85"))
-ORDER = [("rule", "C1_0", 0.12), ("stand", "C1_1", 0.34), ("prank", "C2_0", 0.06), ("street", "C2_1", 0.30), ("d1", "D1", 0.34),
+ORDER = [("rule", "C1_0", 0.12), ("stand", "C1_1", 0.34), ("prank", "C2_0", 0.30), ("d1", "D1", 0.34),
          ("story", "C3_0", 0.06), ("three", "C3_1", 0.06), ("UNPLUG", None, 0.55), ("names", "C4_0", 0.30), ("one", "C5_0", 0.12),
          ("BREATH", None, BREATH_LEN), ("d2", "D2", 0.22), ("plug", "C6_0", 0.04), ("plug2", "C6_1", 0.10), ("TURN", None, 0.80), ("HUSS", None, 0.10),
          ("LOST", None, 0.95), ("home", "C7_0", 0.10), ("hates", "C7_1", 0.30), ("d3", "D3", 0.25), ("typing", "C8_0", 0.15), ("REVEAL", None, 1.05),
@@ -105,6 +105,9 @@ for id_, f, gap in ORDER:
 
 def word(id_, i=0):
     return [s for s, _, _, k in W2 if k == id_][i]
+
+
+T["street"] = word("prank", 2)  # "I'm unplugging the whole street."
 
 
 # how far Dex's mouth is open (0..1) at 30 fps, from his own lines only

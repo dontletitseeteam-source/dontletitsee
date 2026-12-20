@@ -267,7 +267,8 @@ def outlet(t, M, pull=0.0):
 def shot(t):
     T, E, S, EV = C["T"], C["END"], C["SP"], C["EV"]
     if t < T["stand"] - 0.05:  # frame 1: the rule; the row behind Dex, the tall one tilts its head at 0.45 s
-        zz = 1.0 + 0.04 * t / 3
+        pu = ease((t - C["W2"][8][0] + 0.03) / 0.10) if len(C["W2"]) > 8 else 0.0
+        zz = 1.0 + 0.04 * t / 3 + 0.07 * pu
         M = cam(*S["selfc"], zz, t, 1.0)
         tilt = ease((t - 0.35) / 0.35)
         sk = dict(idle(t), head_ang=0.24 * tilt + 0.02 * math.sin(t))
@@ -372,20 +373,35 @@ def shot(t):
     if t < T["home"] - 0.30:  # connection lost
         return np.zeros((H, W, 3), np.float32) + 6
     # ---------------- home ----------------
-    if t < T["REVEAL"]:  # home, door locked, relieved; it already stands in the dark beside the tree (the chat sees it, he does not)
-        p = ease((t - T["hates"] + 0.04) / 0.12)
-        q = ease((t - T["typing"] + 0.04) / 0.14)
-        M = cam(*S["roomc"], 1.0 + 0.04 * p + 0.04 * q, t, 1.0)
-        f = room(t, M, dict(head_ang=0.10, gr=np.array(S["thing_room"], np.float32)))
-        f = treeglow(f, M, t)
-        X, Y, s = S["dexroom"]
-        return dex(f, X + 20 * p, Y + 20 * q, s + 0.04 * q, t, gr=(1.02, 1.0, 0.98), wide=0.5 * q)
+    TR = np.array(S["thing_room"], np.float32)
+    STILL = dict(head_ang=0.32, lean=-0.04, gr=TR)
+    if t < T["hates"] - 0.04:  # home, door locked, relieved; it already stands beside the tree (the chat sees it, he does not)
+        M = cam(*S["roomc"], 1.0 + 0.02 * (t - T["home"]), t, 1.0)
+        f = treeglow(room(t, M, STILL), M, t)
+        return dex(f, *S["dexroom"], t, gr=(1.02, 1.0, 0.98))
+    if t < T["d3"] - 0.30:  # "No inflatables here. My mom hates them." Dex close; behind him, soft, the stripes
+        M = cam(S["roomc"][0] + 0.06, S["roomc"][1], 1.15, t, 1.0)
+        f = blur(treeglow(room(t, M, STILL), M, t), 6)
+        X, Y, s = S["dexclose_r"]
+        return dex(f, X, Y, s, t, gr=(1.02, 1.0, 0.98), smile=0.0)
+    if t < T["typing"] - 0.04:  # the robot: "Then where is it going to stand?" over his shoulder: it, perfectly still
+        v = t - T["d3"] + 0.30
+        M = cam(*S["overc"][:2], S["overc"][2] * (1 + 0.025 * v), t, 0.6)
+        f = treeglow(room(t, M, STILL), M, t)
+        X, Y, s = S["dexover"]
+        return dex(f, X, Y, s, t, talk=False, gr=(0.85, 0.85, 0.85))
+    if t < T["REVEAL"]:  # "Chat? Why is everybody typing, next to the tree?" Dex close, confused, eyes widening
+        q = ease((t - T["typing"]) / 1.6)
+        M = cam(S["roomc"][0] + 0.06, S["roomc"][1], 1.15 + 0.05 * q, t, 1.2)
+        f = blur(treeglow(room(t, M, STILL), M, t), 6)
+        X, Y, s = S["dexclose_r"]
+        return dex(f, X, Y + 10 * q, s + 0.05 * q, t, gr=(1.02, 1.0, 0.98), wide=0.7 * q)
     if t < T["MORN"] - 0.02:  # the camera leaves him and finds it: very still next to the tree, cap bent against the ceiling
         v = ease((t - T["REVEAL"]) / 1.3)
         c = lerp(S["roomc"] + [1.0], S["revealc"], v)
         zz = c[2] * (1 + 0.04 * max(0, t - T["REVEAL"] - 1.3))
         M = cam(c[0], c[1], zz, t, 0.5)
-        f = room(t, M, dict(head_ang=0.10, gr=np.array(S["thing_room"], np.float32), eyes=0.35 * ease((t - E["found"] - 0.1) / 0.2)))
+        f = room(t, M, dict(head_ang=0.32, lean=-0.04, gr=np.array(S["thing_room"], np.float32), eyes=0.35 * ease((t - E["found"] - 0.1) / 0.2)))
         f = treeglow(f, M, t)
         X, Y, s = S["dexroom"]
         if v < 0.7:
@@ -393,14 +409,20 @@ def shot(t):
         return f
     if t < T["merry"] - 0.05:  # CHRISTMAS MORNING card
         return np.zeros((H, W, 3), np.float32) + np.array([18, 22, 40], np.float32)
-    # Christmas morning: Dex in front, it next to the tree with a big red bow; at the end it turns its head to us
-    p = ease((t - T["deco"] + 0.04) / 0.14)
+    # Christmas morning: Dex in front, it next to the tree with a big red bow; then closer on it; at the end it turns its head to us
     turn = ease((t - C["LAST"]) / 0.35)
-    M = cam(*S["mornc"], 1.0 + 0.05 * p, t, 0.8)
-    f = room(t, M, dict(head_ang=0.10 * (1 - turn) - 0.12 * turn, bow=1.0, gr=np.array(S["thing_morn"], np.float32), eyes=turn, mouth=0.35 * turn,
-                        look=(-0.4 * turn, 0.2 * turn)), gr="morn")
-    X, Y, s = S["dexmorn"]
-    return dex(f, X, Y, s, t, gr=(1.04, 1.03, 1.0), lid=0.45 if t > T["merry"] + 0.2 else blinkt(t))
+    pose = dict(head_ang=0.32 * (1 - turn) + 0.05 * turn, lean=-0.04, bow=1.0, gr=np.array(S["thing_morn"], np.float32), eyes=turn, mouth=0.45 * turn,
+                look=(-0.4 * turn, 0.2 * turn))
+    if t < T["deco"] - 0.04:
+        M = cam(*S["mornc"], 1.0 + 0.03 * (t - T["merry"]), t, 0.8)
+        f = room(t, M, pose, gr="morn")
+        return dex(f, *S["dexmorn"], t, gr=(1.04, 1.03, 1.0), lid=0.45 if t > T["merry"] + 0.2 else blinkt(t))
+    v = t - T["deco"]
+    d = shake(t, 10 * max(0, 1 - (t - C["LAST"]) / 0.3)) if t > C["LAST"] else (0, 0)
+    M = cam(*S["bowc"][:2], S["bowc"][2] * (1 + 0.02 * v + 0.10 * turn), t, 0.5, dx=d[0], dy=d[1])
+    f = room(t, M, pose, gr="morn")
+    X, Y, s = S["dexbow"]
+    return dex(f, X, Y, s, t, gr=(1.04, 1.03, 1.0), lid=0.45)
 
 
 # ---------------- words on screen ----------------
