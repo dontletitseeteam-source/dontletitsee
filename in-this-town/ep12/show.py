@@ -351,7 +351,7 @@ def shot(t):
         M = cam(S["widec"][0], S["widec"][1] - 0.02 * q, zz, t, 0.7)
         g0 = S["stander"]
         sk = dict(gy=g0[1] + 0.03 * q, head_ang=0.19 * (1 - e) - 0.02 * e, eyes=e, look=(0.0, 0.3 * e), hipL=0.22 * math.sin(q * math.pi),
-                  hipR=-0.22 * math.sin(q * math.pi), armL=-0.1 - 0.25 * e, armR=0.1 + 0.25 * e)
+                  hipR=-0.22 * math.sin(q * math.pi), armL=0.08 + 0.30 * e, armR=-0.08 - 0.30 * e, mouth=0.25 * e)
         f = yard(t, M, us, sk)
         return grade(f, "dim")
     if t < C["DAWN"] - 0.05:  # HUSS x6: it runs at the phone, its face closer every breath, the smile opens wider than its face
@@ -486,7 +486,7 @@ def words(ctx, t):
     for k, ht in enumerate(C["SNORE"]):
         a = t - ht
         if 0 <= a < 0.8 and t < T["d2"] - 0.05:
-            text(ctx, "HUSS", (300, 790, 540)[k], (1000, 820, 600)[k], (110, 130, 150)[k], RED, scale=0.5 + 0.62 * min(1, a / 0.08) - 0.12 * min(1, max(0, a - 0.08) / 0.12),
+            text(ctx, "HUSS", (300, 790, 830)[k], (1000, 820, 1080)[k], (110, 130, 150)[k], RED, scale=0.5 + 0.62 * min(1, a / 0.08) - 0.12 * min(1, max(0, a - 0.08) / 0.12),
                  alpha=min(1, (0.8 - a) / 0.3), rot=(-0.12, 0.10, 0.0)[k])
     for k, ht in enumerate(C["HUSS"]):
         a = t - ht

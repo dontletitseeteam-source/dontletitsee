@@ -11,7 +11,7 @@ def make(D, C):
     M = S.fixed(SP["coverc"])
     us = {n: 1.0 for n in S.ROW}
     o = {}
-    f = S.yard(1.0, M, us, dict(head_ang=0.12, eyes=1.0, look=(0.0, 0.25), armL=-0.12, armR=0.16, breath=0.6), out=o)
+    f = S.yard(1.0, M, us, dict(head_ang=0.10, eyes=1.0, mouth=0.85, look=(0.0, 0.25), armL=0.16, armR=-0.16, breath=0.6), out=o)
 
     def cw(c):
         S.ui.live(c, 0.0, 42000, title="DEX UNPLUGS THE STREET")
