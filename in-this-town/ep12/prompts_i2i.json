@@ -1,0 +1,6 @@
+{
+ "STANDER": {"seed": 1211, "strength": 0.38, "cfg": 1.5, "neg": "photo, photorealistic, real person, teeth, text, letters, logo, watermark, frame, blurry, lowres, deformed",
+  "prompt": "3D animated movie still, stylized cartoon. Parts of a glossy white vinyl Christmas yard inflatable with red candy cane stripes, round head with painted face, striped stocking cap, long thin striped arms and legs, puffy mittens, plain dark blue background, soft studio light"},
+ "INFL": {"seed": 1212, "strength": 0.38, "cfg": 1.5, "neg": "photo, photorealistic, real person, text, letters, logo, watermark, frame, blurry, lowres, deformed",
+  "prompt": "3D animated movie still, stylized cartoon. Four glossy vinyl Christmas yard inflatables: a snowman with a top hat, a brown reindeer, a penguin with a green scarf, a gingerbread man, each on a black base, plain dark blue background, soft studio light"}
+}

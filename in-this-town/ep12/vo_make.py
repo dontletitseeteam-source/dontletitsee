@@ -10,10 +10,10 @@ src, out = sys.argv[1:3]
 os.makedirs(out, exist_ok=True)
 KOK = sys.argv[3]
 force = dict(x.split("=") for x in sys.argv[4].split(",") if "=" in x) if len(sys.argv) > 4 else {}
-ROBOT = {"D1": "Pip. There are legs in your chimney.", "D2": "It's not eating the cookies.", "D3": "Why is the viewer count going down?", "D4": "Still hungry."}
+ROBOT = {"D1": "Bro. Which one is it?", "D2": "That one doesn't have a cord.", "D3": "Then where is it going to stand?"}
 W = WhisperModel("small.en", device="cpu", compute_type="int8")
 AF = "asetrate={sr}*1.03,aresample=44100,atempo={tempo},highpass=f=80,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,highshelf=f=4500:g=3,alimiter=limit=0.9"
-N = {"4": "four", "5": "five", "1": "one", "gonna": "going to", "plate's": "plates", "it's": "its", "i'm": "im", "you're": "youre", "don't": "dont"}
+N = {"3": "three", "2": "two", "1": "one", "gonna": "going to", "it's": "its", "i'm": "im", "they're": "theyre", "doesn't": "doesnt", "door's": "doors"}
 
 
 def toks(s):
@@ -89,7 +89,7 @@ for k, c in CH.items():
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", AF.format(sr=sr, tempo=c.get("tempo", 1.06)), "-ar", "44100", "-ac", "1", dst], check=True)
         q, s2 = sf.read(dst, dtype="float32")
         w, heard = words(l, q, s2)
-        res[f"{k}_{i}"] = dict(text=l, who="pip", seed=sd, dur=round(len(q) / s2, 3), words=w)
+        res[f"{k}_{i}"] = dict(text=l, who="dex", seed=sd, dur=round(len(q) / s2, 3), words=w)
         print("   ", k, i, sd, round(len(q) / s2, 2), heard)
 for d, txt in ROBOT.items():
     a, sr = sf.read(f"{KOK}/{d}.wav", dtype="float32")

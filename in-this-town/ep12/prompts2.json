@@ -1,0 +1,8 @@
+{
+ "D_c": {"seed": 1221, "w": 1024, "h": 1024,
+  "neg": "photo, photorealistic, realistic skin, adult, man, beard, stubble, long neck, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, two faces, santa, elf, glasses, hat, cap",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a cartoon teenage boy with big round green eyes, freckles and messy curly orange hair, bright purple puffer jacket, cheeky closed mouth smirk, looking at the camera, chest-up portrait, head in the center, plain dark blue background"},
+ "D_d": {"seed": 1222, "w": 1024, "h": 1024,
+  "neg": "photo, photorealistic, realistic skin, adult, man, beard, stubble, long neck, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, two faces, santa, elf, glasses, hat, cap",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a cartoon teenage boy with big round green eyes, freckles and messy curly orange hair, bright purple puffer jacket, cheeky closed mouth smirk, looking at the camera, chest-up portrait, head in the center, plain dark blue background"}
+}

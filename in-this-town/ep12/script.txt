@@ -1,0 +1,38 @@
+IN THIS TOWN #12 - "Somewhere to Stand" (creator run 2026-12-21 01:12 IST, for 2026-12-24, Christmas Eve). Package P9 IRL STREAM #4 (the stream is 2 for 2:
+#7 1,162 and #8 1,081 reach at 10 h vs 131-391 for narrated In This Town). Standalone, seasonal (Christmas Eve, yard inflatables).
+New character: Dex, a prank streamer of our own (messy curly orange hair, freckles, bright purple puffer jacket). He points at no real streamer: no real name,
+look, catchphrase or platform design. The thing: THE STANDER, our own design: dressed like a cheap Christmas yard inflatable (glossy white vinyl, red
+candy-cane spiral stripes, floppy striped stocking cap, painted black oval eyes and a painted red smile), far too tall and thin, very long arms with puffy
+mittens, thin striped legs, round feet. No fan, no cord. The code turns the painted eyes into real ones and the painted smile into a mouth.
+Voices (0 credits, ElevenLabs is payg = owner rule: no spend): Dex = Chatterbox (local, MIT) led by a SYNTHETIC Kokoro voice (am_liam: a new boy's voice,
+owner v6: change the voices); the donation robot = Kokoro bm_lewis (the stream's recurring voice since #7). Huss: the PAID #1 Adam huss take, pitched down.
+
+[frame 1: bright front yard at dusk, the house covered in lights; a row of yard inflatables (snowman, reindeer, penguin, gingerbread) and in the middle
+ one far taller and thinner, whole, smiling; Dex big in front, talking. At 0.5 s the tall one tilts its head.]
+DEX   In this town, on Christmas Eve, you never unplug the inflatables.
+      They're not for us. They're so it has somewhere to stand.
+DEX   Prank stream. I'm unplugging the whole street.
+ROBOT Bro. Which one is it?
+DEX   It's a story, chat. Three, two, one.
+      [the plug comes out: the fans stop]
+DEX   Snowman. Reindeer. Penguin. Gingerbread.
+      [each one sags flat as he names it]
+DEX   And one that doesn't go down.
+      [it stands alone among the flat ones; HUSS x3 slow: it is breathing, not blowing up]
+ROBOT That one doesn't have a cord.
+      [its feet in the snow: no base, no cord]
+DEX   Plug them back in. Plug them back in!
+      [its head turns to the phone; the painted eyes open; it steps out of the row; HUSS x6 fast: it runs at the phone; CONNECTION LOST]
+DEX   Okay. I'm home. Door's locked. No inflatables here. My mom hates them.
+ROBOT Then where is it going to stand?
+DEX   Chat? Why is everybody typing, next to the tree?
+      [next to the Christmas tree, very still, smiling, its cap bent against the ceiling: it]
+DEX   It found somewhere to stand.
+      [CHRISTMAS MORNING]
+DEX   Merry Christmas, chat. Mom loves the new decoration.
+      [it stands next to the tree with a big red bow on its head; it turns its head to us. DO YOU HAVE INFLATABLES? YES / NO]
+
+v8 recipe: rule in the first words / catch ("they're so it has somewhere to stand") / reason to break it (a prank stream) / the break (he unplugs the street) /
+escalation: they go flat one by one, one stays up, it breathes, no cord, it comes for him / twist (it follows him to wherever it can stand) / dark-funny last
+line ("Mom loves the new decoration."). One open question from second ~8 ("Which one is it?") answered at ~17 s; the second ("where is it going to stand?")
+answered in the last seconds. Send line: a habit ("the friend who unplugs everything to save power").

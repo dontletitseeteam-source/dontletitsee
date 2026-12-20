@@ -5,18 +5,16 @@ from engine25 import *
 
 
 def make(D, C):
+    """the cover: the yard at dusk, the four flat on the snow, THE STANDER standing alone in the middle with its eyes alive"""
     S.C.update(C)
     SP = S.C["SP"]
-    M = S.matrix(*S.clampc(SP["nightc"][0], SP["nightc"][1], SP["nightc"][2]), SP["nightc"][2])
-    f = S.warp(S.room(0.0, 0.0), M)
-    gx, gy, ht = SP["stand"]
+    M = S.fixed(SP["coverc"])
+    us = {n: 1.0 for n in S.ROW}
     o = {}
-    f = S.sweep_at(f, M, gx, gy, ht, 1.0, lean=0.05, head_ang=0.12, eyes=1.0, armL=-0.15, armR=0.25, stretch=1.25, grade=(1.0, 1.0, 1.06), out=o)
-    f = S.nightg(f, M, 1.0, 0.75)
-    f = S.ember_glow(f, o, 1.0)
+    f = S.yard(1.0, M, us, dict(head_ang=0.12, eyes=1.0, look=(0.0, 0.25), armL=-0.12, armR=0.16, breath=0.6), out=o)
 
     def cw(c):
-        S.ui.live(c, 0.0, 42000, title="PIP'S COOKIE CAM")
-        text(c, "STILL HUNGRY.", W / 2, 1390, 150, RED)
-        text(c, "IN THIS TOWN #11", W / 2, 1530, 80, WHT)
+        S.ui.live(c, 0.0, 42000, title="DEX UNPLUGS THE STREET")
+        text(c, "ONE DIDN'T GO DOWN.", W / 2, 1390, 120, RED)
+        text(c, "IN THIS TOWN #12", W / 2, 1530, 80, WHT)
     cv2.imwrite(D + "cover.jpg", onframe(post(S.lens(np.clip(f, 0, 255).astype(np.float32)), 1), cw), [cv2.IMWRITE_JPEG_QUALITY, 92])

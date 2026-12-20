@@ -1,4 +1,4 @@
-"""Voice takes with Chatterbox (Resemble AI, MIT licence; local, 0 credits), led by a SYNTHETIC reference voice (Kokoro am_puck, made by vo_kok.py): a new loud
+"""Voice takes with Chatterbox (Resemble AI, MIT licence; local, 0 credits), led by a SYNTHETIC reference voice (Kokoro am_liam, made by vo_kok.py): a new loud
 character without copying any real person. Usage: /root/cbx/bin/python cbx_takes.py <out_dir> <ref.wav> <seed,seed,..> [chunk,chunk]"""
 import json, os, sys
 import numpy as np, soundfile as sf, torch

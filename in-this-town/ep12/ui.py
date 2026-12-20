@@ -93,19 +93,18 @@ def banner(c, t, t0, t1, who, amount, line, w0, y=330, spooky=False):
     for s, col in (((0, (0.10, 0.10, 0.12)), (1, (0.02, 0.02, 0.03))) if spooky else ((0, (0.43, 0.20, 0.93)), (1, (0.20, 0.36, 0.98)))):
         g.add_color_stop_rgb(s, *col)
     c.set_source(g), c.fill()
-    wob = 0.10 * math.sin(t * 9) * max(0, 1 - a / 1.2)  # a cookie as the alert's picture
+    wob = 0.10 * math.sin(t * 9) * max(0, 1 - a / 1.2)  # a wrapped present as the alert's picture
     c.save()
     c.translate(bx + 108, y + 128), c.rotate(wob)
-    c.arc(0, 0, 70, 0, 2 * math.pi)
-    c.set_source_rgb(*((0.86, 0.58, 0.30) if not spooky else (0.10, 0.09, 0.09))), c.fill()
-    c.arc(0, 0, 70, 0, 2 * math.pi), c.set_source_rgb(*((0.62, 0.38, 0.17) if not spooky else (0.25, 0.22, 0.22))), c.set_line_width(6), c.stroke()
-    if spooky:
-        for s_ in (-1, 1):
-            c.arc(s_ * 22, -10, 9, 0, 2 * math.pi), c.set_source_rgb(1.0, 0.55, 0.12), c.fill()
-        c.move_to(-26, 26), c.curve_to(-10, 40, 10, 40, 26, 26), c.set_source_rgb(1.0, 0.55, 0.12), c.set_line_width(5), c.stroke()
-    else:
-        for cx_, cy_, r_ in ((-30, -22, 11), (18, -34, 9), (28, 8, 12), (-8, 18, 10), (-36, 22, 8), (8, -6, 7), (34, 38, 7)):
-            c.arc(cx_, cy_, r_, 0, 2 * math.pi), c.set_source_rgb(0.30, 0.16, 0.08), c.fill()
+    rr(c, -62, -46, 124, 106, 12)
+    c.set_source_rgb(*((0.86, 0.14, 0.18) if not spooky else (0.10, 0.09, 0.09))), c.fill()
+    rr(c, -70, -64, 140, 30, 8)
+    c.set_source_rgb(*((0.95, 0.20, 0.24) if not spooky else (0.18, 0.16, 0.16))), c.fill()
+    c.set_source_rgb(*((1.0, 0.85, 0.25) if not spooky else (1.0, 0.55, 0.12)))
+    c.rectangle(-11, -64, 22, 124), c.fill()
+    for sd in (-1, 1):
+        c.save(), c.translate(sd * 22, -76), c.rotate(sd * 0.5), c.scale(26, 15), c.arc(0, 0, 1, 0, 2 * math.pi), c.restore()
+        c.set_line_width(7), c.stroke()
     c.restore()
     font(c, 42)
     label(c, f"{who} sent ${amount}", bx + 212, y + 66, (1, 0.86, 0.30))
