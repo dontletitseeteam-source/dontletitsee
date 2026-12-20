@@ -1467,9 +1467,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "TlVMjsik9AU",
+        "url": "https://youtube.com/shorts/TlVMjsik9AU",
+        "updated": "2026-12-20T13:34:34+05:30",
+        "note": "Uploaded private at 13:33 IST (dated today, before 14:55); the 15:13 IST Instagram task or a later YouTube run makes it public."
       },
-      "note": "Creator 2026-12-17 11:25 IST: 0-credit build (ElevenLabs still payg). 43.9 s. P9 IRL STREAM #2, standalone + Part 2 of #7. Hugging Face was unreachable from this run, so it re-cuts the #7 pictures and tree puppet with new shots (a talking tree, the phone falls and is picked up, a shared clip, needles over the screen). Local Kokoro voices, the paid #1 Adam huss take, own beat + O Tannenbaum (public domain)."
+      "note": "Creator 2026-12-17 11:25 IST: 0-credit build (ElevenLabs still payg). 43.9 s. P9 IRL STREAM #2, standalone + Part 2 of #7. Hugging Face was unreachable from this run, so it re-cuts the #7 pictures and tree puppet with new shots (a talking tree, the phone falls and is picked up, a shared clip, needles over the screen). Local Kokoro voices, the paid #1 Adam huss take, own beat + O Tannenbaum (public domain).",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "cFDhvIb3dhE",
+        "url": "https://youtube.com/shorts/cFDhvIb3dhE",
+        "updated": "2026-12-20T13:34:34+05:30",
+        "note": "Uploaded private at 13:33 IST (dated today, before 14:55); the 15:13 IST Instagram task or a later YouTube run makes it public."
+      }
     },
     {
       "id": "in-this-town-p9",
