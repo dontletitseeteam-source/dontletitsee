@@ -1,0 +1,17 @@
+{
+ "D_a": {"seed": 1201, "w": 768, "h": 1344,
+  "neg": "photo, photorealistic, realistic skin, adult, man, beard, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, two faces, santa, elf, glasses, hat, cap, cropped head",
+  "prompt": "3D animated movie still, stylized cartoon. Cartoon teenage boy with big round green eyes, freckles, messy curly orange hair, bright purple puffer jacket, cheeky closed mouth grin, looking at the camera, chest-up portrait, small head, whole hair visible, empty space above, plain dark blue background"},
+ "D_b": {"seed": 1202, "w": 768, "h": 1344,
+  "neg": "photo, photorealistic, realistic skin, adult, man, beard, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, label, patch, watermark, frame, two people, two faces, santa, elf, glasses, hat, cap, cropped head",
+  "prompt": "3D animated movie still, stylized cartoon. Cartoon teenage boy with big round green eyes, freckles, messy curly orange hair, bright purple puffer jacket, cheeky closed mouth grin, looking at the camera, chest-up portrait, small head, whole hair visible, empty space above, plain dark blue background"},
+ "Y_yard": {"seed": 1203, "w": 768, "h": 1344,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, person, man, woman, boy, girl, people, face, santa, elf, snowman, reindeer, inflatable, statue, car",
+  "prompt": "3D animated movie still, stylized cartoon. Front yard of a cozy suburban house at dusk, the house covered in colorful Christmas lights, warm glowing windows, wide flat empty snowy lawn in the foreground, wreath on the front door, low white picket fence, blue evening sky, bright and colorful"},
+ "Y_plug": {"seed": 1204, "w": 768, "h": 1344,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, person, face, hand, people",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of an outdoor power outlet box on a house wall with several plugs and bright orange extension cords running down into the snow, colorful Christmas lights on the wall, dusk, warm light"},
+ "H_room": {"seed": 1205, "w": 768, "h": 1344,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, person, man, woman, boy, girl, people, face, santa, elf, snowman, television, fireplace",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy living room at Christmas, a decorated Christmas tree with warm lights in the left corner, empty wall space to the right of the tree, a window with snow outside, a sofa, wooden floor, wrapped presents under the tree, warm lamp light, ceiling visible"}
+}

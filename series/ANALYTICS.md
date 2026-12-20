@@ -37,7 +37,7 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
    reel needs > 52% watched to get there, and ours hold 33-48%. **So from #5 an episode runs 40-45 s (P1's allowed maximum) with a NEW event
    every 3-5 s through the middle**, not a longer version of the same picture. Keep from 12-13: frame 1 BRIGHT with the wrong body whole,
    rule in the first words, no dark shot before 6 s (#3's skip fell to 33% with it). #3 lost its stayers after second 3 (local voice, 7 pictures,
-   slow middle): more pictures, real depth movement, a better free voice. Judge #5 on average watch SECONDS first, then reach. 12-17: frame 1 is solved (#4 skip 23.0%, third best ever); the middle is the job now (stayers watch ~56%). **12-18: 40 s instead of 28 s only bought +2 s of watching (#5: 13.2 s, but the best reach yet, 391 at 10 h). Next lever = ONE open question from second 5 to the last second, not a list of nights; and a last picture to argue about.** **12-19: #6 is the first over 15 s (16.1 s, stayers 57%: the puppet works) but has the lowest reach of the last three at 10 h (131): watch time is needed, not enough.** **12-20: the stream (#7, P9) is the first In This Town past the ~400 reach wall: 1,162 reach at 10 h, 18.4 s watched, 2 shares. Make more streams (talking face + chat + robot twist lines every 0.5-1.5 s); judge #8 (re-cut) and #11 (new pictures) against it.**
+   slow middle): more pictures, real depth movement, a better free voice. Judge #5 on average watch SECONDS first, then reach. 12-17: frame 1 is solved (#4 skip 23.0%, third best ever); the middle is the job now (stayers watch ~56%). **12-18: 40 s instead of 28 s only bought +2 s of watching (#5: 13.2 s, but the best reach yet, 391 at 10 h). Next lever = ONE open question from second 5 to the last second, not a list of nights; and a last picture to argue about.** **12-19: #6 is the first over 15 s (16.1 s, stayers 57%: the puppet works) but has the lowest reach of the last three at 10 h (131): watch time is needed, not enough.** **12-20: the stream (#7, P9) is the first In This Town past the ~400 reach wall: 1,162 reach at 10 h, 18.4 s watched, 2 shares. Make more streams (talking face + chat + robot twist lines every 0.5-1.5 s); judge #8 (re-cut) and #11 (new pictures) against it.** **12-21: #8 (re-cut, other voice) reached 1,081 in 10 h with 5 shares: the stream FORMAT works (2 of 2). New In This Town slots are streams; reach freezes after ~10 h, so the first 15 s decide.**
 3. **RUNNING TEST from S3 Ep 6 (2026-12-08): SENDS. 12-19: all six In This Town posts have 0 shares: from #10 the story itself carries a trait people tag a friend for ("the one who never sings") and the send line names it.** First read 12-16: S3 Ep 8 "Send this to the cousin whose wedding is next" = 5 shares
    on 1,060 reach (4.7 per 1,000; S3 Ep 1-5: 0-2 shares), Ep 6 = 1 on 974: keep the line, make it name ONE exact person. Every reel but the baraat stalls at ~1,000 reach; the baraat is the only one
    people sent (16 shares). The IG caption's call to action adds one "Send this to the cousin who ..." line naming the relative the
@@ -45,6 +45,27 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-21 (IST 01:15 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| **in-this-town-p8 (#8 "Forty-Two Has a Hat", 43.9 s, P9 IRL STREAM #2: re-cut of #7's pictures, Kokoro voice)** | Instagram | 10 | **1,386** | **1,081** | 8 | 0 | 1 / **5** | 16.3 s (37%) | 36.0% |
+| in-this-town-p7 (#7 "Forty-One Has Legs", 44.6 s, P9 #1) | Instagram | 34 | 1,499 | 1,163 | 7 | 0 | 1 / 2 | 18.4 s (41%) | 29.9% |
+| in-this-town-p6 (#6 "Don't Move It Back", 40.6 s) | Instagram | 58 | 174 | 138 | 3 | 0 | 0 / 0 | 15.8 s (39%) | 34.3% |
+| in-this-town-p5 (#5 "Half", 39.9 s) | Instagram | 82 | 477 | 400 | 4 | 0 | 0 / 0 | 13.2 s (33%) | 30.5% |
+| every upload since 12-08 | YouTube @dontletitsee (youtube_regin-mont) | — | Data API 403 quotaExceeded; Analytics 12-08..12-20: <= 6 views on every video | | | | | | |
+| wedding video / every other upload since 12-08 | YouTube @lexter2025 (youtube_rachel-brod) | — | Analytics 12-08..12-20: 1,082 (3 subscribers) / <= 2 | | | | | 32 s (55%) | |
+| Instagram followers | | | **5** (5 on 12-20: 0 gained) | | | | | | |
+
+No second-by-second curves: no main-channel video 3-10 days old has more than 6 views.
+
+Lessons:
+- **The stream format is now 2 for 2: #8 reached 1,081 people in 10 h (#7: 1,162), while the three narrated episodes before them reached 131-391.** #8 re-used #7's pictures with a different free voice (Kokoro instead of Chatterbox) and a new story, so it is the FORMAT (talking streamer, chat, robot twist lines, rule opener) that travels, not one set of pictures or one voice.
+- **#8 has 5 shares, the most of any In This Town (4.6 per 1,000 reach, as many as the wedding video's 4.7).** Its send line named a small everyday habit ("the friend who never says hello back"); #7's named a situation (2 shares). Keep send lines about a habit a real friend has.
+- **Reach stops at ~10 h on Instagram:** #7 1,498 -> 1,499 (10 h -> 34 h), #5 469 -> 477 (10 h -> 82 h), #6 167 -> 174. The first test batch is the whole life of a reel for us; nothing grows later, so frame 1 and the first 15 s decide everything.
+- #8 skipped more (36.0% vs 29.9%) and was watched less (16.3 s vs 18.4 s) than #7: its 9.2 s single-picture stretch (noted 12-17) and a frame 1 that showed the same lot people saw yesterday. New pictures every episode, max 3 s per picture.
+- Keep/kill (72 h, control median of the last 5 P0 = 1,266): **P9 is above the control on 2 posts (#7 1,499, #8 1,386 at 10 h)**, not yet 2x (2,532). Narrated P1 is below the control on 3 posts in a row (#4 255, #5 477, #6 174): by the v6 rule it would be retired; it stays only as the owner's main show, and In This Town now continues as streams. #9 (12-21) and #10 (12-22) are the last narrated ones already queued: if both stay below the control, new slots are streams only.
+- **Applied to 12-24 (In This Town #12, P9 IRL STREAM #4):** a stream again with NEW pictures, a NEW streamer (Dex, a prank streamer) and a NEW voice; a send line about a habit ("the friend who unplugs everything"); every picture on screen <= 3 s; frame 1 = one too-tall body whole and centred in a row of normal ones (yard inflatables), bright and colourful.
+
 ## 2026-12-20 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
