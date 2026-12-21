@@ -1,22 +1,49 @@
 {
- "FAM_a": {"seed": 1301, "w": 1216, "h": 832, "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, print on clothes, frame, border, five people, crowd, room, tree",
-  "prompt": "3D animated movie still, stylized cartoon. A cartoon family of four standing side by side in a row, full body, big smiles, looking at the camera: tall dad with a brown beard in a green sweater, mom with long brown hair in an orange sweater, little girl in a yellow sweater, teenage boy with messy black hair in a red hoodie, plain light grey background"},
- "FAM_b": {"seed": 1302, "w": 1216, "h": 832, "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, watermark, logo, print on clothes, frame, border, five people, crowd, room, tree",
-  "prompt": "3D animated movie still, stylized cartoon. A cartoon family of four standing side by side in a row, full body, big smiles, looking at the camera: tall dad with a brown beard in a green sweater, mom with long brown hair in an orange sweater, little girl in a yellow sweater, teenage boy with messy black hair in a red hoodie, plain light grey background"},
- "LR": {"seed": 1303, "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, border, people, person, child, man, woman, animal",
-  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas Day, colorful cozy family living room with a very high ceiling and wooden beams, one decorated Christmas tree on the right side, red garlands and stockings on the left wall, big rug, wide empty floor in the middle, sunny window, warm saturated colors"},
- "K_smile": {"seed": 1304, "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, watermark, print on clothes, frame, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Close-up of a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, big forced smile showing his teeth, looking at the camera, chest-up portrait, head in the center, plain light blue background"},
- "D_smile": {"seed": 1305, "w": 1024, "h": 1024, "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, watermark, print on clothes, frame, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Chest-up portrait of one cartoon dad with big round eyes, big nose, short brown hair and a big brown beard, plain green knitted sweater, big happy smile showing his teeth, looking at the camera, head in the center, plain light blue background"},
- "M_smile": {"seed": 1306, "w": 1024, "h": 1024, "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, watermark, print on clothes, frame, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Chest-up portrait of one cartoon mom with big round eyes and long brown hair, plain orange knitted sweater, big nervous smile showing her teeth, looking at the camera, head in the center, plain light blue background"},
- "S_smile": {"seed": 1307, "w": 1024, "h": 1024, "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, watermark, print on clothes, frame, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Chest-up portrait of one cartoon little girl with big round eyes, long dark brown hair, purple headband, plain yellow knitted sweater, very big happy smile showing her teeth, looking at the camera, head in the center, plain light blue background"},
- "BALL": {"seed": 1308, "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, border, people, person, face, eyes",
-  "prompt": "3D animated movie still, stylized cartoon. Extreme close-up of one big round shiny red Christmas ball ornament hanging from a green Christmas tree branch, perfectly smooth glossy surface, gold cap, colorful out of focus fairy lights behind, warm colors"},
- "K_look": {"seed": 1309, "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, bad hands, text, letters, logo, watermark, print on clothes, frame, two people",
-  "prompt": "3D animated movie still, stylized cartoon. Cozy bedroom in the evening, chest-up portrait of a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, looking down at something, confused worried face, lit from below by a warm lamp"},
- "CAM": {"seed": 1310, "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, brand, watermark, logo, label, rainbow, frame, border, people, person, hands",
-  "prompt": "3D animated movie still, stylized cartoon. Close-up of one old boxy instant camera standing on a wooden shelf, plain mint green body, one big round glass lens in the middle, small flash on top, Christmas garland and fairy lights behind, warm light"}
+ "LR": {
+  "seed": 1303,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, border, people, person, child, man, woman, animal",
+  "prompt": "3D animated movie still, stylized cartoon. Bright Christmas Day, colorful cozy family living room with a very high ceiling and wooden beams, one decorated Christmas tree on the right side, red garlands and stockings on the left wall, big rug, wide empty floor in the middle, sunny window, warm saturated colors"
+ },
+ "D_full": {
+  "seed": 1311,
+  "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, logo, watermark, print on clothes, frame, two people, crowd, street, room, cropped feet",
+  "prompt": "3D animated movie still, stylized cartoon. Full body, head to toe, one tall cartoon dad with big round eyes, big nose, short brown hair and a big brown beard, plain green knitted sweater, blue jeans, big happy smile, standing straight, arms at the sides, looking at the camera, centered, plain light grey background, soft studio light"
+ },
+ "M_full": {
+  "seed": 1312,
+  "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, logo, watermark, print on clothes, frame, two people, crowd, street, room, cropped feet",
+  "prompt": "3D animated movie still, stylized cartoon. Full body, head to toe, one cartoon mom with big round eyes and long brown hair, plain orange knitted sweater, dark jeans, big happy smile, standing straight, arms at the sides, looking at the camera, centered, plain light grey background, soft studio light"
+ },
+ "S_full": {
+  "seed": 1313,
+  "neg": "adult, photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, logo, watermark, print on clothes, frame, two people, crowd, street, room, cropped feet",
+  "prompt": "3D animated movie still, stylized cartoon. Full body, head to toe, one small cartoon little girl with big round eyes, long dark brown hair, purple headband, plain yellow knitted sweater, blue jeans, big happy smile, standing straight, arms at the sides, looking at the camera, centered, plain light grey background, soft studio light"
+ },
+ "K_full": {
+  "seed": 1314,
+  "neg": "adult, beard, photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, text, letters, logo, watermark, print on clothes, frame, two people, crowd, street, room, cropped feet",
+  "prompt": "3D animated movie still, stylized cartoon. Full body, head to toe, one cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, blue jeans, forced smile, standing straight, arms at the sides, looking at the camera, centered, plain light grey background, soft studio light"
+ },
+ "K_smile": {
+  "seed": 1304,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, watermark, print on clothes, frame, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, big forced smile showing his teeth, looking at the camera, chest-up portrait, head in the center, plain light blue background"
+ },
+ "M_smile": {
+  "seed": 1306,
+  "w": 1024,
+  "h": 1024,
+  "neg": "photo, photorealistic, realistic skin, real person, live action, blurry, lowres, deformed, extra fingers, hands, text, letters, logo, watermark, print on clothes, frame, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Chest-up portrait of one cartoon mom with big round eyes and long brown hair, plain orange knitted sweater, big nervous smile showing her teeth, looking at the camera, head in the center, plain light blue background"
+ },
+ "K_look": {
+  "seed": 1309,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, bad hands, text, letters, logo, watermark, print on clothes, frame, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy bedroom in the evening, chest-up portrait of a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, looking down at something, confused worried face, lit from below by a warm lamp"
+ },
+ "BALL": {
+  "seed": 1308,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, border, people, person, face, eyes",
+  "prompt": "3D animated movie still, stylized cartoon. Extreme close-up of one big round shiny red Christmas ball ornament hanging from a green Christmas tree branch, perfectly smooth glossy surface, gold cap, colorful out of focus fairy lights behind, warm colors"
+ }
 }

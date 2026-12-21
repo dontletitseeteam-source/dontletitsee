@@ -1,0 +1,4 @@
+{
+ "SNAP": {"seed": 1351, "strength": 0.34, "cfg": 1.5, "neg": "eyes, mouth, face, hair, photo, text, letters, logo, watermark, frame, blurry, lowres, brand",
+  "prompt": "3D animated movie still, stylized cartoon. Puppet parts laid out on a plain grey background: a smooth blank pale mannequin head, a thick wool knitted purple and gold Christmas sweater, a knitted sleeve, an old mint green camera held by long pale fingers, a pale hand with long fingers, dark trouser legs in red tartan slippers, soft studio light"}
+}
