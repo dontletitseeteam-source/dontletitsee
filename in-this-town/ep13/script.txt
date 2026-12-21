@@ -1,0 +1,27 @@
+IN THIS TOWN #13 - "Say Cheese" (creator run 2026-12-22 01:12 IST, for 2026-12-25, Christmas Day). Narrated (pipeline C). Standalone, seasonal: the family Christmas photo.
+Narrator: the red-hoodie kid (the series hero). 0 credits (ElevenLabs is payg = owner rule: no spend): free local voices (Chatterbox for the kid, Kokoro for Mom and
+for the thing), pictures made on the cloud CPU. Huss: the PAID #1 Adam huss take, pitched down.
+OUR OWN thing: THE ONE WHO TAKES THE PHOTO: far taller than the tree, a purple-and-gold knitted Christmas jumper with sleeves that go on for ever, long pale fingers around an old
+mint-green instant camera held up to its face. When the camera comes down there is no face: a blank head with bits cut out of the family's old photos taped on (one of Mom's eyes,
+one of Dad's eyes, the kid's school-photo smile). The holes are in the old photos earlier on (nobody says it: a reward for a second watch).
+
+KID    In this town, you never ask who took the Christmas photo.      [it stands behind the family, taller than the tree; FLASH]
+       There's four of us. All four of us are in it.                   [the photo: 1 2 3 4. On screen: SO WHO TOOK IT?]
+       Dad said, it was the timer. That camera doesn't have a timer.
+       So I checked the old ones. Every year, it's from a little higher.   [2022, 2023, 2024, each photo from higher up, a hole cut out of each]
+       This year, I zoomed in on the ornament.                          [zoom, zoom, zoom: the reflection] [HUSS x3]
+       It was smiling too.
+       Mom said, don't ask.
+MOM    Just say cheese.
+KID    So I asked.                                                      [everybody stops moving; the camera comes down; no face]
+       [HUSS x6, a flash every second one: each flash it is closer]
+KID    It wasn't even mad. It's just never been in one.
+       So now, it's in the photo.
+       There's four of us. There's five in the photo. So, who took this one?   [1 2 3 4 5; a much bigger shadow falls on all five; they look up; its paper smile drops off]
+?      Say cheese.                                                      [FLASH -> loops into the flash of frame 1]
+       [on screen: IS EVERYONE IN YOUR PHOTO?  YES / NO, end tag IN THIS TOWN #13]
+
+v8 recipe: rule in the first words / catch (four of us, all four in the photo) / reason to break it (the timer lie, the photos from higher up, the ornament) / the break (he asks) /
+escalation (flashes, closer each time) / twist (it only wanted to be in one) / last line mirrors the count from second 4 and opens a worse question (who took THIS one?).
+What is tested (daily review 2026-12-22): #9's lever, a count that does not add up, stated in the first 5 s and paid off in the last line, with a new picture idea; and a send line about a
+habit: "Send this to the one who takes every photo and is never in it." Posted on Christmas Day, when everybody has just taken that photo.

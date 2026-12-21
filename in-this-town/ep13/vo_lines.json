@@ -1,0 +1,13 @@
+{
+ "C1": ["K", ["In this town, you never ask who took the Christmas photo."]],
+ "C2": ["K", ["There's four of us.", "All four of us are in it."]],
+ "C3": ["K", ["Dad said, it was the timer.", "That camera doesn't have a timer."]],
+ "C4": ["K", ["So I checked the old ones.", "Every year, it's from a little higher."]],
+ "C5": ["K", ["This year, I zoomed in on the ornament.", "It was smiling, too."]],
+ "C6": ["K", ["Mom said, don't ask.", "So I asked."]],
+ "M1": ["M", ["Just say cheese."]],
+ "C7": ["K", ["It wasn't even mad.", "It's just never been in one."]],
+ "C8": ["K", ["So now, it's in the photo.", "There's four of us."]],
+ "C9": ["K", ["There's five in the photo.", "So, who took this one?"]],
+ "V1": ["V", ["Say cheese."]]
+}
