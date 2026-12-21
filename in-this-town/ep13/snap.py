@@ -88,9 +88,9 @@ class Snap:
         Ltot = float(d[-1])
         q = self.P["sleeve"][0]
         Lsrc = self.sly1 - self.sly0
-        n = max(6, int(Ltot / (26 * s)))
+        n = max(6, int(Ltot / (26 * s))) if L is not None else 0
         kv = Ltot / Lsrc  # screen px per source px along the arm
-        hs = Lsrc / n
+        hs = Lsrc / max(n, 1)
         for i in range(n):
             v0 = self.sly0 + i * hs
             y0, y1 = int(max(0, v0 - hs * 0.45)), int(min(q.shape[0], v0 + hs * 1.45))
@@ -157,7 +157,7 @@ class Snap:
             paste4(L, self.P["body"][0], Mb)
         fc = hp(self.Hd["c"])
         sh = [bp(p) for p in J["body"]["shoulders"]]
-        if "arms" in parts:
+        if "arms" in parts or "hands" in parts:
             if cam:
                 k = camk if cam == "face" else 1.0
                 pf = fc + np.array([0.0, 6 * s])
@@ -176,7 +176,7 @@ class Snap:
                     out["lens"], out["flash"] = tuple(Mc @ np.float32([*self.src("cam", J["cam"]["lens"]), 1])), tuple(Mc @ np.float32([*self.src("cam", J["cam"]["flash"]), 1]))
             for i, a in ((0, armL), (1, armR)):
                 if a:
-                    ang = self.arm(L, [sh[i], (a[0], a[1]), (a[2], a[3])], s * 0.92)
+                    ang = self.arm(L if "arms" in parts else None, [sh[i], (a[0], a[1]), (a[2], a[3])], s * 0.92)
                     hk = a[4] if len(a) > 4 else 1.0
                     flip = -1 if i == 0 else 1
                     M = affine(s * hk * flip, s * hk, ang + (a[5] if len(a) > 5 else 0.0), *self.src("hand", J["hand"]["wrist"]), a[2], a[3])

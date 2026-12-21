@@ -11,8 +11,13 @@ class Face:
     def __init__(self, img, mask, spot):
         pad = 420  # the jacket goes on below the picture
         q = np.dstack([img, mask])
-        q = np.vstack([q, q[-pad:][::-1]])
-        q[-pad:, :, :3] = cv2.GaussianBlur(q[-pad:, :, :3], (0, 0), 5)
+        k = spot.get("padk")
+        if k:  # only cloth goes on below: the last k rows back and forth
+            b = q[-k:]
+            q = np.vstack([q] + [b[::-1] if i % 2 == 0 else b for i in range(pad // k + 1)])[:q.shape[0] + pad]
+        else:
+            q = np.vstack([q, q[-pad:][::-1]])
+            q[-pad:, :, :3] = cv2.GaussianBlur(q[-pad:, :, :3], (0, 0), 5)
         self.q = prem(q)
         self.s = spot
         h, w = q.shape[:2]

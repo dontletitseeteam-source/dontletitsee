@@ -30,12 +30,12 @@ def ff(src, dst, af=None):
 
 
 # ---------------- the timeline: (id, file, gap after) ----------------
-ORDER = [("rule", "C1_0", 0.30), ("four", "C2_0", 0.10), ("allin", "C2_1", 0.12), ("Q", None, 0.90), ("timer", "C3_0", 0.20), ("notimer", "C3_1", 0.36),
-         ("old", "C4_0", 0.18), ("higher", "C4_1", 0.36), ("zoom", "C5_0", 0.10), ("H1", None, 0.20), ("smile", "C5_1", 0.42),
+ORDER = [("rule", "C1_0", 0.30), ("four", "C2_0", 0.10), ("allin", "C2_1", 0.12), ("Q", None, 1.05), ("timer", "C3_0", 0.20), ("notimer", "C3_1", 0.42),
+         ("old", "C4_0", 0.18), ("higher", "C4_1", 0.46), ("zoom", "C5_0", 0.10), ("H1", None, 0.20), ("smile", "C5_1", 0.50),
          ("dont", "C6_0", 0.12), ("M", "M1_0", 0.32), ("asked", "C6_1", 0.30), ("LOW", None, 1.80), ("HUSS", None, 0.16),
-         ("mad", "C7_0", 0.24), ("never", "C7_1", 0.36), ("now", "C8_0", 0.30), ("us", "C8_1", 0.34), ("five", "C9_0", 0.34), ("who", "C9_1", 0.50),
+         ("mad", "C7_0", 0.24), ("never", "C7_1", 0.44), ("now", "C8_0", 0.30), ("us", "C8_1", 0.34), ("five", "C9_0", 0.34), ("who", "C9_1", 0.50),
          ("V", "V1_0", 0.10), ("END", None, 0.0)]
-TAIL = 2.7
+TAIL = 3.0
 
 
 def chop(a, idx, gap):
@@ -81,11 +81,11 @@ for id_, f, gap in ORDER:
         if id_ == "M":
             sig = sig / (np.sqrt(np.mean(sig[np.abs(sig) > 0.02] ** 2)) + 1e-6) * 0.20
         if id_ == "V":  # the bigger one: far down, with a second voice an octave below
-            ff(D + "l.wav", D + "v.wav", "asetrate=44100*0.62,aresample=44100,atempo=1.12,aecho=0.8:0.65:70|150:0.45|0.25,bass=g=6:f=110,lowpass=f=5200")
-            ff(D + "l.wav", D + "v2.wav", "asetrate=44100*0.44,aresample=44100,atempo=1.578,lowpass=f=2600")
+            ff(D + "l.wav", D + "v.wav", "asetrate=44100*0.70,aresample=44100,aecho=0.8:0.5:90|190:0.22|0.10,bass=g=5:f=110,highshelf=f=2500:g=4")
+            ff(D + "l.wav", D + "v2.wav", "asetrate=44100*0.50,aresample=44100,atempo=1.40,lowpass=f=2400")
             a_, b_ = rd(D + "v.wav"), rd(D + "v2.wav")
             b_ = np.pad(b_, (0, max(0, len(a_) - len(b_))))[:len(a_)]
-            sig = a_ + 0.7 * b_
+            sig = a_ + 0.18 * b_
             sig = sig / (np.sqrt(np.mean(sig[np.abs(sig) > 0.02] ** 2)) + 1e-6) * 0.26
     else:
         sig = z(0.0)
@@ -554,8 +554,8 @@ for j in range(3):
     add(mus, stomp(0.9 + 0.2 * j, 130 + j), SHD + 0.36 * j)
 DROP = END["who"] + 0.10  # the paper smile comes off
 add(mus, crinkle(0.18, 0.7, 88, 700), DROP)
-add(mus, wind(T["END"] - T["V"] + 0.3, 0.8, 4), T["V"] - 0.2)
-hit(T["V"] - 0.06, 1.0)
+add(mus, wind(T["END"] - T["V"] + 0.3, 0.35, 4), T["V"] - 0.2)
+hit(T["V"] - 0.30, 1.0)
 PF = T["END"]
 flash(PF, 1.4, 9, 0.5)
 hit(PF, 0.8)
@@ -567,7 +567,9 @@ vbuf = np.zeros(n, np.float32)
 add(vbuf, voice, 0.0)
 env = np.convolve(np.abs(vbuf), np.ones(int(0.05 * SR)) / int(0.05 * SR), "same")
 env = np.convolve(env, np.ones(int(0.15 * SR)) / int(0.15 * SR), "same")
-mix = mus * 0.50 * (1.0 - 0.62 * np.clip(env / 0.040, 0, 1))
+duckv = np.ones(n, np.float32)
+duckv[int((T["V"] - 0.05) * SR):int((END["V"] + 0.05) * SR)] = 0.35
+mix = mus * 0.50 * (1.0 - 0.62 * np.clip(env / 0.040, 0, 1)) * duckv
 add(mix, voice, 0.0)
 for t_ in HUSS:
     add(mix, k808, t_, 0.25)
@@ -576,7 +578,7 @@ mix /= np.max(np.abs(mix)) * 1.08
 with wave.open(D + "mix_raw.wav", "wb") as w_:
     w_.setnchannels(1), w_.setsampwidth(2), w_.setframerate(SR)
     w_.writeframes((np.clip(mix, -1, 1) * 32000).astype(np.int16).tobytes())
-ff(D + "mix_raw.wav", D + "mix.wav", f"volume={os.environ.get('GAIN', '7.4')}dB,alimiter=limit=0.80:attack=2:release=60:level=disabled")
+ff(D + "mix_raw.wav", D + "mix.wav", f"volume={os.environ.get('GAIN', '9.0')}dB,alimiter=limit=0.80:attack=2:release=60:level=disabled")
 
 if __name__ == "__main__":
     mode = sys.argv[2] if len(sys.argv) > 2 else "audio"

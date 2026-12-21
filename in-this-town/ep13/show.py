@@ -205,7 +205,7 @@ def photo(kind):
         o2 = {}
         f = family(f, M, 0.3, pos=ps, out=o2)
         if five:  # the hands lie on their shoulders, in front of them
-            f, _ = big(f, M, *P["thing5"], sh=0, cam=None, armL=arms[0], armR=arms[1], head_ang=P["head5"], lean=P["lean5"], stretch=P["kneel"], parts=("arms",), mask=need("handm" + kind, lambda: handmask(arms)))
+            f, _ = big(f, M, *P["thing5"], sh=0, cam=None, armL=arms[0], armR=arms[1], head_ang=P["head5"], lean=P["lean5"], stretch=P["kneel"], parts=("hands",))
         f = sat(f, *SP["flashg"])
         g = 1.10 - 0.42 * ((xx - 540) / 700) ** 2 - 0.42 * ((yy - P["y0"] - 540) / 760) ** 2  # lit by a flash: the edges fall off
         f = np.clip(f * g[..., None], 0, 255)
@@ -236,13 +236,6 @@ def photo(kind):
         C["_phH_" + kind] = Hm
         return cv2.warpPerspective(f.astype(np.float32), Hm, (d, d), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
     return need("ph_" + kind, mk)
-
-
-def handmask(arms):
-    m = np.zeros((H, W), np.float32)
-    for (ex, ey, hx, hy, hk, rot) in arms:
-        cv2.circle(m, (int(hx), int(hy)), 175, 1.0, -1, cv2.LINE_AA)
-    return cv2.GaussianBlur(m, (0, 0), 2)
 
 
 CW, CH_ = 1100, 1290
@@ -322,7 +315,7 @@ def s_hook(t):
     tilt = 0.16 * back((t2 - F0 - 0.35) / 0.25) if t2 > F0 + 0.35 else 0.0
     f, _ = big(f, M, *P["thing"], cam="face", head_ang=tilt - 0.10 * (1 if t2 > K + 0.35 else 0) * back((t2 - K - 0.35) / 0.2), lean=0.010 * math.sin(t2 * 2), breath=0.5 + 0.5 * math.sin(t2 * 3), out=o)
     f = family(f, M, t2, ("D_full", "M_full", "S_full"), pos=P["fam_hook"], hop=0.0)
-    f = day(f)
+    f = day(f) * 1.09
     f = glow(f, *o["flash"], 150 * at(M, 0, 0)[2] / BASE, 1.3 * flashv(t, F0, 1.0, 0.45))
     if t < K + 0.10:
         f = kid(f, P["kid"][0] - 1000 * ease((t - K + 0.02) / 0.12), P["kid"][1], P["kid"][2], t, wide=0.5)
@@ -342,7 +335,7 @@ def s_four(t):
     v = t - C["P1"]
     f = table(t)
     q = C["word"]("allin", 0)
-    s = 0.93 + 0.03 * v + (0.10 * ease((t - q) / 0.2) if t > q else 0.0)
+    s = 0.92 + 0.02 * v + (0.05 * ease((t - q) / 0.2) if t > q else 0.0)
     x, y, rot = 540, 900 + 500 * (1 - back(min(1, v / 0.22))), -0.03 + 0.012 * math.sin(t * 1.3)
     f = put(f, card("2025", "2025"), x, y, s, rot, light=1.0)
     C["_n4"] = [on_card("2025", (C["_ph_2025"][n][0], C["_ph_2025"][n][1] - 26), x, y, s, rot) for n in NAMES]
@@ -365,7 +358,7 @@ def s_timer(t):
     d = C["SP"]["dad"]
     k = d[2] * (1 + 0.05 * v + punch(t, T["timer"] - 0.06, 0.2))
     lid = max(blinkt(t + 0.4, 0.8), 0.0)
-    f = who("D_full").draw(f, d[0] + 4 * math.sin(t * 23) * (v > 0.9), d[1], k, 0.02 * math.sin(t * 2.2), np.array(DAY, np.float32), mouth=C["SP"]["D_full"].get("still", 0.9), rest=0.0, lid=lid, wide=0.5 * (v > 0.9))
+    f = who("D_smile").draw(f, d[0] + 4 * math.sin(t * 23) * (v > 0.9), d[1], k, 0.02 * math.sin(t * 2.2), np.array(DAY, np.float32), mouth=C["SP"]["D_smile"].get("still", 0.9), rest=0.0, lid=lid, wide=0.5 * (v > 0.9))
     return day(f)
 
 
@@ -417,7 +410,7 @@ def s_zoom(t):
     ox, oy, r = P["orn"]
     m = matrix(*P["photo"]["cam"])
     X, Y, zz = at(m, ox, oy)
-    s, x, y, rot = 0.95, 540, 900, 0.03
+    s, x, y, rot = 0.98, 640, 900, 0.03
     if t >= Z[0]:
         k = 3.4 + 0.6 * (t - Z[0]) - punch(t, Z[0], 1.8, 0.12)
         px, py = on_card("2025", (X, Y), 0, 0, k, 0.0)
@@ -472,7 +465,7 @@ def s_ball(t):
     lum = q.mean(2, keepdims=True)
     tint = lum * np.array((0.42, 0.38, 1.12), np.float32) * 0.52 + q * np.array((0.66, 0.60, 1.04), np.float32) * 0.52
     a = np.clip((1 - rr) / 0.10, 0, 1) ** 0.7 * np.clip((1.0 - rr) * R / 3, 0, 1)
-    a = (a * (0.90 if not look else 0.94))[..., None]
+    a = (a * (0.90 if not look else 0.94) * warp(need('ballm', lambda: loadm(MSK, 'BALL')), M))[..., None]
     hi = np.clip((f.mean(2, keepdims=True) - 178) / 60, 0, 1) * (0.8 if zz < 2.2 else 0.35)  # the ball's own shine stays on top
     f = f * (1 - a * (1 - hi)) + np.clip(tint, 0, 255) * a * (1 - hi)
     return sat(f, 1.12, 0.92)
@@ -527,7 +520,7 @@ def s_low(t):
         P = C["SP"]
         f, M = room(t, P["hook"][0], P["hook"][1] - 0.02, P["hook"][2] + 0.10 + 0.1 * (t - T["LOW"]), a=0.6)
         f, _ = big(f, M, *P["thing"], cam="face")
-        f = family(f, M, 0.0, ("D_full", "M_full", "S_full"), pos=P["fam_hook"])
+        f = family(f, M, 0.0, ("D_full", "M_full", "S_full"), pos=P["fam_low"])
         return cold(day(f), 0.8)
     v = t - L0
     f, _ = room(t, 0.5, 0.40, 1.5 + 0.06 * v, 3.0, a=0.5, b=16)
@@ -560,7 +553,7 @@ def s_huss(t):
         h = 8200 * (1 + 0.30 * v)
         sx, sy = shake(t, 14)
         x, y = thing().feet_for(540 + sx, 800 + sy, h)
-        f = thing().draw(f, x, y, h, cam=None, armL=(-420, 1500, 60, 1050, 0.62, math.pi + 0.35), armR=(1500, 1500, 1020, 1050, 0.62, math.pi - 0.35), head_ang=0.10 * math.sin(t * 31), flap=fl, out=o)
+        f = thing().draw(f, x, y, h, cam=None, armL=(-420, 1800, 20 + 30 * fl, 1420 - 60 * v, 0.50, -1.15), armR=(1500, 1800, 1060 - 30 * fl, 1420 - 60 * v, 0.50, 1.15), head_ang=0.10 * math.sin(t * 31), flap=fl, out=o)
     C["_h"] = o
     f = sat(f, 1.1, 0.95)
     return np.clip(f * b * np.array([1.05, 1.0, 0.97], np.float32), 0, 255) + 40 * math.exp(-max(0, v) / 0.05)
@@ -588,19 +581,23 @@ def s_never(t):
 
 
 def s_now(t):
-    """now it is in the photo"""
+    """now it is in the photo: the print, closer on the four of them, then on the fifth"""
     v = t - C["P5"]
     f = table(t)
-    cut = C["T"]["us"] - 0.07
+    cut, c5 = C["T"]["us"] - 0.07, C["C5"] - 0.03
+    pp = C["_ph_five"] if "_ph_five" in C else (photo("five"), C["_ph_five"])[1]
     if t < cut:
         s = 0.93 + 0.03 * v
         x, y, rot = 540, 900 + 500 * (1 - back(min(1, v / 0.22))), 0.03
+    elif t < c5:
+        s, rot = 1.22 + 0.04 * (t - cut) + punch(t, cut, 0.06), -0.015
+        x, y = 540, 1010
     else:
-        s = 1.02 + 0.03 * (t - cut) + punch(t, C["C5"], 0.08)
-        x, y, rot = 540, 940, -0.015
+        s, rot = 2.05 + 0.10 * (t - c5) + punch(t, c5, 0.10), 0.0
+        hx, hy = on_card("five", pp["thing"], 0, 0, s, rot)
+        x, y = 540 - hx, 700 - hy
     f = put(f, card("five", "2025"), x, y, s, rot)
-    pp = C["_ph_five"]
-    C["_n5"] = [on_card("five", (pp[n][0], pp[n][1] - 24), x, y, s, rot) for n in NAMES] + [on_card("five", (pp["thing"][0] + 120, pp["thing"][1] + 60), x, y, s, rot)]
+    C["_n5"] = [on_card("five", (pp[n][0], pp[n][1] - 24), x, y, s, rot) for n in NAMES] + [on_card("five", (pp["thing"][0] + 150, pp["thing"][1] + 50), x, y, s, rot)]
     return white(f, flashv(t, C["P5"], 1.0, 0.30))
 
 
@@ -608,7 +605,7 @@ def silhouette():
     """the shadow of a much bigger one with a camera"""
     def mk():
         z_ = np.zeros((H, W, 3), np.float32) + 255
-        q = thing().draw(z_, 540, 3300, 3700, grade=(0, 0, 0), cam="face", scr=0.0, head_ang=0.05)
+        q = thing().draw(z_, 540, 3260, 3000, grade=(0, 0, 0), cam="face", scr=0.0, head_ang=0.05)
         return cv2.GaussianBlur(1 - q[..., 0] / 255, (0, 0), 7)
     return need("sil", mk)
 
@@ -632,7 +629,7 @@ def s_who(t):
     o = {}
     f, _ = big(f, M, *P["thing5"], cam=None, out=o, **kw)
     f = family(f, M, t2, pos=P["pos5"], lean=jump, hop=0.5 * pulse(t, [S + 0.05], 0.06, 0.05, 0.1))
-    f, _ = big(f, M, *P["thing5"], sh=0, cam=None, parts=("arms",), mask=handmask(arms), **kw)
+    f, _ = big(f, M, *P["thing5"], sh=0, cam=None, parts=("hands",), **kw)
     f = day(f)
     if t2 >= dr:  # its paper smile falls down
         q, (tx, ty) = thing().scr["smile"]
@@ -644,7 +641,7 @@ def s_who(t):
         m = silhouette()
         Ms = np.float32([[1.0 + 0.15 * u, 0, -540 * 0.15 * u], [0, 1.0 + 0.15 * u, 1500 * (1 - u) - 150 * u]])
         sh = cv2.warpAffine(m, Ms, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE if u > 0.99 else cv2.BORDER_CONSTANT)
-        f = f * (1 - 0.62 * sh[..., None] * min(1, u * 1.5)) * (1 - 0.20 * u)
+        f = f * (1 - 0.56 * sh[..., None] * min(1, u * 1.5)) * (1 - 0.10 * u)
     return f
 
 
@@ -710,7 +707,7 @@ def shot(t):
 # ---------------- words on screen ----------------
 HOT = {"photo", "ask", "took", "four", "timer", "old", "higher", "ornament", "zoomed", "asked", "mad", "never", "in", "five", "cheese"}
 REDK = {"higher", "notimer", "smile", "five", "who", "V"}
-POPS = [(-270, -420, 150), (270, 400, 120), (-260, -480, 165), (250, 430, 140), (-250, -440, 150), (230, 420, 180)]
+POPS = [(-270, -420, 150), (270, 400, 120), (-260, -480, 165), (250, 430, 140), (-250, -740, 170), (200, 760, 210)]
 
 
 def popt(ctx, txt, x, y, size, col, t, t0, rot=0.0, d=0.07):
@@ -775,10 +772,8 @@ def words(c, t):
     if C["P1"] <= t < C["QT"] and "_n4" in C:
         for i in range(4):
             x, y = C["_n4"][i]
-            popt(c, str(i + 1), x, y - 40, 150, WHT, t, C["FOUR"][i])
+            popt(c, str(i + 1), x, y - 40, 150, WHT if t < w("allin", 0) else YEL, t, C["FOUR"][i] if t < w("allin", 0) else w("allin", 0) + 0.05 * i)
         q = w("allin", 0)
-        if t >= q:
-            popt(c, "ALL 4", W / 2, 250, 170, YEL, t, w("allin", 1), -0.04)
     if C["QT"] <= t < T["timer"] - 0.06:
         popt(c, "SO WHO", W / 2, 760, 230, RED, t, C["QT"] + 0.02, -0.04)
         popt(c, "TOOK IT?", W / 2, 1000, 230, RED, t, C["QT"] + 0.22, -0.04)
@@ -800,12 +795,12 @@ def words(c, t):
     if T["zoom"] - 0.06 <= t < C["ZM"][1] and "_orn" in C:
         x, y, r = C["_orn"]
         if t < C["ZM"][0]:
-            ring(c, x, y, max(46, r), 1.0, (t - T["zoom"] - 0.15) / 0.3 if t > T["zoom"] + 0.15 else 0)
+            ring(c, x, y, max(70, r), 1.0, (t - T["zoom"] - 0.15) / 0.3 if t > T["zoom"] + 0.15 else 0)
         else:
-            popt(c, "ZOOM", 250, 300, 150, YEL, t, C["ZM"][0], -0.08)
+            popt(c, "ZOOM", 300, 300, 150, YEL, t, C["ZM"][0], -0.08)
     if C["ZM"][1] <= t < C["B1"][0] - 0.05:
-        popt(c, "ZOOM", 830, 340, 170, YEL, t, C["ZM"][1], 0.07)
-        popt(c, "ZOOOOM", W / 2, 1560, 190, RED, t, C["ZM"][2], -0.03)
+        popt(c, "ZOOM", 790, 340, 170, YEL, t, C["ZM"][1], 0.07)
+        popt(c, "ZOOOOM", W / 2, 1500, 190, RED, t, C["ZM"][2], -0.03)
     for k, ht in enumerate(C["B1"]):
         a = t - ht
         if 0 <= a < 0.7 and t < T["smile"] - 0.06:
@@ -817,7 +812,7 @@ def words(c, t):
         elif "_face" in C:
             o = C["_face"]
             L = C["LAB"]
-            for i, (tx, p, x, y) in enumerate((("MOM'S EYE", o["eyes"][0], 235, 330), ("DAD'S EYE", o["eyes"][1], 845, 420), ("MY SMILE", o["mouth"], 260, 1330))):
+            for i, (tx, p, x, y) in enumerate((("MOM'S EYE", o["eyes"][0], 285, 330), ("DAD'S EYE", o["eyes"][1], 795, 420), ("MY SMILE", o["mouth"], 300, 1330))):
                 if t >= L[i]:
                     dx, dy = p[0] - x, p[1] - y
                     d = math.hypot(dx, dy)
@@ -833,11 +828,11 @@ def words(c, t):
         for i, (x, y, r) in enumerate(((390, 470, -0.14), (720, 800, 0.10), (400, 1100, -0.10))):
             popt(c, "NOT IN IT", x, y, 104, RED, t, C["STAMP"][i], r)
     if T["us"] - 0.06 <= t < T["who"] - 0.06 and "_n5" in C:
-        for i in range(4):
+        for i in range(4 if t < C["C5"] - 0.03 else 0):
             x, y = C["_n5"][i]
             popt(c, str(i + 1), x, y - 30, 130, WHT, t, C["US"][i])
         x, y = C["_n5"][4]
-        popt(c, "5", min(960, x), max(330, y), 250, RED, t, C["C5"])
+        popt(c, "5", min(930, x + 60), max(330, y), 300, RED, t, C["C5"])
     if t >= C["PF"] + 0.30:
         P = C["PF"]
         popt(c, "IS EVERYONE", W / 2, 215, 132, YEL, t, P + 0.32, -0.02)
@@ -846,7 +841,7 @@ def words(c, t):
         popt(c, "NO", 810, 1640, 170, RED, t, P + 0.90, 0.06)
         if t > P + 1.1:
             text(c, "IN THIS TOWN #13", W / 2, 1800, 60, WHT, alpha=min(1, (t - P - 1.1) / 0.2))
-    elif not (T["HUSS"] <= t < T["mad"] - 0.05):
+    elif not (T["HUSS"] <= t < T["mad"] - 0.05) and not (C["QT"] <= t < T["timer"] - 0.06):
         caption(c, t)
 
 
