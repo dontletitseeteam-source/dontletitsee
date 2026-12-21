@@ -61,6 +61,7 @@ Lessons:
 - #9 has 0 shares (send line "the dad who would say leave it" = a situation); #8's habit line ("the friend who never says hello back") is still the only In This Town with 5. Keep send lines about a habit.
 - YouTube is unchanged: the main channel gets <= 6 views a video; @lexter2025 lives on the one wedding video. Instagram remains the only channel that moves.
 - **Applied to 12-25 (In This Town #13, not built yet: this session's network blocks huggingface.co, download.pytorch.org and GitHub release files, so no local voice, pictures or whisper):** a one-too-many count stated in the first 5 s and paid off in the last line; stream or narrated is chosen by story (a stream if the count fits the chat, e.g. the chat counting the inflatables / trees); frame 1 bright and saturated; shots <= 2 s; a habit send line.
+- **Built 12-22 02:55 IST (second session): In This Town #13 "Say Cheese" queued for 12-25**, narrated, 39.1 s: four of us, all four in the Christmas photo, so who took it? (count stated at 3-4 s, paid off in the last line: five in the photo, so who took this one?); frame 1 hookcheck V 130-168, S avg 126; shots 0.5-2 s; send line about a habit ("the one who takes every photo and is never in it").
 
 ## 2026-12-21 (IST 01:15 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |

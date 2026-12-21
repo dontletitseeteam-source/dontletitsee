@@ -699,6 +699,9 @@ the one apartment whose lights stay on in a power cut. A/B options: "which rule 
 next?". Stay clear of the @play.malo premises listed in PLAYBOOK section 1.
 
 ## Research log (newest first; PLAYBOOK section 7)
+### 2026-12-22 (creator run, Tuesday): no new scan (the 12-21 entry is inside 3 days; next scan Thursday 12-24); one picture lesson
+**Text-to-image cannot count: "a cartoon family of four standing in a row" gave six people.** When a story is a count (#9, #13), make one full-body picture per person on a plain backdrop and compose every group in code (`ep13/show.py: photo()`): the count is then exact in every shot, the same people appear in every print, and a print can be re-framed (from higher up, with a hole cut out) for free. Used in In This Town #13 "Say Cheese" (12-25), with #9's lever (four of us, all four in the photo -> five in the photo, so who took this one?). **New technique: a puppet whose sleeves are one knitted strip laid along any curve (`ep13/snap.py`), and a face made of paper scraps cut from the other characters' pictures.** Free voice lesson: a pitched-down Kokoro bm_george / am_onyx / bm_daniel is not understood by whisper; bm_fable at 0.70 pitch is.
+
 ### 2026-12-21 (creator run, Monday scan; YouTube Data API quotaExceeded on videos.list, so web + our own numbers; YouTube search not spent)
 Useful hits:
 - **The "In this town" opener is still peaking a month on:** virlo.ai's December 2026 trend page (stored 12-19) ranks "In this town everybody goes out partying except me" #2 of 112 trends by videos (1,816 videos, first seen 10-27, example 9.1M views, stage "peaking"); "In This Town Everyone Plays GTA 6 Except Me" is listed as its own trend.
