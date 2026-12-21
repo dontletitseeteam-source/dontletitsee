@@ -1497,9 +1497,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "fvVic-sAIgg",
+        "url": "https://youtube.com/shorts/fvVic-sAIgg",
+        "updated": "2026-12-21T13:33:44+05:30",
+        "note": "Uploaded private before 14:55 IST; to be made public at 15:00 IST slot."
       },
-      "note": "Creator 2026-12-18 02:50 IST: 0-credit build (ElevenLabs still payg). 42.4 s. Standalone, seasonal (presents). New local pictures, our own gift-wrapped character as a moving puppet, free Chatterbox + Kokoro voices checked with whisper, the paid #1 Adam huss take, own beat + Deck the Halls (public domain)."
+      "note": "Creator 2026-12-18 02:50 IST: 0-credit build (ElevenLabs still payg). 42.4 s. Standalone, seasonal (presents). New local pictures, our own gift-wrapped character as a moving puppet, free Chatterbox + Kokoro voices checked with whisper, the paid #1 Adam huss take, own beat + Deck the Halls (public domain).",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "g5HoeI8C3Hg",
+        "url": "https://youtube.com/shorts/g5HoeI8C3Hg",
+        "updated": "2026-12-21T13:33:44+05:30",
+        "note": "Uploaded private before 14:55 IST; to be made public at 15:00 IST slot."
+      }
     },
     {
       "id": "in-this-town-p10",
