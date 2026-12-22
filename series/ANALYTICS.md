@@ -65,6 +65,7 @@ Lessons:
 - YouTube unchanged (main channel <= 6 views a video; @lexter2025 lives on the wedding video). Followers flat at 5 since 12-20.
 - Keep/kill (control 1,266): P9 stream above the control on 2 posts (#7 1,500, #8 1,403), not 2x; narrated P1 2x once (#9 2,793), below once (#10 563). No change: In This Town picks stream or narrated by story; #11 (stream) and #12 (stream) give the next P9 numbers on 12-24/12-25.
 - **Applied to 12-26 (In This Town #14):** a "you never" rule about what people do on 12-26 (taking the tree down and putting it out); a count stated in the first 10 s (twelve houses, thirteen trees on the curb, then one) and paid off in the last lines; a habit send line ("the friend who takes the tree down the day after Christmas"); frame 1 = a row of normal put-out trees with ONE far taller standing up among them, bright colourful dusk.
+- **Built 12-23 02:20 IST: In This Town #14 "Out by the Curb" queued for 12-26**, narrated, 40.3 s: "In this town, you never put your tree out by the curb."; twelve houses, thirteen trees (second 7-10), by morning one; paid off in the last lines (twelve houses, one tree, in our corner); frame 1 hookcheck V 133-141, S avg 105; send line "the friend who takes the tree down the day after Christmas".
 
 ## 2026-12-22 (IST 01:05 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
