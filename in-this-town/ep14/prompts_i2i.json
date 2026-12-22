@@ -1,0 +1,4 @@
+{
+ "CURB": {"seed": 1451, "strength": 0.36, "cfg": 1.5, "neg": "face, eyes, mouth, person, photo, text, letters, logo, watermark, frame, blurry, lowres, brand, pot, stand",
+  "prompt": "3D animated movie still, stylized cartoon. Puppet parts laid out on a plain grey background: a tall cone of dry fir branches with tinsel of many colors, mismatched ornaments and a dead string of bulbs, a bent gold star, a dark hollow with stacked cut tree trunks, two long thin bark legs with roots, a strip of bark, a grey hand with long twig fingers, soft studio light"}
+}

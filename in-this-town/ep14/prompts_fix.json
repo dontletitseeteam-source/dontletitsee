@@ -1,0 +1,9 @@
+{
+ "LRD2": {
+  "seed": 1416,
+  "strength": 0.55,
+  "cfg": 1.5,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, watermark, logo, frame, border, people, person, child, man, woman, animal, christmas tree, pine tree, fir tree, plant",
+  "prompt": "3D animated movie still, stylized cartoon. Cozy family living room with a very high ceiling and wooden beams, an empty corner between the fireplace and the big window, bare cream wall, a few fallen pine needles on the wooden floor, red stockings over a fireplace, a sofa, big rug, warm saturated colors"
+ }
+}
