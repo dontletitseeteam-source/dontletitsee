@@ -1,0 +1,4 @@
+{
+ "BOX": {"seed": 1551, "strength": 0.36, "cfg": 1.5, "neg": "face, eyes, mouth, person, photo, text, letters, numbers, logo, watermark, frame, blurry, lowres, brand, label, sticker, barcode",
+  "prompt": "3D animated movie still, stylized cartoon. Puppet parts laid out on a plain grey background: a tall brown cardboard moving box with clear packing tape and two dark hand-hold slots, two cardboard box flaps, a long cardboard wrapping-paper tube, a hand made of torn cardboard strips, soft studio light"}
+}

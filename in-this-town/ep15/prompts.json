@@ -1,0 +1,14 @@
+{
+ "GAR": {"seed": 1501,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, watermark, logo, sign, frame, border, people, person, child, car, vehicle, animal, cardboard box, boxes, crate, dark, night",
+  "prompt": "3D animated movie still, stylized cartoon. Inside a cozy family garage, big garage door wide open to a sunny snowy driveway, warm golden sunlight pouring in, colorful string lights on the ceiling beams, wooden shelves with paint cans, a red bicycle, a sled, empty concrete floor in the foreground, warm saturated colors, wide shot"},
+ "BOX_a": {"seed": 1502,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, writing, watermark, logo, label, sticker, barcode, frame, border, people, person, floor, room, shadow, open flaps",
+  "prompt": "3D animated movie still, stylized cartoon. One single big closed brown cardboard box, sealed with clear packing tape across the top, slightly worn corners, front view, whole box in frame, centered, plain light grey background, soft studio light"},
+ "BOX_b": {"seed": 1503,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, writing, watermark, logo, label, sticker, barcode, frame, border, people, person, floor, room, shadow, toys, objects inside",
+  "prompt": "3D animated movie still, stylized cartoon. One single empty brown cardboard box with its four top flaps open, wide and low, slightly crumpled, front view, whole box in frame, centered, plain light grey background, soft studio light"},
+ "K_bed": {"seed": 1504,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, bad hands, text, letters, logo, watermark, print on clothes, frame, two people",
+  "prompt": "3D animated movie still, stylized cartoon. Dark bedroom at night, a cartoon teenage boy with big round eyes and messy black hair in a plain bright red hoodie sitting up in bed holding a blanket, scared face, listening, blue moonlight from a window"}
+}
