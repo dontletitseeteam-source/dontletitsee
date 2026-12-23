@@ -367,8 +367,8 @@ def s_empty(t):
     """and it was empty: down into it"""
     v = t - C["T"]["empty"]
     f = need("garsoft2", lambda: morning(warp(soft("GAR", 16), matrix(0.5, 0.80, 1.7)))).copy()
-    h = 3000 * (1 + 0.05 * v)
-    fx, fy = thing().feet_for(500, 820, h)
+    h = 2500 * (1 + 0.05 * v)
+    fx, fy = thing().feet_for(520, 640, h)
     k = ease((t - C["EMP"] + 0.25) / 0.35)
     f = thing().draw(f, fx, fy + 120 * k, h, t=t, flap=1.15 + 0.12 * math.sin(t * 4), open_=0.15 + 0.35 * k, eyes=0.5, breath=breathe(t))
     return f
