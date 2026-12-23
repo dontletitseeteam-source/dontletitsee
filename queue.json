@@ -1561,9 +1561,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "pTx1cEiTo04",
+        "url": "https://youtube.com/shorts/pTx1cEiTo04",
+        "updated": "2026-12-23T13:32:18+05:30",
+        "note": "uploaded private; publish at 14:55 IST or later"
       },
-      "note": "Creator 2026-12-20 02:15 IST: 0-credit build (ElevenLabs still payg). 45.1 s. P9 IRL STREAM #3 (after #7, the first stream, reached 1,162 people in 10 h): a NEW streamer of our own (Pip) with a NEW free voice (Chatterbox led by a synthetic Kokoro voice), the same donation robot, our own too-tall chimney thing (THE SWEEP) as a moving puppet; local pictures; the paid #1 Adam huss take; own beat + Jingle Bells / Silent Night (public domain) on a music box."
+      "note": "Creator 2026-12-20 02:15 IST: 0-credit build (ElevenLabs still payg). 45.1 s. P9 IRL STREAM #3 (after #7, the first stream, reached 1,162 people in 10 h): a NEW streamer of our own (Pip) with a NEW free voice (Chatterbox led by a synthetic Kokoro voice), the same donation robot, our own too-tall chimney thing (THE SWEEP) as a moving puppet; local pictures; the paid #1 Adam huss take; own beat + Jingle Bells / Silent Night (public domain) on a music box.",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "d8FRLLAOy_0",
+        "url": "https://youtube.com/shorts/d8FRLLAOy_0",
+        "updated": "2026-12-23T13:32:18+05:30",
+        "note": "uploaded private; publish at 14:55 IST or later"
+      }
     },
     {
       "id": "in-this-town-p12",
