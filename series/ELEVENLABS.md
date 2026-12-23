@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-24 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #15 (12-27) voices = local Chatterbox (the kid) + Kokoro af_bella (Mom), pictures local: 0 credits.**
+
 **2026-12-23 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #14 (12-26) voices = local Chatterbox (the kid, built-in voice) + Kokoro af_bella (Mom), pictures local: 0 credits.**
 
 **2026-12-22 01:10 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). Nothing generated, 0 spent (owner rule on payg; #13 not built: model hosts blocked by this session's network).**
