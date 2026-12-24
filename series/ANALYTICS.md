@@ -68,6 +68,7 @@ Lessons:
 - YouTube: one traveller in six (#8 898 on @lexter2025); everything else <= 7 views. Followers flat at 4.
 - Keep/kill (control 1,266): P9 #7 1,500, #8 1,403, #11 281, #12 173 -> retired. Narrated P1: #9 2,802 (2.2x), #10 582; #13-#15 pending.
 - **Applied to 12-28 (In This Town #16, narrated):** "In this town, you never eat the leftovers after midnight." (nothing before "you never"; leftovers week); line 2 = the stakes; a count at 3-5 s (four of us, Mom sets five plates) paid off in the last lines (now six plates); frame 1 = the creature filling the frame top to bottom, centred, among the normal family at a bright warm table; a new picture every 1-2 s with face close-ups like #9; no UI on screen; a habit send line ("the one who raids the fridge at 2 AM").
+- **Built 12-25 02:15 IST: In This Town #16 "Seconds" queued for 12-28**, narrated, 42.4 s: "In this town, you never eat the leftovers after midnight."; four of us, five plates (5-8 s), paid off: six plates, one for it and one for me; frame 1 hookcheck V 136-144, S avg 101; 11 pictures in the first 15 s, no UI; send line "the one who raids the fridge at 2 AM".
 
 ## 2026-12-24 (IST 01:20 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
