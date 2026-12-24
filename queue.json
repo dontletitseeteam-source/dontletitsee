@@ -1601,7 +1601,8 @@
         "video_id": "CZuwNRJmXmI",
         "url": "https://youtube.com/shorts/CZuwNRJmXmI",
         "updated": "2026-12-24T13:34:27+05:30",
-        "note": "uploaded private at 13:33 IST; publish at 14:55 IST or later (madeForKids false)"
+        "note": "uploaded private at 13:33 IST; publish at 14:55 IST or later (madeForKids false)",
+        "publish_attempt": "2026-12-24T15:21:00+05:30: YOUTUBE_UPDATE_VIDEO privacy public failed (403 quotaExceeded, shared Data API quota) on 9 tries 15:16-15:21 IST; video still private. Next poster run (or anyone with quota) should flip it."
       },
       "note": "Creator 2026-12-21 02:35 IST: 0-credit build (ElevenLabs still payg). 45.7 s. P9 IRL STREAM #4 (the stream is 2 for 2: #7 1,162 and #8 1,081 reach at 10 h): a NEW streamer of our own (Dex, a prank streamer) with a NEW free voice (Chatterbox led by a synthetic Kokoro am_liam voice), the same donation robot, our own too-tall yard 'inflatable' (THE STANDER) as a moving puppet and four ordinary inflatables that deflate; local pictures; the paid #1 Adam huss take; own beat + We Wish You a Merry Christmas (traditional, public domain) on a music box.",
       "youtube_old": {
@@ -1609,7 +1610,8 @@
         "video_id": "ugdAkT4rlME",
         "url": "https://youtube.com/shorts/ugdAkT4rlME",
         "updated": "2026-12-24T13:34:27+05:30",
-        "note": "uploaded private at 13:34 IST; publish at 14:55 IST or later (madeForKids false)"
+        "note": "uploaded private at 13:34 IST; publish at 14:55 IST or later (madeForKids false)",
+        "publish_attempt": "2026-12-24T15:21:00+05:30: YOUTUBE_UPDATE_VIDEO privacy public failed (403 quotaExceeded, shared Data API quota) on 9 tries 15:16-15:21 IST; video still private. Next poster run (or anyone with quota) should flip it."
       }
     },
     {
