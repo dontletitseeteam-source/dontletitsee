@@ -331,7 +331,7 @@ def s_hook(t):
     lid = 0.22 * pulse(t, [C["EYE0"]], 0.10, 0.45, 0.30)
     f, o = seated(base.copy(), M, t, *P["c_head"], lid=lid, look_at=1.0, breath=breathe(t), lean=0.01 * math.sin(t * 1.3))
     f = occlude(f, base, M)
-    f = warm(f)
+    f = sat(f, *C["SP"]["hookg"])   # brighter, more colourful than warm(): frame 1 must pass hookcheck (V >= 130, S >= 100)
     if t < K + 0.10:
         k_ = P["kid"]
         f = kid(f, k_[0] - 1000 * ease((t - K + 0.02) / 0.12), k_[1], k_[2], t, wide=0.4)

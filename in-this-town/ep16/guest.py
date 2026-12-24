@@ -27,7 +27,9 @@ class Guest:
         self.J = J = json.load(open(os.path.join(d, stem + ".json")))
         if img.shape[:2] != lab.shape[:2]:
             img = cv2.resize(img, (lab.shape[1], lab.shape[0]), interpolation=cv2.INTER_AREA)
-        sm = lambda k: np.clip(cv2.GaussianBlur(cv2.erode((lab == k).astype(np.float32), np.ones((3, 3), np.uint8)), (0, 0), 1.0), 0, 1)
+        bgc = np.median(np.concatenate([img[5:60, 5:60].reshape(-1, 3), img[-60:-5, 5:60].reshape(-1, 3)]), 0)
+        real = np.clip((np.linalg.norm(img.astype(np.float32) - bgc, axis=2) - 14) / 20, 0, 1)   # small parts: what the blend really drew
+        sm = lambda k: np.clip(cv2.GaussianBlur(cv2.erode((lab == k).astype(np.float32), np.ones((3, 3), np.uint8)), (0, 0), 1.0), 0, 1) * (real if k >= 4 else 1.0)
         self.P = {n: crop(img, sm(k)) for k, n in ((1, "body"), (2, "dome"), (3, "tube"), (4, "glove"), (5, "fork"), (6, "knife"), (7, "shoe"))}
         B = J["body"]
         self.Lg = 900.0

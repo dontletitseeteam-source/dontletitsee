@@ -13,7 +13,7 @@ def make(D, C):
     base = S.warp(S.pic("DIN"), M)
     f, o = S.seated(base.copy(), M, 1.0, *P["c_head"], lid=0.22, look_at=1.0, breath=0.5)
     f = S.occlude(f, base, M)
-    f = S.warm(f)
+    f = S.sat(f, *P["hookg"])
     k_ = P["kid"]
     f = S.kid(f, k_[0], k_[1] + 40, k_[2], 1.0, talk=False, mouth=0.55, lid=0.0, wide=0.6)
 
