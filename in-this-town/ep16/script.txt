@@ -1,0 +1,39 @@
+IN THIS TOWN #16 - "Seconds" (creator run 2026-12-25 01:12 IST, for 2026-12-28, the Monday of leftovers week). Narrated (pipeline C, ep13-ep15's family). Standalone, seasonal:
+the week every fridge is full of Christmas leftovers and everybody raids it after midnight. Narrator: the red-hoodie kid (the series hero). 0 credits (ElevenLabs is payg = owner
+rule: no spend): free local voices (Chatterbox for the kid, Kokoro af_bella for Mom), pictures made on the cloud CPU. Huss: the PAID #1 Adam huss take, pitched down.
+OUR OWN thing: THE FIFTH PLATE: a far-too-tall, thin dinner guest in a black tailcoat with a white shirt front, a red bow tie and a white napkin tucked in at the collar; no head:
+on a short silver stem sits a round silver serving platter covered by a polished silver dome lid with a round knob and a crumpled gold paper party crown. Under the lid the platter
+is served full of eyeballs (everybody's colours) that roll round to look at you; in the attack a mouth with a ring of teeth opens in the middle of the platter. Long black sleeves,
+white gloves, a silver fork and knife held upright. Not any known character.
+
+KID  In this town, you never eat the leftovers after midnight.   [bright warm dining room, the long set table, IT sits at the head against the window, fork and knife up,
+                                                                    taller than everything; its lid lifts a crack at 0.4 s: eyes; punch in on "leftovers"]
+     After midnight, they're somebody else's.                    [closer: its glove pulls a pie across the table to its place; the lid twitches]
+     There's four of us.                                          [the family in a row: 1 2 3 4]
+     But Mom always sets five plates.                             [the table from above: plates laid one by one, 1 2 3 4, the fifth at the head: 5, red ring]
+     Nobody sits at the fifth one.                                [push in on the empty fifth plate, the rest goes dark]
+     Whatever's left is for it.                                   [the open fridge, the pie on the middle shelf, Mom's sticky note: FOR IT]
+     Last night, one minute after midnight, I got hungry.         [the oven clock 12:00 -> 12:01; the dark kitchen]
+     Just one slice of pie.                                       [the pie from above in the fridge light, one slice lifted out; the kid eating it, guilty eyes]
+     [slow HUSS x3: the kid freezes; the dark dining room: its lid glints at the head of the table]
+     Then I heard a fork, tapping on a plate.                     [close, in the dark: a gloved hand taps a fork on a plate: TINK TINK TINK]
+     Somebody was sitting at the fifth one.                       [the dark dining room, slow push in: it sits at the head]
+     It was taller than the fridge.                               [the kitchen: it stands by the fridge; tilt up from the FRIDGE line to its crown: IT]
+     And its pie was one slice short.                             [its plate from above: the pie with the gap, red ring: 1 SLICE SHORT]
+     Mom said, don't let it see you.                              [Mom, at night]
+     I said, it doesn't even have eyes.                           [the kid, smug, then his eyes go wide]
+     Then it lifted its lid.                                      [close: a glove lifts the dome; every eye on the platter rolls round to look at us]
+     [fast HUSS x6: three flashes of the platter face-on, full of eyes, a mouth with teeth opening in the middle, closer each time; black]
+     It didn't eat me.                                            [the kid, alive, shaking, in the dark]
+     It set a place for me.                                       [from above at night: its glove slides a sixth plate in next to its own]
+     Now Mom sets six plates.                                     [morning, from above: 1 2 3 4 5 6]
+     One for it. And one for me.                                  [morning: it sits at the head, the kid stands beside it, pale, its glove on his shoulder: IT / ME]
+MOM  Who's hungry?                                                [her big smile]
+     DO YOU EAT LEFTOVERS AFTER MIDNIGHT? YES / NO                [the table, its lid lifted a crack, the eyes looking at us]
+
+v8 recipe: rule in the first words ("you never", nothing in front of it: the 12-25 lesson) / line 2 = the stakes, no greeting / the count (four of us, five plates -> six) /
+the reason to break it (hungry at 12:01, one slice) / escalation (a fork tapping, it sits at the fifth place, taller than the fridge, its pie one slice short) / the joke and the break
+("it doesn't even have eyes" -> the lid) / twist (it didn't eat him, it set a place for him: he is one of its guests now) / the last lines repeat the count (six plates) +
+a dark-funny last line (Mom: "Who's hungry?").
+What is tested (daily review 2026-12-25): frame 1 with the wrong body big and centred among the normal things of the room (the set table), no UI on screen; a new picture every 1-2 s
+in the first 15 s; a "you never" opener with nothing between "In this town," and "you never"; a habit send line ("the one who raids the fridge at 2 AM").

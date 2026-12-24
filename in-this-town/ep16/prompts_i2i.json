@@ -1,0 +1,4 @@
+{
+ "GUEST": {"seed": 1651, "strength": 0.36, "cfg": 1.5, "neg": "face, eyes, mouth, head, person, photo, text, letters, numbers, logo, watermark, frame, blurry, lowres, brand, label",
+  "prompt": "3D animated movie still, stylized cartoon. Costume parts laid out on a plain grey background: a black tailcoat with a white shirt, red bow tie and white napkin under a silver serving platter on a stem, a polished silver dome lid with a gold paper crown, a black sleeve, a white glove, a silver fork, a silver knife, a black shoe, soft studio light"}
+}

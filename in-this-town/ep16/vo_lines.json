@@ -1,0 +1,13 @@
+{
+ "C1": ["K", ["In this town, you never eat the leftovers after midnight.", "After midnight, they're somebody else's."]],
+ "C2": ["K", ["There's four of us. But Mom always sets five plates."]],
+ "C3": ["K", ["Nobody sits at the fifth one.", "Whatever's left is for it."]],
+ "C4": ["K", ["Last night, one minute after midnight, I got hungry.", "Just one slice of pie."]],
+ "C5": ["K", ["Then I heard a fork, tapping on a plate.", "Somebody was sitting at the fifth one."]],
+ "C6": ["K", ["It was taller than the fridge.", "And its pie was one slice short."]],
+ "C7": ["K", ["Mom said, don't let it see you."]],
+ "C8": ["K", ["I said, it doesn't even have eyes.", "Then it lifted its lid."]],
+ "C9": ["K", ["It didn't eat me.", "It set a place for me."]],
+ "C10": ["K", ["Now Mom sets six plates.", "One for it. And one for me."]],
+ "M1": ["M", ["Who's hungry?"]]
+}

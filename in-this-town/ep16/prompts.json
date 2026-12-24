@@ -1,0 +1,23 @@
+{
+ "DIN": {"seed": 1601,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, watermark, logo, frame, border, people, person, child, man, woman, animal, dark, night",
+  "prompt": "3D animated movie still, stylized cartoon. Bright cozy family dining room at Christmas, long wooden dining table seen from one end, white tablecloth, red runner, candles, leftover food, empty chairs on both sides, high ceiling, warm golden lamp, garlands, snowy window, warm saturated colors"},
+ "TOP": {"seed": 1602,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, watermark, logo, frame, border, people, person, hands, plates, plate, dishes, bowls, food, cutlery, glasses",
+  "prompt": "3D animated movie still, stylized cartoon. Top-down view looking straight down at a long wooden dining table with a white tablecloth and a red Christmas table runner down the middle, small pine branches, little red candles, empty, warm light"},
+ "PLATE": {"seed": 1603,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, watermark, logo, frame, border, food, fork, knife, spoon, table, pattern, two plates, shadow",
+  "prompt": "3D animated movie still, stylized cartoon. Top view, one single empty round white dinner plate with a thin gold rim, centered, whole plate in frame, plain light grey background, soft studio light"},
+ "PIE": {"seed": 1604,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, watermark, logo, frame, border, fork, knife, table, two pies, missing slice, hands",
+  "prompt": "3D animated movie still, stylized cartoon. Top view, one whole round apple pie with a golden lattice crust, cut into eight slices, on a round white plate, centered, whole plate in frame, plain light grey background, soft studio light"},
+ "KIT": {"seed": 1605,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, watermark, logo, frame, border, people, person, child, man, woman, animal, monster",
+  "prompt": "3D animated movie still, stylized cartoon. Family kitchen at night, a tall white refrigerator with its door wide open, bright cold white light from inside the fridge spilling over the tiled floor, the rest of the kitchen in deep blue shadow, glowing green oven clock, moonlit window"},
+ "FRIDGE": {"seed": 1606,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, watermark, logo, label, brand, frame, border, people, person, hands",
+  "prompt": "3D animated movie still, stylized cartoon. Looking into an open refrigerator full of Christmas leftovers, glass shelves, plastic containers, a ham, a bowl of potatoes, a round pie under plastic wrap in the middle, bright white fridge light, cozy"},
+ "K_fr": {"seed": 1607,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, bad hands, text, letters, logo, watermark, print on clothes, frame, two people",
+  "prompt": "3D animated movie still, stylized cartoon. A cartoon teenage boy with big round eyes and messy black hair in a plain bright red hoodie, chest-up, eating a slice of pie in a dark kitchen at night, his face lit by cold white light from an open fridge, guilty eyes"}
+}
