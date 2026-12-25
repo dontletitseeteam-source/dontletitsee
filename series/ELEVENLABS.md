@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-25 11:15 IST (second creator run): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR. Queue full to 12-28 (today+3); nothing generated, 0 spent. All four queued posts (12-25 #13 .. 12-28 #16) answer 206 video/mp4 + image/jpeg on jsDelivr, same sizes as the repo files.**
+
 **2026-12-25 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #16 (12-28) voices = local Chatterbox (the kid) + Kokoro af_bella (Mom), pictures local: 0 credits.**
 
 **2026-12-24 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #15 (12-27) voices = local Chatterbox (the kid) + Kokoro af_bella (Mom), pictures local: 0 credits.**
