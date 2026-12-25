@@ -1,0 +1,14 @@
+{
+ "C1": ["K", ["In this town, you never ask what day it is.", "Something answers."]],
+ "C2": ["K", ["December has thirty-one days.", "Our calendar has thirty-two."]],
+ "C3": ["K", ["Dad says it's a misprint.", "Mom crossed it out."]],
+ "C4": ["K", ["This morning, the X was gone.", "It's the week after Christmas. Nobody knows what day it is."]],
+ "C5": ["K", ["I napped on the couch and forgot.", "So I asked. What day is it?"]],
+ "V1": ["V", ["The thirty-second."]],
+ "C6": ["K", ["It came out of the calendar.", "It was taller than the door."]],
+ "C7": ["K", ["It keeps every day this town forgets.", "Mom said, don't let it see you."]],
+ "C8": ["K", ["I said, relax. It's just a calendar."]],
+ "C9": ["K", ["Then it turned the page.", "My face was on it."]],
+ "C10": ["K", ["Now December has thirty-one days again.", "And I'm the thirty-second."]],
+ "M1": ["M", ["Wait. What day is it?"]]
+}

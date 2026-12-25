@@ -1,0 +1,4 @@
+{
+ "CAL": {"seed": 1751, "strength": 0.36, "cfg": 1.5, "neg": "face, eyes, mouth, head, person, photo, text, letters, numbers, logo, watermark, frame, blurry, lowres, brand, label",
+  "prompt": "3D animated movie still, stylized cartoon. Costume parts laid out on a plain grey background: a long coat made of overlapping torn old calendar pages, a tear-off desk calendar block with two silver rings, a rolled paper tube, a paper hand with long thin fingers, a crumpled paper foot, soft studio light"}
+}

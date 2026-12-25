@@ -1,0 +1,11 @@
+{
+ "WALL": {"seed": 1701,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, calendar, clock, picture frame, painting, poster, mirror, window, door, watermark, logo, border, people, person",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a plain warm cream painted wall in a cozy family living room, empty wall space in the middle, a pine garland with small lights along the top, a wooden side table with a little lamp at the bottom, soft warm golden light"},
+ "COUCH": {"seed": 1702,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, bad hands, text, letters, logo, watermark, print on clothes, frame, two people, open eyes",
+  "prompt": "3D animated movie still, stylized cartoon. A cartoon teenage boy with messy black hair in a plain bright red hoodie, fast asleep on a grey sofa under a plaid blanket, eyes closed, mouth open, head on a cushion, cozy Christmas living room, warm evening lamp light"},
+ "COUCH2": {"seed": 1703,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, bad hands, text, letters, logo, watermark, print on clothes, frame, two people",
+  "prompt": "3D animated movie still, stylized cartoon. A cartoon teenage boy with big round confused eyes and messy black hair in a plain bright red hoodie, just woke up on a grey sofa under a plaid blanket, hair messy, cozy Christmas living room, dim evening light"}
+}

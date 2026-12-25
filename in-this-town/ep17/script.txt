@@ -1,0 +1,41 @@
+IN THIS TOWN #17 - "The Thirty-Second" (creator run 2026-12-26 01:12 IST, for 2026-12-29, the Tuesday of the week between Christmas and New Year). Narrated (pipeline C,
+ep13-ep16's family). Standalone, seasonal: the week nobody knows what day it is. Narrator: the red-hoodie kid (the series hero). 0 credits (ElevenLabs is payg = owner rule:
+no spend): free local voices (Chatterbox for the kid, Kokoro af_bella for Mom, Kokoro bm_fable pitched far down for the thing), pictures made on the cloud CPU.
+Huss: the PAID #1 Adam huss take, pitched down.
+OUR OWN thing: THE THIRTY-SECOND: a far-too-tall, thin figure in a long coat of torn-off calendar pages (yellowed, every page a day somebody forgot: TUE 29, SAT 12 ...),
+no head: on a rolled-paper neck sits a tear-off desk calendar pad with two silver binder rings; its front page says 32 in red; its eyes look out of the two
+binder holes; its pages flip when it breathes; in the attack the front page tears open into a mouth with paper teeth. Arms and legs of rolled paper, long
+paper fingers. Not any known character.
+
+KID  In this town, you never ask what day it is.        [bright warm living room the week after Christmas, IT stands centred by the fireplace, taller than the tree;
+                                                          its eyes glint in the binder holes at 0.4 s; punch in on "day"]
+     Something answers.                                  [close on its pad: the top page flips over on the rings: 32]
+     December has thirty-one days.                       [the wall calendar: DECEMBER, 1..31 pop in fast]
+     Our calendar has thirty-two.                        [one more square at the end: 32, red ring]
+     Dad says it's a misprint.                           [Dad's face: MISPRINT?]
+     Mom crossed it out.                                 [the red marker X drawn over 32]
+     This morning, the X was gone.                       [morning: the square is clean again, push in]
+     It's the week after Christmas. Nobody knows what day it is.   [the family in the living room, a "?" over each head]
+     I napped on the couch and forgot.                   [the kid asleep on the sofa -> awake, confused: ???]
+     So I asked. What day is it?                         [the kid, evening light]
+     [slow HUSS x3: the calendar in the dark rustles; on the third, long paper fingers curl round its edge]
+IT   The thirty-second.                                  [the calendar page bulges; two eyes in the dark behind the paper]
+KID  It came out of the calendar.                        [the page tears open from inside: its pad pushes out through the hole]
+     It was taller than the door.                        [the hallway at night: it stands by the door, tilt up from the DOOR line to its rings: IT]
+     It keeps every day this town forgets.               [loose pages fly round it and stick to its coat: MON 28, WED 31, SAT 12 ...]
+     Mom said, don't let it see you.                     [Mom, at night]
+     I said, relax. It's just a calendar.                [the kid, smug, then his eyes go wide]
+     Then it turned the page.                            [close: its top page flips]
+     My face was on it.                                  [under it: a page with the kid's face printed on it, 32]
+     [fast HUSS x6: three flashes of the pad face-on, the page tearing open into a mouth with paper teeth, closer each time; black]
+     Now December has thirty-one days again.             [morning: the calendar, 1..31, no extra square]
+     And I'm the thirty-second.                          [morning living room: the family in a row; behind them IT, its page = the kid's face: ME]
+MOM  Wait. What day is it?                               [her smile; its page flips to 33]
+     DO YOU KNOW WHAT DAY IT IS? YES / NO                [IT by the fireplace, its page says 33]
+
+v8 recipe: rule in the first words ("you never", nothing in front of it) / line 2 = the stakes, no greeting / the count (31 days, our calendar has 32 -> 31 again, and I'm
+the 32nd) / the reason to break it (a nap, everybody loses track this week) / escalation (the X comes back off, it answers, it comes out of the calendar, taller than the door,
+it keeps every forgotten day) / the joke and the break ("it's just a calendar" -> it turned the page: my face) / twist (I'm the thirty-second: the kid is now its extra day) /
+the last lines repeat the count + a dark-funny last line (Mom asks the question; its page turns to 33).
+What is tested (daily review 2026-12-26): frame 1 with the wrong body big and centred in a bright warm room, no UI; a new picture every 1-2 s in the first 15 s; a bare
+"you never" opener; a count with one too many stated in the first 7 s and paid off in the last line; a habit send line ("the friend who asks what day it is every day this week").
