@@ -81,11 +81,11 @@ for id_, f, gap in ORDER:
         if id_ == "M":
             sig = sig / (np.sqrt(np.mean(sig[np.abs(sig) > 0.02] ** 2)) + 1e-6) * 0.20
         if id_ == "V":  # the bigger one: far down, with a second voice an octave below
-            ff(D + "l.wav", D + "v.wav", "asetrate=44100*0.72,aresample=44100,atempo=1.22,aecho=0.8:0.5:90|190:0.22|0.10,bass=g=5:f=110,highshelf=f=2500:g=4")
+            ff(D + "l.wav", D + "v.wav", "asetrate=44100*0.78,aresample=44100,atempo=1.127,aecho=0.8:0.5:90|190:0.22|0.10,bass=g=5:f=110,highshelf=f=2500:g=4")
             ff(D + "l.wav", D + "v2.wav", "asetrate=44100*0.50,aresample=44100,atempo=1.75,lowpass=f=2400")
             a_, b_ = rd(D + "v.wav"), rd(D + "v2.wav")
             b_ = np.pad(b_, (0, max(0, len(a_) - len(b_))))[:len(a_)]
-            sig = a_ + 0.18 * b_
+            sig = a_ + 0.10 * b_
             sig = sig / (np.sqrt(np.mean(sig[np.abs(sig) > 0.02] ** 2)) + 1e-6) * 0.26
     else:
         sig = z(0.0)
