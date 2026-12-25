@@ -1625,9 +1625,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "JL7Go-YLmuc",
+        "url": "https://youtube.com/shorts/JL7Go-YLmuc",
+        "updated": "2026-12-25T13:35:00+05:30",
+        "note": "private until 14:55 IST"
       },
-      "note": "Creator 2026-12-22 02:55 IST: 0-credit build (ElevenLabs still payg). 39.1 s, narrated (the 12-22 review: narrated #9 = best In This Town, lever = a count that does not add up, stated in the first 5 s and paid off in the last line). Every family photo is composed in code from one picture per person, so the count is always right; our own knitted thing THE ONE WHO TAKES THE PHOTO (face of scraps cut from the family's photos) as a puppet; local pictures; kid = Chatterbox, Mom + the thing = Kokoro; the paid #1 Adam huss take; own beat + Joy to the World (1848, public domain) on a music box, camera clicks as hi-hats. Three flashes in the scare, never more than ~1.6 a second."
+      "note": "Creator 2026-12-22 02:55 IST: 0-credit build (ElevenLabs still payg). 39.1 s, narrated (the 12-22 review: narrated #9 = best In This Town, lever = a count that does not add up, stated in the first 5 s and paid off in the last line). Every family photo is composed in code from one picture per person, so the count is always right; our own knitted thing THE ONE WHO TAKES THE PHOTO (face of scraps cut from the family's photos) as a puppet; local pictures; kid = Chatterbox, Mom + the thing = Kokoro; the paid #1 Adam huss take; own beat + Joy to the World (1848, public domain) on a music box, camera clicks as hi-hats. Three flashes in the scare, never more than ~1.6 a second.",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "0P5XekYK4wM",
+        "url": "https://youtube.com/shorts/0P5XekYK4wM",
+        "updated": "2026-12-25T13:35:00+05:30",
+        "note": "private until 14:55 IST"
+      }
     },
     {
       "id": "in-this-town-p14",
