@@ -321,7 +321,7 @@ def s_hook(t):
     f = warp(pic("LR"), M)
     f = decor(f, M, t)
     eyes = 0.15 + 0.85 * ease((t - C["EYE0"]) / 0.15)
-    f, o = stand(f, M, t, "c_hook", eyes=eyes, look_at=1.0, lean=0.01 * math.sin(t * 1.3), grin=0.6 + 0.4 * ease((t - C["EYE0"]) / 0.4))
+    f, o = stand(f, M, t, "c_hook", eyes=eyes, look_at=1.0, lean=0.01 * math.sin(t * 1.3), grin=0.6 + 0.4 * ease((t - C["EYE0"]) / 0.4), grade=(1.25, 1.22, 1.2))
     f = sat(f, *P["hookg"])
     if t < K + 0.10:
         k_ = P["kid"]
@@ -338,8 +338,8 @@ def s_stakes(t):
     f = warp(soft("LR", 6), M)
     f = decor(f, M, t, alpha=0.8)
     k = ease((t - C["KEEPS"]) / 0.5)
-    f, o = stand(f, M, t, "c_hook", look_at=1.0, eyes=1.0, breath=0.5 + 1.5 * k, swell=0.10 * k, grin=1.0 + 0.4 * k, wide=0.4 * k)
-    return warm(f)
+    f, o = stand(f, M, t, "c_hook", look_at=1.0, eyes=1.0, breath=0.5 + 1.5 * k, swell=0.10 * k, grin=1.0 + 0.4 * k, wide=0.4 * k, grade=(1.25, 1.22, 1.2))
+    return sat(f, 1.15, 0.68)
 
 
 def s_four(t):
