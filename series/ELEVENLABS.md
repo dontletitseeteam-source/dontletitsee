@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-27 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #18 (12-30) voices = local Chatterbox (the kid) + Kokoro af_bella (Mom), pictures reused + the creature painted in code: 0 credits.**
+
 **2026-12-26 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #17 (12-29) voices = local Chatterbox (the kid) + Kokoro af_bella (Mom) + Kokoro bm_fable pitched down (the thing), pictures local: 0 credits.**
 
 **2026-12-25 11:15 IST (second creator run): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR. Queue full to 12-28 (today+3); nothing generated, 0 spent. All four queued posts (12-25 #13 .. 12-28 #16) answer 206 video/mp4 + image/jpeg on jsDelivr, same sizes as the repo files.**
@@ -155,3 +157,4 @@ BLOCK C Part 1's voice was already paid before this balance and is saved in `blo
 | 2026-12-22 02:55 IST | IN THIS TOWN #13 "Say Cheese" (for 12-25) | 0-credit build: 11 NEW local pictures (DreamShaper XL Lightning) + one painted puppet blend, Chatterbox voice (kid) + Kokoro voices (Mom, the thing), all local; the paid #1 Adam huss take; account_get_usage at 01:13 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
 | 2026-12-24 02:10 IST | IN THIS TOWN #15 "Just in Case" (for 12-27) | 0-credit build: 4 NEW local pictures (DreamShaper XL Lightning) + one painted puppet blend, Chatterbox voice (kid) + Kokoro af_bella (Mom), all local; the paid #1 Adam huss take; account_get_usage at 01:15 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
 | 2026-12-26 01:50 IST | IN THIS TOWN #17 "The Thirty-Second" (for 12-29) | 0-credit build: 2 NEW local pictures (DreamShaper XL Lightning) + one painted puppet blend, Chatterbox voice (kid) + Kokoro af_bella (Mom) + Kokoro bm_fable (the thing), all local; the paid #1 Adam huss take; account_get_usage at 01:15 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
+| 2026-12-27 01:55 IST | IN THIS TOWN #18 "Just Air" (for 12-30) | 0-credit build: 0 new pictures kept (2 local DreamShaper pictures thrown away), the creature painted in code from real normals (no blend), Chatterbox voice (kid) + Kokoro af_bella (Mom), all local; the paid #1 Adam huss take; account_get_usage at 01:15 IST: payg 0/10,000, overage 0 | 0 | payg (0 used) |
