@@ -1,0 +1,8 @@
+{
+ "BLOW": {"seed": 1801,
+  "neg": "photo, photorealistic, realistic skin, adult, beard, blurry, lowres, deformed, extra fingers, bad hands, text, letters, logo, watermark, print on clothes, frame, two people, two faces",
+  "prompt": "3D animated movie still, stylized cartoon. A cartoon teenage boy with big round eyes and messy black hair in a plain bright red hoodie, blowing up a gold party balloon with his mouth, cheeks puffed out, both hands holding the balloon, cozy living room, warm lamp light, chest-up"},
+ "PUMP": {"seed": 1802,
+  "neg": "photo, photorealistic, blurry, lowres, deformed, text, letters, numbers, logo, watermark, brand, label, person, hand, face",
+  "prompt": "3D animated movie still, stylized cartoon. Close-up of a small red plastic balloon hand pump lying broken on a wooden coffee table, cracked in two pieces, a few flat gold balloons and curly ribbon beside it, warm cozy living room light"}
+}

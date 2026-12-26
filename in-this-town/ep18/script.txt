@@ -1,0 +1,42 @@
+IN THIS TOWN #18 - "Just Air" (creator run 2026-12-27 01:12 IST, for 2026-12-30, the day before New Year's Eve). Narrated (pipeline C, ep13-ep17's family).
+Standalone, seasonal: decorating for the New Year's party. Narrator: the red-hoodie kid (the series hero). 0 credits (ElevenLabs is payg = owner rule: no spend):
+free local voices (Chatterbox for the kid, Kokoro af_bella for Mom), pictures made on the cloud CPU. Huss: the PAID #1 Adam huss take, pitched down.
+OUR OWN thing: THE FIFTH BALLOON: a far-too-tall figure twisted out of glossy BLACK party balloons, like a balloon artist's figure gone wrong: a torso of five round
+balloons, arms and legs of long thin twisted balloons with pinched joints, hands of long thin finger-balloons, a big round black head balloon tied off at the
+bottom, a black-and-gold party hat. Its face is drawn in silver marker (angry eyes with pin pupils, an ear-to-ear stitched grin); every balloon on it says ME.
+When it breathes in, the grin opens into a round hole with a rubber lip. Not any known character, no clown.
+Why this creature (12-27 review): #14's creature (a decorated tree on legs, off-centre, outdoors) read as a normal tree and got 141 reach / 37.9% skip; #9 and #13
+(person-shaped, centred, indoors) are the winners. THE FIFTH BALLOON is a person-shaped silhouette, centred, and BLACK against the brightest room we have.
+
+KID  In this town, you never blow up a balloon by mouth.   [bright warm living room with New Year's balloons, IT stands centred, whole, taller than the trees;
+                                                             its marker eyes open at 0.4 s, the grin stretches; on "mouth" the kid is gone, push in to its head]
+     It keeps your breath.                                  [close on its head balloon: on "keeps" it breathes in, swells, the grin widens]
+     There's four of us.                                    [the family in the living room: 1 2 3 4]
+     So Mom gets four balloons, with our names on.          [the wall: four gold balloons float in; MOM, DAD, SIS, ME written on them]
+     The pump broke.                                        [the cracked pump: BROKE!]
+     So I blew mine up myself.                              [the kid blows up his balloon: three breaths, FFFF]
+     This morning, there were five balloons.                [the wall in morning light: 1 2 3 4 ... 5: the fifth is BLACK, red ring]
+     Two of them said ME.                                   [closer: the gold ME and the black ME, both ringed]
+     And the new one was breathing.                         [very close on the black ME: it swells and shrinks]
+     [slow HUSS x3 in the dark: the black balloon swells on every breath; on the third, silver-marker eyes open on it]
+     Just like me.                                          [the kid in the dark, breathing hard]
+     That night, it was taller than the door.               [the hallway at night: tilt up from the DOOR line to its head: IT]
+     Every balloon on it said ME.                           [a torch climbs its body: ME, ME, ME]
+     Mom said, don't let it see you.                        [Mom, at night]
+     I said, relax. It's just air.                          [the kid, smug -> IT in the dark living room: its head tilts, the grin widens]
+     Then it breathed in.                                   [its grin opens into a round hole; confetti and breath stream into it]
+     [fast HUSS x6: three flashes of its head face-on, the hole wide open, breath pouring in from the camera, closer each time; black]
+     It didn't want a balloon.                              [at night its balloon fingers close on the kid's gold ME balloon... POP!]
+     It wanted the rest of my breath.                       [the kid, grey; his breath pulled out of his mouth in a white stream]
+     Now there's four of us again.                          [morning: Dad, Mom, Sis... and IT where the kid stood: 1 2 3 4]
+     And I'm the one on the string.                         [closer: its fingers hold a string; on it a red balloon with the kid's face printed on it: ME]
+MOM  Happy New Year, sweetie!                               [Mom's smile, confetti]
+     DO YOU BLOW UP BALLOONS BY MOUTH? YES / NO             [IT by the trees, the kid-balloon bobbing on its string]
+
+v8 recipe: rule in the first words ("you never", nothing in front) / line 2 = the stakes / the count (four of us, four balloons with our names -> five, two say ME ->
+four of us again, and I'm the one on the string) / the reason to break it (the pump broke) / escalation (the new one breathes like me, taller than the door, every
+balloon on it says ME) / the joke and the break ("It's just air." -> it breathed in) / twist (it didn't want a balloon: it wanted my breath; now it is one of the four
+and I'm the balloon) / a dark-funny last line (Mom calls IT sweetie).
+What is tested (daily review 2026-12-27): the creature reads as a wrong PERSON at a glance, centred, dark against the bright room (after #14's tree on legs read as a
+tree); a new picture every 1-2 s in the first 15 s; a bare "you never" opener; a count stated by 6 s and paid off in the last lines; a habit send line ("the friend
+who blows up every balloon by mouth until they're dizzy").
