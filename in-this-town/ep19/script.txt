@@ -1,0 +1,35 @@
+IN THIS TOWN #19 - "Minus One" (creator run 2026-12-28 01:00 IST, for 2026-12-31, New Year's Eve). Narrated (pipeline C, ep13-ep18's family).
+Standalone, seasonal: the midnight countdown. Narrator: the red-hoodie kid. 0 credits (ElevenLabs is payg = owner rule: no spend).
+Voices: ALL Kokoro (local, Apache-2.0): the kid = am_puck pitched up 13% (Chatterbox could not be downloaded: Hugging Face was blocked this session),
+Mom = af_bella, the thing = bm_fable pitched far down. No whisper either: word times come from Kokoro prefix lengths (vo_kokoro.py).
+OUR OWN thing: THE LAST GUEST: a far-too-tall party guest in a black tailcoat, white shirt front, red bow tie, white gloves (#16's painted body), whose head is a
+round brass WALL CLOCK (drawn live in clockhead.py): cream dial, numbers 1-12, angry black brows, two dark eye holes with pin pupils, a gold-and-black party hat;
+the dial splits into a mouth of brass teeth; a red countdown number lights on it; at the end the kid's face is trapped behind its glass. Not any known character.
+
+KID  In this town, you never count down out loud.   [bright warm living room with New Year's balloons; IT stands centred, whole; eyes open at 0.4 s; punch to its head on "loud"]
+     Something counts back.                         [close on the clock: the hands and the red second hand run backwards]
+     There's four of us.                            [the family: 1 2 3 4]
+     At midnight, Mom says we just hug. No countdown. [Mom; NO COUNTDOWN struck out in red]
+     But the TV was on, and I forgot.               [the dark room lit by the TV, NEW YEAR'S EVE LIVE]
+     Three. Two. One.                               [the TV: 3, 2, 1; the kid below it]
+     The TV said, Happy New Year.                   [0 -> fireworks, HAPPY NEW YEAR 2027]
+     Something behind me said,                      [the kid; behind him in the dark, the clock head glows]
+IT   Minus one.                                     [close: the minute hand clicks back one, a red -1, the mouth opens]
+     [slow HUSS x3: the dial breathes, ticks back, the eyes open]
+KID  Then we all hugged. I counted the arms.        [the family at midnight, IT tall behind them: 2 4 6 8]
+     There were ten.                                [its long black arms close round all four, gloves meeting in front: 10]
+     It was taller than the door.                   [hallway, tilt up: DOOR line, IT line]
+     Its face was a clock, counting down.           [torch on its head, the hands spinning back]
+     Mom said, don't let it see you.                [Mom at night]
+     I said, relax. It's just a clock.              [the kid -> IT in the dark, head tilts]
+     Then it looked at me, and started at ten.      [its eyes snap to us; a red 10]
+     [fast HUSS x6: the clock face-on, closer each time, counting 6 5 4 3 2 1; black]
+     It wasn't counting to the new year.            [the TV: HAPPY NEW YEAR 2027, glitching red]
+     It was counting to me.                         [the dial: 0; the kid's face fades in behind the glass]
+     Now there's four of us again.                  [morning: Dad, Mom, Sis... and IT where the kid stood: 1 2 3 4]
+     I'm the minus one.                             [close: the kid's face behind its glass, -1, ME]
+MOM  Okay! Who wants to count?                      [Mom, confetti]
+     DO YOU COUNT DOWN OUT LOUD? YES / NO           [IT by the trees, -1 on its dial]
+v8 recipe: rule in the first words (nothing in front of "you never") / line 2 = the stakes / the count (four of us -> ten arms = one too many -> four of us again)
+/ reason to break it (the TV was on) / escalation (minus one, ten arms, taller than the door, counting down) / joke and break ("It's just a clock." -> it started
+at ten) / twist about "you" (I'm the minus one) / dark-funny last line (Mom asks who wants to count).
