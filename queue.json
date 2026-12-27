@@ -1689,9 +1689,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "l3zOtSC4MS4",
+        "url": "https://youtube.com/shorts/l3zOtSC4MS4",
+        "updated": "2026-12-27T13:34:32+05:30",
+        "note": "uploaded private at 13:34 IST (13:32 run, madeForKids false); goes public at 14:55+"
       },
-      "note": "Creator 2026-12-24 02:10 IST: 0-credit build (ElevenLabs still payg). 42.7 s, narrated (the red-hoodie kid, Chatterbox; Mom = Kokoro af_bella). 12-24 review applied: frame 1 = four normal boxes + ONE far taller standing among them, whole (hookcheck V 136-147, S avg 141); line 2 raises the stakes ('Empty boxes get filled.'), no greeting; a new picture every 1-2 s; the count lever (four of us, four boxes, five -> five boxes, three of us); habit send line. Our own puppet THE FIFTH BOX; local pictures; own beat + Auld Lang Syne (PD) on a music box."
+      "note": "Creator 2026-12-24 02:10 IST: 0-credit build (ElevenLabs still payg). 42.7 s, narrated (the red-hoodie kid, Chatterbox; Mom = Kokoro af_bella). 12-24 review applied: frame 1 = four normal boxes + ONE far taller standing among them, whole (hookcheck V 136-147, S avg 141); line 2 raises the stakes ('Empty boxes get filled.'), no greeting; a new picture every 1-2 s; the count lever (four of us, four boxes, five -> five boxes, three of us); habit send line. Our own puppet THE FIFTH BOX; local pictures; own beat + Auld Lang Syne (PD) on a music box.",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "drh8TM3-B9Y",
+        "url": "https://youtube.com/shorts/drh8TM3-B9Y",
+        "updated": "2026-12-27T13:34:32+05:30",
+        "note": "uploaded private at 13:35 IST (13:32 run, madeForKids false); goes public at 14:55+"
+      }
     },
     {
       "id": "in-this-town-p16",
