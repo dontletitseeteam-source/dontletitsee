@@ -45,6 +45,28 @@ last shot, no card, loop to frame 1); the monster must move within 0.5 s; a face
 (Standalone format is now the standard: Ep 1-3 all beat BLOCK C on YouTube; see RESEARCH.md.)
 
 ## Day log
+## 2026-12-28 (IST 01:05 review)
+| Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| **in-this-town-p15 (#15 "Just in Case", 42.7 s, narrated, a cardboard box on tube legs, right of centre, garage)** | Instagram | 10 | **179** | **161** | 0 | 0 | 0 / 0 | **11.4 s (27%)** | **40.4%** |
+| in-this-town-p14 (#14 "Out by the Curb", tree on legs, outdoors) | Instagram | 34 | 162 | 143 | 1 | 0 | 0 / 0 | 13.4 s (33%) | 38.0% |
+| in-this-town-p13 (#13 "Say Cheese", knitted figure, living room) | Instagram | 58 | 1,300 | 1,051 | 12 | 0 | 0 / 1 | 20.8 s (53%) | 26.7% |
+| in-this-town-p12 (#12, P9 stream #4) | Instagram | 82 | 176 | 142 | 0 | 0 | 0 / 0 | 14.3 s | 35.0% |
+| in-this-town-p11 (#11, P9 stream #3) | Instagram | 106 | 281 | 219 | 5 | 0 | 0 / 0 | 16.7 s | 32.0% |
+| in-this-town-p10 (#10 "Sing Back") | Instagram | 130 | 582 | 478 | 2 | 0 | 0 / 0 | 15.8 s | 35.4% |
+| in-this-town-p9 (#9 "The Last Present", wrapped body, living room) | Instagram | 154 | 2,804 | 1,782 | 23 | 0 | 2 / 0 | 26.3 s (62%) | 16.6% |
+| #9-#15 (fvVic-sAIgg .. l3zOtSC4MS4) | YouTube @dontletitsee (youtube_regin-mont) | 10-154 | 0 / 2 / 0 / 0 / 0 / 0 / 0 (YOUTUBE_BATCH_GET_VIDEO_STATS) | | 0 each | 0 each | | n/a | |
+| #9-#15 (g5HoeI8C3Hg .. drh8TM3-B9Y) | YouTube @lexter2025 (youtube_rachel-brod) | 10-154 | 1 / 0 / 972 / 1 / 0 / 0 / 0 | | 0 / 0 / 7 / 0 / 0 / 0 / 0 | 0 each | | n/a | |
+| Instagram followers | | | **6** (unchanged since 12-27) | | | | | | |
+
+Research scan (Monday): 3 YouTube searches ran, then videos.list answered quotaExceeded on youtube_regin-mont -> scan skipped this run (PLAYBOOK 7.1); no retention curves either.
+
+Lessons:
+- **#15 is the second loser in a row: 161 reach at 10 h, 40.4% skip (the worst In This Town skip), 11.4 s watched.** Its creature was an OBJECT (a box on tube legs), right of centre, in a garage, exactly the #14 pattern (tree on legs, off-centre, outdoors: 143). Three posts now agree: #9 and #13 (person-shaped thing, centred, in the warm living room) reached 1,000-1,800; #14/#15 (object on legs, off-centre, not the living room) reached ~150. The 12-27 rule holds; #16-#18 (already queued) follow it, so 12-28..12-30 are its test.
+- Skip rate tracks it: person-shaped/centred 16.6-26.7%, object/off-centre 38-40%. The first frame decides the reel; the voice and story were the same pipeline.
+- YouTube main channel still ~0 views per Short (Data API); @lexter2025 only the streams travel. No change there this run.
+- **Applied to 12-31 (#19, New Year's Eve):** a person-shaped creature (head, arms, legs, far too tall), centred and dark in the bright warm living room in frame 1, the kid in front; nothing between "In this town," and "you never"; line 2 = the stakes; the countdown as the count with one too many.
+
 ## 2026-12-27 (IST 01:20 review)
 | Post | Platform | Age (h) | Views | Reach | Likes | Comments | Saves / shares | Avg watch | Skip rate (first 3 s) |
 |---|---|---|---|---|---|---|---|---|---|
