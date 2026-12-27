@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2026-12-28 01:35 IST (creator, trigger "DLIS creator, after Dec 7"): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). Nothing paid. A second #19 was started at 0 credits (local Chatterbox + Kokoro takes) and dropped when the other creator session queued its #19 for 12-31 first; the queue is full to 12-31 (today+3). 0 spent.**
+
 **2026-12-27 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #18 (12-30) voices = local Chatterbox (the kid) + Kokoro af_bella (Mom), pictures reused + the creature painted in code: 0 credits.**
 
 **2026-12-26 01:15 IST (creator): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #17 (12-29) voices = local Chatterbox (the kid) + Kokoro af_bella (Mom) + Kokoro bm_fable pitched down (the thing), pictures local: 0 credits.**
