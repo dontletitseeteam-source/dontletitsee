@@ -1790,6 +1790,23 @@
         "status": "queued"
       },
       "note": "Creator 2026-12-28 01:25 IST: 0-credit build (ElevenLabs still payg). 42.8 s, narrated, New Year's Eve. THE LAST GUEST (tailcoat body + live clock head). All voices Kokoro (Hugging Face blocked: no Chatterbox/whisper)."
+    },
+    {
+      "id": "in-this-town-p20",
+      "date": "2027-01-01",
+      "video_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@7798f5fefa52356529bd305b04daee9214a17fd8/outputs/in-this-town-p20.mp4",
+      "cover_url": "https://cdn.jsdelivr.net/gh/dontletitseeteam-source/dontletitsee@7798f5fefa52356529bd305b04daee9214a17fd8/outputs/in-this-town-p20.jpg",
+      "video_url_fallback": "https://raw.githubusercontent.com/dontletitseeteam-source/dontletitsee/7798f5fefa52356529bd305b04daee9214a17fd8/outputs/in-this-town-p20.mp4",
+      "ig_caption": "In this town, you never watch your midnight video back. Every time you do, it gets one second longer. 📱\n\nIN THIS TOWN #20\nDo you watch your videos back? YES or NO 👇\nSend this to the friend who filmed the whole countdown.\n\n#horror #scarystories #horrorstory",
+      "yt_title": "In this town, never watch your midnight video back. It was taller than the door. #shorts",
+      "yt_description": "In this town, you never watch your midnight video back. Every time you watch it, it gets one second longer. There's four of us. At midnight, I filmed us hugging. Ten seconds. This morning I watched it back... eleven seconds. And in the extra second, there were five of us.\n\nIN THIS TOWN #20: one town, one impossible rule. Do you watch your videos back?\n\n#horror #scarystories #horrorstory #shorts",
+      "instagram": {
+        "status": "queued"
+      },
+      "youtube": {
+        "status": "queued"
+      },
+      "note": "Creator 2026-12-29 01:45 IST: 0-credit build (ElevenLabs still payg). 41.0 s, narrated, New Year's Day. THE EXTRA SECOND (a hot-magenta tinsel party guest, gold star glasses, a party blower). Kid = Chatterbox, Mom = Kokoro (local). Tests: a saturated-colour creature whole in frame 1 (12-29 review) + a phone VIDEO inside the story (12-28 scan)."
     }
   ],
   "spares": [
