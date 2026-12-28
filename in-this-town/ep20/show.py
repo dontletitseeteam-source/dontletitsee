@@ -373,7 +373,7 @@ def vscene(t, stage, zoom=None, look=(0.0, 0.0), look_at=0.0, eyes=1.0, mouth=0.
         sh = P["selfie"]
         kw2 = dict(kw)
         if stage == 3:   # its right hand comes down on my shoulder
-            kw2["armL"] = (sh[0] - 330, sh[1] - 900, sh[0] - 140, sh[1] - 330)
+            kw2["armL"] = (sh[0] - 420, sh[1] - 1050, sh[0] - 230, sh[1] - 600)
         f, oo = stand(f, M, tt, None, spot=(gx, gy, ht), **kw2)
         o["it"] = oo
     if stage != 5:
@@ -386,7 +386,7 @@ def vscene(t, stage, zoom=None, look=(0.0, 0.0), look_at=0.0, eyes=1.0, mouth=0.
             oo = o["it"]
             hx, hy = oo["hands"][0]
             L = np.zeros((H, W, 4), np.float32)
-            g.sprite(L, "hand", g.J["hand"]["wrist"], hx, hy, -oo["s"] * 0.85, oo["s"] * 0.85, 0.5)
+            g.sprite(L, "hand", g.J["hand"]["wrist"], hx, hy, -max(0.5, oo["s"]) * 0.9, max(0.5, oo["s"]) * 0.9, 0.35)
             f = comp(f, L, None, None, 1.0)
     else:
         g = thing()
@@ -584,7 +584,7 @@ def s_again(t):
 def s_twelve(t):
     """twelve: the video again: it is behind the couch now, bigger"""
     v = t - C["T"]["twelve"]
-    f = vscene(t, 2, zoom=(0.62, 0.55, 1.25 + 0.05 * v), look_at=0.4)
+    f = vscene(t, 2, zoom=(0.62, 0.50, 1.2 + 0.05 * v), look_at=0.4)
     return fz(f, 1.0 + punch(t, C["T"]["twelve"], 0.05))
 
 
@@ -603,7 +603,7 @@ def s_couch(t):
     """it was right behind the couch: the video, medium, a red arrow"""
     v = t - C["T"]["couch"]
     o = {}
-    f = vscene(t, 2, zoom=(0.66, 0.6, 1.4 + 0.04 * v), look_at=1.0, look=(0.0, 0.3), out=o)
+    f = vscene(t, 2, zoom=(0.66, 0.5, 1.3 + 0.04 * v), look_at=1.0, look=(0.0, 0.3), out=o)
     C["_vc"] = o
     return f
 
@@ -663,7 +663,7 @@ def s_hand(t):
     P = C["SP"]
     v = t - C["T"]["hand"]
     c = P["handcam"]
-    f = vscene(t, 3, zoom=(c[0], c[1], c[2] + 0.06 * v), look_at=1.0, look=(0.1, 0.45), kidwide=0.0)
+    f = vscene(t, 3, zoom=(c[0], c[1], c[2] + 0.06 * v), look_at=1.0, look=(0.1, 0.45), kidwide=0.3)
     return f
 
 
@@ -692,8 +692,8 @@ def s_felt(t):
     k = ease((t - C["FELT"] + 0.25) / 0.3)
     g = thing()
     L = np.zeros((H, W, 4), np.float32)
-    x, y = 700, -700 + (1010 + 700) * k
-    el = (900, y - 520)
+    x, y = 700, -700 + (1170 + 700) * k
+    el = (930, y - 560)
     a1 = g.seg(L, (1150, -300), el, 0.55, 0.95)
     a2 = g.seg(L, el, (x, y), 0.55, 0.9)
     g.bulb(L, el, 0.55, (a1 + a2) / 2, None, 0.9)
@@ -712,8 +712,8 @@ def s_attack(t):
     n = sum(1 for h in H_ if t >= h - 0.02)
     k = pulse(t, H_, 0.05, 0.04, 0.25)
     c = P["attackcam"]
-    z = c[2] + 0.22 * n + 0.10 * k
-    f = vscene(t, 4, zoom=(c[0], c[1] - 0.012 * n, z), look_at=1.0, look=(0.0, 0.1), mouth=min(1.0, 0.18 * n + 0.3 * k), kidwide=1.0)
+    z = c[2] + 0.20 * n + 0.10 * k
+    f = vscene(t, 4, zoom=(c[0], c[1] + 0.004 * n, z), look_at=1.0, look=(0.0, 0.1), mouth=min(1.0, 0.18 * n + 0.3 * k), kidwide=1.0)
     sx, sy = shake(t, 10 * k + 2 * n)
     return fz(f, 1.0 + 0.03 * k, sx, sy)
 
@@ -731,36 +731,36 @@ def s_catch(t):
     """it was catching up: the length turns into LIVE, the knob runs to the end, glitch"""
     v = t - C["T"]["catch"]
     f = warp(roomsoft("night"), cam(0.5, 0.5, 1.1, t, 0.4, 7.5))
-    vid = vscene(t, 4, zoom=(0.66, 0.42, 2.3 + 0.2 * v), look_at=1.0, look=(0.0, 0.1), mouth=1.0, kidwide=1.0)
+    vid = vscene(t, 4, zoom=(0.62, 0.30, 2.0 + 0.2 * v), look_at=1.0, look=(0.0, 0.1), mouth=1.0, kidwide=1.0)
     live = t >= C["LIVE"]
     return phone(f, t, vid, 20 + v, 20 + v, live=live, z=1.10 + 0.08 * v + punch(t, C["LIVE"], 0.06), glitch=0.4 + 0.6 * pulse(t, [C["LIVE"]], 0.05, 0.1, 0.4))
 
 
 def backview(t, out):
-    """the last second of the video: me on the couch from behind, the phone in my hands, it standing right behind me (REC: LIVE)"""
+    """the last second of the video: me on the couch from behind, the phone in my hands; whatever filmed it is right behind me: its long magenta
+    hands rise into the frame from the bottom corners towards my shoulders (REC: LIVE)"""
     P = C["SP"]
     v = t - C["T"]["last"]
-    if has("BACK"):
-        M = cam(0.5, 0.5, 1.06 + 0.04 * v, t, 0.5, 9.0)
-        f = night(warp(pic("BACK"), M), 0.75)
-    else:
-        M = cam(0.5, 0.5, 1.06 + 0.04 * v, t, 0.5, 9.0)
-        f = night(warp(pic("LRD"), cam(0.86, 0.72, 1.6, t, 0.5, 9.0)), 0.85)
-    g = np.exp(-(((xx - 540) / 300) ** 2 + ((yy - 1250) / 260) ** 2))[..., None]
-    f = f * (0.55 + 0.6 * g)
-    b = P["backit"]
-    k = ease((t - C["LASTW"]) / 0.6)
-    f, o = stand(f, M, t, None, spot=tuple(b), grade=(0.80, 0.85, 0.95), look_at=1.0, look=(0.0, 0.55), eyes=1.0,
-                 armL=None, armR=None)
-    if not has("BACK"):    # my hood from behind, in the phone's glow
-        def hood(c):
-            c.save(), c.translate(540, 1500)
-            c.arc(0, -160, 190, math.pi, 2 * math.pi), c.line_to(260, 300), c.line_to(-260, 300), c.close_path()
-            c.set_source_rgba(0.45, 0.06, 0.06, 1), c.fill()
-            c.arc(0, -230, 120, math.pi * 1.05, math.pi * 1.95), c.set_source_rgba(0.04, 0.03, 0.03, 1), c.set_line_width(40), c.stroke()
-            c.restore()
-        f = over(f, layer(hood))
-    out.update(o)
+    c = P["backcam"]
+    M = cam(c[0], c[1], c[2] + 0.05 * v, t, 0.9, 9.0)
+    f = night(warp(pic("BACK"), M), 0.35)
+    g = thing()
+    k = ease((t - C["T"]["last"] - 0.1) / max(0.3, C["BEHINDW"] - C["T"]["last"] - 0.1))
+    L = np.zeros((H, W, 4), np.float32)
+    s = 0.62
+    for i, (px, py) in enumerate(P["backsh"]):
+        x, y, _ = at(M, px, py)
+        sg = -1 if i == 0 else 1
+        p0 = (540 + sg * 620, H + 250)
+        tx, ty = x + sg * 40, y + 60
+        hx, hy = p0[0] + (tx - p0[0]) * (0.25 + 0.75 * k), p0[1] + (ty - p0[1]) * (0.25 + 0.75 * k)
+        el = ((p0[0] + hx) / 2 + sg * 120, (p0[1] + hy) / 2 + 60)
+        a1 = g.seg(L, p0, el, s, 0.95)
+        a2 = g.seg(L, el, (hx, hy), s, 0.9)
+        g.bulb(L, el, s, (a1 + a2) / 2, None, 0.9)
+        g.sprite(L, "hand", g.J["hand"]["wrist"], hx, hy, s * 0.95 * (1 if i == 0 else -1), s * 0.95, a2 + math.pi - sg * 0.2)
+    f = comp(f, L, None, None, 1.0)
+    out.update({})
     return f
 
 
