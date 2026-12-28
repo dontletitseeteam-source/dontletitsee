@@ -1,0 +1,38 @@
+IN THIS TOWN #20 - "The Extra Second" (creator run 2026-12-29 01:15 IST, for 2027-01-01, New Year's Day). Narrated (pipeline C, ep13-ep19's family).
+Standalone, seasonal: everybody watches their midnight video back on New Year's Day. Narrator: the red-hoodie kid. 0 credits (ElevenLabs is payg = owner rule: no spend).
+Voices: the kid = Chatterbox (local, MIT, its own built-in voice; seeds 11/12, whisper picked per chunk), Mom = Kokoro af_bella (local, Apache-2.0).
+OUR OWN thing: THE EXTRA SECOND: a far-too-tall party guest made of shaggy HOT-MAGENTA tinsel garland (painted strand by strand in code, paint_tinsel.py),
+long tinsel arms with long tinsel fingers, a round tinsel head with gold glitter STAR party glasses (tilted inward: angry; a glowing eye with a pin pupil in each),
+a dark grin of sharp white teeth with a striped paper PARTY BLOWER clamped in them that unrolls at you, and the black-and-gold party hat. Not any known character.
+Why it looks like this (12-29 review): the two winners (#9, #13) open on a SATURATED-colour creature, whole head to feet, centred; #16's black/silver one skipped 34%.
+Open test (12-28 scan): the story turns on a VIDEO the kid filmed (the top three horror-story hooks this month are about a video someone filmed).
+
+KID  In this town, you never watch your midnight video back.   [bright warm living room, New Year's balloons; IT stands centred, whole, magenta; eyes open at 0.4 s; punch to its head on "back"]
+     Every time you watch it, it gets one second longer.       [a phone, the midnight video playing: 0:10 -> 0:11, +1 SECOND]
+     There's four of us.                                        [the family: 1 2 3 4]
+     At midnight, I filmed us hugging. Ten seconds.             [the selfie video full screen, REC, confetti, the timecode runs to 00:00:10]
+     This morning, I watched it back.                           [the kid on the couch, the phone's light on him]
+     Eleven seconds.                                            [the phone: 0:11]
+     And in the extra second, there were five of us.            [the video, frozen on second 11: 1 2 3 4 ... 5 = IT far back by the window, ringed]
+     I watched it again.                                        [the kid, closer]
+     Twelve.                                                    [the video, 00:00:12: IT behind the couch, bigger]
+     [slow HUSS x3: close on its head in the video, breathing; the eyes open on the third]
+     It was right behind the couch.                             [the video, medium: COUCH + an arrow]
+     Taller than the door.                                      [the hallway: DOOR line, tilt up: IT line]
+     Mom said, don't let it see you.                            [Mom]
+     I said, relax. It's just a video.                          [the kid -> the phone: in the video its head turns to us]
+     I watched it again. Thirteen.                              [the kid -> the phone: 0:13, IT right behind him in the video]
+     Its hand was on my shoulder.                               [the video full screen: the long magenta hand on his shoulder]
+     And I felt it.                                             [real: the kid on the couch, a long magenta hand lands on his shoulder]
+     [fast HUSS x6: the video, its face coming at the camera on every huss, 00:00:14 .. 00:00:19, the blower unrolling; black]
+     It wasn't getting longer.                                  [the phone: the length still climbing, glitch]
+     It was catching up.                                        [the phone: the length turns into a red "LIVE"]
+     The last second was me, from behind.                       [the video, LIVE: the kid on the couch from behind, IT right behind him -> real: its hands land on his shoulders, dark]
+     Now I'm the extra second.                                  [the video again: IT holds the phone in his place, the family hugs behind it, the kid small and pale far back by the window: ME]
+MOM  Aww! Send me that one!                                     [Mom, morning, confetti]
+     DO YOU WATCH YOUR VIDEOS BACK? YES / NO                    [IT in the room, its blower going]
+v8 recipe: rule in the first words (nothing in front of "you never") / line 2 = the stakes (a rule with a built-in catch) / the count (four of us -> five in the
+extra second; the length 10 -> 11 -> 12 -> 13 -> 19 -> LIVE) / reason to break it (it's New Year's Day, everybody watches it back) / escalation (far back, behind the
+couch, taller than the door, its hand on my shoulder, I felt it) / joke and break ("It's just a video." -> its head turns) / twist about "you" (it was catching
+up; now I'm the extra second) / dark-funny last line (Mom wants the video sent to her: she will watch it back too).
+IG send line: "Send this to the friend who filmed the whole countdown."

@@ -1,0 +1,5 @@
+{
+ "BACK": {"seed": 2001, "w": 768, "h": 1344, "steps": 5,
+  "neg": "face, eyes, nose, mouth, front view, looking at camera, profile, photo, photorealistic, realistic skin, adult, blurry, lowres, deformed, text, letters, logo, watermark, two people, print on clothes",
+  "prompt": "3D animated movie still, stylized cartoon. View from behind, back of the head: a cartoon boy with messy black hair in a plain bright red hoodie sits on a grey sofa, his back to us, holding up a glowing smartphone, cozy living room at night, warm lamp, fairy lights"}
+}
