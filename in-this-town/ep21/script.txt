@@ -1,0 +1,43 @@
+IN THIS TOWN #21 - "The Fifth Note" (creator run 2026-12-30 01:12 IST, for 2027-01-02). Narrated (pipeline C, ep13-ep20's family).
+Standalone, seasonal: on January 1-2 everybody says their New Year's resolution out loud and sticks it on the fridge. Narrator: the red-hoodie kid.
+0 credits (ElevenLabs is payg = owner rule: no spend).
+Voices: the kid = Chatterbox (local, MIT, its own built-in voice; seeds 11/12, whisper picked per chunk), Dad = Kokoro am_michael, Mom = Kokoro af_bella,
+the thing = Kokoro bm_fable pitched down with an octave-down double (all local, Apache-2.0). Four voices: the most of any episode.
+OUR OWN thing: THE FIFTH NOTE: a far-too-tall person made entirely of overlapping NEON STICKY NOTES (mostly electric blue, a few neon pink, lime and
+yellow), shingled like scales with curled corners, a coat-shaped trunk with a yellow note on its chest that says 5, a squarish head, long paper limbs,
+long fingers of tiny notes; its face: two canary-yellow sticky notes with black-marker eyes (angry brows, pin pupils) and a marker grin that TEARS
+OPEN into a ragged hole with white paper teeth. Painted note by note in code (paint_notes.py, no blend), live face in notes.py. Not any known character.
+Why it looks like this (12-29/12-30 reviews): the two winners (#9 blue, #13 purple) open on a SATURATED, solid creature, whole, centred; the four
+non-saturated ones since (#14-#17: tree, box, silver, paper-white) all stayed under 400 reach.
+
+KID  In this town, you never say your resolution out loud.     [bright living room; IT stands centred, whole, electric blue; eyes open at 0.4 s; punch to its head on "out loud"]
+     Something writes it down, and makes sure you keep it.     [the fridge: a note slaps on and writes itself: NEW YEAR, NEW ME; on "keep" a long blue sticky-note hand presses it flat]
+     There's four of us.                                       [the family: 1 2 3 4]
+     Four resolutions on the fridge.                           [DAD: MORE TIME W/ FAMILY / MOM: LESS CLUTTER / SIS: GET A PUPPY / ME: BE BRAVER slap on one by one]
+     This morning, there were five.                            [a fifth note, blue, folded up: ring + 5]
+     Nobody wrote the fifth one.                               [close: its folded bottom lifts and settles: it breathes. ?]
+     Dad laughed, and read his out loud.                       [Dad laughing]
+DAD  More time with family!                                    [Dad; his note at the top]
+KID  He hasn't left the couch since.                           [Dad's smile frozen; notes slap onto him one by one; two long blue hands come down on his shoulders]
+     Mom read hers.                                            [Mom]
+MOM  Less clutter.                                             [Mom; her note]
+KID  Then the notes started showing up on me.                  [me: CLUTTER, CLUTTER, CLUTTER - the last one on my forehead]
+     So I read the fifth one.                                  [close on the fifth note: it unfolds]
+     [slow HUSS x3: very close on it; its bottom lifts with each breath; on the third the writing comes through]
+IT   Join a family.                                            [the note: JOIN A FAMILY, the kitchen going cold]
+KID  It was right behind me. Taller than the fridge.           [me, its head over my shoulder / the kitchen: FRIDGE line, IT line]
+     Mom said, don't let it see you.                           [Mom]
+     I said, relax. It's just a sticky note.                   [me -> the fifth note: the writing is gone, one marker eye opens on it and looks at us]
+     [fast HUSS x6: the dark kitchen, its face comes at the camera on every huss, the grin tears wider, notes fly past us; black]
+     It wasn't one note.                                       [very close on the 5 on its chest, the dark living room]
+     It was all of them.                                       [pull back: the whole thing; every note on it lifts at once, eyes open, the grin tears]
+     Now there's still four of us.                             [Dad 1, Mom 2, my sister 3... and IT 4, in my place]
+     And I'm the fifth note.                                   [the fridge: the fifth note is my face now, ME, ringed]
+MOM  Aww. At least somebody's sticking to theirs.              [Mom, smiling]
+     DID YOU SAY YOURS OUT LOUD? YES / NO                      [IT in the room]
+v8 recipe: rule in the first words (nothing in front of "you never") / line 2 = the stakes (a rule with a built-in catch) / the count (four of us ->
+four notes -> five notes -> still four of us, and I'm the fifth note) / reason to break it (it's January, everybody reads theirs out) / escalation
+(Dad stuck on the couch, Mom's "less clutter" turns on me, the fifth note's own resolution) / joke and break ("It's just a sticky note." -> it opens an
+eye) / twist about "you" (it kept everybody's resolution: more family time, less clutter, and it joined a family: I'm the clutter, I'm the fifth note) /
+dark-funny last line (Mom's pun: "somebody's sticking to theirs").
+IG send line: "Send this to the friend who already broke theirs."

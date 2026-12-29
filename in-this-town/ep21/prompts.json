@@ -1,0 +1,8 @@
+{
+ "KIT": {"seed": 2101, "w": 768, "h": 1344, "steps": 5, "cfg": 1.5,
+  "neg": "people, person, man, woman, child, face, magnets, notes, paper, text, letters, logo, open door, food, blurry, photo, photorealistic, christmas tree, dark, night",
+  "prompt": "3D animated movie still, stylized cartoon. A bright cozy kitchen in the morning, a tall plain white refrigerator straight ahead, front view, door closed, full height from the floor up, empty tiled floor in front, sunny window, warm colors"},
+ "KIT_b": {"seed": 2102, "w": 768, "h": 1344, "steps": 5, "cfg": 1.5,
+  "neg": "people, person, man, woman, child, face, magnets, notes, paper, text, letters, logo, open door, food, blurry, photo, photorealistic, christmas tree, dark, night",
+  "prompt": "3D animated movie still, stylized cartoon. A bright cozy kitchen in the morning, a tall plain white refrigerator straight ahead, front view, door closed, full height from the floor up, empty tiled floor in front, sunny window, warm colors"}
+}
