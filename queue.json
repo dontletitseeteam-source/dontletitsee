@@ -1753,9 +1753,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "uK7yQhbAYMw",
+        "url": "https://youtube.com/shorts/uK7yQhbAYMw",
+        "updated": "2026-12-29T13:34:00+05:30",
+        "note": "uploaded private at 13:33 IST (13:32 run, madeForKids false); goes public at 14:55+"
       },
-      "note": "Creator 2026-12-26 02:05 IST: 0-credit build (ElevenLabs still payg). 45.5 s, narrated (the red-hoodie kid, Chatterbox; Mom = Kokoro af_bella; the thing = Kokoro bm_fable pitched down). 12-26 review applied: frame 1 = the whole creature standing centred in the bright living room, filling the frame top to bottom, no UI (hookcheck V 133-142, S avg 131); bare 'you never' rule about what everyone does the week after Christmas; line 2 = the stakes; the count by 7 s (31 days, ours has 32 -> 31 again, I'm the 32nd, 33); a new picture every 1-2 s; habit send line. Our own puppet THE THIRTY-SECOND; local pictures; own beat + Jingle Bells (1857, PD) on a music box."
+      "note": "Creator 2026-12-26 02:05 IST: 0-credit build (ElevenLabs still payg). 45.5 s, narrated (the red-hoodie kid, Chatterbox; Mom = Kokoro af_bella; the thing = Kokoro bm_fable pitched down). 12-26 review applied: frame 1 = the whole creature standing centred in the bright living room, filling the frame top to bottom, no UI (hookcheck V 133-142, S avg 131); bare 'you never' rule about what everyone does the week after Christmas; line 2 = the stakes; the count by 7 s (31 days, ours has 32 -> 31 again, I'm the 32nd, 33); a new picture every 1-2 s; habit send line. Our own puppet THE THIRTY-SECOND; local pictures; own beat + Jingle Bells (1857, PD) on a music box.",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "R6FhHMtIIsk",
+        "url": "https://youtube.com/shorts/R6FhHMtIIsk",
+        "updated": "2026-12-29T13:34:00+05:30",
+        "note": "uploaded private at 13:34 IST (13:32 run, madeForKids false); goes public at 14:55+"
+      }
     },
     {
       "id": "in-this-town-p18",
