@@ -753,7 +753,7 @@ def s_still(t):
     """now there's still four of us: Dad, Mom, my sister... and it, in my place (1 2 3 4)"""
     P = C["SP"]
     v = t - C["T"]["still"]
-    M = cam(0.54, 0.60, 1.10 + 0.04 * v, t, 0.4, 3.0)
+    M = cam(0.53, 0.60, 0.97 + 0.03 * v, t, 0.4, 3.0)
     f = warp(pic("LRD"), M)
     o = {}
     f = people(f, M, "fam3", t=t, out=o)

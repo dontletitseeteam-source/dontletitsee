@@ -717,6 +717,7 @@ ff(D + "mix_raw.wav", D + "mix.wav", f"volume={os.environ.get('GAIN', '5.0')}dB,
 if __name__ == "__main__":
     mode = sys.argv[2] if len(sys.argv) > 2 else "audio"
     print({k: round(v, 2) for k, v in T.items()}, "TOTAL", round(TOTAL, 2), "HUSS", [round(x, 2) for x in HUSS])
+    print({k: (round(v, 2) if not isinstance(v, list) else [round(x, 2) for x in v]) for k, v in K.items()}, "B1", [round(x, 2) for x in B1])
     if mode != "audio":
         import show
         G = globals()
