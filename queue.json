@@ -1785,9 +1785,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "l9GehZTritk",
+        "url": "https://youtube.com/shorts/l9GehZTritk",
+        "updated": "2026-12-30T13:34:30+05:30",
+        "note": "uploaded private at 13:33 IST (13:32 run, madeForKids false); goes public at 14:55+"
       },
-      "note": "Creator 2026-12-27 01:55 IST: 0-credit build (ElevenLabs still payg). 40.5 s, narrated (the red-hoodie kid, Chatterbox; Mom = Kokoro af_bella). 12-27 review applied (#14's tree-on-legs read as a tree: 141 reach, 37.9% skip): frame 1 = a PERSON-shaped creature of BLACK balloons (head, arms, legs, too tall) standing centred in the bright living room (hookcheck V 133-139, S avg 109); bare 'you never' rule on the day people decorate for New Year's Eve; line 2 = the stakes; the count by 3.7 s (four of us, four named balloons -> five, two say ME -> four of us again, I'm the one on the string); habit send line. Our own puppet THE FIFTH BALLOON (painted from real normals, no blend); local voices; own beat + Auld Lang Syne (PD) on a music box."
+      "note": "Creator 2026-12-27 01:55 IST: 0-credit build (ElevenLabs still payg). 40.5 s, narrated (the red-hoodie kid, Chatterbox; Mom = Kokoro af_bella). 12-27 review applied (#14's tree-on-legs read as a tree: 141 reach, 37.9% skip): frame 1 = a PERSON-shaped creature of BLACK balloons (head, arms, legs, too tall) standing centred in the bright living room (hookcheck V 133-139, S avg 109); bare 'you never' rule on the day people decorate for New Year's Eve; line 2 = the stakes; the count by 3.7 s (four of us, four named balloons -> five, two say ME -> four of us again, I'm the one on the string); habit send line. Our own puppet THE FIFTH BALLOON (painted from real normals, no blend); local voices; own beat + Auld Lang Syne (PD) on a music box.",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "A7dhv-LBb5s",
+        "url": "https://youtube.com/shorts/A7dhv-LBb5s",
+        "updated": "2026-12-30T13:34:30+05:30",
+        "note": "uploaded private at 13:33 IST (13:32 run, madeForKids false); goes public at 14:55+"
+      }
     },
     {
       "id": "in-this-town-p19",
