@@ -1,0 +1,42 @@
+IN THIS TOWN #22 - "Here" (creator run 2026-12-31 01:12 IST, for 2027-01-03). Narrated (pipeline C, ep13-ep21's family).
+Standalone, seasonal: the first day back at school after the holidays; roll call, and everyone has once said "here" for a friend who was late.
+0 credits (ElevenLabs is payg = owner rule: no spend).
+NEW (12-31 review): a NEW place in frame 1. #17-#21 all opened on the same living room, the same kid portrait front-left and the same caption place
+while reach fell to 117; #22 opens in a bright classroom (made locally, mint walls, warm wood, sunlight), the creature whole and centred in the aisle.
+Voices: the kid = Chatterbox (local, MIT, built-in voice; seeds 11/12, whisper picked per chunk), the teacher = Kokoro af_sarah, Leo = Kokoro am_puck
+(local, Apache-2.0); the thing answers "Here." in the KID'S OWN voice (his "here", re-pitched, doubled an octave down, echo).
+OUR OWN thing: THE NEW KID: a far-too-tall pupil made entirely of WAX CRAYONS (purple and violet, some magenta and hot pink), packed in staggered tiers
+like scales, a head crowned with sharpened tips, hands whose fingers are single crayons (it writes with them); its face: two eyes scribbled in white
+wax with black rings and pin pupils, angry crayon brows, a black zigzag grin that breaks open into a hole ringed with broken crayon stubs; a plain
+"HELLO my name is" sticker on its chest (???, then ME). Painted crayon by crayon in code (paint_crayons.py, no blend), live face in crayons.py.
+Not any known character or product.
+
+KID  In this town, you never answer roll call for a friend.      [the bright classroom; IT stands centred, whole, purple, its hand up; eyes open at 0.4 s; punch to its head on "friend"]
+     Because then, something answers for you.                    [the register: a long crayon hand comes in and ticks MY box in purple wax]
+     There's twenty-four of us in class.                         [the register scrolls, blue ticks land on every row, a counter runs 1..24]
+     On the first day back, the teacher read twenty-five names.  [the school bell; the teacher reading; "25 NAMES"]
+     Nobody knew the last one.                                   [row 25: a purple crayon scrawl nobody can read; ring + ?]
+     And Leo, my best friend, was late again.                    [Leo's chat: "running late again" / "say HERE for me pls"]
+TCH  Leo?                                                        [the teacher looks up]
+KID  So I said, here.                                            [me]
+TCH  And... number twenty-five?                                  [the teacher, eyebrows up]
+IT   Here.  (in my voice)                                        [the class: IT sitting at a desk, its long arm straight up]
+KID  It came from the back row. In my voice.                     [me, frozen -> its face, close, grinning]
+     [slow HUSS x3: close on it at its desk, its body swells with each breath; on the third the eyes snap wide]
+     It was sitting at the last desk. Taller than the windows.   [the class: it sits among the empty desks; tilt up: WINDOWS line, IT line]
+     Leo texted, don't let it see you.                           [the chat: DONT LET IT SEE YOU in red]
+     I said, relax. It's just the new kid.                       [me -> its head turns to us, the eyes open]
+     [fast HUSS x6: it stands up out of the desk, the class goes dark, its face comes at the camera, the grin breaks open, crayons fly past; black]
+     It wasn't the new kid.                                      [very close on its sticker: HELLO my name is ???]
+     It was the new me.                                          [the sticker writes itself ME; pull back: the whole thing, eyes open, grin breaks]
+     Now there's still twenty-four of us.                        [the register: every row ticked again, the counter back to 24, MY tick in purple]
+     And I'm number twenty-five.                                 [row 25: my school photo stapled on, ME in purple crayon, ringed]
+LEO  Yo, did anyone say here for me?                             [Leo, out of breath, just in]
+     DO YOU SAY HERE FOR YOUR FRIENDS? YES / NO                  [IT in the aisle, hand up]
+v8 recipe: rule in the first words (nothing in front of "you never") / line 2 = the stakes (a rule with a built-in catch) / the count (24 of us ->
+25 names -> still 24 of us, and I'm number 25) / reason to break it (your best friend is late again; everyone has covered for a friend) / escalation
+(it answers in my voice; it sits at the last desk) / joke and break ("It's just the new kid." -> it turns, it stands) / twist about "you" ("It was the
+new me." / "And I'm number twenty-five.") / dark-funny last line (Leo, who started it, asks if anyone said here for him).
+v5 recipe: a place everyone has been (a classroom), that place's familiar figure wrong in outline (a pupil far too tall for the desk), the place's
+own ritual as the trap (roll call), a <= 5-word twist about "you".
+IG send line: "Send this to the friend who says here for you."

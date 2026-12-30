@@ -1,0 +1,14 @@
+{
+ "CLASS": {"seed": 2201, "w": 768, "h": 1344, "steps": 5, "cfg": 1.5,
+  "neg": "people, person, man, woman, child, student, teacher, face, text, letters, words, logo, dark, night, blurry, photo, photorealistic, christmas tree",
+  "prompt": "3D animated movie still, stylized cartoon. A bright empty school classroom in the morning, seen from the front: rows of empty wooden desks facing the camera, a door in the back wall, big sunny windows, colorful posters, warm colors"},
+ "CLASS_b": {"seed": 2202, "w": 768, "h": 1344, "steps": 5, "cfg": 1.5,
+  "neg": "people, person, man, woman, child, student, teacher, face, text, letters, words, logo, dark, night, blurry, photo, photorealistic, christmas tree",
+  "prompt": "3D animated movie still, stylized cartoon. A bright empty school classroom in the morning, seen from the front: rows of empty wooden desks facing the camera, a door in the back wall, big sunny windows, colorful posters, warm colors"},
+ "T_talk": {"seed": 2203, "w": 1024, "h": 1024, "steps": 5, "cfg": 1.5,
+  "neg": "photo, photorealistic, realistic, blurry, text, logo, two faces, extra face, hands, cropped head",
+  "prompt": "3D animated movie still, stylized cartoon. A friendly cartoon woman teacher with big round eyes, round glasses, brown hair in a bun, mustard cardigan, chest-up portrait, front view, mouth slightly open, plain dark blue background"},
+ "L_talk": {"seed": 2204, "w": 1024, "h": 1024, "steps": 5, "cfg": 1.5,
+  "neg": "photo, photorealistic, realistic, blurry, text, logo, two faces, extra face, hands, cropped head, red hoodie",
+  "prompt": "3D animated movie still, stylized cartoon. A cartoon teenage boy with big round eyes, curly brown hair, green hoodie, out of breath, chest-up portrait, front view, mouth open, plain dark blue background"}
+}
