@@ -374,8 +374,9 @@ def scrawl(c, x0, y, w, k=1.0, col=PURP, lw=11.0, seed=3):
     for j in range(int(n * max(0.0, min(1.0, k))) + 1):
         u = j / n
         q = u * 2 * math.pi * 7.5
-        xx_ = x0 + w * u - 16 * math.sin(q) + r.normal(0, 2)
-        yy_ = y - 4 + 20 * math.cos(q) * (1.4 if j % 13 < 3 else 1.0) + r.normal(0, 2)
+        amp = 10 + 16 * abs(math.sin(u * 5.3 + seed)) + (22 if 0.18 < u < 0.24 or 0.61 < u < 0.66 else 0)
+        xx_ = x0 + w * u - (8 + 10 * abs(math.sin(u * 3.1))) * math.sin(q) + r.normal(0, 3)
+        yy_ = y - 6 + amp * math.cos(q) + r.normal(0, 3) + 8 * math.sin(u * 2.2)
         (c.line_to if j else c.move_to)(xx_, yy_)
     c.stroke()
 
@@ -608,7 +609,7 @@ def s_nobody(t):
     v = t - C["T"]["nobody"]
     cm = regcam(440, rowy(23) + 10, 1.6 + 0.08 * v, t)
     o = {}
-    f = register(None, t, cm, ticks=[(i, 1.0) for i in range(24)], crayon_tick=1.0, row25="scrawl", k25=min(1.0, 0.3 + v / 0.6), out=o)
+    f = register(None, t, cm, ticks=[(i, 1.0) for i in range(24)], crayon_tick=1.0, row25="scrawl", k25=min(1.0, 0.3 + v / 0.6), out=o, me_arrow=False)
     C["_nb"] = o
     return f
 
@@ -806,7 +807,7 @@ def s_me(t):
     a = t - kk("MEW")
     rv = ease((t - kk("MEW") + 0.35) / 0.35)
     e = ease(a / 0.15) if a > 0 else 0.05
-    f, (x, y, s) = it_close_sticker(t, "ME", rv, 2.2, 1.0, 0.5, eyes=max(0.05, e), mouth=0.6 * e, wide=0.4 * e)
+    f, (x, y, s) = it_close_sticker(t, "ME" if rv > 0 else "???", rv if rv > 0 else 1.0, 2.2, 1.0, 0.5, eyes=max(0.05, e), mouth=0.6 * e, wide=0.4 * e)
     if a < 0:
         z = 2.2
     else:
@@ -892,8 +893,8 @@ def words(c, t):
     if T["nobody"] - 0.06 <= t < T["leo"] - 0.06 and C.get("_nb"):
         x, y = C["_nb"]["name25"]
         if t >= kk("Q25"):
-            ring_(c, x, y, 240, 1.0, (t - kk("Q25")) / 0.25)
-            popt(c, "?", min(W - 120, x + 330), y - 160, 230, RED, t, kk("Q25") + 0.15, 0.1)
+            ring_(c, x + 90, y - 20, 300, 1.0, (t - kk("Q25")) / 0.25)
+            popt(c, "?", min(W - 120, x + 380), y - 250, 230, RED, t, kk("Q25") + 0.15, 0.1)
     for k, ht in enumerate(C["B1"]):
         a = t - ht
         if 0 <= a < 0.7 and T["H1"] - 0.06 <= t < T["desk"] - 0.06:
