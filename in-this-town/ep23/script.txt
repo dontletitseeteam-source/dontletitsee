@@ -1,0 +1,42 @@
+IN THIS TOWN #23 - "The Last Treadmill" (creator run 2027-01-01 01:12 IST, for 2027-01-04 = the first Monday of the year). Narrated (pipeline C, ep13-ep22's family).
+Standalone, seasonal: resolutions week, the gym's busiest day; everyone has seen the January gym rush (and everyone knows someone who quits by February).
+0 credits (ElevenLabs is payg = owner rule: no spend).
+NEW (01-01 review): (1) a NEW place in frame 1 again (a bright gym, made locally); (2) NORMAL people next to the creature in frame 1 again (Dad by the
+treadmills, the kid in front; the gym full of joggers at 7 s); (3) the kid is Chatterbox (the all-Kokoro #19 skipped 57%); (4) the huss is what it was
+in the original meme: the kid's own panting while he runs (HUSS x3, white), and then the huss that keeps going behind him when he stops (red).
+Voices: the kid = Chatterbox (local, MIT, built-in voice; seeds 11/12, whisper picked per chunk), Dad = Kokoro am_michael (local, Apache-2.0).
+OUR OWN thing: THE LAST RUNNER: a far-too-tall runner wound head to foot in stretchy neon-lime exercise bands (acid green, a few hot-orange), a red
+sweatband round its forehead, red wristbands, white running shoes with orange soles (no stripes, no logo), a paper race bib with 10 (the last
+treadmill); round white eyes deep between the bands, angry black-band brows, a grin of clenched teeth that opens into a panting hole; sweat runs
+down its face. Painted band by band in code (paint_bands.py, no blend), live face in runner.py. Not any known character or product.
+
+KID  In this town, you never run on the last treadmill.          [the bright gym; IT stands whole and centred, lime, bib 10; Dad by the treadmills; eyes open at 0.4 s; punch to its head on "treadmill"]
+     Because once you start, you can't stop.                     [a treadmill console: the screen comes on at "start"; STOP pressed at "stop": a red ring, a buzz, the speed keeps climbing]
+     There's ten treadmills.                                     [the gym app: ten tiles pop in, the counter runs 1..10]
+     On the first Monday, all ten were running.                  [the gym full of joggers; each treadmill beeps on, the counter to 10]
+     But only nine people came.                                  [the app: CHECK-INS TODAY 9 in red, ringed]
+     The last one ran by itself.                                 [an empty treadmill, its belt moving, its screen lit; NOBODY ON IT]
+     I came with Dad.                                            [Dad and me in the gym]
+     Only the last one was free.                                 [down the row to the last treadmill: a green arrow, FREE]
+     [HUSS x3, white: me jogging, my own breath]
+     Ten minutes in, I tried to stop.                            [the console: TIME 10:00, STOP pressed twice, buzz, buzz, the speed goes up]
+     But the huss kept going.                                    [me, frozen, not breathing]
+     [slow HUSS x3, red: its head rises behind my shoulder, panting; on the third its eyes open]
+     It was right behind me. Taller than the mirror.             [the whole thing behind me / the gym, tilt up: MIRROR line, IT line]
+     Dad said, don't let it see you.                             [close on its face: eyes shut, breathing, sweat running down]
+     I said, relax. It's just a gym guy.                         [me -> its eyes open, its head turns to us]
+     [fast HUSS x6: the gym goes dim, its face comes at the camera on every huss, panting wider, sweat flying; black]
+     It wasn't a gym guy.                                        [very close on its bib: 10]
+     It was the last kid who got on.                             [the gym's notice board: MISSING, a boy in a lime hoodie, LAST SEEN ON TREADMILL 10, FIRST MONDAY OF 2026]
+     It got off. I couldn't.                                     [it steps off and jogs away past the treadmills / me, still running, faster]
+     Now there's nine people again.                              [the app: CHECK-INS 9, green; tile 10 RUNNING, ringed]
+     And I'm the one who can't stop.                             [me on treadmill 10 at night, the gym dark; a bib with 10 lands on my hoodie]
+DAD  Proud of you, champ. You never miss a day!                  [Dad, grinning]
+     WOULD YOU GET ON THE LAST TREADMILL? YES / NO               [IT jogging in the gym, panting]
+v8 recipe: rule in the first words (nothing in front of "you never") / line 2 = the stakes (a rule with a built-in catch about YOU) / the count (ten
+treadmills running, nine people -> nine people again, and I'm on the tenth) / reason to break it (it was the only one free; you came with Dad) /
+escalation (the huss keeps going; it is behind me) / joke and break ("It's just a gym guy." -> its eyes open, it comes) / twist about "you" ("It was the
+last kid who got on." / "It got off. I couldn't.") / dark-funny last line (Dad is proud: I never miss a day).
+v5 recipe: a place everyone knows (the January gym), that place's familiar figure wrong in outline (a gym guy far too tall), the place's own ritual as
+the trap (getting on the last free treadmill in resolutions week), a <= 5-word twist about "you" ("It got off. I couldn't.").
+IG send line: "Send this to the friend whose resolution is the gym."

@@ -1,0 +1,47 @@
+{
+ "GYM": {
+  "seed": 2301,
+  "w": 768,
+  "h": 1344,
+  "steps": 5,
+  "cfg": 1.5,
+  "neg": "people, person, man, woman, child, face, text, letters, words, numbers, logo, dark, night, blurry, photo, photorealistic, christmas tree",
+  "prompt": "3D animated movie still, stylized cartoon. A bright modern gym in the morning, a long row of empty treadmills facing big sunny windows, a mirror wall, light wood floor, green plants, warm colors, wide shot"
+ },
+ "GYMP": {
+  "seed": 2302,
+  "w": 768,
+  "h": 1344,
+  "steps": 5,
+  "cfg": 1.5,
+  "neg": "face, front view, text, letters, words, numbers, logo, dark, night, blurry, photo, photorealistic, christmas tree, deformed, extra limbs",
+  "prompt": "3D animated movie still, stylized cartoon. A bright modern gym in the morning, seen from behind: a row of cartoon people jogging on treadmills, colorful sportswear, big sunny windows, light wood floor, warm colors, wide shot"
+ },
+ "RUN": {
+  "seed": 2303,
+  "w": 768,
+  "h": 1344,
+  "steps": 5,
+  "cfg": 1.5,
+  "neg": "photo, photorealistic, realistic skin, adult, blurry, lowres, deformed, extra limbs, text, letters, logo, watermark, two people, print on clothes",
+  "prompt": "3D animated movie still, stylized cartoon. Full body side view: a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, jogging on a treadmill, tired, mouth open, bright gym, sunny windows"
+ },
+ "EMPTY": {
+  "seed": 2304,
+  "w": 768,
+  "h": 1344,
+  "steps": 5,
+  "cfg": 1.5,
+  "neg": "people, person, man, woman, child, face, text, letters, words, numbers, logo, dark, night, blurry, photo, photorealistic",
+  "prompt": "3D animated movie still, stylized cartoon. One empty treadmill seen from the side and a little behind, its control screen glowing, in a bright gym, big sunny windows, light wood floor, warm colors"
+ },
+ "LK": {
+  "seed": 2305,
+  "w": 1024,
+  "h": 1024,
+  "steps": 5,
+  "cfg": 1.5,
+  "neg": "photo, photorealistic, realistic, blurry, text, logo, two faces, extra face, hands, cropped head, red hoodie",
+  "prompt": "3D animated movie still, stylized cartoon. Chest-up school photo portrait of a cartoon teenage boy with big round eyes and short blond hair, plain lime green hoodie, shy smile, looking at the camera, head in the center, plain light blue background"
+ }
+}
