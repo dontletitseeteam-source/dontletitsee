@@ -1817,9 +1817,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "PB3mH4ps2Q4",
+        "url": "https://youtube.com/shorts/PB3mH4ps2Q4",
+        "updated": "2026-12-31T08:02:54.072735Z",
+        "note": "uploaded private before 14:55 IST; publish step makes it public"
       },
-      "note": "Creator 2026-12-28 01:25 IST: 0-credit build (ElevenLabs still payg). 42.8 s, narrated, New Year's Eve. THE LAST GUEST (tailcoat body + live clock head). All voices Kokoro (Hugging Face blocked: no Chatterbox/whisper)."
+      "note": "Creator 2026-12-28 01:25 IST: 0-credit build (ElevenLabs still payg). 42.8 s, narrated, New Year's Eve. THE LAST GUEST (tailcoat body + live clock head). All voices Kokoro (Hugging Face blocked: no Chatterbox/whisper).",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "uxYDacPn9cU",
+        "url": "https://youtube.com/shorts/uxYDacPn9cU",
+        "updated": "2026-12-31T08:02:54.072735Z",
+        "note": "uploaded private before 14:55 IST; publish step makes it public"
+      }
     },
     {
       "id": "in-this-town-p20",
