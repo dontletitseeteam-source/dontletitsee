@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2027-01-02 01:15 IST (creator, trigger "DLIS creator, after Dec 7"): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #24 (01-05) voices = local Chatterbox (the kid) + Kokoro am_michael (Dad); 3 local pictures (YARD, BUSH, DUSK = img2img of YARD), the creature painted in code: 0 credits.**
+
 **2027-01-01 01:15 IST (creator, trigger "DLIS creator, after Dec 7"): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #23 (01-04) voices = local Chatterbox (the kid) + Kokoro am_michael (Dad); 5 local pictures, the creature painted in code: 0 credits.**
 
 **2026-12-31 01:15 IST (creator, trigger "DLIS creator, after Dec 7"): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #22 (01-03) voices = local Chatterbox (the kid) + Kokoro af_sarah (the teacher), am_puck (Leo); the thing speaks with the kid's own re-pitched word; 4 local pictures, the creature painted in code: 0 credits.**

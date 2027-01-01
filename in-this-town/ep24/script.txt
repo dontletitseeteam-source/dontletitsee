@@ -1,0 +1,41 @@
+IN THIS TOWN #24 - "The Eleventh String" (creator run 2027-01-02 01:12 IST, for 2027-01-05 = Twelfth Night, the day the Christmas lights come down). Narrated (pipeline C, ep13-ep23's family).
+Standalone, seasonal: everyone takes the lights down in the first week of January (and everyone knows the neighbour who leaves them up till February).
+0 credits (ElevenLabs is payg = owner rule: no spend).
+NEW (01-02 review): (1) a new place AND a new frame-1 LAYOUT: an outdoor snowy yard in golden afternoon sun; Dad and the kid stand IN the scene as small
+full-body people (no talking portrait front-left: the #17-#21 opener skipped 56-57% on #19 AND #20, so the voice was not the single cause); (2) a
+saturated, many-coloured creature (the colour rule: #20 magenta reached 480, 3.4x the dark ones); (3) a rule dated to the posting day.
+Voices: the kid = Chatterbox (local, MIT, built-in voice; seeds 11/12, whisper picked per chunk), Dad = Kokoro am_michael (local, Apache-2.0).
+OUR OWN thing: THE ELEVENTH STRING: a far-too-tall somebody wound head to foot in old Christmas light strings (dark green wire, big cone bulbs in the
+classic red-green-blue-amber-pink cycle) round a body you never see (black in the gaps); a round head with two big globe bulbs for eyes (grey glass
+when shut, white-hot when lit, a black filament pupil), brows of black wire with little red bulbs, a far too wide grin of small white bulbs. Painted
+string by string in code (paint_lights.py, no blend) + a glow twin so it shines in the dark, twinkles and goes out in a wave. Not any known character.
+
+KID  In this town, you never take the lights down after dark.    [the golden yard; IT stands whole and centred, a body of coloured bulbs; Dad and me on the snow; eyes open at 0.4 s; punch to its head on "dark"]
+     Because in the dark, you can't see what they're wrapped around.   [close on the snowy pine wound in a string; on "wrapped" its bulbs come on and two big bulbs open in the branches: eyes]
+     Dad puts up ten strings of lights every year.               [ten coils pop onto the snow, the counter runs 1..10]
+     This year, we took down eleven.                             [an eleventh coil drops in front: ringed red, 11]
+     The last one wasn't plugged in.                             [close on it: the plug lies loose in the snow: NOT PLUGGED IN; the sun going down]
+     But it was still on.                                        [at dusk its bulbs switch on one after another: STILL ON]
+     It was already dark. Dad said, five minutes.                [the yard at dusk, the roof lights on, Dad and me / punch to Dad: 5:00 PM]
+     [HUSS x3, white: my own breath in the cold; me pulling the string off the tree, a pile at my feet]
+     I pulled the last one off the bush.
+     It pulled back.                                             [the string snaps taut up into the dark; I'm jerked forward]
+     [slow HUSS x3, red: the string runs up over the roof, its bulbs coming on one by one going up; the camera tilts up to a head of lights behind the house; its eyes light on the third]
+     It went up and up. Taller than the house.                   [the whole thing behind the house, its arms over the roof: HOUSE line, IT line]
+     Dad said, don't let it see you.                             [close on its face against the night sky: its eye bulbs dark, its bulbs breathing]
+     I said, relax. It's just lights.                            [me at dusk -> its eyes come on white-hot, its head turns]
+     [fast HUSS x6: its face at the camera, lights strobing, the grin opens; black]
+     It wasn't just lights.                                      [its lights go out in a wave from the head down: only the eyes are left]
+     It was what they were wrapped around.                       [in the dark: only its eyes and its grin of little bulbs; the grin stretches on "wrapped"]
+     And it wanted its string back.                              [me in the dark yard: the string whips round me from my feet up; I'm lifted off the snow]
+     Now there's eleven strings on our house.                    [the house at night, every roof line lit; on the porch roof a small bundle of lights shaped like a kid: 11]
+     And one of them is me.                                      [close on me, wound in a lit string, coloured light on my face]
+DAD  Leave that one up all year, champ!                          [Dad at dusk, grinning]
+     WOULD YOU TAKE THEM DOWN AFTER DARK? YES / NO               [IT in the dark yard, glowing]
+v8 recipe: rule in the first words (nothing in front of "you never") / line 2 = the stakes (a catch about YOU: you can't see what they're wrapped around) /
+the count (ten strings, eleven came down -> eleven on the house, and one of them is me) / reason to break it (Dad said, five minutes) / escalation (it
+pulled back, it goes up and up) / joke and break ("It's just lights." -> its eyes come on) / twist about "you" ("And one of them is me.") / dark-funny
+last line (Dad: leave that one up all year).
+v5 recipe: a place everyone knows (the front yard in lights-down week), that place's familiar thing wrong in outline (the lights, wound round someone
+far too tall), the place's own ritual as the trap (taking the lights down), a <= 5-word twist about "you" ("One of them is me.").
+IG send line: "Send this to the one who leaves the lights up till February."

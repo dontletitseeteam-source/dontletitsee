@@ -1,0 +1,45 @@
+{
+ "YARD": {
+  "seed": 2401,
+  "w": 768,
+  "h": 1344,
+  "steps": 5,
+  "cfg": 1.5,
+  "neg": "people, person, man, woman, child, face, text, letters, words, numbers, logo, night, dark, blurry, photo, photorealistic, christmas tree, snowman, car",
+  "prompt": "3D animated movie still, stylized cartoon. A cosy suburban house in winter, late afternoon golden sunlight, snowy front yard, warm white Christmas lights along the roof, small bushes with lights, blue sky, warm colors, wide shot, empty lawn in the middle"
+ },
+ "YARD2": {
+  "seed": 2411,
+  "w": 768,
+  "h": 1344,
+  "steps": 5,
+  "cfg": 1.5,
+  "neg": "people, person, man, woman, child, face, text, letters, words, numbers, logo, night, dark, blurry, photo, photorealistic, christmas tree, snowman, car",
+  "prompt": "3D animated movie still, stylized cartoon. A cosy suburban house in winter, late afternoon golden sunlight, snowy front yard, warm white Christmas lights along the roof, small bushes with lights, blue sky, warm colors, wide shot, empty lawn in the middle"
+ },
+ "BUSH": {
+  "seed": 2403,
+  "w": 768,
+  "h": 1344,
+  "steps": 5,
+  "cfg": 1.5,
+  "neg": "photo, photorealistic, realistic skin, adult, blurry, lowres, deformed, extra limbs, text, letters, logo, watermark, two people, print on clothes",
+  "prompt": "3D animated movie still, stylized cartoon. Full body side view: a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, pulling a string of Christmas lights off a snowy bush, front yard at dusk, blue evening light"
+ },
+ "BUSH2": {
+  "seed": 2413,
+  "w": 768,
+  "h": 1344,
+  "steps": 5,
+  "cfg": 1.5,
+  "neg": "photo, photorealistic, realistic skin, adult, blurry, lowres, deformed, extra limbs, text, letters, logo, watermark, two people, print on clothes",
+  "prompt": "3D animated movie still, stylized cartoon. Full body side view: a cartoon teenage boy with big round eyes and messy black hair, plain bright red hoodie, pulling a string of Christmas lights off a snowy bush, front yard at dusk, blue evening light"
+ },
+ "DUSK": {
+  "seed": 2405,
+  "cfg": 1.5,
+  "strength": 0.62,
+  "neg": "people, person, man, woman, child, face, text, letters, words, numbers, logo, daylight, sun, blurry, photo, photorealistic, snowman, car",
+  "prompt": "3D animated movie still, stylized cartoon. The same cosy suburban house at dusk, deep blue evening sky, glowing warm windows, glowing Christmas lights along the roof, snowy front yard, blue shadows, wide shot"
+ }
+}
