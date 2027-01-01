@@ -421,6 +421,7 @@ def s_stakes(t):
             x, y, _ = at(M, ex + dx, ey)
             f = over(f, layer(lambda c: globe(c, x, y, 24 * zz, e, (0.0, 0.2))))
             f = f + layer(lambda c: halo(c, x, y, 110 * zz, 0.6 * e))[..., :3]
+    f = sat(f, *C["SP"]["pineg"])
     return fz(f, 1.0 + punch(t, kk("WRAP"), 0.04))
 
 
@@ -640,7 +641,7 @@ def s_rise(t):
     P = C["SP"]
     u = t - C["T"]["H2"]
     d = C["T"]["up"] - C["T"]["H2"]
-    q = ease(u / max(0.6, d))
+    q = ease(u / max(0.5, 0.72 * d))
     a, b = P["risecam0"], P["risecam1"]
     M = cam(a[0], a[1] + (b[1] - a[1]) * q, a[2] + (b[2] - a[2]) * q, t, 0.4, 6.0, clamp=False)
     base = warp(darkp(0.4), M, cv2.BORDER_REFLECT)
