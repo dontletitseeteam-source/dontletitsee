@@ -1849,9 +1849,20 @@
         "status": "queued"
       },
       "youtube": {
-        "status": "queued"
+        "status": "uploaded_private",
+        "video_id": "qWPWY_jOX6o",
+        "url": "https://youtube.com/shorts/qWPWY_jOX6o",
+        "updated": "2027-01-01T13:34:36+05:30",
+        "note": "uploaded private at 13:33 IST (13:32 run, madeForKids false); publish step makes it public at 14:55+ IST"
       },
-      "note": "Creator 2026-12-29 01:45 IST: 0-credit build (ElevenLabs still payg). 41.0 s, narrated, New Year's Day. THE EXTRA SECOND (a hot-magenta tinsel party guest, gold star glasses, a party blower). Kid = Chatterbox, Mom = Kokoro (local). Tests: a saturated-colour creature whole in frame 1 (12-29 review) + a phone VIDEO inside the story (12-28 scan)."
+      "note": "Creator 2026-12-29 01:45 IST: 0-credit build (ElevenLabs still payg). 41.0 s, narrated, New Year's Day. THE EXTRA SECOND (a hot-magenta tinsel party guest, gold star glasses, a party blower). Kid = Chatterbox, Mom = Kokoro (local). Tests: a saturated-colour creature whole in frame 1 (12-29 review) + a phone VIDEO inside the story (12-28 scan).",
+      "youtube_old": {
+        "status": "uploaded_private",
+        "video_id": "Lr5ReMFanhg",
+        "url": "https://youtube.com/shorts/Lr5ReMFanhg",
+        "updated": "2027-01-01T13:34:36+05:30",
+        "note": "uploaded private at 13:34 IST (13:32 run; madeForKids not reported yet, still processing); publish step makes it public at 14:55+ IST"
+      }
     },
     {
       "id": "in-this-town-p21",
