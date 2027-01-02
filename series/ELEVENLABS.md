@@ -6,6 +6,8 @@ transcript, SFX) with the balance after it. When the balance is too low for anot
 **CREDITS USED UP** at the top of this file.
 
 
+**2027-01-02 11:12 IST (second creator run, trigger "DLIS creator, after Dec 7"): queue full to 01-05 (today+3), no rebuild allowed; nothing generated, 0 spent. All four queued posts (01-02 #21 .. 01-05 #24) answer 206 video/mp4 + image/jpeg on jsDelivr, same sizes as the repo files. Today's review was done at 01:15; research scan next due Monday 01-04.**
+
 **2027-01-02 01:15 IST (creator, trigger "DLIS creator, after Dec 7"): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #24 (01-05) voices = local Chatterbox (the kid) + Kokoro am_michael (Dad); 3 local pictures (YARD, BUSH, DUSK = img2img of YARD), the creature painted in code: 0 credits.**
 
 **2027-01-01 01:15 IST (creator, trigger "DLIS creator, after Dec 7"): `account_get_usage` = tier `payg`, status active, 0 of 10,000, overage 0 INR (reset unix 1799563130). No spend (owner rule on payg). In This Town #23 (01-04) voices = local Chatterbox (the kid) + Kokoro am_michael (Dad); 5 local pictures, the creature painted in code: 0 credits.**
